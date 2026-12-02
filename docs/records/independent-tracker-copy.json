@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "run": "independent-tracker-copy-20260929T134706Z",
+  "sha256": "599a348ad9f7370c0960fc0284e14ed2a5476c79f4435e2407f7b8dc372919d4",
+  "counts": {
+    "fresh": {
+      "correct": 96,
+      "total": 96
+    },
+    "retention": {
+      "correct": 64,
+      "total": 64
+    },
+    "stories": {
+      "correct": 4,
+      "total": 4
+    },
+    "regression": {
+      "correct": 4,
+      "total": 8
+    }
+  }
+}

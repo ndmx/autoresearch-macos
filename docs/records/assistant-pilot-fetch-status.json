@@ -1,0 +1,7 @@
+{
+  "artifact_verified": true,
+  "fetch_exit_code": 143,
+  "reason": "Streaming process lingered after final manifest was printed; terminated only this task-owned worker after verifying all persisted outputs",
+  "training_launched": false,
+  "follow_up": "Investigate streaming shutdown or add a bounded subprocess wrapper before larger/repeated downloads"
+}

@@ -1,0 +1,2078 @@
+{
+  "models": {
+    "42": {
+      "families": {
+        "trained": {
+          "count": 3168,
+          "exact": 3168,
+          "action": 3168,
+          "arguments": 3168
+        },
+        "syntax": {
+          "count": 528,
+          "exact": 488,
+          "action": 488,
+          "arguments": 504
+        },
+        "lexical": {
+          "count": 528,
+          "exact": 528,
+          "action": 528,
+          "arguments": 528
+        },
+        "both_new": {
+          "count": 528,
+          "exact": 498,
+          "action": 498,
+          "arguments": 504
+        },
+        "old_wording": {
+          "count": 528,
+          "exact": 466,
+          "action": 466,
+          "arguments": 528
+        }
+      },
+      "templates": {
+        "trained/move/0": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} moves to the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/1": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} walks into the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/2": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} goes to the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/3": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} went to the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/4": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "To the {t}, {s} goes.",
+          "behavior": "all_correct"
+        },
+        "trained/move/5": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} is now in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/6": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "After moving, {s} is in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/7": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} arrives in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/8": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} walks over to the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/9": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "Now {s} goes into the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/10": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} moved into the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/11": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "Into the {t} goes {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/0": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} is in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/1": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} lies in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/2": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "There is a {s} in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/3": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "A {s} lies in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/4": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "In the {t}, there is a {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/5": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {t} contains the {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/6": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "We see the {s} in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/7": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "A {s} is located in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/8": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} sits in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/9": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "Here is a {s}, in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/10": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "Inside the {t} is a {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/11": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} lies inside the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/0": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} picks up the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/1": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} takes the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/2": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} collects the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/3": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} took the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/4": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "The {t} was taken by {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/5": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} picked up the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/6": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} has just taken the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/7": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "Now {s} collects the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/8": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "The {t} is taken by {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/9": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} takes hold of the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/10": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} starts carrying the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/11": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} now holds the {t}.",
+          "behavior": "all_correct"
+        },
+        "syntax/move/0": {
+          "count": 144,
+          "exact": 128,
+          "action": 128,
+          "arguments": 144,
+          "text": "The room that {s} goes to is the {t}.",
+          "behavior": "mixed"
+        },
+        "syntax/move/1": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "It is the {t} that {s} walks into.",
+          "behavior": "all_correct"
+        },
+        "syntax/place/0": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The room containing the {s} is the {t}.",
+          "behavior": "all_correct"
+        },
+        "syntax/place/1": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "It is in the {t} that the {s} lies.",
+          "behavior": "all_correct"
+        },
+        "syntax/pick_up/0": {
+          "count": 48,
+          "exact": 24,
+          "action": 24,
+          "arguments": 24,
+          "text": "The person taking the {t} is {s}.",
+          "behavior": "mixed"
+        },
+        "syntax/pick_up/1": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "It is {s} who collects the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/move/0": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} travels to the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/move/1": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} proceeds to the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/place/0": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} rests in the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/place/1": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} is situated in the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/pick_up/0": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} lifts the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/pick_up/1": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} retrieves the {t}.",
+          "behavior": "all_correct"
+        },
+        "both_new/move/0": {
+          "count": 144,
+          "exact": 138,
+          "action": 138,
+          "arguments": 144,
+          "text": "The room that {s} travels to is the {t}.",
+          "behavior": "mixed"
+        },
+        "both_new/move/1": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "It is the {t} that {s} proceeds to.",
+          "behavior": "all_correct"
+        },
+        "both_new/place/0": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The room where the {s} rests is the {t}.",
+          "behavior": "all_correct"
+        },
+        "both_new/place/1": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "It is in the {t} that the {s} is situated.",
+          "behavior": "all_correct"
+        },
+        "both_new/pick_up/0": {
+          "count": 48,
+          "exact": 24,
+          "action": 24,
+          "arguments": 24,
+          "text": "The person lifting the {t} is {s}.",
+          "behavior": "mixed"
+        },
+        "both_new/pick_up/1": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "It is {s} who retrieves the {t}.",
+          "behavior": "all_correct"
+        },
+        "old_wording/move/0": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} heads into the {t}.",
+          "behavior": "all_correct"
+        },
+        "old_wording/move/1": {
+          "count": 144,
+          "exact": 82,
+          "action": 82,
+          "arguments": 144,
+          "text": "{s} enters the {t}.",
+          "behavior": "mixed"
+        },
+        "old_wording/place/0": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "In the {t} lies the {s}.",
+          "behavior": "all_correct"
+        },
+        "old_wording/place/1": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} can be found in the {t}.",
+          "behavior": "all_correct"
+        },
+        "old_wording/pick_up/0": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} grabs the {t}.",
+          "behavior": "all_correct"
+        },
+        "old_wording/pick_up/1": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "The {t} is picked up by {s}.",
+          "behavior": "all_correct"
+        }
+      },
+      "swaps": {
+        "actor": {
+          "trained": {
+            "blocks": 1152,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "syntax": {
+            "blocks": 192,
+            "mixed_correctness": 32,
+            "examples": [
+              [
+                {
+                  "sentence": "The room that Maya goes to is the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Maya kitchen",
+                  "predicted": "move Maya kitchen"
+                },
+                {
+                  "sentence": "The room that Sam goes to is the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "place Sam kitchen"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Maya goes to is the hall.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Maya hall",
+                  "predicted": "move Maya hall"
+                },
+                {
+                  "sentence": "The room that Sam goes to is the hall.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam hall",
+                  "predicted": "place Sam hall"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Maya goes to is the hall.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Maya hall",
+                  "predicted": "move Maya hall"
+                },
+                {
+                  "sentence": "The room that Sam goes to is the hall.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam hall",
+                  "predicted": "place Sam hall"
+                }
+              ]
+            ]
+          },
+          "lexical": {
+            "blocks": 192,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "both_new": {
+            "blocks": 192,
+            "mixed_correctness": 22,
+            "examples": [
+              [
+                {
+                  "sentence": "The room that Maya travels to is the garden.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Maya garden",
+                  "predicted": "move Maya garden"
+                },
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "pick_up Sam garden"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Leo travels to is the garden.",
+                  "names": [
+                    "Leo",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Leo garden",
+                  "predicted": "move Leo garden"
+                },
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Leo",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "pick_up Sam garden"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Nora travels to is the garden.",
+                  "names": [
+                    "Nora",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Nora garden",
+                  "predicted": "move Nora garden"
+                },
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Nora",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "pick_up Sam garden"
+                }
+              ]
+            ]
+          },
+          "old_wording": {
+            "blocks": 192,
+            "mixed_correctness": 26,
+            "examples": [
+              [
+                {
+                  "sentence": "Leo enters the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "move Leo kitchen",
+                  "predicted": "move Leo kitchen"
+                },
+                {
+                  "sentence": "Maya enters the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "move Maya kitchen",
+                  "predicted": "pick_up Maya kitchen"
+                }
+              ],
+              [
+                {
+                  "sentence": "Nora enters the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Nora",
+                    "key"
+                  ],
+                  "expected": "move Nora kitchen",
+                  "predicted": "move Nora kitchen"
+                },
+                {
+                  "sentence": "Maya enters the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Nora",
+                    "key"
+                  ],
+                  "expected": "move Maya kitchen",
+                  "predicted": "pick_up Maya kitchen"
+                }
+              ],
+              [
+                {
+                  "sentence": "Nora enters the garden.",
+                  "names": [
+                    "Maya",
+                    "Nora",
+                    "key"
+                  ],
+                  "expected": "move Nora garden",
+                  "predicted": "move Nora garden"
+                },
+                {
+                  "sentence": "Maya enters the garden.",
+                  "names": [
+                    "Maya",
+                    "Nora",
+                    "key"
+                  ],
+                  "expected": "move Maya garden",
+                  "predicted": "pick_up Maya garden"
+                }
+              ]
+            ]
+          }
+        },
+        "object": {
+          "trained": {
+            "blocks": 1584,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "syntax": {
+            "blocks": 264,
+            "mixed_correctness": 4,
+            "examples": [
+              [
+                {
+                  "sentence": "The room that Sam goes to is the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "move Sam kitchen"
+                },
+                {
+                  "sentence": "The room that Sam goes to is the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "place Sam kitchen"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Sam goes to is the kitchen.",
+                  "names": [
+                    "Leo",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "move Sam kitchen"
+                },
+                {
+                  "sentence": "The room that Sam goes to is the kitchen.",
+                  "names": [
+                    "Leo",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "place Sam kitchen"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Sam goes to is the kitchen.",
+                  "names": [
+                    "Sam",
+                    "Maya",
+                    "book"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "move Sam kitchen"
+                },
+                {
+                  "sentence": "The room that Sam goes to is the kitchen.",
+                  "names": [
+                    "Sam",
+                    "Maya",
+                    "key"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "place Sam kitchen"
+                }
+              ]
+            ]
+          },
+          "lexical": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "both_new": {
+            "blocks": 264,
+            "mixed_correctness": 6,
+            "examples": [
+              [
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "move Sam garden"
+                },
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "pick_up Sam garden"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Leo",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "move Sam garden"
+                },
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Leo",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "pick_up Sam garden"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Nora",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "move Sam garden"
+                },
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Nora",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "pick_up Sam garden"
+                }
+              ]
+            ]
+          },
+          "old_wording": {
+            "blocks": 264,
+            "mixed_correctness": 2,
+            "examples": [
+              [
+                {
+                  "sentence": "Leo enters the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "move Leo kitchen",
+                  "predicted": "move Leo kitchen"
+                },
+                {
+                  "sentence": "Leo enters the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "book"
+                  ],
+                  "expected": "move Leo kitchen",
+                  "predicted": "pick_up Leo kitchen"
+                }
+              ],
+              [
+                {
+                  "sentence": "Leo enters the kitchen.",
+                  "names": [
+                    "Leo",
+                    "Maya",
+                    "key"
+                  ],
+                  "expected": "move Leo kitchen",
+                  "predicted": "move Leo kitchen"
+                },
+                {
+                  "sentence": "Leo enters the kitchen.",
+                  "names": [
+                    "Leo",
+                    "Maya",
+                    "book"
+                  ],
+                  "expected": "move Leo kitchen",
+                  "predicted": "pick_up Leo kitchen"
+                }
+              ]
+            ]
+          }
+        },
+        "room": {
+          "trained": {
+            "blocks": 864,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "syntax": {
+            "blocks": 144,
+            "mixed_correctness": 12,
+            "examples": [
+              [
+                {
+                  "sentence": "The room that Sam goes to is the garden.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "move Sam garden"
+                },
+                {
+                  "sentence": "The room that Sam goes to is the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "place Sam kitchen"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Sam goes to is the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "move Sam kitchen"
+                },
+                {
+                  "sentence": "The room that Sam goes to is the hall.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam hall",
+                  "predicted": "place Sam hall"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Sam goes to is the garden.",
+                  "names": [
+                    "Leo",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "move Sam garden"
+                },
+                {
+                  "sentence": "The room that Sam goes to is the kitchen.",
+                  "names": [
+                    "Leo",
+                    "Sam",
+                    "key"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "place Sam kitchen"
+                }
+              ]
+            ]
+          },
+          "lexical": {
+            "blocks": 144,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "both_new": {
+            "blocks": 144,
+            "mixed_correctness": 6,
+            "examples": [
+              [
+                {
+                  "sentence": "The room that Sam travels to is the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "move Sam kitchen"
+                },
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Maya",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "pick_up Sam garden"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Sam travels to is the kitchen.",
+                  "names": [
+                    "Leo",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "move Sam kitchen"
+                },
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Leo",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "pick_up Sam garden"
+                }
+              ],
+              [
+                {
+                  "sentence": "The room that Sam travels to is the kitchen.",
+                  "names": [
+                    "Nora",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam kitchen",
+                  "predicted": "move Sam kitchen"
+                },
+                {
+                  "sentence": "The room that Sam travels to is the garden.",
+                  "names": [
+                    "Nora",
+                    "Sam",
+                    "book"
+                  ],
+                  "expected": "move Sam garden",
+                  "predicted": "pick_up Sam garden"
+                }
+              ]
+            ]
+          },
+          "old_wording": {
+            "blocks": 144,
+            "mixed_correctness": 36,
+            "examples": [
+              [
+                {
+                  "sentence": "Maya enters the hall.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "move Maya hall",
+                  "predicted": "move Maya hall"
+                },
+                {
+                  "sentence": "Maya enters the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "move Maya kitchen",
+                  "predicted": "pick_up Maya kitchen"
+                }
+              ],
+              [
+                {
+                  "sentence": "Leo enters the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "move Leo kitchen",
+                  "predicted": "move Leo kitchen"
+                },
+                {
+                  "sentence": "Leo enters the garden.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "move Leo garden",
+                  "predicted": "pick_up Leo garden"
+                }
+              ],
+              [
+                {
+                  "sentence": "Maya enters the hall.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "book"
+                  ],
+                  "expected": "move Maya hall",
+                  "predicted": "move Maya hall"
+                },
+                {
+                  "sentence": "Maya enters the kitchen.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "book"
+                  ],
+                  "expected": "move Maya kitchen",
+                  "predicted": "pick_up Maya kitchen"
+                }
+              ]
+            ]
+          }
+        },
+        "schema_order": {
+          "trained": {
+            "blocks": 1584,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "syntax": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "lexical": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "both_new": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "old_wording": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          }
+        }
+      },
+      "parent_replay_exact": true,
+      "weights_unchanged": true
+    },
+    "43": {
+      "families": {
+        "trained": {
+          "count": 3168,
+          "exact": 3168,
+          "action": 3168,
+          "arguments": 3168
+        },
+        "syntax": {
+          "count": 528,
+          "exact": 516,
+          "action": 516,
+          "arguments": 516
+        },
+        "lexical": {
+          "count": 528,
+          "exact": 528,
+          "action": 528,
+          "arguments": 528
+        },
+        "both_new": {
+          "count": 528,
+          "exact": 504,
+          "action": 504,
+          "arguments": 504
+        },
+        "old_wording": {
+          "count": 528,
+          "exact": 504,
+          "action": 504,
+          "arguments": 504
+        }
+      },
+      "templates": {
+        "trained/move/0": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} moves to the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/1": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} walks into the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/2": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} goes to the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/3": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} went to the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/4": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "To the {t}, {s} goes.",
+          "behavior": "all_correct"
+        },
+        "trained/move/5": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} is now in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/6": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "After moving, {s} is in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/7": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} arrives in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/8": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} walks over to the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/9": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "Now {s} goes into the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/10": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} moved into the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/move/11": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "Into the {t} goes {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/0": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} is in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/1": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} lies in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/2": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "There is a {s} in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/3": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "A {s} lies in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/4": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "In the {t}, there is a {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/5": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {t} contains the {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/6": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "We see the {s} in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/7": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "A {s} is located in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/8": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} sits in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/9": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "Here is a {s}, in the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/10": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "Inside the {t} is a {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/place/11": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} lies inside the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/0": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} picks up the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/1": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} takes the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/2": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} collects the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/3": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} took the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/4": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "The {t} was taken by {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/5": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} picked up the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/6": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} has just taken the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/7": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "Now {s} collects the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/8": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "The {t} is taken by {s}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/9": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} takes hold of the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/10": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} starts carrying the {t}.",
+          "behavior": "all_correct"
+        },
+        "trained/pick_up/11": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} now holds the {t}.",
+          "behavior": "all_correct"
+        },
+        "syntax/move/0": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "The room that {s} goes to is the {t}.",
+          "behavior": "all_correct"
+        },
+        "syntax/move/1": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "It is the {t} that {s} walks into.",
+          "behavior": "all_correct"
+        },
+        "syntax/place/0": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The room containing the {s} is the {t}.",
+          "behavior": "all_correct"
+        },
+        "syntax/place/1": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "It is in the {t} that the {s} lies.",
+          "behavior": "all_correct"
+        },
+        "syntax/pick_up/0": {
+          "count": 48,
+          "exact": 36,
+          "action": 36,
+          "arguments": 36,
+          "text": "The person taking the {t} is {s}.",
+          "behavior": "mixed"
+        },
+        "syntax/pick_up/1": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "It is {s} who collects the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/move/0": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} travels to the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/move/1": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} proceeds to the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/place/0": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} rests in the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/place/1": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} is situated in the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/pick_up/0": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} lifts the {t}.",
+          "behavior": "all_correct"
+        },
+        "lexical/pick_up/1": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} retrieves the {t}.",
+          "behavior": "all_correct"
+        },
+        "both_new/move/0": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "The room that {s} travels to is the {t}.",
+          "behavior": "all_correct"
+        },
+        "both_new/move/1": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "It is the {t} that {s} proceeds to.",
+          "behavior": "all_correct"
+        },
+        "both_new/place/0": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The room where the {s} rests is the {t}.",
+          "behavior": "all_correct"
+        },
+        "both_new/place/1": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "It is in the {t} that the {s} is situated.",
+          "behavior": "all_correct"
+        },
+        "both_new/pick_up/0": {
+          "count": 48,
+          "exact": 36,
+          "action": 36,
+          "arguments": 36,
+          "text": "The person lifting the {t} is {s}.",
+          "behavior": "mixed"
+        },
+        "both_new/pick_up/1": {
+          "count": 48,
+          "exact": 36,
+          "action": 36,
+          "arguments": 36,
+          "text": "It is {s} who retrieves the {t}.",
+          "behavior": "mixed"
+        },
+        "old_wording/move/0": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} heads into the {t}.",
+          "behavior": "all_correct"
+        },
+        "old_wording/move/1": {
+          "count": 144,
+          "exact": 144,
+          "action": 144,
+          "arguments": 144,
+          "text": "{s} enters the {t}.",
+          "behavior": "all_correct"
+        },
+        "old_wording/place/0": {
+          "count": 72,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "In the {t} lies the {s}.",
+          "behavior": "mixed"
+        },
+        "old_wording/place/1": {
+          "count": 72,
+          "exact": 72,
+          "action": 72,
+          "arguments": 72,
+          "text": "The {s} can be found in the {t}.",
+          "behavior": "all_correct"
+        },
+        "old_wording/pick_up/0": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "{s} grabs the {t}.",
+          "behavior": "all_correct"
+        },
+        "old_wording/pick_up/1": {
+          "count": 48,
+          "exact": 48,
+          "action": 48,
+          "arguments": 48,
+          "text": "The {t} is picked up by {s}.",
+          "behavior": "all_correct"
+        }
+      },
+      "swaps": {
+        "actor": {
+          "trained": {
+            "blocks": 1152,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "syntax": {
+            "blocks": 192,
+            "mixed_correctness": 12,
+            "examples": [
+              [
+                {
+                  "sentence": "The person taking the key is Leo.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "pick_up Leo key",
+                  "predicted": "pick_up Leo key"
+                },
+                {
+                  "sentence": "The person taking the key is Maya.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "pick_up Maya key",
+                  "predicted": "place key Maya"
+                }
+              ],
+              [
+                {
+                  "sentence": "The person taking the book is Leo.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "book"
+                  ],
+                  "expected": "pick_up Leo book",
+                  "predicted": "pick_up Leo book"
+                },
+                {
+                  "sentence": "The person taking the book is Maya.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "book"
+                  ],
+                  "expected": "pick_up Maya book",
+                  "predicted": "place book Maya"
+                }
+              ],
+              [
+                {
+                  "sentence": "The person taking the key is Nora.",
+                  "names": [
+                    "Maya",
+                    "Nora",
+                    "key"
+                  ],
+                  "expected": "pick_up Nora key",
+                  "predicted": "pick_up Nora key"
+                },
+                {
+                  "sentence": "The person taking the key is Maya.",
+                  "names": [
+                    "Maya",
+                    "Nora",
+                    "key"
+                  ],
+                  "expected": "pick_up Maya key",
+                  "predicted": "place key Maya"
+                }
+              ]
+            ]
+          },
+          "lexical": {
+            "blocks": 192,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "both_new": {
+            "blocks": 192,
+            "mixed_correctness": 24,
+            "examples": [
+              [
+                {
+                  "sentence": "The person lifting the key is Leo.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "pick_up Leo key",
+                  "predicted": "pick_up Leo key"
+                },
+                {
+                  "sentence": "The person lifting the key is Maya.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "pick_up Maya key",
+                  "predicted": "place key Maya"
+                }
+              ],
+              [
+                {
+                  "sentence": "The person lifting the book is Leo.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "book"
+                  ],
+                  "expected": "pick_up Leo book",
+                  "predicted": "pick_up Leo book"
+                },
+                {
+                  "sentence": "The person lifting the book is Maya.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "book"
+                  ],
+                  "expected": "pick_up Maya book",
+                  "predicted": "place book Maya"
+                }
+              ],
+              [
+                {
+                  "sentence": "The person lifting the key is Nora.",
+                  "names": [
+                    "Maya",
+                    "Nora",
+                    "key"
+                  ],
+                  "expected": "pick_up Nora key",
+                  "predicted": "pick_up Nora key"
+                },
+                {
+                  "sentence": "The person lifting the key is Maya.",
+                  "names": [
+                    "Maya",
+                    "Nora",
+                    "key"
+                  ],
+                  "expected": "pick_up Maya key",
+                  "predicted": "place key Maya"
+                }
+              ]
+            ]
+          },
+          "old_wording": {
+            "blocks": 192,
+            "mixed_correctness": 0,
+            "examples": []
+          }
+        },
+        "object": {
+          "trained": {
+            "blocks": 1584,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "syntax": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "lexical": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "both_new": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "old_wording": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          }
+        },
+        "room": {
+          "trained": {
+            "blocks": 864,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "syntax": {
+            "blocks": 144,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "lexical": {
+            "blocks": 144,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "both_new": {
+            "blocks": 144,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "old_wording": {
+            "blocks": 144,
+            "mixed_correctness": 24,
+            "examples": [
+              [
+                {
+                  "sentence": "In the kitchen lies the key.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "place key kitchen",
+                  "predicted": "place key kitchen"
+                },
+                {
+                  "sentence": "In the garden lies the key.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "key"
+                  ],
+                  "expected": "place key garden",
+                  "predicted": "pick_up garden key"
+                }
+              ],
+              [
+                {
+                  "sentence": "In the kitchen lies the book.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "book"
+                  ],
+                  "expected": "place book kitchen",
+                  "predicted": "place book kitchen"
+                },
+                {
+                  "sentence": "In the garden lies the book.",
+                  "names": [
+                    "Maya",
+                    "Leo",
+                    "book"
+                  ],
+                  "expected": "place book garden",
+                  "predicted": "pick_up garden book"
+                }
+              ],
+              [
+                {
+                  "sentence": "In the kitchen lies the key.",
+                  "names": [
+                    "Maya",
+                    "Nora",
+                    "key"
+                  ],
+                  "expected": "place key kitchen",
+                  "predicted": "place key kitchen"
+                },
+                {
+                  "sentence": "In the garden lies the key.",
+                  "names": [
+                    "Maya",
+                    "Nora",
+                    "key"
+                  ],
+                  "expected": "place key garden",
+                  "predicted": "pick_up garden key"
+                }
+              ]
+            ]
+          }
+        },
+        "schema_order": {
+          "trained": {
+            "blocks": 1584,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "syntax": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "lexical": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "both_new": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          },
+          "old_wording": {
+            "blocks": 264,
+            "mixed_correctness": 0,
+            "examples": []
+          }
+        }
+      },
+      "parent_replay_exact": true,
+      "weights_unchanged": true
+    }
+  },
+  "cases": 5280,
+  "training_prompt_overlap": {
+    "trained": 1235,
+    "syntax": 0,
+    "lexical": 0,
+    "both_new": 0,
+    "old_wording": 0
+  },
+  "memory": [
+    {
+      "label": "after_seed_42",
+      "before": {
+        "tensor_bytes": 65536,
+        "driver_bytes": 197574656
+      },
+      "after": {
+        "tensor_bytes": 65536,
+        "driver_bytes": 63356928
+      }
+    },
+    {
+      "label": "after_seed_43",
+      "before": {
+        "tensor_bytes": 65536,
+        "driver_bytes": 197574656
+      },
+      "after": {
+        "tensor_bytes": 65536,
+        "driver_bytes": 63356928
+      }
+    }
+  ],
+  "final_test_read": false,
+  "training_updates": 0,
+  "run": "entity-swaps-20260925T145350Z-be4126",
+  "verified": "Hashes, deterministic case regeneration and saved prediction rescoring; worker checks full parent development replay and unchanged weights."
+}

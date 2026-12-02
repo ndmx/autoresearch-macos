@@ -1,0 +1,122 @@
+{
+  "scores": {
+    "starting": {
+      "tracking": {
+        "correct": 117,
+        "total": 128,
+        "worlds_complete": 24,
+        "worlds": 32
+      },
+      "instruction": {
+        "correct": 26,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 0
+      },
+      "composition": {
+        "correct": 21,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 8
+      }
+    },
+    "repair": {
+      "tracking": {
+        "correct": 128,
+        "total": 128,
+        "worlds_complete": 32,
+        "worlds": 32
+      },
+      "instruction": {
+        "correct": 26,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 0
+      },
+      "composition": {
+        "correct": 29,
+        "total": 32,
+        "worlds_complete": 6,
+        "worlds": 8
+      }
+    }
+  },
+  "quality": {
+    "starting": {
+      "grammar": 2.0,
+      "coherence": 1.0833333333333333,
+      "premise": 1.0833333333333333,
+      "full": 10
+    },
+    "repair": {
+      "grammar": 2.0,
+      "coherence": 1.0,
+      "premise": 0.8333333333333334,
+      "full": 4
+    }
+  },
+  "pairs": {
+    "starting": {
+      "branches_correct": 13,
+      "branches": 48,
+      "pairs_correct": 4,
+      "pairs": 24,
+      "families": {
+        "supply": {
+          "correct": 0,
+          "total": 6
+        },
+        "location": {
+          "correct": 0,
+          "total": 6
+        },
+        "ownership": {
+          "correct": 2,
+          "total": 6
+        },
+        "tools": {
+          "correct": 2,
+          "total": 6
+        }
+      },
+      "identical_pairs": 0
+    },
+    "repair": {
+      "branches_correct": 20,
+      "branches": 48,
+      "pairs_correct": 5,
+      "pairs": 24,
+      "families": {
+        "supply": {
+          "correct": 2,
+          "total": 6
+        },
+        "location": {
+          "correct": 2,
+          "total": 6
+        },
+        "ownership": {
+          "correct": 1,
+          "total": 6
+        },
+        "tools": {
+          "correct": 0,
+          "total": 6
+        }
+      },
+      "identical_pairs": 1
+    }
+  },
+  "gates": {
+    "pair_minimum": false,
+    "pair_gain": false,
+    "prose_retention": false,
+    "tracking_retention": true,
+    "instruction_retention": true
+  },
+  "gates_pass": false,
+  "review_status": "completed",
+  "evaluation_sha256": "da759905b341ed7606fa0cda612d023e747119ba0b801e23ff1e26f4d570ddc7",
+  "scorer_sha256": "4e88ab1f4a42ff2e82f5b80a89116c093f3f1ce0bd015950314b5260f9bb624c",
+  "source_sha256": "1017fecd16a13754e57c34ea103444861302a3c237fb2899c475b5d38c0d4d89"
+}

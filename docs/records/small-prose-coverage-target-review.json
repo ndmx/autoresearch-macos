@@ -1,0 +1,18 @@
+{
+  "data_sha256": "20c70f05b068e6abef193ce1e3848bc1eb73c76eafeb26c69e9b987923f18add",
+  "reviewer": "Codex authored and reviewed; not independent",
+  "reviewed_templates": 64,
+  "new_templates": 32,
+  "variants_per_template": 12,
+  "checks": [
+    "Reviewed goal progression, object/owner/location preservation and prerequisite actions in all64 targets",
+    "All training rows fit fixed256 tokens",
+    "New evaluation has no exact prompt overlap with training, development or earlier evaluation"
+  ],
+  "limitations": [
+    "Synthetic template distribution",
+    "Name variants are not independent plots",
+    "New tests share broad problem families with training",
+    "Earlier failures informed task design"
+  ]
+}

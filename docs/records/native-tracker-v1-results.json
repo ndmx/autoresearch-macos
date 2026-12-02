@@ -1,0 +1,91 @@
+{
+  "run": "native-tracker-20260928T182148Z",
+  "run_sha256": "bb01acc06ae91462c6d80709c80efe70d9a8a7461c18ee658bb86b9e6dd424df",
+  "report_source_sha256": "fcef300b36f3eda5c29913a3640a13e87422b4c77dc4c4e834569cb1b52213c3",
+  "groups": {
+    "guided_no_think": {
+      "correct": 0,
+      "total": 20,
+      "all_events_correct": 0,
+      "event_correct": 14,
+      "events_processed": 32,
+      "events_expected": 165,
+      "by_action": {
+        "move": {
+          "expected": 85,
+          "processed": 17,
+          "correct": 11
+        },
+        "place": {
+          "expected": 40,
+          "processed": 10,
+          "correct": 2
+        },
+        "pick_up": {
+          "expected": 30,
+          "processed": 4,
+          "correct": 1
+        },
+        "drop": {
+          "expected": 10,
+          "processed": 1,
+          "correct": 0
+        }
+      },
+      "statuses": {
+        "invalid_choice": 20
+      },
+      "median_tokens": 10.5,
+      "median_seconds": 0.7471871669986285,
+      "total_tokens": 362
+    },
+    "guided_think": {
+      "correct": 10,
+      "total": 20,
+      "all_events_correct": 10,
+      "event_correct": 103,
+      "events_processed": 107,
+      "events_expected": 165,
+      "by_action": {
+        "move": {
+          "expected": 85,
+          "processed": 62,
+          "correct": 60
+        },
+        "place": {
+          "expected": 40,
+          "processed": 25,
+          "correct": 25
+        },
+        "pick_up": {
+          "expected": 30,
+          "processed": 17,
+          "correct": 16
+        },
+        "drop": {
+          "expected": 10,
+          "processed": 3,
+          "correct": 2
+        }
+      },
+      "statuses": {
+        "completed": 11,
+        "response_length": 8,
+        "no_matching_event": 1
+      },
+      "median_tokens": 4365.0,
+      "median_seconds": 38.617904020589776,
+      "total_tokens": 91542
+    }
+  },
+  "fixes": 10,
+  "regressions": 0,
+  "gate_passed": false,
+  "seconds": 826.4092636249261,
+  "peak_memory": {
+    "active_peak_gib": 1.5981482453644276,
+    "live_plus_cache_gib": 1.3016679491847754,
+    "rss_gib": 1.3194580078125,
+    "swap_growth_mib": 0.0
+  }
+}

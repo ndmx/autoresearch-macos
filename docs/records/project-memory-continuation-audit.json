@@ -1,0 +1,18 @@
+{
+  "run": "project-memory-continuation-20260930T132118138738Z",
+  "run_sha256": "45eb1421e8e6b07aae78d148888962e7177816c4010eebadb5781a29139e1a62",
+  "source_files": 17,
+  "data_files": 2,
+  "recorded_outputs": 3,
+  "generations_replayed": 3,
+  "tool_calls_replayed": 2,
+  "planned_generations": 48,
+  "missing_completed_outputs": 45,
+  "status": "failed",
+  "model_files_match": true,
+  "inherited_outputs": 3,
+  "new_outputs": 0,
+  "parent_unchanged": true,
+  "audit": "passed_for_recorded_outputs_only",
+  "limitation": "Resource-stopped partial run; interrupted text was not captured. No overall performance claim."
+}

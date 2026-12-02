@@ -1,0 +1,8 @@
+{
+  "status": "passed_fresh_bounded_confirmation",
+  "adapter": "runs/smollm2-lora-seed42-pilot-20260927T181305Z-87af02/adapter",
+  "adapter_sha256": "9f47ebdf8e858b693a01551c2eb5fcd00895c3511cadbcaa73f27627e0d977ea",
+  "confirmation_decision_sha256": "5ae24571cb86c3b099cc4fc3ac16f2e6e146f49193e6c269a930661a067df5c6",
+  "scope": "Verified state and plan to short continuation; not autonomous tracking",
+  "default_changed": false
+}

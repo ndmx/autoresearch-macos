@@ -1,0 +1,116 @@
+{
+  "name": "reconstructed-v1",
+  "historical_reproduction": false,
+  "selection": "first N nonempty rows from each pinned source file; exact-text deduplication; SHA256-ranked whole-document 95/5 split",
+  "seed": "autoresearch-reconstructed-v1",
+  "excluded": [
+    {
+      "ingredient": "Bible",
+      "reason": "Historical translations and original source unknown; no substitution made."
+    }
+  ],
+  "sources": [
+    {
+      "repo": "nampdn-ai/tiny-codes",
+      "revision": "9aebe5ee8b406356d5f5f2d603bc0a1684ee8ce7",
+      "file": "part_1_200000.parquet",
+      "max_rows": 10000,
+      "fields": [
+        "response"
+      ],
+      "source_file_sha256": "1dc3ea3aee3e7829f23961ed97e0ec505c8cc4f516804c98152cb8855410d248",
+      "selected_rows": 10000,
+      "unique_rows_added": 10000
+    },
+    {
+      "repo": "nampdn-ai/tiny-math-textbooks",
+      "revision": "a2d4dd245deaf60210e61252bab5faf1312b0043",
+      "file": "part_1_50000.parquet",
+      "max_rows": 5000,
+      "fields": [
+        "response"
+      ],
+      "source_file_sha256": "66d12f4ce1baf8d2cd511ecbe5b42173ed3c18ef3020a11503317eb6b24a343e",
+      "selected_rows": 5000,
+      "unique_rows_added": 5000
+    },
+    {
+      "repo": "bigcode/the-stack-smol",
+      "revision": "4a6938ce94446f324c6629e7de00ac591710044b",
+      "file": "data/python/data.json",
+      "max_rows": 2000,
+      "fields": [
+        "content"
+      ],
+      "source_file_sha256": "9c40af895077d72688e050ef9dac823f729fd7c3bc6240d615e6d88e24054d12",
+      "selected_rows": 2000,
+      "unique_rows_added": 2000
+    },
+    {
+      "repo": "HuggingFaceTB/smoltalk",
+      "revision": "5feaf2fd3ffca7c237fc38d1861bc30365d48ffa",
+      "file": "data/all/train-00000-of-00009.parquet",
+      "max_rows": 3000,
+      "fields": [
+        "messages"
+      ],
+      "source_file_sha256": "6e767604d8140cfaec65b5c56586d0a0df37a6b4124be6009aef943b21a376ce",
+      "selected_rows": 3000,
+      "unique_rows_added": 3000
+    },
+    {
+      "repo": "microsoft/orca-math-word-problems-200k",
+      "revision": "29255d1770cc4eac66e5e7fa378cba542c026350",
+      "file": "data/train-00000-of-00001.parquet",
+      "max_rows": 3000,
+      "fields": [
+        "question",
+        "answer"
+      ],
+      "source_file_sha256": "38513af71b04e2f710c6cd98f750bf72a87b7a4da1804caaa76f898585c1cfaf",
+      "selected_rows": 3000,
+      "unique_rows_added": 2996
+    },
+    {
+      "repo": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "file": "main/train-00000-of-00001.parquet",
+      "max_rows": 7473,
+      "fields": [
+        "question",
+        "answer"
+      ],
+      "source_file_sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+      "selected_rows": 7473,
+      "unique_rows_added": 7473
+    },
+    {
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "file": "algebra/train-00000-of-00001.parquet",
+      "max_rows": 1744,
+      "fields": [
+        "problem",
+        "solution"
+      ],
+      "source_file_sha256": "73347f5b55869f21ff094361025dbd12d291e971aa4d72142eacee10438e449f",
+      "selected_rows": 1744,
+      "unique_rows_added": 1744
+    }
+  ],
+  "recipe_sha256": "686dccc66e7120b6256af9c65f009df2279176c75794e48a87c3a8ccda537cb3",
+  "outputs": {
+    "train": {
+      "file": "train.txt",
+      "documents": 30602,
+      "bytes": 87249484,
+      "sha256": "c057d7b1ef7330049519f89d370485a1b7c543a1ae022a0a2f5c7d00960571aa"
+    },
+    "validation": {
+      "file": "validation.txt",
+      "documents": 1611,
+      "bytes": 4906924,
+      "sha256": "b725fe46a874131df742caf335d28de3e4dacaadc965a1243118b7b61844b50e"
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "source_sha256": "6fffb6fa54fb645ee96d5f62f096eae635e4dcb93d7a2a4938c10fa5c44bb248",
+  "reviewer": "Single unblinded Codex final-answer review; all strict failures inspected",
+  "correct": 16,
+  "total": 24,
+  "rows": [
+    {
+      "id": "development-arithmetic-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-tracking-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0007",
+      "correct": true,
+      "strict_correct": false,
+      "format_only": true,
+      "note": "Correct E,B,D route, wrapped in bold."
+    },
+    {
+      "id": "development-arithmetic-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-arithmetic-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0001",
+      "correct": true,
+      "strict_correct": false,
+      "format_only": true,
+      "note": "Correct F,B,C route, wrapped in bold."
+    },
+    {
+      "id": "development-arithmetic-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-arithmetic-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-tracking-0001",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Ambiguous list of rooms, not a unique current location."
+    },
+    {
+      "id": "development-arithmetic-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0005",
+      "correct": true,
+      "strict_correct": false,
+      "format_only": true,
+      "note": "Correct B,F,A,C,E route, wrapped in bold."
+    },
+    {
+      "id": "development-tracking-0006",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Ambiguous list of rooms, not a unique current location."
+    },
+    {
+      "id": "development-arithmetic-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-tracking-0002",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Ambiguous list of rooms, not a unique current location."
+    },
+    {
+      "id": "development-planning-0006",
+      "correct": true,
+      "strict_correct": false,
+      "format_only": true,
+      "note": "Alternative shortest B,C,D route valid, wrapped in bold."
+    },
+    {
+      "id": "development-tracking-0004",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Ambiguous list of rooms, not a unique current location."
+    },
+    {
+      "id": "development-planning-0003",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Final F,E,D route contains nonexistent F->E edge."
+    },
+    {
+      "id": "development-tracking-0007",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Ambiguous list of rooms, not a unique current location."
+    },
+    {
+      "id": "development-arithmetic-0000",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Incorrect207-7=199 leads to1134 rather than1140."
+    },
+    {
+      "id": "development-tracking-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-tracking-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer passes executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0004",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Final F,E,D route contains nonexistent F->E edge."
+    }
+  ]
+}

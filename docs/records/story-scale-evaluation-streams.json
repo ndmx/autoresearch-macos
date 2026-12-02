@@ -1,0 +1,30 @@
+{
+  "new_stories": {
+    "target_tokens": 65536,
+    "unique_emitted_records_including_final_buffer": 283,
+    "available_validation_records": 2000,
+    "emitted_tokens_including_buffer": 65673,
+    "stream_sha256": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28"
+  },
+  "pilot_stories": {
+    "target_tokens": 16384,
+    "unique_emitted_records_including_final_buffer": 71,
+    "available_validation_records": 129,
+    "emitted_tokens_including_buffer": 16483,
+    "stream_sha256": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793"
+  },
+  "arithmetic": {
+    "target_tokens": 2048,
+    "unique_emitted_records_including_final_buffer": 98,
+    "available_validation_records": 98,
+    "emitted_tokens_including_buffer": 2058,
+    "stream_sha256": "67e3f6d10ed231da5c1cbc7d5f301ca0330fd3768b15c1d2ea2410d55fdedcea"
+  },
+  "tracking": {
+    "target_tokens": 2048,
+    "unique_emitted_records_including_final_buffer": 20,
+    "available_validation_records": 240,
+    "emitted_tokens_including_buffer": 2101,
+    "stream_sha256": "a3233a5f2ea4922b4254891f3f2e8e8a747ddfbf8b7912f99a6dcbd8ff7630d0"
+  }
+}

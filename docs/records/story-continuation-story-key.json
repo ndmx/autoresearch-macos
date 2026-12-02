@@ -1,0 +1,322 @@
+{
+  "c6528e73fa0b": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 0
+  },
+  "9e6d89fee685": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 1
+  },
+  "ba44589597b1": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 2
+  },
+  "d1499d480e84": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 3
+  },
+  "3358c40e0a86": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 4
+  },
+  "3d2957fa32f9": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 5
+  },
+  "93d76813104e": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 6
+  },
+  "1967ca15b9e2": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 7
+  },
+  "2230378d68aa": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 8
+  },
+  "064c466b286e": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 9
+  },
+  "c13bc45cfff7": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 10
+  },
+  "6334c0561d3b": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 11
+  },
+  "75eba1f24ed5": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 12
+  },
+  "7493d4ada12f": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 13
+  },
+  "c092cfe4da06": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 14
+  },
+  "05cba20e2a83": {
+    "run": "large-42",
+    "checkpoint": "parent",
+    "prompt_index": 15
+  },
+  "1afd09b16528": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 0
+  },
+  "0de0848f2fbd": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 1
+  },
+  "b7f60b2414d9": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 2
+  },
+  "e90ee0879f7e": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 3
+  },
+  "7a5e5f465ae0": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 4
+  },
+  "0dd09d455e9c": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 5
+  },
+  "a12ee5d35b5d": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 6
+  },
+  "3d55f9db4a71": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 7
+  },
+  "ae066a52a689": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 8
+  },
+  "b5bf05f5a82d": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 9
+  },
+  "f837b949200e": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 10
+  },
+  "a696d3c37a9c": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 11
+  },
+  "243a5b221736": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 12
+  },
+  "9a0c13c15101": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 13
+  },
+  "f87d986aa062": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 14
+  },
+  "fcbd5bc98067": {
+    "run": "large-42",
+    "checkpoint": "final",
+    "prompt_index": 15
+  },
+  "18bf1c61e451": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 0
+  },
+  "2ecb080255a2": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 1
+  },
+  "287d96957ff3": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 2
+  },
+  "3b017694c48b": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 3
+  },
+  "ef0801ed85f5": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 4
+  },
+  "3845e9ed8229": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 5
+  },
+  "c4d6c220c804": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 6
+  },
+  "8c5e61fa9881": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 7
+  },
+  "99066a4fb3fb": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 8
+  },
+  "46859078b6b7": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 9
+  },
+  "f66f8b3c35a5": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 10
+  },
+  "509b167f4d61": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 11
+  },
+  "6766b5bb9e8e": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 12
+  },
+  "fe74d7543d12": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 13
+  },
+  "c879782ac62b": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 14
+  },
+  "fb5736b8d2c3": {
+    "run": "large-43",
+    "checkpoint": "parent",
+    "prompt_index": 15
+  },
+  "8762f8fa2873": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 0
+  },
+  "43908b0f1b5e": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 1
+  },
+  "7c5a05830cac": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 2
+  },
+  "6b86dc2e7c99": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 3
+  },
+  "e7381278ffc3": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 4
+  },
+  "b226d072ddf6": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 5
+  },
+  "9791f93fc337": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 6
+  },
+  "10e0b223de81": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 7
+  },
+  "3b39e9ca506a": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 8
+  },
+  "a15d5eaeae6b": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 9
+  },
+  "3a2673d53cf1": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 10
+  },
+  "cbe3deab3152": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 11
+  },
+  "35a546c61ffb": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 12
+  },
+  "3f0157dbcfdc": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 13
+  },
+  "e552ba45386d": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 14
+  },
+  "5e99ffa214f5": {
+    "run": "large-43",
+    "checkpoint": "final",
+    "prompt_index": 15
+  }
+}

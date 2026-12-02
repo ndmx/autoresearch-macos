@@ -1,0 +1,252 @@
+{
+  "name": "mixed-v2",
+  "format": "intact-jsonl-v2",
+  "mixture_weights": {
+    "code": 0.3,
+    "math": 0.3,
+    "conversation": 0.25,
+    "bible": 0.15
+  },
+  "outputs": {
+    "train": {
+      "file": "train.jsonl",
+      "documents": 32862,
+      "sha256": "f152f8794f30b102822b4a07d2e86b5633dac2f438aaf718989564768fad7501"
+    },
+    "validation": {
+      "file": "validation.jsonl",
+      "documents": 1729,
+      "sha256": "bbbce82f11dbf7da98339290d1e78b644b5aeb5d5d96d769f88651923b378c79"
+    }
+  },
+  "assets_sha256": {
+    "train.document-hashes.json": "26df15f9873fb868e3b4c4e4939cfbaebe617929f00e3da4d7ff9902c9f4dbd4",
+    "train.code.tokens.npy": "e7e016b87089aa29b9248f93336e643357e7a7f8b50a107225570e0790590a9c",
+    "train.code.offsets.npy": "3e5e53fdc032f8d61924600cf2157d57f8c22930a47ed357e7302f0ef9fe242b",
+    "train.math.tokens.npy": "94a0ca87380aca3f134cb3f2c01664ba06ac274ed8d3c62ff426b5b3b1f668f5",
+    "train.math.offsets.npy": "a75a0476f39e23d9de351e4a57685d864400fd003222893e7fbff300f7e9b584",
+    "train.conversation.tokens.npy": "13b490dbd39a8499ec8f8cb470f36853069201e175b84c2d6555cd934b424b6d",
+    "train.conversation.offsets.npy": "d1a298dc33199f423f35d764ec0b17855cd76f33d18a20423a31810244004e99",
+    "train.bible.tokens.npy": "cc01e74d03fa0c97859e552fdfc2d5cdf34736f417d717c1130d7df0a87f957b",
+    "train.bible.offsets.npy": "6a08da13f4a92deb39867f478bd01bbb55468dd8c23b73eef4fba2cdc3da8221",
+    "validation.document-hashes.json": "92b974d33074e06f048a657b6f329ae3d81e1e7f40c8ce19db6ab3dd1dc3e7a7",
+    "validation.code.tokens.npy": "2f1ab15aa511c15279cffe7c2be34243dbeedaea54a804d4bf700b0b1b60d3d6",
+    "validation.code.offsets.npy": "c40446482ec5385829a21aabce29ec5674b753e66fea2394d3c39215f5bfe91c",
+    "validation.math.tokens.npy": "5ba2ce6ce5af935c2021bce0b9ca131a09cde9776bb426ca278c716b8858b28d",
+    "validation.math.offsets.npy": "ccc9cae17151b8eb7d788deef9dda1f5ca31b44b18bba27716bba8a7a9c50f00",
+    "validation.conversation.tokens.npy": "8d9fde12064033ed007f0741fd126e2cca7f01b42de5c99f58fbd33638d877e4",
+    "validation.conversation.offsets.npy": "2dc8ccf86cbc9c2191293160973f2f86ae1d449b31154a7e20f1bb7d854fc033",
+    "validation.bible.tokens.npy": "a6e5420e2a3eb33bbda17c04733b5533a5499d5ebb46cb20912b7929642f74d6",
+    "validation.bible.offsets.npy": "c4e5c1e2aafbd95dc222947e71075ffc700dd6e7a543da5504349846b375c866"
+  },
+  "inventory": {
+    "train": {
+      "code": {
+        "documents": 11399,
+        "tokens_including_bos": 9042526
+      },
+      "math": {
+        "documents": 16365,
+        "tokens_including_bos": 10667800
+      },
+      "conversation": {
+        "documents": 2838,
+        "tokens_including_bos": 2939251
+      },
+      "bible": {
+        "documents": 2260,
+        "tokens_including_bos": 2603198
+      }
+    },
+    "validation": {
+      "code": {
+        "documents": 601,
+        "tokens_including_bos": 574218
+      },
+      "math": {
+        "documents": 848,
+        "tokens_including_bos": 539733
+      },
+      "conversation": {
+        "documents": 162,
+        "tokens_including_bos": 180203
+      },
+      "bible": {
+        "documents": 118,
+        "tokens_including_bos": 128645
+      }
+    }
+  },
+  "sources": [
+    {
+      "repo": "nampdn-ai/tiny-codes",
+      "revision": "9aebe5ee8b406356d5f5f2d603bc0a1684ee8ce7",
+      "file": "part_1_200000.parquet",
+      "max_rows": 10000,
+      "fields": [
+        "response"
+      ],
+      "source_file_sha256": "1dc3ea3aee3e7829f23961ed97e0ec505c8cc4f516804c98152cb8855410d248",
+      "selected_rows": 10000,
+      "unique_rows_added": 10000
+    },
+    {
+      "repo": "nampdn-ai/tiny-math-textbooks",
+      "revision": "a2d4dd245deaf60210e61252bab5faf1312b0043",
+      "file": "part_1_50000.parquet",
+      "max_rows": 5000,
+      "fields": [
+        "response"
+      ],
+      "source_file_sha256": "66d12f4ce1baf8d2cd511ecbe5b42173ed3c18ef3020a11503317eb6b24a343e",
+      "selected_rows": 5000,
+      "unique_rows_added": 5000
+    },
+    {
+      "repo": "bigcode/the-stack-smol",
+      "revision": "4a6938ce94446f324c6629e7de00ac591710044b",
+      "file": "data/python/data.json",
+      "max_rows": 2000,
+      "fields": [
+        "content"
+      ],
+      "source_file_sha256": "9c40af895077d72688e050ef9dac823f729fd7c3bc6240d615e6d88e24054d12",
+      "selected_rows": 2000,
+      "unique_rows_added": 2000
+    },
+    {
+      "repo": "HuggingFaceTB/smoltalk",
+      "revision": "5feaf2fd3ffca7c237fc38d1861bc30365d48ffa",
+      "file": "data/all/train-00000-of-00009.parquet",
+      "max_rows": 3000,
+      "fields": [
+        "messages"
+      ],
+      "source_file_sha256": "6e767604d8140cfaec65b5c56586d0a0df37a6b4124be6009aef943b21a376ce",
+      "selected_rows": 3000,
+      "unique_rows_added": 3000
+    },
+    {
+      "repo": "microsoft/orca-math-word-problems-200k",
+      "revision": "29255d1770cc4eac66e5e7fa378cba542c026350",
+      "file": "data/train-00000-of-00001.parquet",
+      "max_rows": 3000,
+      "fields": [
+        "question",
+        "answer"
+      ],
+      "source_file_sha256": "38513af71b04e2f710c6cd98f750bf72a87b7a4da1804caaa76f898585c1cfaf",
+      "selected_rows": 3000,
+      "unique_rows_added": 2996
+    },
+    {
+      "repo": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "file": "main/train-00000-of-00001.parquet",
+      "max_rows": 7473,
+      "fields": [
+        "question",
+        "answer"
+      ],
+      "source_file_sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+      "selected_rows": 7473,
+      "unique_rows_added": 7473
+    },
+    {
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "file": "algebra/train-00000-of-00001.parquet",
+      "max_rows": 1744,
+      "fields": [
+        "problem",
+        "solution"
+      ],
+      "source_file_sha256": "73347f5b55869f21ff094361025dbd12d291e971aa4d72142eacee10438e449f",
+      "selected_rows": 1744,
+      "unique_rows_added": 1744
+    }
+  ],
+  "parent_manifest_sha256": "a0028d8d6a905b59e6f3fd4af09af1469de4e02ad6a9523010c6f889eb09503c",
+  "frozen_tokenizer_sha256": {
+    "token_bytes.pt": "b228f4c9ce69913626039cbb046fb20de27fdef122d37d7be8c3305d56a829aa",
+    "tokenizer.pkl": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5"
+  },
+  "bible_sources": {
+    "kjv": {
+      "path": "/Users/ndmx0/Codehub/AI/autoresearch-macos/EN-English/kjv.csv",
+      "sha256": "8dd83b21b87bcae8562ac35dc4890de8169af7c952ee27470ebcec10978f2f5a"
+    },
+    "asv": {
+      "path": "/Users/ndmx0/Codehub/AI/autoresearch-macos/EN-English/asv.csv",
+      "sha256": "e03e9396a7f2185f7e087404ea62a214831c56e052c6f6f66a6c2f6a161f06f9"
+    }
+  },
+  "bible_validation_groups": [
+    "bible:1:24",
+    "bible:2:13",
+    "bible:2:14",
+    "bible:3:1",
+    "bible:4:13",
+    "bible:4:16",
+    "bible:8:1",
+    "bible:9:6",
+    "bible:9:18",
+    "bible:9:19",
+    "bible:9:29",
+    "bible:10:15",
+    "bible:12:16",
+    "bible:12:23",
+    "bible:14:16",
+    "bible:15:4",
+    "bible:16:4",
+    "bible:16:5",
+    "bible:16:13",
+    "bible:17:10",
+    "bible:18:29",
+    "bible:19:20",
+    "bible:19:33",
+    "bible:19:35",
+    "bible:19:39",
+    "bible:19:52",
+    "bible:19:70",
+    "bible:19:87",
+    "bible:19:98",
+    "bible:19:102",
+    "bible:19:112",
+    "bible:20:11",
+    "bible:21:4",
+    "bible:23:16",
+    "bible:23:34",
+    "bible:24:27",
+    "bible:24:35",
+    "bible:24:42",
+    "bible:26:40",
+    "bible:27:6",
+    "bible:28:3",
+    "bible:34:3",
+    "bible:38:3",
+    "bible:39:1",
+    "bible:40:14",
+    "bible:41:12",
+    "bible:41:15",
+    "bible:41:16",
+    "bible:42:8",
+    "bible:43:3",
+    "bible:44:3",
+    "bible:44:18",
+    "bible:45:16",
+    "bible:54:1",
+    "bible:59:1",
+    "bible:59:2",
+    "bible:60:1",
+    "bible:60:2",
+    "bible:66:12"
+  ],
+  "policy": "Old source split membership preserved. Parallel Bible chapters grouped across translations. Whole records interleaved by target token weights; long records continue without discarded tails. Groups cycle independently; repeat exposure is deliberate.",
+  "limitations": [
+    "No semantic deduplication across sources or across different Bible passages.",
+    "Causal attention can cross document-start boundaries. Records longer than context span windows; earlier context is unavailable across windows.",
+    "Group ratios are approximate over finite prefixes; a large record can temporarily dominate.",
+    "Epoch field is fixed at 1 because groups cycle independently; num_steps and token counts are authoritative."
+  ]
+}

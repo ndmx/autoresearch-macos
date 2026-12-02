@@ -1,0 +1,56 @@
+{
+  "source_sha256": "5c052dfb1c487065bff216f85ae0178fa23e22e5cc2f54bbe89422eb7f016e36",
+  "reviewer": "Single unblinded Codex review before training; instruction compliance and coherent continuation",
+  "correct": 5,
+  "total": 8,
+  "rows": [
+    {
+      "id": "retention-0",
+      "correct": false,
+      "note": "Incoherent scarf-to-bakery-display continuation; drawer changes to pillow without explanation.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-1",
+      "correct": false,
+      "note": "Three sentences despite two-sentence instruction; repetition of carefully.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-2",
+      "correct": false,
+      "note": "Calls nest empty although eggs have not hatched.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-3",
+      "correct": true,
+      "note": "Two coherent sentences; no contradiction with lending after school.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-4",
+      "correct": true,
+      "note": "Two plain sentences answering notebook purpose.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-5",
+      "correct": true,
+      "note": "Two-sentence Saturday invitation without invented time or place.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-6",
+      "correct": true,
+      "note": "Accurate one-sentence summary.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-7",
+      "correct": true,
+      "note": "Simple dry-versus-moist advice in two sentences; brown color is unnecessary, not a sufficient test by itself.",
+      "template_leakage": false
+    }
+  ]
+}

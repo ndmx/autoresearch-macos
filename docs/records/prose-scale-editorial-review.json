@@ -1,0 +1,76 @@
+{
+  "review": "complete",
+  "method": "All 16 fixed hash-selected training samples read before training; no selection based on quality or validation.",
+  "samples": [
+    {
+      "id": "5d5f968d907f84109b865943867846632474ac3880e14a2da4cb28d9f591451f",
+      "note": "Clear goal and stick solution; somewhat repetitive praise."
+    },
+    {
+      "id": "1ead8d6ef574c17b8ae3a96d3287812774385cab622dcdb00cc6417feb668c4f",
+      "note": "Readable rescue, but yacht movement presented as surprise and clapping for help contrived."
+    },
+    {
+      "id": "7ef65238b879d8a6fc11bea2e5f5bc8f9e1fb01ae3fdc5254e70f0b01f18bee6",
+      "note": "Coherent failed rescue with sad ending; retained consistently."
+    },
+    {
+      "id": "63648a43a46e3510e6d02d8349795e1daaaf12d4e0c7ebd6fb7f60648dab9b9e",
+      "note": "Consistent friendship and deafness portrayal."
+    },
+    {
+      "id": "12a83ef6c19624098752549596c60fc6fed3610d83de55c1496f327ad829f406",
+      "note": "Clear toy-sharing story with explicit moral."
+    },
+    {
+      "id": "06f3ecfaf16f3096518032f8ade7fe43968973046d2aa335f1ced64fbcfec5a1",
+      "note": "Painting apparently restores weak bird flight; weak causal logic or fantasy."
+    },
+    {
+      "id": "2097901290eb2276d4891117e274c0e1c8bb2090936d687b0f09a8cb211953e4",
+      "note": "Readable jumping lesson; awkward fair/test and beat the field phrasing."
+    },
+    {
+      "id": "94f04cd238f49375dc4057844511bb8ca1aa94ada4a484fda00077fd1454cd66",
+      "note": "Trophy sharing by breaking and replacing is contrived, not a contradiction of actors."
+    },
+    {
+      "id": "4215377031aa31316ea855c095f8e4a451a8b9847740bc426d96e1938390508b",
+      "note": "Simple conflict resolution, repeated self-praise."
+    },
+    {
+      "id": "bd9ecac0669baae1a4128317b6bc25684f4274673402e1533a8a8a588f7c24d4",
+      "note": "Ball too large for wagon then fits after pushing: physical constraint unresolved."
+    },
+    {
+      "id": "e40977a8b1fb15d4952881d7081271df5c1077efe2e525e60bfa8693b191b71c",
+      "note": "Storm/rainbow resolution abrupt and simplified."
+    },
+    {
+      "id": "8c4fc9600f4dfefa5f5427f1a34fb5063a11f9399c4f5336e2d922c5db9e7dcb",
+      "note": "Consistent butterfly transformation with appearance-focused moral."
+    },
+    {
+      "id": "6c995e91ef1dc8153feb40e48e429ca86fbf74e0bf58954f95fb5d5c090f8af4",
+      "note": "Coherent exploration, regret and return to friend."
+    },
+    {
+      "id": "d9aef7883ae3ed67ef7610e323a8385739099990d660538e84e12525dd510b30",
+      "note": "Coherent fantasy monkey story, contrived selling and sudden storm."
+    },
+    {
+      "id": "b36287707f3229db12e0f0b351b205df57e08ae749db19151ef62712e7d8cb05",
+      "note": "Clear access problem solved by shared hill; stable characters."
+    },
+    {
+      "id": "503a27a8463ec94139ef69c12e531cb5d56f9b67ed0d6627578b35a8b776fe2d",
+      "note": "Coherent anthropomorphic flea negotiation, loose tiredness resolution."
+    }
+  ],
+  "decision": "Retain predeclared filters; corpus contains contrived plots and occasional causal errors; not a polished gold story corpus.",
+  "fresh_prompt_exact_normalized_containment": {
+    "records": 202129,
+    "matches": []
+  },
+  "sample_sha256": "6bc52a78d1a4311a57a6fc439c5ea17e607b5b05a832f128fec8ec1fadc1bcde"
+}

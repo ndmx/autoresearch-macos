@@ -1,0 +1,3100 @@
+{
+  "prompts_sha256": "74368910dc218277bee3de437514405f14add16f4c6d39441afa094e9b7d5a57",
+  "engine_sha256": "9bcebde02645d01cf610ab993edcaa84490cccfcfd0fe19e1194d919d71bf281",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "peft": "0.14.0",
+    "accelerate": "1.15.0"
+  },
+  "status": "completed",
+  "run": "writer-prompt-eval-20260927T173422Z",
+  "training_run": "small-state-pairs-pilot-20260927T141827Z",
+  "selected_step": "2400",
+  "adapter_sha256": "27dabaac90ad8c9ea6922d3503cad9e381e3dfe847274ccd016f8b429ad70fd4",
+  "data_sha256": "7547f8e8d98e7e13430a710e808e0cb1d478a6e9035c78d4268e4141c6d8f2bd",
+  "source_sha256": "2b9aa308ed6473889ff5d0349cd99a9c8acb93eae77b1247567d81a88196a186",
+  "protocol_sha256": "552e246d6b4de44a39fbd78564764d427fa18aad7829f63d08b8aee68b698532",
+  "outputs": {
+    "legacy": {
+      "rows": [
+        {
+          "id": "supply-0-0",
+          "family": "supply",
+          "branch": 0,
+          "initial": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "events": [
+            {
+              "op": "consume",
+              "amount": 1
+            }
+          ],
+          "story": "A jug contains one cup of mango juice. A visitor drinks that last cup. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 0
+          },
+          "verified_plan": [
+            {
+              "op": "refill",
+              "actor": "Mina"
+            },
+            {
+              "op": "serve",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "A jug contains one cup of mango juice. A visitor drinks that last cup. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"mango juice\", \"actor\": \"Mina\", \"other\": \"Reed\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Mina\"}, {\"op\": \"serve\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina refills the jug with one cup of mango juice. Reed drinks one cup of the remaining juice, and there are no more cups needed.",
+          "token_ids": [
+            61,
+            1787,
+            930,
+            1411,
+            260,
+            42675,
+            351,
+            582,
+            7118,
+            282,
+            32059,
+            9707,
+            30,
+            27557,
+            9714,
+            582,
+            7118,
+            282,
+            260,
+            6219,
+            9707,
+            28,
+            284,
+            665,
+            359,
+            787,
+            540,
+            12382,
+            2350,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina refills the jug with mango juice. Mina pours one cup of mango juice for Reed.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "refill",
+                "actor": "Mina"
+              },
+              {
+                "op": "serve",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "mango juice",
+              "actor": "Mina",
+              "other": "Reed",
+              "amount": 0,
+              "served_to": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-0-1",
+          "family": "supply",
+          "branch": 1,
+          "initial": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "events": [],
+          "story": "A jug contains one cup of mango juice. Nobody drinks from it. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "verified_plan": [
+            {
+              "op": "serve",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "A jug contains one cup of mango juice. Nobody drinks from it. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"mango juice\", \"actor\": \"Mina\", \"other\": \"Reed\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina poured one cup of mango juice from the jug into Reed's cup.",
+          "token_ids": [
+            61,
+            1787,
+            21620,
+            582,
+            7118,
+            282,
+            32059,
+            9707,
+            429,
+            260,
+            42675,
+            618,
+            27557,
+            506,
+            7118,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina pours one cup of mango juice for Reed.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "serve",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "mango juice",
+              "actor": "Mina",
+              "other": "Reed",
+              "amount": 0,
+              "served_to": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-1-0",
+          "family": "supply",
+          "branch": 0,
+          "initial": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "events": [
+            {
+              "op": "consume",
+              "amount": 1
+            }
+          ],
+          "story": "A jug contains one cup of cider. A visitor drinks that last cup. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 0
+          },
+          "verified_plan": [
+            {
+              "op": "refill",
+              "actor": "Elsa"
+            },
+            {
+              "op": "serve",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "A jug contains one cup of cider. A visitor drinks that last cup. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"cider\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Elsa\"}, {\"op\": \"serve\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa refills the jug with one cup of cider, and Joel receives one cup.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            930,
+            1411,
+            260,
+            42675,
+            351,
+            582,
+            7118,
+            282,
+            33906,
+            28,
+            284,
+            35370,
+            11287,
+            582,
+            7118,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa refills the jug with cider. Elsa pours one cup of cider for Joel.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "refill",
+                "actor": "Elsa"
+              },
+              {
+                "op": "serve",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "cider",
+              "actor": "Elsa",
+              "other": "Joel",
+              "amount": 0,
+              "served_to": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-1-1",
+          "family": "supply",
+          "branch": 1,
+          "initial": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "events": [],
+          "story": "A jug contains one cup of cider. Nobody drinks from it. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "verified_plan": [
+            {
+              "op": "serve",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "A jug contains one cup of cider. Nobody drinks from it. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"cider\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa pours one cup of cider from the jug into Joel's cup.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            273,
+            1970,
+            582,
+            7118,
+            282,
+            33906,
+            429,
+            260,
+            42675,
+            618,
+            35370,
+            506,
+            7118,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa pours one cup of cider for Joel.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "serve",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "cider",
+              "actor": "Elsa",
+              "other": "Joel",
+              "amount": 0,
+              "served_to": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-0-0",
+          "family": "location",
+          "branch": 0,
+          "initial": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Mina leaves a music box beside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+          "verified_state": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "porch",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Mina",
+              "room": "attic"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "Mina leaves a music box beside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.\nVerified current facts: {\"family\": \"location\", \"item\": \"music box\", \"actor\": \"Mina\", \"other\": \"Reed\", \"object_room\": \"attic\", \"bag_room\": \"porch\", \"inside_bag\": false, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Mina\", \"room\": \"attic\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina retrieved the music box from the attic and carried it to the porch. Now it was inside the porch, where Reed could find it.",
+          "token_ids": [
+            61,
+            1787,
+            21995,
+            260,
+            2477,
+            3985,
+            429,
+            260,
+            31841,
+            284,
+            4891,
+            357,
+            288,
+            260,
+            36241,
+            30,
+            3569,
+            357,
+            436,
+            2972,
+            260,
+            36241,
+            28,
+            837,
+            27557,
+            856,
+            1042,
+            357,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina retrieves the music box from the attic.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Mina",
+                "room": "attic"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "music box",
+              "actor": "Mina",
+              "other": "Reed",
+              "object_room": "attic",
+              "bag_room": "porch",
+              "inside_bag": false,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-0-1",
+          "family": "location",
+          "branch": 1,
+          "initial": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Mina leaves a music box inside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+          "verified_state": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "porch",
+            "bag_room": "porch",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Mina",
+              "room": "porch"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "Mina leaves a music box inside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.\nVerified current facts: {\"family\": \"location\", \"item\": \"music box\", \"actor\": \"Mina\", \"other\": \"Reed\", \"object_room\": \"porch\", \"bag_room\": \"porch\", \"inside_bag\": true, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Mina\", \"room\": \"porch\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina retrieves the music box from the bag and puts it in the attic.",
+          "token_ids": [
+            61,
+            1787,
+            12394,
+            1099,
+            260,
+            2477,
+            3985,
+            429,
+            260,
+            8727,
+            284,
+            10779,
+            357,
+            281,
+            260,
+            31841,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina retrieves the music box from the porch.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Mina",
+                "room": "porch"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "music box",
+              "actor": "Mina",
+              "other": "Reed",
+              "object_room": "porch",
+              "bag_room": "porch",
+              "inside_bag": true,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-1-0",
+          "family": "location",
+          "branch": 0,
+          "initial": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Elsa leaves a medal beside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+          "verified_state": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "porch",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Elsa",
+              "room": "attic"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "Elsa leaves a medal beside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.\nVerified current facts: {\"family\": \"location\", \"item\": \"medal\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"object_room\": \"attic\", \"bag_room\": \"porch\", \"inside_bag\": false, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Elsa\", \"room\": \"attic\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa retrieved a medal from the attic. Joel carried the medal to the porch.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            21995,
+            253,
+            29590,
+            429,
+            260,
+            31841,
+            30,
+            35370,
+            4891,
+            260,
+            29590,
+            288,
+            260,
+            36241,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa retrieves the medal from the attic.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Elsa",
+                "room": "attic"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "medal",
+              "actor": "Elsa",
+              "other": "Joel",
+              "object_room": "attic",
+              "bag_room": "porch",
+              "inside_bag": false,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Elsa"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-1-1",
+          "family": "location",
+          "branch": 1,
+          "initial": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Elsa leaves a medal inside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+          "verified_state": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "porch",
+            "bag_room": "porch",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Elsa",
+              "room": "porch"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "Elsa leaves a medal inside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.\nVerified current facts: {\"family\": \"location\", \"item\": \"medal\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"object_room\": \"porch\", \"bag_room\": \"porch\", \"inside_bag\": true, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Elsa\", \"room\": \"porch\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa retrieves the medal from the bag room and puts it in the attic.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            12394,
+            1099,
+            260,
+            29590,
+            429,
+            260,
+            8727,
+            3589,
+            284,
+            10779,
+            357,
+            281,
+            260,
+            31841,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa retrieves the medal from the porch.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Elsa",
+                "room": "porch"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "medal",
+              "actor": "Elsa",
+              "other": "Joel",
+              "object_room": "porch",
+              "bag_room": "porch",
+              "inside_bag": true,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Elsa"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-0-0",
+          "family": "ownership",
+          "branch": 0,
+          "initial": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Mina",
+            "holder": "Mina"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Mina"
+            }
+          ],
+          "story": "Mina is using a violin that belongs to Mina. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Mina",
+            "holder": "Mina"
+          },
+          "verified_plan": [
+            {
+              "op": "store",
+              "actor": "Mina"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "Mina is using a violin that belongs to Mina. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"violin\", \"actor\": \"Mina\", \"other\": \"Reed\", \"owner\": \"Mina\", \"holder\": \"Mina\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Mina\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina put the violin away by its owner, Reed. Reed returned the violin to Mina.",
+          "token_ids": [
+            61,
+            1787,
+            1830,
+            260,
+            29880,
+            2025,
+            411,
+            624,
+            7615,
+            28,
+            27557,
+            30,
+            27557,
+            5598,
+            260,
+            29880,
+            288,
+            372,
+            1787,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina puts away the violin.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "store",
+                "actor": "Mina"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "violin",
+              "actor": "Mina",
+              "other": "Reed",
+              "owner": "Mina",
+              "holder": "Mina",
+              "stored_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-0-1",
+          "family": "ownership",
+          "branch": 1,
+          "initial": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Reed",
+            "holder": "Mina"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Mina"
+            }
+          ],
+          "story": "Mina is using a violin that belongs to Reed. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Reed",
+            "holder": "Mina"
+          },
+          "verified_plan": [
+            {
+              "op": "return",
+              "actor": "Mina",
+              "recipient": "Reed"
+            },
+            {
+              "op": "store",
+              "actor": "Reed"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "Mina is using a violin that belongs to Reed. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"violin\", \"actor\": \"Mina\", \"other\": \"Reed\", \"owner\": \"Reed\", \"holder\": \"Mina\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}, {\"op\": \"store\", \"actor\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina returned the violin to Reed. Reed put it away by its owner, Mina.",
+          "token_ids": [
+            61,
+            1787,
+            5598,
+            260,
+            29880,
+            288,
+            27557,
+            30,
+            27557,
+            1830,
+            357,
+            2025,
+            411,
+            624,
+            7615,
+            28,
+            372,
+            1787,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina returns the violin to Reed. Reed puts away the violin.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "return",
+                "actor": "Mina",
+                "recipient": "Reed"
+              },
+              {
+                "op": "store",
+                "actor": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "violin",
+              "actor": "Mina",
+              "other": "Reed",
+              "owner": "Reed",
+              "holder": "Reed",
+              "stored_by": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-1-0",
+          "family": "ownership",
+          "branch": 0,
+          "initial": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Elsa",
+            "holder": "Elsa"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Elsa"
+            }
+          ],
+          "story": "Elsa is using a thermos that belongs to Elsa. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Elsa",
+            "holder": "Elsa"
+          },
+          "verified_plan": [
+            {
+              "op": "store",
+              "actor": "Elsa"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "Elsa is using a thermos that belongs to Elsa. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"thermos\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"owner\": \"Elsa\", \"holder\": \"Elsa\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Elsa\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa puts away the thermos that belongs to her. It is now ready for use. Joel retrieves the thermos from Elsa and returns it to its owner.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            10779,
+            2025,
+            260,
+            6142,
+            395,
+            338,
+            12698,
+            288,
+            874,
+            30,
+            657,
+            314,
+            1209,
+            4421,
+            327,
+            722,
+            30,
+            35370,
+            12394,
+            1099,
+            260,
+            6142,
+            395,
+            429,
+            44109,
+            81,
+            284,
+            6765,
+            357,
+            288,
+            624,
+            7615,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa puts away the thermos.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "store",
+                "actor": "Elsa"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "thermos",
+              "actor": "Elsa",
+              "other": "Joel",
+              "owner": "Elsa",
+              "holder": "Elsa",
+              "stored_by": "Elsa"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-1-1",
+          "family": "ownership",
+          "branch": 1,
+          "initial": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Joel",
+            "holder": "Elsa"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Elsa"
+            }
+          ],
+          "story": "Elsa is using a thermos that belongs to Joel. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Joel",
+            "holder": "Elsa"
+          },
+          "verified_plan": [
+            {
+              "op": "return",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            },
+            {
+              "op": "store",
+              "actor": "Joel"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "Elsa is using a thermos that belongs to Joel. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"thermos\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"owner\": \"Joel\", \"holder\": \"Elsa\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}, {\"op\": \"store\", \"actor\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa put away the thermos that belonged to Joel. Joel returned the thermos to Elsa.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            1830,
+            2025,
+            260,
+            6142,
+            395,
+            338,
+            17058,
+            288,
+            35370,
+            30,
+            35370,
+            5598,
+            260,
+            6142,
+            395,
+            288,
+            44109,
+            81,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa returns the thermos to Joel. Joel puts away the thermos.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "return",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              },
+              {
+                "op": "store",
+                "actor": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "thermos",
+              "actor": "Elsa",
+              "other": "Joel",
+              "owner": "Joel",
+              "holder": "Joel",
+              "stored_by": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-0-0",
+          "family": "tools",
+          "branch": 0,
+          "initial": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "events": [
+            {
+              "op": "remove_tool",
+              "amount": 1
+            }
+          ],
+          "story": "There are two tools of the same kind on a table. Someone takes one away. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 1
+          },
+          "verified_plan": [
+            {
+              "op": "fetch_tool",
+              "actor": "Mina"
+            },
+            {
+              "op": "equip",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "There are two tools of the same kind on a table. Someone takes one away. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"chisel\", \"actor\": \"Mina\", \"other\": \"Reed\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Mina\"}, {\"op\": \"equip\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina fetched a chisel. Reed fetched another tool. Together, they had two tools.",
+          "token_ids": [
+            61,
+            1787,
+            10766,
+            2823,
+            253,
+            37605,
+            299,
+            30,
+            27557,
+            10766,
+            2823,
+            1372,
+            1763,
+            30,
+            8219,
+            28,
+            502,
+            761,
+            827,
+            2549,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina fetches one more chisel. Mina and Reed each take one chisel and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "fetch_tool",
+                "actor": "Mina"
+              },
+              {
+                "op": "equip",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "chisel",
+              "actor": "Mina",
+              "other": "Reed",
+              "tools": 0,
+              "equipped": [
+                "Mina",
+                "Reed"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-0-1",
+          "family": "tools",
+          "branch": 1,
+          "initial": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "events": [],
+          "story": "There are two tools of the same kind on a table. Both remain on the table. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "verified_plan": [
+            {
+              "op": "equip",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "There are two tools of the same kind on a table. Both remain on the table. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"chisel\", \"actor\": \"Mina\", \"other\": \"Reed\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina equipped Reed with a chisel. Now Reed had a tool to work with.",
+          "token_ids": [
+            61,
+            1787,
+            9031,
+            27557,
+            351,
+            253,
+            37605,
+            299,
+            30,
+            3569,
+            27557,
+            761,
+            253,
+            1763,
+            288,
+            746,
+            351,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina and Reed each take one chisel and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "equip",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "chisel",
+              "actor": "Mina",
+              "other": "Reed",
+              "tools": 0,
+              "equipped": [
+                "Mina",
+                "Reed"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-1-0",
+          "family": "tools",
+          "branch": 0,
+          "initial": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "events": [
+            {
+              "op": "remove_tool",
+              "amount": 1
+            }
+          ],
+          "story": "There are two tools of the same kind on a table. Someone takes one away. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 1
+          },
+          "verified_plan": [
+            {
+              "op": "fetch_tool",
+              "actor": "Elsa"
+            },
+            {
+              "op": "equip",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "There are two tools of the same kind on a table. Someone takes one away. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"whisk\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Elsa\"}, {\"op\": \"equip\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa took a tool of the same kind from the table and brought it to Joel. Together, they used the tool to fetch one more of the same kind.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            2637,
+            253,
+            1763,
+            282,
+            260,
+            1142,
+            1942,
+            429,
+            260,
+            3252,
+            284,
+            3621,
+            357,
+            288,
+            35370,
+            30,
+            8219,
+            28,
+            502,
+            804,
+            260,
+            1763,
+            288,
+            22957,
+            582,
+            540,
+            282,
+            260,
+            1142,
+            1942,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa fetches one more whisk. Elsa and Joel each take one whisk and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "fetch_tool",
+                "actor": "Elsa"
+              },
+              {
+                "op": "equip",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "whisk",
+              "actor": "Elsa",
+              "other": "Joel",
+              "tools": 0,
+              "equipped": [
+                "Elsa",
+                "Joel"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-1-1",
+          "family": "tools",
+          "branch": 1,
+          "initial": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "events": [],
+          "story": "There are two tools of the same kind on a table. Both remain on the table. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "verified_plan": [
+            {
+              "op": "equip",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "system_prompt": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+          "prompt_used": "There are two tools of the same kind on a table. Both remain on the table. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"whisk\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa brought a whisk, and Joel took it from Elsa. Now both had a whisk, they began to work together.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            3621,
+            253,
+            33024,
+            28,
+            284,
+            35370,
+            2637,
+            357,
+            429,
+            44109,
+            81,
+            30,
+            3569,
+            1062,
+            761,
+            253,
+            33024,
+            28,
+            502,
+            2585,
+            288,
+            746,
+            1592,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa and Joel each take one whisk and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "equip",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "whisk",
+              "actor": "Elsa",
+              "other": "Joel",
+              "tools": 0,
+              "equipped": [
+                "Elsa",
+                "Joel"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        }
+      ],
+      "sha256": "6d4dacadf7a19dcb4019e8c3b3222ca2d85d695d06c657e008eb389384171740",
+      "weights_before": "f212fae073ad8b61b4a13dae163549418ee04b3a6377ff8f42fdada3beea4f37",
+      "weights_after": "f212fae073ad8b61b4a13dae163549418ee04b3a6377ff8f42fdada3beea4f37"
+    },
+    "explicit": {
+      "rows": [
+        {
+          "id": "supply-0-0",
+          "family": "supply",
+          "branch": 0,
+          "initial": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "events": [
+            {
+              "op": "consume",
+              "amount": 1
+            }
+          ],
+          "story": "A jug contains one cup of mango juice. A visitor drinks that last cup. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 0
+          },
+          "verified_plan": [
+            {
+              "op": "refill",
+              "actor": "Mina"
+            },
+            {
+              "op": "serve",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "A jug contains one cup of mango juice. A visitor drinks that last cup. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"mango juice\", \"actor\": \"Mina\", \"other\": \"Reed\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Mina\"}, {\"op\": \"serve\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina refills the jug, then serves Reed one cup of mango juice.",
+          "token_ids": [
+            61,
+            1787,
+            930,
+            1411,
+            260,
+            42675,
+            28,
+            965,
+            5860,
+            27557,
+            582,
+            7118,
+            282,
+            32059,
+            9707,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina refills the jug with mango juice. Mina pours one cup of mango juice for Reed.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "refill",
+                "actor": "Mina"
+              },
+              {
+                "op": "serve",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "mango juice",
+              "actor": "Mina",
+              "other": "Reed",
+              "amount": 0,
+              "served_to": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-0-1",
+          "family": "supply",
+          "branch": 1,
+          "initial": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "events": [],
+          "story": "A jug contains one cup of mango juice. Nobody drinks from it. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "verified_plan": [
+            {
+              "op": "serve",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "A jug contains one cup of mango juice. Nobody drinks from it. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"mango juice\", \"actor\": \"Mina\", \"other\": \"Reed\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina served one cup of mango juice to Reed. There were one cup and one cup of mango juice left.",
+          "token_ids": [
+            61,
+            1787,
+            5019,
+            582,
+            7118,
+            282,
+            32059,
+            9707,
+            288,
+            27557,
+            30,
+            1385,
+            592,
+            582,
+            7118,
+            284,
+            582,
+            7118,
+            282,
+            32059,
+            9707,
+            2049,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina pours one cup of mango juice for Reed.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "serve",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "mango juice",
+              "actor": "Mina",
+              "other": "Reed",
+              "amount": 0,
+              "served_to": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-1-0",
+          "family": "supply",
+          "branch": 0,
+          "initial": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "events": [
+            {
+              "op": "consume",
+              "amount": 1
+            }
+          ],
+          "story": "A jug contains one cup of cider. A visitor drinks that last cup. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 0
+          },
+          "verified_plan": [
+            {
+              "op": "refill",
+              "actor": "Elsa"
+            },
+            {
+              "op": "serve",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "A jug contains one cup of cider. A visitor drinks that last cup. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"cider\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Elsa\"}, {\"op\": \"serve\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa refills the cup, then serves Joel one.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            930,
+            1411,
+            260,
+            7118,
+            28,
+            965,
+            5860,
+            35370,
+            582,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa refills the jug with cider. Elsa pours one cup of cider for Joel.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "refill",
+                "actor": "Elsa"
+              },
+              {
+                "op": "serve",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "cider",
+              "actor": "Elsa",
+              "other": "Joel",
+              "amount": 0,
+              "served_to": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-1-1",
+          "family": "supply",
+          "branch": 1,
+          "initial": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "events": [],
+          "story": "A jug contains one cup of cider. Nobody drinks from it. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "verified_plan": [
+            {
+              "op": "serve",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "A jug contains one cup of cider. Nobody drinks from it. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"cider\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa served one cup of cider to Joel. There were one cup and one cup of cider left.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            5019,
+            582,
+            7118,
+            282,
+            33906,
+            288,
+            35370,
+            30,
+            1385,
+            592,
+            582,
+            7118,
+            284,
+            582,
+            7118,
+            282,
+            33906,
+            2049,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa pours one cup of cider for Joel.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "serve",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "cider",
+              "actor": "Elsa",
+              "other": "Joel",
+              "amount": 0,
+              "served_to": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-0-0",
+          "family": "location",
+          "branch": 0,
+          "initial": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Mina leaves a music box beside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+          "verified_state": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "porch",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Mina",
+              "room": "attic"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "Mina leaves a music box beside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.\nVerified current facts: {\"family\": \"location\", \"item\": \"music box\", \"actor\": \"Mina\", \"other\": \"Reed\", \"object_room\": \"attic\", \"bag_room\": \"porch\", \"inside_bag\": false, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Mina\", \"room\": \"attic\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina retrieved a music box from the attic and handed it to Reed. Reed took the music box from Reed and carried it to the porch.",
+          "token_ids": [
+            61,
+            1787,
+            21995,
+            253,
+            2477,
+            3985,
+            429,
+            260,
+            31841,
+            284,
+            17813,
+            357,
+            288,
+            27557,
+            30,
+            27557,
+            2637,
+            260,
+            2477,
+            3985,
+            429,
+            27557,
+            284,
+            4891,
+            357,
+            288,
+            260,
+            36241,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina retrieves the music box from the attic.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Mina",
+                "room": "attic"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "music box",
+              "actor": "Mina",
+              "other": "Reed",
+              "object_room": "attic",
+              "bag_room": "porch",
+              "inside_bag": false,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-0-1",
+          "family": "location",
+          "branch": 1,
+          "initial": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Mina leaves a music box inside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+          "verified_state": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "porch",
+            "bag_room": "porch",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Mina",
+              "room": "porch"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "Mina leaves a music box inside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.\nVerified current facts: {\"family\": \"location\", \"item\": \"music box\", \"actor\": \"Mina\", \"other\": \"Reed\", \"object_room\": \"porch\", \"bag_room\": \"porch\", \"inside_bag\": true, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Mina\", \"room\": \"porch\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina retrieved a music box from the attic and carried it to the porch.",
+          "token_ids": [
+            61,
+            1787,
+            21995,
+            253,
+            2477,
+            3985,
+            429,
+            260,
+            31841,
+            284,
+            4891,
+            357,
+            288,
+            260,
+            36241,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina retrieves the music box from the porch.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Mina",
+                "room": "porch"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "music box",
+              "actor": "Mina",
+              "other": "Reed",
+              "object_room": "porch",
+              "bag_room": "porch",
+              "inside_bag": true,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-1-0",
+          "family": "location",
+          "branch": 0,
+          "initial": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Elsa leaves a medal beside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+          "verified_state": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "porch",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Elsa",
+              "room": "attic"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "Elsa leaves a medal beside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.\nVerified current facts: {\"family\": \"location\", \"item\": \"medal\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"object_room\": \"attic\", \"bag_room\": \"porch\", \"inside_bag\": false, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Elsa\", \"room\": \"attic\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "\"retrieve\" \"Elsa\" \"attic\" 1 \"1\"",
+          "token_ids": [
+            18,
+            48542,
+            18,
+            476,
+            53,
+            2971,
+            81,
+            18,
+            476,
+            2192,
+            286,
+            18,
+            216,
+            33,
+            476,
+            33,
+            18,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa retrieves the medal from the attic.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Elsa",
+                "room": "attic"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "medal",
+              "actor": "Elsa",
+              "other": "Joel",
+              "object_room": "attic",
+              "bag_room": "porch",
+              "inside_bag": false,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Elsa"
+            },
+            "fallback_reason": "Unparsed text"
+          }
+        },
+        {
+          "id": "location-1-1",
+          "family": "location",
+          "branch": 1,
+          "initial": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Elsa leaves a medal inside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+          "verified_state": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "porch",
+            "bag_room": "porch",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Elsa",
+              "room": "porch"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "Elsa leaves a medal inside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.\nVerified current facts: {\"family\": \"location\", \"item\": \"medal\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"object_room\": \"porch\", \"bag_room\": \"porch\", \"inside_bag\": true, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Elsa\", \"room\": \"porch\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "\"retrieve\" \"Elsa\" \"porch\" 1",
+          "token_ids": [
+            18,
+            48542,
+            18,
+            476,
+            53,
+            2971,
+            81,
+            18,
+            476,
+            1354,
+            322,
+            18,
+            216,
+            33,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa retrieves the medal from the porch.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Elsa",
+                "room": "porch"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "medal",
+              "actor": "Elsa",
+              "other": "Joel",
+              "object_room": "porch",
+              "bag_room": "porch",
+              "inside_bag": true,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Elsa"
+            },
+            "fallback_reason": "Unparsed text"
+          }
+        },
+        {
+          "id": "ownership-0-0",
+          "family": "ownership",
+          "branch": 0,
+          "initial": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Mina",
+            "holder": "Mina"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Mina"
+            }
+          ],
+          "story": "Mina is using a violin that belongs to Mina. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Mina",
+            "holder": "Mina"
+          },
+          "verified_plan": [
+            {
+              "op": "store",
+              "actor": "Mina"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "Mina is using a violin that belongs to Mina. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"violin\", \"actor\": \"Mina\", \"other\": \"Reed\", \"owner\": \"Mina\", \"holder\": \"Mina\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Mina\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "{\"op\": \"return\", \"actor\": \"Mina\", \"other\": \"Reed\"}",
+          "token_ids": [
+            39428,
+            371,
+            1799,
+            476,
+            5406,
+            1002,
+            476,
+            19781,
+            1799,
+            476,
+            61,
+            1787,
+            1002,
+            476,
+            949,
+            1799,
+            476,
+            66,
+            2589,
+            23597,
+            2
+          ],
+          "delivery": {
+            "text": "Mina puts away the violin.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "store",
+                "actor": "Mina"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "violin",
+              "actor": "Mina",
+              "other": "Reed",
+              "owner": "Mina",
+              "holder": "Mina",
+              "stored_by": "Mina"
+            },
+            "fallback_reason": "Unparsed text"
+          }
+        },
+        {
+          "id": "ownership-0-1",
+          "family": "ownership",
+          "branch": 1,
+          "initial": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Reed",
+            "holder": "Mina"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Mina"
+            }
+          ],
+          "story": "Mina is using a violin that belongs to Reed. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Reed",
+            "holder": "Mina"
+          },
+          "verified_plan": [
+            {
+              "op": "return",
+              "actor": "Mina",
+              "recipient": "Reed"
+            },
+            {
+              "op": "store",
+              "actor": "Reed"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "Mina is using a violin that belongs to Reed. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"violin\", \"actor\": \"Mina\", \"other\": \"Reed\", \"owner\": \"Reed\", \"holder\": \"Mina\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}, {\"op\": \"store\", \"actor\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "{\"op\": \"return\", \"actor\": \"Mina\", \"recipient\": \"Reed\"} {\"holder\": \"Mina\", \"other\": \"Reed\", \"owner\": \"Reed\", \"quantity\": \"1\"}",
+          "token_ids": [
+            39428,
+            371,
+            1799,
+            476,
+            5406,
+            1002,
+            476,
+            19781,
+            1799,
+            476,
+            61,
+            1787,
+            1002,
+            476,
+            5751,
+            39256,
+            1799,
+            476,
+            66,
+            2589,
+            23597,
+            9583,
+            12216,
+            1799,
+            476,
+            61,
+            1787,
+            1002,
+            476,
+            949,
+            1799,
+            476,
+            66,
+            2589,
+            1002,
+            476,
+            15989,
+            1799,
+            476,
+            66,
+            2589,
+            1002,
+            476,
+            38845,
+            1799,
+            476,
+            33,
+            23597,
+            2
+          ],
+          "delivery": {
+            "text": "Mina returns the violin to Reed. Reed puts away the violin.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "return",
+                "actor": "Mina",
+                "recipient": "Reed"
+              },
+              {
+                "op": "store",
+                "actor": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "violin",
+              "actor": "Mina",
+              "other": "Reed",
+              "owner": "Reed",
+              "holder": "Reed",
+              "stored_by": "Reed"
+            },
+            "fallback_reason": "Unparsed text"
+          }
+        },
+        {
+          "id": "ownership-1-0",
+          "family": "ownership",
+          "branch": 0,
+          "initial": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Elsa",
+            "holder": "Elsa"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Elsa"
+            }
+          ],
+          "story": "Elsa is using a thermos that belongs to Elsa. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Elsa",
+            "holder": "Elsa"
+          },
+          "verified_plan": [
+            {
+              "op": "store",
+              "actor": "Elsa"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "Elsa is using a thermos that belongs to Elsa. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"thermos\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"owner\": \"Elsa\", \"holder\": \"Elsa\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Elsa\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "{\"op\": \"fetch\", \"actor\": \"Elsa\"},\"store\": \"Elsa\", \"other\": \"Joel\", \"owner\": \"Elsa\", \"holder\": \"Elsa\", \"item\": \"thermos\", \"action\": \"fetch\"}",
+          "token_ids": [
+            39428,
+            371,
+            1799,
+            476,
+            20156,
+            1002,
+            476,
+            19781,
+            1799,
+            476,
+            53,
+            2971,
+            81,
+            23597,
+            1627,
+            9887,
+            1799,
+            476,
+            53,
+            2971,
+            81,
+            1002,
+            476,
+            949,
+            1799,
+            476,
+            36864,
+            299,
+            1002,
+            476,
+            15989,
+            1799,
+            476,
+            53,
+            2971,
+            81,
+            1002,
+            476,
+            12216,
+            1799,
+            476,
+            53,
+            2971,
+            81,
+            1002,
+            476,
+            6692,
+            1799,
+            476,
+            479,
+            20544,
+            1002,
+            476,
+            4667,
+            1799,
+            476,
+            20156,
+            23597,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa puts away the thermos.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "store",
+                "actor": "Elsa"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "thermos",
+              "actor": "Elsa",
+              "other": "Joel",
+              "owner": "Elsa",
+              "holder": "Elsa",
+              "stored_by": "Elsa"
+            },
+            "fallback_reason": "Unparsed text"
+          }
+        },
+        {
+          "id": "ownership-1-1",
+          "family": "ownership",
+          "branch": 1,
+          "initial": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Joel",
+            "holder": "Elsa"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Elsa"
+            }
+          ],
+          "story": "Elsa is using a thermos that belongs to Joel. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Joel",
+            "holder": "Elsa"
+          },
+          "verified_plan": [
+            {
+              "op": "return",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            },
+            {
+              "op": "store",
+              "actor": "Joel"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "Elsa is using a thermos that belongs to Joel. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"thermos\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"owner\": \"Joel\", \"holder\": \"Elsa\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}, {\"op\": \"store\", \"actor\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "{\"op\": \"return\", \"actor\": \"Joel\", \"recipient\": \"Elsa\"} {\"holder\": \"Elsa\", \"other\": \"Joel\", \"owner\": \"Elsa\", \"quantity\": \"1 cup, 2 cups\"}",
+          "token_ids": [
+            39428,
+            371,
+            1799,
+            476,
+            5406,
+            1002,
+            476,
+            19781,
+            1799,
+            476,
+            36864,
+            299,
+            1002,
+            476,
+            5751,
+            39256,
+            1799,
+            476,
+            53,
+            2971,
+            81,
+            23597,
+            9583,
+            12216,
+            1799,
+            476,
+            53,
+            2971,
+            81,
+            1002,
+            476,
+            949,
+            1799,
+            476,
+            36864,
+            299,
+            1002,
+            476,
+            15989,
+            1799,
+            476,
+            53,
+            2971,
+            81,
+            1002,
+            476,
+            38845,
+            1799,
+            476,
+            33,
+            7118,
+            28,
+            216,
+            34,
+            12382,
+            23597,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa returns the thermos to Joel. Joel puts away the thermos.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "return",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              },
+              {
+                "op": "store",
+                "actor": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "thermos",
+              "actor": "Elsa",
+              "other": "Joel",
+              "owner": "Joel",
+              "holder": "Joel",
+              "stored_by": "Joel"
+            },
+            "fallback_reason": "Unparsed text"
+          }
+        },
+        {
+          "id": "tools-0-0",
+          "family": "tools",
+          "branch": 0,
+          "initial": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "events": [
+            {
+              "op": "remove_tool",
+              "amount": 1
+            }
+          ],
+          "story": "There are two tools of the same kind on a table. Someone takes one away. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 1
+          },
+          "verified_plan": [
+            {
+              "op": "fetch_tool",
+              "actor": "Mina"
+            },
+            {
+              "op": "equip",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "There are two tools of the same kind on a table. Someone takes one away. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"chisel\", \"actor\": \"Mina\", \"other\": \"Reed\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Mina\"}, {\"op\": \"equip\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina took a chisel from the table and handed it to Reed. They used it to begin their work together.",
+          "token_ids": [
+            61,
+            1787,
+            2637,
+            253,
+            37605,
+            299,
+            429,
+            260,
+            3252,
+            284,
+            17813,
+            357,
+            288,
+            27557,
+            30,
+            1069,
+            804,
+            357,
+            288,
+            1956,
+            480,
+            746,
+            1592,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina fetches one more chisel. Mina and Reed each take one chisel and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "fetch_tool",
+                "actor": "Mina"
+              },
+              {
+                "op": "equip",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "chisel",
+              "actor": "Mina",
+              "other": "Reed",
+              "tools": 0,
+              "equipped": [
+                "Mina",
+                "Reed"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-0-1",
+          "family": "tools",
+          "branch": 1,
+          "initial": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "events": [],
+          "story": "There are two tools of the same kind on a table. Both remain on the table. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "verified_plan": [
+            {
+              "op": "equip",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "There are two tools of the same kind on a table. Both remain on the table. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"chisel\", \"actor\": \"Mina\", \"other\": \"Reed\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina equipped Reed with a chisel. Reed began their work together.",
+          "token_ids": [
+            61,
+            1787,
+            9031,
+            27557,
+            351,
+            253,
+            37605,
+            299,
+            30,
+            27557,
+            2585,
+            480,
+            746,
+            1592,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina and Reed each take one chisel and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "equip",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "chisel",
+              "actor": "Mina",
+              "other": "Reed",
+              "tools": 0,
+              "equipped": [
+                "Mina",
+                "Reed"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-1-0",
+          "family": "tools",
+          "branch": 0,
+          "initial": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "events": [
+            {
+              "op": "remove_tool",
+              "amount": 1
+            }
+          ],
+          "story": "There are two tools of the same kind on a table. Someone takes one away. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 1
+          },
+          "verified_plan": [
+            {
+              "op": "fetch_tool",
+              "actor": "Elsa"
+            },
+            {
+              "op": "equip",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "There are two tools of the same kind on a table. Someone takes one away. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"whisk\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Elsa\"}, {\"op\": \"equip\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa took a tool of the same kind from the table. Elsa used one of the tools to fetch another one.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            2637,
+            253,
+            1763,
+            282,
+            260,
+            1142,
+            1942,
+            429,
+            260,
+            3252,
+            30,
+            44109,
+            81,
+            804,
+            582,
+            282,
+            260,
+            2549,
+            288,
+            22957,
+            1372,
+            582,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa fetches one more whisk. Elsa and Joel each take one whisk and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "fetch_tool",
+                "actor": "Elsa"
+              },
+              {
+                "op": "equip",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "whisk",
+              "actor": "Elsa",
+              "other": "Joel",
+              "tools": 0,
+              "equipped": [
+                "Elsa",
+                "Joel"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-1-1",
+          "family": "tools",
+          "branch": 1,
+          "initial": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "events": [],
+          "story": "There are two tools of the same kind on a table. Both remain on the table. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "verified_plan": [
+            {
+              "op": "equip",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "system_prompt": "Write the next one or two short sentences of the story in simple English.\nReturn only the continuation. Do not repeat the story or explain your answer.\nWhen verified facts and valid next actions are provided, use those facts and describe every listed action once, in order. Stop when those actions are complete.\nKeep each person's role, ownership, object location and available quantity consistent. Obtain missing supplies before using them. Never duplicate an object or give it to the wrong person.\nDo not introduce new people, dialogue, or extra actions.",
+          "prompt_used": "There are two tools of the same kind on a table. Both remain on the table. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"whisk\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "\"Elsa\" \"whisk\" \"Joel\" 2",
+          "token_ids": [
+            18,
+            53,
+            2971,
+            81,
+            18,
+            476,
+            2499,
+            7174,
+            18,
+            476,
+            36864,
+            299,
+            18,
+            216,
+            34,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa and Joel each take one whisk and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "equip",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "whisk",
+              "actor": "Elsa",
+              "other": "Joel",
+              "tools": 0,
+              "equipped": [
+                "Elsa",
+                "Joel"
+              ]
+            },
+            "fallback_reason": "Unparsed text"
+          }
+        }
+      ],
+      "sha256": "dbdeae9fc220d6e930653940076afb1bea74c7e098409a179f83bb6132ab424a",
+      "weights_before": "f212fae073ad8b61b4a13dae163549418ee04b3a6377ff8f42fdada3beea4f37",
+      "weights_after": "f212fae073ad8b61b4a13dae163549418ee04b3a6377ff8f42fdada3beea4f37"
+    }
+  },
+  "memory": [
+    {
+      "driver": 1620918272,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1624899584,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1624899584,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1628110848,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1640955904,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1640955904,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1649360896,
+      "rss": 1242169344,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1649360896,
+      "rss": 1242775552,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1652588544,
+      "rss": 1272987648,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1656651776,
+      "rss": 1303068672,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1656061952,
+      "rss": 1333575680,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1664548864,
+      "rss": 1363607552,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1666695168,
+      "rss": 1393623040,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1670332416,
+      "rss": 1423474688,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1687502848,
+      "rss": 1465303040,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1687502848,
+      "rss": 1466351616,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1707917312,
+      "rss": 1589411840,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1716568064,
+      "rss": 1705508864,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1716568064,
+      "rss": 1706115072,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1724432384,
+      "rss": 1738145792,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1768652800,
+      "rss": 1778712576,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1768652800,
+      "rss": 1778712576,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1778073600,
+      "rss": 1784922112,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1778073600,
+      "rss": 1784922112,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1786003456,
+      "rss": 1784922112,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1796325376,
+      "rss": 1881604096,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1804632064,
+      "rss": 1906868224,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1815035904,
+      "rss": 1966981120,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1824653312,
+      "rss": 1978580992,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1833222144,
+      "rss": 1978580992,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1833222144,
+      "rss": 1978580992,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1833222144,
+      "rss": 1978580992,
+      "swap": 2190873722.88
+    }
+  ],
+  "swap_before": 2190873722.88,
+  "seconds": 65.0570207919227,
+  "swap_after": 2190873722.88
+}

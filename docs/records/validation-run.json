@@ -1,0 +1,51 @@
+{
+  "name": "reconstructed-v1",
+  "historical_comparison_valid": false,
+  "architecture_reference": "1355b4a (Exp376)",
+  "corpus_manifest": "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/reconstructed-v1/manifest.json",
+  "corpus_manifest_sha256": "a0028d8d6a905b59e6f3fd4af09af1469de4e02ad6a9523010c6f889eb09503c",
+  "prepare_overrides": {
+    "CUSTOM_CORPUS": "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/reconstructed-v1/train.txt",
+    "CUSTOM_VALIDATION_CORPUS": "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/reconstructed-v1/validation.txt",
+    "CACHE_DIR": "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/reconstructed-v1/cache",
+    "TIME_BUDGET": 60,
+    "EVAL_TOKENS": 16384
+  },
+  "train_overrides": {
+    "DEPTH": 4,
+    "ASPECT_RATIO": 85,
+    "N_KV_HEAD": 3,
+    "WEIGHT_DECAY": 0.02,
+    "WARMDOWN_RATIO": 0.5,
+    "WARMUP_RATIO": 0.0,
+    "RESUME_CHECKPOINT": false
+  },
+  "source_sha256": {
+    "prepare.py": "ccbe35f556eeaa38fec862e3826702849239d7eb2247ef7a24f522d417607fd0",
+    "train.py": "d8b34423e7ee5d36044680bd94303c939f7cc9468dbedc9f1407fbb91f0ed553"
+  },
+  "python": "3.10.20 (main, Jun 23 2026, 15:45:03) [Clang 22.1.3 ]",
+  "status": "completed",
+  "tokenizer_sha256": {
+    "token_bytes.pt": "b228f4c9ce69913626039cbb046fb20de27fdef122d37d7be8c3305d56a829aa",
+    "tokenizer.pkl": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5"
+  },
+  "metrics": {
+    "val_bpb": 2.367124,
+    "training_seconds": 60.0,
+    "total_seconds": 81.3,
+    "total_tokens_M": 1.0,
+    "num_steps": 120.0,
+    "num_params_M": 19.7
+  },
+  "checkpoint_sha256": "3032ebe45b4f58e396bed4f570f4310a0ffc5e5a1e89f37f356410b2b93ca078",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "uv_lock_sha256": "67e6344c14f419b2e8771263967f47e323a1d1740d3ca828b1a788b434d38b58",
+  "packages": {
+    "torch": "2.6.0",
+    "numpy": "2.2.6",
+    "rustbpe": "0.1.0",
+    "tiktoken": "0.12.0",
+    "pyarrow": "23.0.1"
+  }
+}

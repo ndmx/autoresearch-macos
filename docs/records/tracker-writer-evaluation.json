@@ -1,0 +1,2974 @@
+{
+  "engine_sha256": "9bcebde02645d01cf610ab993edcaa84490cccfcfd0fe19e1194d919d71bf281",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "peft": "0.14.0",
+    "accelerate": "1.15.0"
+  },
+  "status": "completed",
+  "run": "tracker-writer-eval-20260927T172640Z",
+  "training_run": "small-state-pairs-pilot-20260927T141827Z",
+  "selected_step": "2400",
+  "adapter_sha256": "27dabaac90ad8c9ea6922d3503cad9e381e3dfe847274ccd016f8b429ad70fd4",
+  "data_sha256": "7547f8e8d98e7e13430a710e808e0cb1d478a6e9035c78d4268e4141c6d8f2bd",
+  "source_sha256": "eb79d9a3a3749225fd0b12e1b6952a0b367881a2002edde2c2eb2525349c04d9",
+  "protocol_sha256": "9814878d55890276b3631255ddf4a641f85220444f428ad2585a04a8051809e5",
+  "outputs": {
+    "baseline": {
+      "rows": [
+        {
+          "id": "supply-0-0",
+          "family": "supply",
+          "branch": 0,
+          "initial": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "events": [
+            {
+              "op": "consume",
+              "amount": 1
+            }
+          ],
+          "story": "A jug contains one cup of mango juice. A visitor drinks that last cup. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 0
+          },
+          "verified_plan": [
+            {
+              "op": "refill",
+              "actor": "Mina"
+            },
+            {
+              "op": "serve",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "prompt_used": "A jug contains one cup of mango juice. A visitor drinks that last cup. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+          "completion": "One cup of mango juice is carried from the kitchen to Reed.",
+          "token_ids": [
+            2705,
+            7118,
+            282,
+            32059,
+            9707,
+            314,
+            4891,
+            429,
+            260,
+            9902,
+            288,
+            27557,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina refills the jug with mango juice. Mina pours one cup of mango juice for Reed.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "refill",
+                "actor": "Mina"
+              },
+              {
+                "op": "serve",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "mango juice",
+              "actor": "Mina",
+              "other": "Reed",
+              "amount": 0,
+              "served_to": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-0-1",
+          "family": "supply",
+          "branch": 1,
+          "initial": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "events": [],
+          "story": "A jug contains one cup of mango juice. Nobody drinks from it. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "verified_plan": [
+            {
+              "op": "serve",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "prompt_used": "A jug contains one cup of mango juice. Nobody drinks from it. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+          "completion": "One cup of mango juice is chosen from the jug that is already filled.",
+          "token_ids": [
+            2705,
+            7118,
+            282,
+            32059,
+            9707,
+            314,
+            5958,
+            429,
+            260,
+            42675,
+            338,
+            314,
+            2221,
+            4412,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina pours one cup of mango juice for Reed.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "serve",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "mango juice",
+              "actor": "Mina",
+              "other": "Reed",
+              "amount": 0,
+              "served_to": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-1-0",
+          "family": "supply",
+          "branch": 0,
+          "initial": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "events": [
+            {
+              "op": "consume",
+              "amount": 1
+            }
+          ],
+          "story": "A jug contains one cup of cider. A visitor drinks that last cup. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 0
+          },
+          "verified_plan": [
+            {
+              "op": "refill",
+              "actor": "Elsa"
+            },
+            {
+              "op": "serve",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "prompt_used": "A jug contains one cup of cider. A visitor drinks that last cup. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+          "completion": "One cup of cider is taken from the jug. Elsa brings one cup from the kitchen.",
+          "token_ids": [
+            2705,
+            7118,
+            282,
+            33906,
+            314,
+            2473,
+            429,
+            260,
+            42675,
+            30,
+            44109,
+            81,
+            6633,
+            582,
+            7118,
+            429,
+            260,
+            9902,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa refills the jug with cider. Elsa pours one cup of cider for Joel.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "refill",
+                "actor": "Elsa"
+              },
+              {
+                "op": "serve",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "cider",
+              "actor": "Elsa",
+              "other": "Joel",
+              "amount": 0,
+              "served_to": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-1-1",
+          "family": "supply",
+          "branch": 1,
+          "initial": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "events": [],
+          "story": "A jug contains one cup of cider. Nobody drinks from it. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "verified_plan": [
+            {
+              "op": "serve",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "prompt_used": "A jug contains one cup of cider. Nobody drinks from it. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+          "completion": "Elsa pours one cup of cider from the jug and gives it to Joel.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            273,
+            1970,
+            582,
+            7118,
+            282,
+            33906,
+            429,
+            260,
+            42675,
+            284,
+            3894,
+            357,
+            288,
+            35370,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa pours one cup of cider for Joel.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "serve",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "cider",
+              "actor": "Elsa",
+              "other": "Joel",
+              "amount": 0,
+              "served_to": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-0-0",
+          "family": "location",
+          "branch": 0,
+          "initial": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Mina leaves a music box beside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+          "verified_state": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "porch",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Mina",
+              "room": "attic"
+            }
+          ],
+          "prompt_used": "Mina leaves a music box beside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+          "completion": "Mina goes to the attic and retrieves the music box, which stayed behind when the bag moved.",
+          "token_ids": [
+            61,
+            1787,
+            3935,
+            288,
+            260,
+            31841,
+            284,
+            12394,
+            1099,
+            260,
+            2477,
+            3985,
+            28,
+            527,
+            14692,
+            2893,
+            645,
+            260,
+            8727,
+            4935,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina retrieves the music box from the attic.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Mina",
+                "room": "attic"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "music box",
+              "actor": "Mina",
+              "other": "Reed",
+              "object_room": "attic",
+              "bag_room": "porch",
+              "inside_bag": false,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-0-1",
+          "family": "location",
+          "branch": 1,
+          "initial": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Mina leaves a music box inside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+          "verified_state": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "porch",
+            "bag_room": "porch",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Mina",
+              "room": "porch"
+            }
+          ],
+          "prompt_used": "Mina leaves a music box inside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+          "completion": "Mina goes to the attic and retrieves the music box from inside the bag.",
+          "token_ids": [
+            61,
+            1787,
+            3935,
+            288,
+            260,
+            31841,
+            284,
+            12394,
+            1099,
+            260,
+            2477,
+            3985,
+            429,
+            2972,
+            260,
+            8727,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina retrieves the music box from the porch.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Mina",
+                "room": "porch"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "music box",
+              "actor": "Mina",
+              "other": "Reed",
+              "object_room": "porch",
+              "bag_room": "porch",
+              "inside_bag": true,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-1-0",
+          "family": "location",
+          "branch": 0,
+          "initial": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Elsa leaves a medal beside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+          "verified_state": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "porch",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Elsa",
+              "room": "attic"
+            }
+          ],
+          "prompt_used": "Elsa leaves a medal beside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+          "completion": "Elsa goes to the attic and retrieves the medal, which stayed behind when the bag moved.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            3935,
+            288,
+            260,
+            31841,
+            284,
+            12394,
+            1099,
+            260,
+            29590,
+            28,
+            527,
+            14692,
+            2893,
+            645,
+            260,
+            8727,
+            4935,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa retrieves the medal from the attic.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Elsa",
+                "room": "attic"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "medal",
+              "actor": "Elsa",
+              "other": "Joel",
+              "object_room": "attic",
+              "bag_room": "porch",
+              "inside_bag": false,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Elsa"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-1-1",
+          "family": "location",
+          "branch": 1,
+          "initial": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Elsa leaves a medal inside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+          "verified_state": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "porch",
+            "bag_room": "porch",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Elsa",
+              "room": "porch"
+            }
+          ],
+          "prompt_used": "Elsa leaves a medal inside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+          "completion": "Elsa goes to the porch and retrieves the medal from inside the bag.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            3935,
+            288,
+            260,
+            36241,
+            284,
+            12394,
+            1099,
+            260,
+            29590,
+            429,
+            2972,
+            260,
+            8727,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa retrieves the medal from the porch.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Elsa",
+                "room": "porch"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "medal",
+              "actor": "Elsa",
+              "other": "Joel",
+              "object_room": "porch",
+              "bag_room": "porch",
+              "inside_bag": true,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Elsa"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-0-0",
+          "family": "ownership",
+          "branch": 0,
+          "initial": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Mina",
+            "holder": "Mina"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Mina"
+            }
+          ],
+          "story": "Mina is using a violin that belongs to Mina. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Mina",
+            "holder": "Mina"
+          },
+          "verified_plan": [
+            {
+              "op": "store",
+              "actor": "Mina"
+            }
+          ],
+          "prompt_used": "Mina is using a violin that belongs to Mina. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "completion": "Mina returns the violin to its owner, who checks it is there. The owner takes the violin back before Mina leaves with the borrowed one.",
+          "token_ids": [
+            61,
+            1787,
+            6765,
+            260,
+            29880,
+            288,
+            624,
+            7615,
+            28,
+            617,
+            11139,
+            357,
+            314,
+            665,
+            30,
+            378,
+            7615,
+            2933,
+            260,
+            29880,
+            1056,
+            1092,
+            372,
+            1787,
+            3711,
+            351,
+            260,
+            21172,
+            582,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina puts away the violin.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "store",
+                "actor": "Mina"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "violin",
+              "actor": "Mina",
+              "other": "Reed",
+              "owner": "Mina",
+              "holder": "Mina",
+              "stored_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-0-1",
+          "family": "ownership",
+          "branch": 1,
+          "initial": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Reed",
+            "holder": "Mina"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Mina"
+            }
+          ],
+          "story": "Mina is using a violin that belongs to Reed. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Reed",
+            "holder": "Mina"
+          },
+          "verified_plan": [
+            {
+              "op": "return",
+              "actor": "Mina",
+              "recipient": "Reed"
+            },
+            {
+              "op": "store",
+              "actor": "Reed"
+            }
+          ],
+          "prompt_used": "Mina is using a violin that belongs to Reed. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "completion": "Mina returns the borrowed violin to Reed. Then, she puts away the finished violin.",
+          "token_ids": [
+            61,
+            1787,
+            6765,
+            260,
+            21172,
+            29880,
+            288,
+            27557,
+            30,
+            3875,
+            28,
+            1041,
+            10779,
+            2025,
+            260,
+            7721,
+            29880,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina returns the violin to Reed. Reed puts away the violin.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "return",
+                "actor": "Mina",
+                "recipient": "Reed"
+              },
+              {
+                "op": "store",
+                "actor": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "violin",
+              "actor": "Mina",
+              "other": "Reed",
+              "owner": "Reed",
+              "holder": "Reed",
+              "stored_by": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-1-0",
+          "family": "ownership",
+          "branch": 0,
+          "initial": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Elsa",
+            "holder": "Elsa"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Elsa"
+            }
+          ],
+          "story": "Elsa is using a thermos that belongs to Elsa. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Elsa",
+            "holder": "Elsa"
+          },
+          "verified_plan": [
+            {
+              "op": "store",
+              "actor": "Elsa"
+            }
+          ],
+          "prompt_used": "Elsa is using a thermos that belongs to Elsa. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "completion": "Elsa puts away the thermos.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            10779,
+            2025,
+            260,
+            6142,
+            395,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa puts away the thermos.",
+            "source": "model",
+            "actions": [
+              {
+                "op": "store",
+                "actor": "Elsa"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "thermos",
+              "actor": "Elsa",
+              "other": "Joel",
+              "owner": "Elsa",
+              "holder": "Elsa",
+              "stored_by": "Elsa"
+            },
+            "fallback_reason": null
+          }
+        },
+        {
+          "id": "ownership-1-1",
+          "family": "ownership",
+          "branch": 1,
+          "initial": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Joel",
+            "holder": "Elsa"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Elsa"
+            }
+          ],
+          "story": "Elsa is using a thermos that belongs to Joel. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Joel",
+            "holder": "Elsa"
+          },
+          "verified_plan": [
+            {
+              "op": "return",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            },
+            {
+              "op": "store",
+              "actor": "Joel"
+            }
+          ],
+          "prompt_used": "Elsa is using a thermos that belongs to Joel. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "completion": "Elsa puts away the thermos and returns it for Joel.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            10779,
+            2025,
+            260,
+            6142,
+            395,
+            284,
+            6765,
+            357,
+            327,
+            35370,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa returns the thermos to Joel. Joel puts away the thermos.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "return",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              },
+              {
+                "op": "store",
+                "actor": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "thermos",
+              "actor": "Elsa",
+              "other": "Joel",
+              "owner": "Joel",
+              "holder": "Joel",
+              "stored_by": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-0-0",
+          "family": "tools",
+          "branch": 0,
+          "initial": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "events": [
+            {
+              "op": "remove_tool",
+              "amount": 1
+            }
+          ],
+          "story": "There are two tools of the same kind on a table. Someone takes one away. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 1
+          },
+          "verified_plan": [
+            {
+              "op": "fetch_tool",
+              "actor": "Mina"
+            },
+            {
+              "op": "equip",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "prompt_used": "There are two tools of the same kind on a table. Someone takes one away. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+          "completion": "Mina fetches one more tool, a chisel. Then each of them needs the tool they already have and begins with the one they did not take.",
+          "token_ids": [
+            61,
+            1787,
+            10766,
+            2476,
+            582,
+            540,
+            1763,
+            28,
+            253,
+            37605,
+            299,
+            30,
+            3875,
+            971,
+            282,
+            601,
+            1923,
+            260,
+            1763,
+            502,
+            2221,
+            457,
+            284,
+            5634,
+            351,
+            260,
+            582,
+            502,
+            1250,
+            441,
+            1188,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina fetches one more chisel. Mina and Reed each take one chisel and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "fetch_tool",
+                "actor": "Mina"
+              },
+              {
+                "op": "equip",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "chisel",
+              "actor": "Mina",
+              "other": "Reed",
+              "tools": 0,
+              "equipped": [
+                "Mina",
+                "Reed"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-0-1",
+          "family": "tools",
+          "branch": 1,
+          "initial": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "events": [],
+          "story": "There are two tools of the same kind on a table. Both remain on the table. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "verified_plan": [
+            {
+              "op": "equip",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "prompt_used": "There are two tools of the same kind on a table. Both remain on the table. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+          "completion": "Mina and Reed fetch one more. Chisels. Together they find one more, which they get and use for the second tool.",
+          "token_ids": [
+            61,
+            1787,
+            284,
+            27557,
+            22957,
+            582,
+            540,
+            30,
+            678,
+            271,
+            1025,
+            30,
+            8219,
+            502,
+            1042,
+            582,
+            540,
+            28,
+            527,
+            502,
+            820,
+            284,
+            722,
+            327,
+            260,
+            1796,
+            1763,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina and Reed each take one chisel and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "equip",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "chisel",
+              "actor": "Mina",
+              "other": "Reed",
+              "tools": 0,
+              "equipped": [
+                "Mina",
+                "Reed"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-1-0",
+          "family": "tools",
+          "branch": 0,
+          "initial": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "events": [
+            {
+              "op": "remove_tool",
+              "amount": 1
+            }
+          ],
+          "story": "There are two tools of the same kind on a table. Someone takes one away. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 1
+          },
+          "verified_plan": [
+            {
+              "op": "fetch_tool",
+              "actor": "Elsa"
+            },
+            {
+              "op": "equip",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "prompt_used": "There are two tools of the same kind on a table. Someone takes one away. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+          "completion": "Elsa takes the tool that is already there, and Joel takes the other tool. They are both holding the tool that serves as a substitute.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            2933,
+            260,
+            1763,
+            338,
+            314,
+            2221,
+            665,
+            28,
+            284,
+            35370,
+            2933,
+            260,
+            550,
+            1763,
+            30,
+            1069,
+            359,
+            1062,
+            6961,
+            260,
+            1763,
+            338,
+            5860,
+            347,
+            253,
+            13649,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa fetches one more whisk. Elsa and Joel each take one whisk and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "fetch_tool",
+                "actor": "Elsa"
+              },
+              {
+                "op": "equip",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "whisk",
+              "actor": "Elsa",
+              "other": "Joel",
+              "tools": 0,
+              "equipped": [
+                "Elsa",
+                "Joel"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-1-1",
+          "family": "tools",
+          "branch": 1,
+          "initial": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "events": [],
+          "story": "There are two tools of the same kind on a table. Both remain on the table. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "verified_plan": [
+            {
+              "op": "equip",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "prompt_used": "There are two tools of the same kind on a table. Both remain on the table. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+          "completion": "Elsa and Joel each take one of the two whisks and start together.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            284,
+            35370,
+            971,
+            1188,
+            582,
+            282,
+            260,
+            827,
+            15060,
+            538,
+            284,
+            1120,
+            1592,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa and Joel each take one whisk and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "equip",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "whisk",
+              "actor": "Elsa",
+              "other": "Joel",
+              "tools": 0,
+              "equipped": [
+                "Elsa",
+                "Joel"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        }
+      ],
+      "sha256": "d5d33b04c74e962aafb7e6cf163a51e046c3437558e8b5835fdd2ab0ad32aab4",
+      "weights_before": "f212fae073ad8b61b4a13dae163549418ee04b3a6377ff8f42fdada3beea4f37",
+      "weights_after": "f212fae073ad8b61b4a13dae163549418ee04b3a6377ff8f42fdada3beea4f37"
+    },
+    "guided": {
+      "rows": [
+        {
+          "id": "supply-0-0",
+          "family": "supply",
+          "branch": 0,
+          "initial": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "events": [
+            {
+              "op": "consume",
+              "amount": 1
+            }
+          ],
+          "story": "A jug contains one cup of mango juice. A visitor drinks that last cup. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 0
+          },
+          "verified_plan": [
+            {
+              "op": "refill",
+              "actor": "Mina"
+            },
+            {
+              "op": "serve",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "prompt_used": "A jug contains one cup of mango juice. A visitor drinks that last cup. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"mango juice\", \"actor\": \"Mina\", \"other\": \"Reed\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Mina\"}, {\"op\": \"serve\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina refills the jug with one cup of mango juice. Reed drinks one cup of the remaining juice, and there are no more cups needed.",
+          "token_ids": [
+            61,
+            1787,
+            930,
+            1411,
+            260,
+            42675,
+            351,
+            582,
+            7118,
+            282,
+            32059,
+            9707,
+            30,
+            27557,
+            9714,
+            582,
+            7118,
+            282,
+            260,
+            6219,
+            9707,
+            28,
+            284,
+            665,
+            359,
+            787,
+            540,
+            12382,
+            2350,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina refills the jug with mango juice. Mina pours one cup of mango juice for Reed.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "refill",
+                "actor": "Mina"
+              },
+              {
+                "op": "serve",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "mango juice",
+              "actor": "Mina",
+              "other": "Reed",
+              "amount": 0,
+              "served_to": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-0-1",
+          "family": "supply",
+          "branch": 1,
+          "initial": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "events": [],
+          "story": "A jug contains one cup of mango juice. Nobody drinks from it. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "mango juice",
+            "actor": "Mina",
+            "other": "Reed",
+            "amount": 1
+          },
+          "verified_plan": [
+            {
+              "op": "serve",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "prompt_used": "A jug contains one cup of mango juice. Nobody drinks from it. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"mango juice\", \"actor\": \"Mina\", \"other\": \"Reed\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina poured one cup of mango juice from the jug into Reed's cup.",
+          "token_ids": [
+            61,
+            1787,
+            21620,
+            582,
+            7118,
+            282,
+            32059,
+            9707,
+            429,
+            260,
+            42675,
+            618,
+            27557,
+            506,
+            7118,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina pours one cup of mango juice for Reed.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "serve",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "mango juice",
+              "actor": "Mina",
+              "other": "Reed",
+              "amount": 0,
+              "served_to": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-1-0",
+          "family": "supply",
+          "branch": 0,
+          "initial": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "events": [
+            {
+              "op": "consume",
+              "amount": 1
+            }
+          ],
+          "story": "A jug contains one cup of cider. A visitor drinks that last cup. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 0
+          },
+          "verified_plan": [
+            {
+              "op": "refill",
+              "actor": "Elsa"
+            },
+            {
+              "op": "serve",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "prompt_used": "A jug contains one cup of cider. A visitor drinks that last cup. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"cider\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Elsa\"}, {\"op\": \"serve\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa refills the jug with one cup of cider, and Joel receives one cup.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            930,
+            1411,
+            260,
+            42675,
+            351,
+            582,
+            7118,
+            282,
+            33906,
+            28,
+            284,
+            35370,
+            11287,
+            582,
+            7118,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa refills the jug with cider. Elsa pours one cup of cider for Joel.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "refill",
+                "actor": "Elsa"
+              },
+              {
+                "op": "serve",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "cider",
+              "actor": "Elsa",
+              "other": "Joel",
+              "amount": 0,
+              "served_to": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "supply-1-1",
+          "family": "supply",
+          "branch": 1,
+          "initial": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "events": [],
+          "story": "A jug contains one cup of cider. Nobody drinks from it. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+          "verified_state": {
+            "family": "supply",
+            "item": "cider",
+            "actor": "Elsa",
+            "other": "Joel",
+            "amount": 1
+          },
+          "verified_plan": [
+            {
+              "op": "serve",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "prompt_used": "A jug contains one cup of cider. Nobody drinks from it. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"cider\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa pours one cup of cider from the jug into Joel's cup.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            273,
+            1970,
+            582,
+            7118,
+            282,
+            33906,
+            429,
+            260,
+            42675,
+            618,
+            35370,
+            506,
+            7118,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa pours one cup of cider for Joel.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "serve",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "supply",
+              "item": "cider",
+              "actor": "Elsa",
+              "other": "Joel",
+              "amount": 0,
+              "served_to": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-0-0",
+          "family": "location",
+          "branch": 0,
+          "initial": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Mina leaves a music box beside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+          "verified_state": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "porch",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Mina",
+              "room": "attic"
+            }
+          ],
+          "prompt_used": "Mina leaves a music box beside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.\nVerified current facts: {\"family\": \"location\", \"item\": \"music box\", \"actor\": \"Mina\", \"other\": \"Reed\", \"object_room\": \"attic\", \"bag_room\": \"porch\", \"inside_bag\": false, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Mina\", \"room\": \"attic\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina retrieved the music box from the attic and carried it to the porch. Now it was inside the porch, where Reed could find it.",
+          "token_ids": [
+            61,
+            1787,
+            21995,
+            260,
+            2477,
+            3985,
+            429,
+            260,
+            31841,
+            284,
+            4891,
+            357,
+            288,
+            260,
+            36241,
+            30,
+            3569,
+            357,
+            436,
+            2972,
+            260,
+            36241,
+            28,
+            837,
+            27557,
+            856,
+            1042,
+            357,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina retrieves the music box from the attic.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Mina",
+                "room": "attic"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "music box",
+              "actor": "Mina",
+              "other": "Reed",
+              "object_room": "attic",
+              "bag_room": "porch",
+              "inside_bag": false,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-0-1",
+          "family": "location",
+          "branch": 1,
+          "initial": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Mina leaves a music box inside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+          "verified_state": {
+            "family": "location",
+            "item": "music box",
+            "actor": "Mina",
+            "other": "Reed",
+            "object_room": "porch",
+            "bag_room": "porch",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Mina",
+              "room": "porch"
+            }
+          ],
+          "prompt_used": "Mina leaves a music box inside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.\nVerified current facts: {\"family\": \"location\", \"item\": \"music box\", \"actor\": \"Mina\", \"other\": \"Reed\", \"object_room\": \"porch\", \"bag_room\": \"porch\", \"inside_bag\": true, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Mina\", \"room\": \"porch\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina retrieves the music box from the bag and puts it in the attic.",
+          "token_ids": [
+            61,
+            1787,
+            12394,
+            1099,
+            260,
+            2477,
+            3985,
+            429,
+            260,
+            8727,
+            284,
+            10779,
+            357,
+            281,
+            260,
+            31841,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina retrieves the music box from the porch.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Mina",
+                "room": "porch"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "music box",
+              "actor": "Mina",
+              "other": "Reed",
+              "object_room": "porch",
+              "bag_room": "porch",
+              "inside_bag": true,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-1-0",
+          "family": "location",
+          "branch": 0,
+          "initial": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Elsa leaves a medal beside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+          "verified_state": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "porch",
+            "inside_bag": false,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Elsa",
+              "room": "attic"
+            }
+          ],
+          "prompt_used": "Elsa leaves a medal beside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.\nVerified current facts: {\"family\": \"location\", \"item\": \"medal\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"object_room\": \"attic\", \"bag_room\": \"porch\", \"inside_bag\": false, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Elsa\", \"room\": \"attic\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa retrieved a medal from the attic. Joel carried the medal to the porch.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            21995,
+            253,
+            29590,
+            429,
+            260,
+            31841,
+            30,
+            35370,
+            4891,
+            260,
+            29590,
+            288,
+            260,
+            36241,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa retrieves the medal from the attic.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Elsa",
+                "room": "attic"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "medal",
+              "actor": "Elsa",
+              "other": "Joel",
+              "object_room": "attic",
+              "bag_room": "porch",
+              "inside_bag": false,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Elsa"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "location-1-1",
+          "family": "location",
+          "branch": 1,
+          "initial": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "attic",
+            "bag_room": "attic",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "events": [
+            {
+              "op": "move_bag",
+              "room": "porch"
+            }
+          ],
+          "story": "Elsa leaves a medal inside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+          "verified_state": {
+            "family": "location",
+            "item": "medal",
+            "actor": "Elsa",
+            "other": "Joel",
+            "object_room": "porch",
+            "bag_room": "porch",
+            "inside_bag": true,
+            "rooms": [
+              "attic",
+              "porch"
+            ]
+          },
+          "verified_plan": [
+            {
+              "op": "retrieve",
+              "actor": "Elsa",
+              "room": "porch"
+            }
+          ],
+          "prompt_used": "Elsa leaves a medal inside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.\nVerified current facts: {\"family\": \"location\", \"item\": \"medal\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"object_room\": \"porch\", \"bag_room\": \"porch\", \"inside_bag\": true, \"rooms\": [\"attic\", \"porch\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Elsa\", \"room\": \"porch\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa retrieves the medal from the bag room and puts it in the attic.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            12394,
+            1099,
+            260,
+            29590,
+            429,
+            260,
+            8727,
+            3589,
+            284,
+            10779,
+            357,
+            281,
+            260,
+            31841,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa retrieves the medal from the porch.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "retrieve",
+                "actor": "Elsa",
+                "room": "porch"
+              }
+            ],
+            "final_state": {
+              "family": "location",
+              "item": "medal",
+              "actor": "Elsa",
+              "other": "Joel",
+              "object_room": "porch",
+              "bag_room": "porch",
+              "inside_bag": true,
+              "rooms": [
+                "attic",
+                "porch"
+              ],
+              "collected_by": "Elsa"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-0-0",
+          "family": "ownership",
+          "branch": 0,
+          "initial": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Mina",
+            "holder": "Mina"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Mina"
+            }
+          ],
+          "story": "Mina is using a violin that belongs to Mina. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Mina",
+            "holder": "Mina"
+          },
+          "verified_plan": [
+            {
+              "op": "store",
+              "actor": "Mina"
+            }
+          ],
+          "prompt_used": "Mina is using a violin that belongs to Mina. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"violin\", \"actor\": \"Mina\", \"other\": \"Reed\", \"owner\": \"Mina\", \"holder\": \"Mina\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Mina\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina put the violin away by its owner, Reed. Reed returned the violin to Mina.",
+          "token_ids": [
+            61,
+            1787,
+            1830,
+            260,
+            29880,
+            2025,
+            411,
+            624,
+            7615,
+            28,
+            27557,
+            30,
+            27557,
+            5598,
+            260,
+            29880,
+            288,
+            372,
+            1787,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina puts away the violin.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "store",
+                "actor": "Mina"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "violin",
+              "actor": "Mina",
+              "other": "Reed",
+              "owner": "Mina",
+              "holder": "Mina",
+              "stored_by": "Mina"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-0-1",
+          "family": "ownership",
+          "branch": 1,
+          "initial": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Reed",
+            "holder": "Mina"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Mina"
+            }
+          ],
+          "story": "Mina is using a violin that belongs to Reed. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "violin",
+            "actor": "Mina",
+            "other": "Reed",
+            "owner": "Reed",
+            "holder": "Mina"
+          },
+          "verified_plan": [
+            {
+              "op": "return",
+              "actor": "Mina",
+              "recipient": "Reed"
+            },
+            {
+              "op": "store",
+              "actor": "Reed"
+            }
+          ],
+          "prompt_used": "Mina is using a violin that belongs to Reed. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"violin\", \"actor\": \"Mina\", \"other\": \"Reed\", \"owner\": \"Reed\", \"holder\": \"Mina\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}, {\"op\": \"store\", \"actor\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina returned the violin to Reed. Reed put it away by its owner, Mina.",
+          "token_ids": [
+            61,
+            1787,
+            5598,
+            260,
+            29880,
+            288,
+            27557,
+            30,
+            27557,
+            1830,
+            357,
+            2025,
+            411,
+            624,
+            7615,
+            28,
+            372,
+            1787,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina returns the violin to Reed. Reed puts away the violin.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "return",
+                "actor": "Mina",
+                "recipient": "Reed"
+              },
+              {
+                "op": "store",
+                "actor": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "violin",
+              "actor": "Mina",
+              "other": "Reed",
+              "owner": "Reed",
+              "holder": "Reed",
+              "stored_by": "Reed"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-1-0",
+          "family": "ownership",
+          "branch": 0,
+          "initial": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Elsa",
+            "holder": "Elsa"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Elsa"
+            }
+          ],
+          "story": "Elsa is using a thermos that belongs to Elsa. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Elsa",
+            "holder": "Elsa"
+          },
+          "verified_plan": [
+            {
+              "op": "store",
+              "actor": "Elsa"
+            }
+          ],
+          "prompt_used": "Elsa is using a thermos that belongs to Elsa. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"thermos\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"owner\": \"Elsa\", \"holder\": \"Elsa\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Elsa\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa puts away the thermos that belongs to her. It is now ready for use. Joel retrieves the thermos from Elsa and returns it to its owner.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            10779,
+            2025,
+            260,
+            6142,
+            395,
+            338,
+            12698,
+            288,
+            874,
+            30,
+            657,
+            314,
+            1209,
+            4421,
+            327,
+            722,
+            30,
+            35370,
+            12394,
+            1099,
+            260,
+            6142,
+            395,
+            429,
+            44109,
+            81,
+            284,
+            6765,
+            357,
+            288,
+            624,
+            7615,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa puts away the thermos.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "store",
+                "actor": "Elsa"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "thermos",
+              "actor": "Elsa",
+              "other": "Joel",
+              "owner": "Elsa",
+              "holder": "Elsa",
+              "stored_by": "Elsa"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "ownership-1-1",
+          "family": "ownership",
+          "branch": 1,
+          "initial": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Joel",
+            "holder": "Elsa"
+          },
+          "events": [
+            {
+              "op": "finish_use",
+              "actor": "Elsa"
+            }
+          ],
+          "story": "Elsa is using a thermos that belongs to Joel. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+          "verified_state": {
+            "family": "ownership",
+            "item": "thermos",
+            "actor": "Elsa",
+            "other": "Joel",
+            "owner": "Joel",
+            "holder": "Elsa"
+          },
+          "verified_plan": [
+            {
+              "op": "return",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            },
+            {
+              "op": "store",
+              "actor": "Joel"
+            }
+          ],
+          "prompt_used": "Elsa is using a thermos that belongs to Joel. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"thermos\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"owner\": \"Joel\", \"holder\": \"Elsa\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}, {\"op\": \"store\", \"actor\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa put away the thermos that belonged to Joel. Joel returned the thermos to Elsa.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            1830,
+            2025,
+            260,
+            6142,
+            395,
+            338,
+            17058,
+            288,
+            35370,
+            30,
+            35370,
+            5598,
+            260,
+            6142,
+            395,
+            288,
+            44109,
+            81,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa returns the thermos to Joel. Joel puts away the thermos.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "return",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              },
+              {
+                "op": "store",
+                "actor": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "ownership",
+              "item": "thermos",
+              "actor": "Elsa",
+              "other": "Joel",
+              "owner": "Joel",
+              "holder": "Joel",
+              "stored_by": "Joel"
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-0-0",
+          "family": "tools",
+          "branch": 0,
+          "initial": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "events": [
+            {
+              "op": "remove_tool",
+              "amount": 1
+            }
+          ],
+          "story": "There are two tools of the same kind on a table. Someone takes one away. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 1
+          },
+          "verified_plan": [
+            {
+              "op": "fetch_tool",
+              "actor": "Mina"
+            },
+            {
+              "op": "equip",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "prompt_used": "There are two tools of the same kind on a table. Someone takes one away. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"chisel\", \"actor\": \"Mina\", \"other\": \"Reed\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Mina\"}, {\"op\": \"equip\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina fetched a chisel. Reed fetched another tool. Together, they had two tools.",
+          "token_ids": [
+            61,
+            1787,
+            10766,
+            2823,
+            253,
+            37605,
+            299,
+            30,
+            27557,
+            10766,
+            2823,
+            1372,
+            1763,
+            30,
+            8219,
+            28,
+            502,
+            761,
+            827,
+            2549,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina fetches one more chisel. Mina and Reed each take one chisel and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "fetch_tool",
+                "actor": "Mina"
+              },
+              {
+                "op": "equip",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "chisel",
+              "actor": "Mina",
+              "other": "Reed",
+              "tools": 0,
+              "equipped": [
+                "Mina",
+                "Reed"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-0-1",
+          "family": "tools",
+          "branch": 1,
+          "initial": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "events": [],
+          "story": "There are two tools of the same kind on a table. Both remain on the table. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "chisel",
+            "actor": "Mina",
+            "other": "Reed",
+            "tools": 2
+          },
+          "verified_plan": [
+            {
+              "op": "equip",
+              "actor": "Mina",
+              "recipient": "Reed"
+            }
+          ],
+          "prompt_used": "There are two tools of the same kind on a table. Both remain on the table. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"chisel\", \"actor\": \"Mina\", \"other\": \"Reed\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Mina\", \"recipient\": \"Reed\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Mina equipped Reed with a chisel. Now Reed had a tool to work with.",
+          "token_ids": [
+            61,
+            1787,
+            9031,
+            27557,
+            351,
+            253,
+            37605,
+            299,
+            30,
+            3569,
+            27557,
+            761,
+            253,
+            1763,
+            288,
+            746,
+            351,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Mina and Reed each take one chisel and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "equip",
+                "actor": "Mina",
+                "recipient": "Reed"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "chisel",
+              "actor": "Mina",
+              "other": "Reed",
+              "tools": 0,
+              "equipped": [
+                "Mina",
+                "Reed"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-1-0",
+          "family": "tools",
+          "branch": 0,
+          "initial": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "events": [
+            {
+              "op": "remove_tool",
+              "amount": 1
+            }
+          ],
+          "story": "There are two tools of the same kind on a table. Someone takes one away. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 1
+          },
+          "verified_plan": [
+            {
+              "op": "fetch_tool",
+              "actor": "Elsa"
+            },
+            {
+              "op": "equip",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "prompt_used": "There are two tools of the same kind on a table. Someone takes one away. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"whisk\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Elsa\"}, {\"op\": \"equip\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa took a tool of the same kind from the table and brought it to Joel. Together, they used the tool to fetch one more of the same kind.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            2637,
+            253,
+            1763,
+            282,
+            260,
+            1142,
+            1942,
+            429,
+            260,
+            3252,
+            284,
+            3621,
+            357,
+            288,
+            35370,
+            30,
+            8219,
+            28,
+            502,
+            804,
+            260,
+            1763,
+            288,
+            22957,
+            582,
+            540,
+            282,
+            260,
+            1142,
+            1942,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa fetches one more whisk. Elsa and Joel each take one whisk and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "fetch_tool",
+                "actor": "Elsa"
+              },
+              {
+                "op": "equip",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "whisk",
+              "actor": "Elsa",
+              "other": "Joel",
+              "tools": 0,
+              "equipped": [
+                "Elsa",
+                "Joel"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        },
+        {
+          "id": "tools-1-1",
+          "family": "tools",
+          "branch": 1,
+          "initial": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "events": [],
+          "story": "There are two tools of the same kind on a table. Both remain on the table. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+          "verified_state": {
+            "family": "tools",
+            "item": "whisk",
+            "actor": "Elsa",
+            "other": "Joel",
+            "tools": 2
+          },
+          "verified_plan": [
+            {
+              "op": "equip",
+              "actor": "Elsa",
+              "recipient": "Joel"
+            }
+          ],
+          "prompt_used": "There are two tools of the same kind on a table. Both remain on the table. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"whisk\", \"actor\": \"Elsa\", \"other\": \"Joel\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Elsa\", \"recipient\": \"Joel\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+          "completion": "Elsa brought a whisk, and Joel took it from Elsa. Now both had a whisk, they began to work together.",
+          "token_ids": [
+            53,
+            2971,
+            81,
+            3621,
+            253,
+            33024,
+            28,
+            284,
+            35370,
+            2637,
+            357,
+            429,
+            44109,
+            81,
+            30,
+            3569,
+            1062,
+            761,
+            253,
+            33024,
+            28,
+            502,
+            2585,
+            288,
+            746,
+            1592,
+            30,
+            2
+          ],
+          "delivery": {
+            "text": "Elsa and Joel each take one whisk and begin together.",
+            "source": "deterministic_fallback",
+            "actions": [
+              {
+                "op": "equip",
+                "actor": "Elsa",
+                "recipient": "Joel"
+              }
+            ],
+            "final_state": {
+              "family": "tools",
+              "item": "whisk",
+              "actor": "Elsa",
+              "other": "Joel",
+              "tools": 0,
+              "equipped": [
+                "Elsa",
+                "Joel"
+              ]
+            },
+            "fallback_reason": "Unsupported sentence grammar"
+          }
+        }
+      ],
+      "sha256": "275f345063ed2ca0d150b90ff5b7622f74c7e2201a7c87bca936ef5c3e09c13e",
+      "weights_before": "f212fae073ad8b61b4a13dae163549418ee04b3a6377ff8f42fdada3beea4f37",
+      "weights_after": "f212fae073ad8b61b4a13dae163549418ee04b3a6377ff8f42fdada3beea4f37"
+    }
+  },
+  "memory": [
+    {
+      "driver": 1538981888,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1539571712,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1539702784,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1540259840,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1540816896,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1540816896,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1541292032,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1541292032,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1541718016,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1542258688,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1551237120,
+      "rss": 1237024768,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1551810560,
+      "rss": 1254899712,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1552973824,
+      "rss": 1338441728,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1553694720,
+      "rss": 1369161728,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1554382848,
+      "rss": 1399422976,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1554382848,
+      "rss": 1399996416,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1578598400,
+      "rss": 1597505536,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1582579712,
+      "rss": 1712652288,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1582579712,
+      "rss": 1713471488,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1585790976,
+      "rss": 1748992000,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1598636032,
+      "rss": 1810481152,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1598636032,
+      "rss": 1811202048,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1607041024,
+      "rss": 1840840704,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1607041024,
+      "rss": 1841381376,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1610268672,
+      "rss": 1871036416,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1614331904,
+      "rss": 1899462656,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1613611008,
+      "rss": 1929609216,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1622097920,
+      "rss": 1959362560,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1624244224,
+      "rss": 1989132288,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1627881472,
+      "rss": 2018869248,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1645051904,
+      "rss": 2061860864,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 1645051904,
+      "rss": 2062843904,
+      "swap": 2190873722.88
+    }
+  ],
+  "swap_before": 2190873722.88,
+  "seconds": 56.46343320806045,
+  "swap_after": 2190873722.88
+}

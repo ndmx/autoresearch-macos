@@ -1,0 +1,176 @@
+{
+  "source_sha256": "25735abe24ff18dedb67837cc0a5003611bc4ab8f12817edd71c8b2ae7c47f04",
+  "reviewer": "Single unblinded Codex final-answer review before training",
+  "correct": 22,
+  "total": 24,
+  "rows": [
+    {
+      "id": "concise-development-arithmetic-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0002",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "No final answer before4096-token ceiling."
+    },
+    {
+      "id": "concise-development-planning-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-arithmetic-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-arithmetic-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0001",
+      "correct": true,
+      "strict_correct": false,
+      "format_only": true,
+      "note": "Valid shortest route P,K,M,Q,N,O; missing commas is a format-only error."
+    },
+    {
+      "id": "concise-development-arithmetic-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-arithmetic-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-arithmetic-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-arithmetic-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0002",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Answers attic; final move of book is to porch."
+    },
+    {
+      "id": "concise-development-planning-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-arithmetic-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    }
+  ]
+}

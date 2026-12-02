@@ -1,0 +1,62 @@
+{
+  "name": "reconstructed-v1",
+  "historical_comparison_valid": false,
+  "architecture_reference": "1355b4a (Exp376)",
+  "corpus_manifest": "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/reconstructed-v1/manifest.json",
+  "corpus_manifest_sha256": "a0028d8d6a905b59e6f3fd4af09af1469de4e02ad6a9523010c6f889eb09503c",
+  "prepare_overrides": {
+    "CUSTOM_CORPUS": "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/reconstructed-v1/train.txt",
+    "CUSTOM_VALIDATION_CORPUS": "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/reconstructed-v1/validation.txt",
+    "CACHE_DIR": "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/reconstructed-v1/cache",
+    "TIME_BUDGET": 300,
+    "EVAL_TOKENS": 65536
+  },
+  "train_overrides": {
+    "DEPTH": 4,
+    "ASPECT_RATIO": 85,
+    "N_KV_HEAD": 3,
+    "WEIGHT_DECAY": 0.02,
+    "WARMDOWN_RATIO": 0.5,
+    "WARMUP_RATIO": 0.0,
+    "RESUME_CHECKPOINT": false
+  },
+  "source_sha256": {
+    "prepare.py": "754dfdcfcfdc798573617dd2e056ed9a10ce5ac6b2e197d6201449a6c4d9fc9e",
+    "train.py": "d8b34423e7ee5d36044680bd94303c939f7cc9468dbedc9f1407fbb91f0ed553"
+  },
+  "python": "3.10.20 (main, Jun 23 2026, 15:45:03) [Clang 22.1.3 ]",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "uv_lock_sha256": "67e6344c14f419b2e8771263967f47e323a1d1740d3ca828b1a788b434d38b58",
+  "packages": {
+    "torch": "2.6.0",
+    "numpy": "2.2.6",
+    "rustbpe": "0.1.0",
+    "tiktoken": "0.12.0",
+    "pyarrow": "23.0.1"
+  },
+  "status": "completed",
+  "tokenizer_sha256": {
+    "token_bytes.pt": "b228f4c9ce69913626039cbb046fb20de27fdef122d37d7be8c3305d56a829aa",
+    "tokenizer.pkl": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5"
+  },
+  "metrics": {
+    "val_bpb": 1.50505,
+    "training_seconds": 300.1,
+    "total_seconds": 309.2,
+    "total_tokens_M": 4.6,
+    "num_steps": 562.0,
+    "num_params_M": 19.7
+  },
+  "checkpoint_sha256": "84f724bd885a146b1d2246b14c7992abfb2de9f892c0c5142c8c250e2007f0b5",
+  "checkpoint_validation": {
+    "strict_reload": true,
+    "finite_forward_loss": true,
+    "parameters": 19661000
+  },
+  "metrics_exact": {
+    "val_bpb": 1.505050168415453,
+    "total_tokens": 4603904,
+    "num_steps": 562,
+    "time_budget_s": 300
+  }
+}

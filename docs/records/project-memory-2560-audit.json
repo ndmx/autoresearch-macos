@@ -1,0 +1,19 @@
+{
+  "run": "project-memory-continuation-20261001T155859049041Z",
+  "run_sha256": "1fe33de1b65c88a8ad62eae7c11d98c71e6fb6c7b2d9cfe058f106f7143036e2",
+  "source_files": 17,
+  "data_files": 2,
+  "recorded_outputs": 48,
+  "generations_replayed": 48,
+  "tool_calls_replayed": 24,
+  "planned_generations": 48,
+  "missing_completed_outputs": 0,
+  "status": "failed",
+  "model_files_match": true,
+  "inherited_outputs": 3,
+  "new_outputs": 45,
+  "parent_unchanged": true,
+  "inference_coverage_complete": true,
+  "audit": "passed_for_all_48_recorded_outcomes",
+  "limitation": "All outcomes verified; runner failed its final bookkeeping assertion. Snapshot remains unchanged."
+}

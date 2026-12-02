@@ -1,0 +1,290 @@
+[
+  {
+    "label": "seed42-starting",
+    "index": 0,
+    "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+    "completion": "The bird limped along the riverbank, its wing throbbing in pain."
+  },
+  {
+    "label": "seed42-starting",
+    "index": 1,
+    "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+    "completion": "The friends were disappointed and decided to build a bigger boat next time."
+  },
+  {
+    "label": "seed42-starting",
+    "index": 2,
+    "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+    "completion": "As she watered the seed, it began to grow into a small tree."
+  },
+  {
+    "label": "seed42-starting",
+    "index": 3,
+    "prompt": "Once upon a time, a small fox found a blue box.",
+    "completion": "The small fox curiously opened the blue box and discovered a shiny, golden key inside."
+  },
+  {
+    "label": "seed42-starting",
+    "index": 4,
+    "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+    "completion": "Mia's friend, Max, carefully searched the garden, calling out, \"I found it!\" He held up the ball, and Mia's face lit up with joy."
+  },
+  {
+    "label": "seed42-starting",
+    "index": 5,
+    "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+    "completion": "The rabbit promised to return the borrowed umbrella before sunset."
+  },
+  {
+    "label": "seed42-starting",
+    "index": 6,
+    "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+    "completion": "The young bear cautiously approached the source of the noise, its ears perked up and its eyes wide with curiosity."
+  },
+  {
+    "label": "seed42-starting",
+    "index": 7,
+    "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+    "completion": "They ran around, their laughter echoing through the quiet air."
+  },
+  {
+    "label": "seed42-first",
+    "index": 0,
+    "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+    "completion": "The bird flew to a nearby tree to rest and heal its wing."
+  },
+  {
+    "label": "seed42-first",
+    "index": 1,
+    "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+    "completion": "They were very sad and decided to build a bigger boat next time."
+  },
+  {
+    "label": "seed42-first",
+    "index": 2,
+    "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+    "completion": "She watered it every day and watched it grow into a beautiful flower."
+  },
+  {
+    "label": "seed42-first",
+    "index": 3,
+    "prompt": "Once upon a time, a small fox found a blue box.",
+    "completion": "The small fox curiously opened the blue box and discovered a shiny, golden key inside."
+  },
+  {
+    "label": "seed42-first",
+    "index": 4,
+    "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+    "completion": "Mia's friend, Max, carefully searched the garden, calling out, \"I found it!\" He held up the ball, and Mia's face lit up with joy."
+  },
+  {
+    "label": "seed42-first",
+    "index": 5,
+    "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+    "completion": "The rabbit promised to return the borrowed umbrella before sunset."
+  },
+  {
+    "label": "seed42-first",
+    "index": 6,
+    "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+    "completion": "As the young bear stepped out of its cave, it saw a group of raccoons gathered around a pile of acorns. They were busy eating and seemed to be having a great time. The young bear watched them for a while, then decided to join in. It started to eat the acorns, but soon realized it was not as good at it as the raccoons. They laughed at it and continued eating. The young bear felt embarrassed and went back to its cave."
+  },
+  {
+    "label": "seed42-first",
+    "index": 7,
+    "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+    "completion": "They ran towards the sky, their eyes fixed on the horizon. The sun was shining brightly, and the air was filled with the sweet scent of wet earth. The children laughed and played, their joy infectious. Suddenly, one of them pointed towards the sky, and the other followed her gaze. A vibrant arc of colors stretched across the sky, a rainbow that seemed to dance in the sunlight. The children cheered and hugged each other, their faces alight with wonder."
+  },
+  {
+    "label": "seed42-balanced",
+    "index": 0,
+    "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+    "completion": "The bird's wing was injured, so it couldn't fly."
+  },
+  {
+    "label": "seed42-balanced",
+    "index": 1,
+    "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+    "completion": "The friends were disappointed and decided to build a bigger boat next time."
+  },
+  {
+    "label": "seed42-balanced",
+    "index": 2,
+    "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+    "completion": "The seed sprouted into a small plant, which grew taller and stronger each day."
+  },
+  {
+    "label": "seed42-balanced",
+    "index": 3,
+    "prompt": "Once upon a time, a small fox found a blue box.",
+    "completion": "The small fox curiously opened the blue box and discovered a shiny, golden key inside."
+  },
+  {
+    "label": "seed42-balanced",
+    "index": 4,
+    "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+    "completion": "Mia's friend, Max, carefully searched the garden, calling out, \"I found it!\""
+  },
+  {
+    "label": "seed42-balanced",
+    "index": 5,
+    "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+    "completion": "The rabbit promised to return the borrowed umbrella before sunset."
+  },
+  {
+    "label": "seed42-balanced",
+    "index": 6,
+    "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+    "completion": "As the young bear stepped out of its cave, it saw a group of raccoons gathered around a pile of acorns. They were busy eating and seemed to be having a great time. The young bear watched them for a while, curious about their behavior."
+  },
+  {
+    "label": "seed42-balanced",
+    "index": 7,
+    "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+    "completion": "They ran around, their eyes fixed on the sky, hoping to catch a glimpse of the elusive rainbow."
+  },
+  {
+    "label": "seed43-starting",
+    "index": 0,
+    "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+    "completion": "The bird flew to a nearby village to find help."
+  },
+  {
+    "label": "seed43-starting",
+    "index": 1,
+    "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+    "completion": "The friends were disappointed and decided to build a bigger boat next time."
+  },
+  {
+    "label": "seed43-starting",
+    "index": 2,
+    "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+    "completion": "As she watered the seed, it began to grow into a beautiful flower. Nina decided to name it \"Doorway Blossom.\""
+  },
+  {
+    "label": "seed43-starting",
+    "index": 3,
+    "prompt": "Once upon a time, a small fox found a blue box.",
+    "completion": "The small fox curiously opened the blue box and discovered a shiny, golden key inside."
+  },
+  {
+    "label": "seed43-starting",
+    "index": 4,
+    "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+    "completion": "Mia's friend, Alex, carefully searched the garden, calling out, \"I found it!\" Mia ran towards the spot, her heart racing with excitement. She picked up the ball, feeling its familiar weight, and smiled. \"Thanks, Alex!\""
+  },
+  {
+    "label": "seed43-starting",
+    "index": 5,
+    "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+    "completion": "The rabbit promised to return the borrowed umbrella before sunset."
+  },
+  {
+    "label": "seed43-starting",
+    "index": 6,
+    "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+    "completion": "The young bear cautiously stepped out of its cave, its eyes adjusting to the dim light outside. It sniffed the air, trying to locate the source of the noise. Suddenly, it saw a group of raccoons gathered around a pile of acorns. They were busy digging and rummaging through the pile, their bushy tails wagging excitedly."
+  },
+  {
+    "label": "seed43-starting",
+    "index": 7,
+    "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+    "completion": "They ran around, their laughter echoing through the quiet morning air."
+  },
+  {
+    "label": "seed43-first",
+    "index": 0,
+    "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+    "completion": "The bird limped along the riverbank, its wing throbbing in pain."
+  },
+  {
+    "label": "seed43-first",
+    "index": 1,
+    "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+    "completion": "The friends were disappointed and decided to build a bigger boat next time."
+  },
+  {
+    "label": "seed43-first",
+    "index": 2,
+    "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+    "completion": "As she watered the seed, it began to grow into a beautiful flower. Nina decided to name it \"Doorway Blossom.\""
+  },
+  {
+    "label": "seed43-first",
+    "index": 3,
+    "prompt": "Once upon a time, a small fox found a blue box.",
+    "completion": "The small fox curiously opened the blue box and discovered a shiny, golden key inside."
+  },
+  {
+    "label": "seed43-first",
+    "index": 4,
+    "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+    "completion": "Mia's friend, Alex, said, \"Don't worry, I'll help you find it.\""
+  },
+  {
+    "label": "seed43-first",
+    "index": 5,
+    "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+    "completion": "The rabbit promised to return the borrowed umbrella before sunset."
+  },
+  {
+    "label": "seed43-first",
+    "index": 6,
+    "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+    "completion": "The young bear cautiously stepped out of its cave and into the bright sunlight. It saw a group of humans gathered around something, their faces filled with curiosity. The bear approached them slowly, its ears perked up, and its eyes wide with wonder."
+  },
+  {
+    "label": "seed43-first",
+    "index": 7,
+    "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+    "completion": "They ran around, their laughter echoing through the quiet air."
+  },
+  {
+    "label": "seed43-balanced",
+    "index": 0,
+    "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+    "completion": "The bird's wing was too injured to fly, so it had to find another way to cross the river."
+  },
+  {
+    "label": "seed43-balanced",
+    "index": 1,
+    "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+    "completion": "They tried again, this time making it stronger and more stable."
+  },
+  {
+    "label": "seed43-balanced",
+    "index": 2,
+    "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+    "completion": "She watered it every day and watched it grow into a beautiful flower."
+  },
+  {
+    "label": "seed43-balanced",
+    "index": 3,
+    "prompt": "Once upon a time, a small fox found a blue box.",
+    "completion": "The fox curiously opened the box and discovered a beautiful, shiny pearl inside."
+  },
+  {
+    "label": "seed43-balanced",
+    "index": 4,
+    "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+    "completion": "Her friend, Sam, carefully searched the garden, calling out \"Found it!\" as he spotted the ball in a bush."
+  },
+  {
+    "label": "seed43-balanced",
+    "index": 5,
+    "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+    "completion": "The rabbit promised to return the borrowed umbrella before sunset."
+  },
+  {
+    "label": "seed43-balanced",
+    "index": 6,
+    "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+    "completion": "The young bear cautiously approached the source of the noise, its ears perked up and its nose twitching with curiosity."
+  },
+  {
+    "label": "seed43-balanced",
+    "index": 7,
+    "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+    "completion": "They ran around, their eyes fixed on the sky, hoping to catch a glimpse of the elusive rainbow."
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "status": "failed",
+  "run": "independent-tracker-constrained-20260929T134157Z",
+  "sha256": "1b5bfa200852486c573ef0ae09a0a562fecc5afcc7bf3fde40ccb47a89582b33",
+  "counts": {
+    "fresh": {
+      "correct": 0,
+      "total": 0
+    },
+    "retention": {
+      "correct": 0,
+      "total": 0
+    },
+    "stories": {
+      "correct": 0,
+      "total": 0
+    },
+    "regression": {
+      "correct": 0,
+      "total": 0
+    }
+  }
+}

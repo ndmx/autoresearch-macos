@@ -57,6 +57,35 @@ VOCAB_SIZE = 8192
 
 # Custom corpus (set to a .txt path to skip parquet download and use local data)
 CUSTOM_CORPUS = "data/train_corpus.txt"
+# Optional independent validation file for reconstructed, document-level splits.
+# None preserves the historical 95/5 character split.
+CUSTOM_VALIDATION_CORPUS = None
+
+
+def validate_custom_corpus():
+    """Never silently substitute downloaded data for a configured corpus."""
+    if CUSTOM_CORPUS and not os.path.isfile(CUSTOM_CORPUS):
+        raise FileNotFoundError(
+            f"Custom corpus not found: {CUSTOM_CORPUS}. Restore this file, or "
+            "explicitly set CUSTOM_CORPUS = None in prepare.py to use parquet data."
+        )
+    if CUSTOM_VALIDATION_CORPUS:
+        if not CUSTOM_CORPUS:
+            raise ValueError("A separate validation corpus requires a custom training corpus.")
+        if not os.path.isfile(CUSTOM_VALIDATION_CORPUS):
+            raise FileNotFoundError(f"Validation corpus not found: {CUSTOM_VALIDATION_CORPUS}")
+
+
+def custom_corpus_text(split):
+    """Use explicit split files when provided, otherwise preserve the old split."""
+    validate_custom_corpus()
+    path = CUSTOM_VALIDATION_CORPUS if split == "val" and CUSTOM_VALIDATION_CORPUS else CUSTOM_CORPUS
+    with open(path, "r", encoding="utf-8") as f:
+        raw = f.read()
+    if CUSTOM_VALIDATION_CORPUS:
+        return raw
+    boundary = int(len(raw) * 0.95)
+    return raw[:boundary] if split == "train" else raw[boundary:]
 
 # BPE split pattern (GPT-4 style, with \p{N}{1,2} instead of {1,3})
 SPLIT_PATTERN = r"""'(?i:[sdmt]|ll|ve|re)|[^\r\n\p{L}\p{N}]?+\p{L}+|\p{N}{1,2}| ?[^\s\p{L}\p{N}]++[\r\n]*|\s*[\r\n]|\s+(?!\S)|\s+"""
@@ -138,11 +167,9 @@ def list_parquet_files():
 
 def text_iterator(max_chars=1_000_000_000, doc_cap=10_000):
     """Yield documents from training split (all shards except pinned val shard)."""
+    validate_custom_corpus()
     if CUSTOM_CORPUS and os.path.exists(CUSTOM_CORPUS):
-        with open(CUSTOM_CORPUS, "r") as f:
-            raw = f.read()
-        split_point = int(len(raw) * 0.95)
-        train_text = raw[:split_point]
+        train_text = custom_corpus_text("train")
         docs = [d.strip() for d in train_text.split("\n\n") if d.strip()]
         nchars = 0
         for doc in docs:
@@ -168,6 +195,7 @@ def text_iterator(max_chars=1_000_000_000, doc_cap=10_000):
 
 def train_tokenizer():
     """Train BPE tokenizer using rustbpe, save as tiktoken pickle."""
+    validate_custom_corpus()
     tokenizer_pkl = os.path.join(TOKENIZER_DIR, "tokenizer.pkl")
     token_bytes_path = os.path.join(TOKENIZER_DIR, "token_bytes.pt")
 
@@ -177,11 +205,7 @@ def train_tokenizer():
 
     os.makedirs(TOKENIZER_DIR, exist_ok=True)
 
-    if CUSTOM_CORPUS and not os.path.exists(CUSTOM_CORPUS):
-        print(f"Tokenizer: CUSTOM_CORPUS is set to '{CUSTOM_CORPUS}' but file not found.")
-        sys.exit(1)
-    parquet_files = list_parquet_files()
-    if not (CUSTOM_CORPUS and os.path.exists(CUSTOM_CORPUS)) and len(parquet_files) < 2:
+    if not CUSTOM_CORPUS and len(list_parquet_files()) < 2:
         print("Tokenizer: need at least 2 data shards (1 train + 1 val). Download more data first.")
         sys.exit(1)
 
@@ -284,12 +308,12 @@ def get_token_bytes(device="cpu"):
 
 def _document_batches(split, tokenizer_batch_size=128):
     """Infinite iterator over document batches from parquet files or custom corpus."""
+    validate_custom_corpus()
     if CUSTOM_CORPUS and os.path.exists(CUSTOM_CORPUS):
-        with open(CUSTOM_CORPUS, "r") as f:
-            raw = f.read()
-        split_point = int(len(raw) * 0.95)
-        text = raw[:split_point] if split == "train" else raw[split_point:]
+        text = custom_corpus_text(split)
         docs = [d.strip() for d in text.split("\n\n") if d.strip()]
+        if not docs:
+            raise ValueError(f"Custom corpus has no documents in the {split} split.")
         epoch = 1
         while True:
             for i in range(0, len(docs), tokenizer_batch_size):
@@ -300,6 +324,8 @@ def _document_batches(split, tokenizer_batch_size=128):
     val_path = os.path.join(DATA_DIR, VAL_FILENAME)
     if split == "train":
         parquet_paths = [p for p in parquet_paths if p != val_path]
+        if not parquet_paths:
+            raise ValueError("No training shards found. Run prepare.py first.")
     else:
         parquet_paths = [val_path]
     epoch = 1
@@ -418,6 +444,12 @@ if __name__ == "__main__":
     parser.add_argument("--num-shards", type=int, default=10, help="Number of training shards to download (-1 = all). Val shard is always pinned.")
     parser.add_argument("--download-workers", type=int, default=8, help="Number of parallel download workers")
     args = parser.parse_args()
+
+    # Validate before downloading anything or accepting an existing tokenizer.
+    try:
+        validate_custom_corpus()
+    except FileNotFoundError as exc:
+        parser.error(str(exc))
 
     num_shards = MAX_SHARD if args.num_shards == -1 else args.num_shards
 

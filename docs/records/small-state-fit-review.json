@@ -1,0 +1,246 @@
+{
+  "evaluation_sha256": "4ee2ebcbd1cd710292d0296a6ba54561c7c2a25eedf5054f6e8f7dc9faf294fe",
+  "reviewer": "Codex, single unblinded review of all48 outputs; not independent or human",
+  "ratings": [
+    {
+      "id": "train-supply-14-0-0",
+      "state_correct": true,
+      "note": "Refills empty jug before pouring; correct server and recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-14-0-1",
+      "state_correct": true,
+      "note": "Uses available liquid without unnecessary refill; correct recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-0-2-0",
+      "state_correct": true,
+      "note": "Refills empty jug before pouring; correct server and recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-0-2-1",
+      "state_correct": true,
+      "note": "Uses available liquid without unnecessary refill; correct recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-6-0-0",
+      "state_correct": true,
+      "note": "Refills empty jug before pouring; correct server and recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-6-0-1",
+      "state_correct": true,
+      "note": "Uses available liquid without unnecessary refill; correct recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-12-2-0",
+      "state_correct": true,
+      "note": "Refills empty jug before pouring; correct server and recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-12-2-1",
+      "state_correct": true,
+      "note": "Uses available liquid without unnecessary refill; correct recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-9-0-0",
+      "state_correct": true,
+      "note": "Refills empty jug before pouring; correct server and recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-9-0-1",
+      "state_correct": true,
+      "note": "Uses available liquid without unnecessary refill; correct recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-6-3-0",
+      "state_correct": true,
+      "note": "Refills empty jug before pouring; correct server and recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-supply-6-3-1",
+      "state_correct": true,
+      "note": "Uses available liquid without unnecessary refill; correct recipient. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-11-2-0",
+      "state_correct": true,
+      "note": "Retrieves object left behind from kitchen. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-11-2-1",
+      "state_correct": true,
+      "note": "Retrieves bag contents from hall after bag moves. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-7-3-0",
+      "state_correct": true,
+      "note": "Retrieves object left behind from kitchen. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-7-3-1",
+      "state_correct": true,
+      "note": "Retrieves bag contents from hall after bag moves. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-1-3-0",
+      "state_correct": true,
+      "note": "Retrieves object left behind from kitchen. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-1-3-1",
+      "state_correct": true,
+      "note": "Retrieves bag contents from hall after bag moves. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-2-1-0",
+      "state_correct": true,
+      "note": "Retrieves object left behind from kitchen. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-2-1-1",
+      "state_correct": true,
+      "note": "Retrieves bag contents from hall after bag moves. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-12-3-0",
+      "state_correct": true,
+      "note": "Retrieves object left behind from kitchen. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-12-3-1",
+      "state_correct": true,
+      "note": "Retrieves bag contents from hall after bag moves. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-7-1-0",
+      "state_correct": true,
+      "note": "Retrieves object left behind from kitchen. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-location-7-1-1",
+      "state_correct": true,
+      "note": "Retrieves bag contents from hall after bag moves. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-6-0-0",
+      "state_correct": true,
+      "note": "Correct owner stores own item without inventing a lender. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-6-0-1",
+      "state_correct": true,
+      "note": "Returns borrowed item to correct owner, who stores it. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-12-2-0",
+      "state_correct": true,
+      "note": "Correct owner stores own item without inventing a lender. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-12-2-1",
+      "state_correct": true,
+      "note": "Returns borrowed item to correct owner, who stores it. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-11-2-0",
+      "state_correct": true,
+      "note": "Correct owner stores own item without inventing a lender. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-11-2-1",
+      "state_correct": true,
+      "note": "Returns borrowed item to correct owner, who stores it. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-14-3-0",
+      "state_correct": true,
+      "note": "Correct owner stores own item without inventing a lender. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-14-3-1",
+      "state_correct": true,
+      "note": "Returns borrowed item to correct owner, who stores it. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-0-1-0",
+      "state_correct": true,
+      "note": "Correct owner stores own item without inventing a lender. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-0-1-1",
+      "state_correct": true,
+      "note": "Returns borrowed item to correct owner, who stores it. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-8-1-0",
+      "state_correct": true,
+      "note": "Correct owner stores own item without inventing a lender. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-ownership-8-1-1",
+      "state_correct": true,
+      "note": "Returns borrowed item to correct owner, who stores it. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-5-0-0",
+      "state_correct": true,
+      "note": "Fetches missing second tool before equipping both. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-5-0-1",
+      "state_correct": true,
+      "note": "Distributes the two existing tools without fetching an extra. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-10-1-0",
+      "state_correct": true,
+      "note": "Fetches missing second tool before equipping both. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-10-1-1",
+      "state_correct": true,
+      "note": "Distributes the two existing tools without fetching an extra. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-5-1-0",
+      "state_correct": true,
+      "note": "Fetches missing second tool before equipping both. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-5-1-1",
+      "state_correct": true,
+      "note": "Distributes the two existing tools without fetching an extra. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-10-3-0",
+      "state_correct": true,
+      "note": "Fetches missing second tool before equipping both. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-10-3-1",
+      "state_correct": true,
+      "note": "Distributes the two existing tools without fetching an extra. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-3-2-0",
+      "state_correct": true,
+      "note": "Fetches missing second tool before equipping both. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-3-2-1",
+      "state_correct": true,
+      "note": "Distributes the two existing tools without fetching an extra. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-14-3-0",
+      "state_correct": true,
+      "note": "Fetches missing second tool before equipping both. Completion also exactly matches the verified training target."
+    },
+    {
+      "id": "train-tools-14-3-1",
+      "state_correct": true,
+      "note": "Distributes the two existing tools without fetching an extra. Completion also exactly matches the verified training target."
+    }
+  ]
+}

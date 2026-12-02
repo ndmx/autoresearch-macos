@@ -1,0 +1,60 @@
+{
+  "training": {
+    "branches_correct": 48,
+    "branches": 48,
+    "pairs_correct": 24,
+    "pairs": 24,
+    "families": {
+      "supply": {
+        "correct": 6,
+        "total": 6
+      },
+      "location": {
+        "correct": 6,
+        "total": 6
+      },
+      "ownership": {
+        "correct": 6,
+        "total": 6
+      },
+      "tools": {
+        "correct": 6,
+        "total": 6
+      }
+    },
+    "identical_pairs": 0
+  },
+  "held_out": {
+    "branches_correct": 20,
+    "branches": 48,
+    "pairs_correct": 5,
+    "pairs": 24,
+    "families": {
+      "supply": {
+        "correct": 2,
+        "total": 6
+      },
+      "location": {
+        "correct": 2,
+        "total": 6
+      },
+      "ownership": {
+        "correct": 1,
+        "total": 6
+      },
+      "tools": {
+        "correct": 0,
+        "total": 6
+      }
+    },
+    "identical_pairs": 1
+  },
+  "gap_pairs": 19,
+  "interpretation": "strong training fit; poor transfer",
+  "evaluation_sha256": "4ee2ebcbd1cd710292d0296a6ba54561c7c2a25eedf5054f6e8f7dc9faf294fe",
+  "review_sha256": "c6abc8da65db31e6546acaf7e58cb608b059261a8dbfed7ab7d00bf060716795",
+  "held_out_evaluation_sha256": "da759905b341ed7606fa0cda612d023e747119ba0b801e23ff1e26f4d570ddc7",
+  "same_checkpoint": true,
+  "weights_unchanged": true,
+  "source_sha256": "f5e5abfd7422a48a5ea230b5103aeeeb79c36a47154aa9a43247a4801b240f86"
+}

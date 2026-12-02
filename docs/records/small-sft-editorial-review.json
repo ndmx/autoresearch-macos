@@ -1,0 +1,9 @@
+{
+  "reviewer": "Codex",
+  "review": "completed",
+  "sample_count": 12,
+  "rejected_source_ids": [
+    "bd9ecac0669baae1a4128317b6bc25684f4274673402e1533a8a8a588f7c24d4"
+  ],
+  "note": "Reviewed fixed first12 natural stories before training. Excluded explicit size contradiction (ball too large for wagon later fits without change). Fantasy alone is permitted. Remaining corpus receives automated checks, not full editorial verification. Preflight pack retained; final dev/test sizes corrected to128 tracking questions each before training."
+}

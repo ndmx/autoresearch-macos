@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "run": "combined-tools-baseline-20260929T154120Z",
+  "sha256": "832d17cffb987e45e6d643733726a21005139e9769e01bfebeb635420b96fb23",
+  "counts": {
+    "eval": {
+      "correct": 21,
+      "total": 40
+    },
+    "retention": {
+      "correct": 64,
+      "total": 64
+    },
+    "regression": {
+      "correct": 6,
+      "total": 8
+    }
+  }
+}

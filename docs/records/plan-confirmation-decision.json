@@ -1,0 +1,68 @@
+{
+  "new_training": false,
+  "evaluation_weights_unchanged": true,
+  "repaired": 13,
+  "regressed": 1,
+  "scores": {
+    "parent": {
+      "full_plan": 16,
+      "prose": 6,
+      "canonical_guard": 0,
+      "both_branches": 3,
+      "by_wording": {
+        "fresh_changed_wording": 16
+      },
+      "by_family": {
+        "supply": 5,
+        "location": 4,
+        "ownership": 5,
+        "tools": 2
+      }
+    },
+    "adapter": {
+      "full_plan": 28,
+      "prose": 6,
+      "canonical_guard": 19,
+      "both_branches": 13,
+      "by_wording": {
+        "fresh_changed_wording": 28
+      },
+      "by_family": {
+        "supply": 8,
+        "location": 8,
+        "ownership": 7,
+        "tools": 5
+      }
+    }
+  },
+  "passes_gate": true,
+  "base_unchanged": true,
+  "adapter_changed": true,
+  "training": {
+    "run": "smollm2-lora-seed42-pilot-20260927T181305Z-87af02",
+    "steps": 160,
+    "seconds": 353.0640854999656,
+    "peak_driver_gib": 6.239227294921875,
+    "max_swap_growth_mib": 0.0,
+    "adapter_sha256": "9f47ebdf8e858b693a01551c2eb5fcd00895c3511cadbcaa73f27627e0d977ea"
+  },
+  "evaluation_resources": {
+    "parent": {
+      "seconds": 90.79835979198106,
+      "peak_driver_gib": 4.5303802490234375,
+      "max_swap_growth_mib": 0.0,
+      "truncated": 2
+    },
+    "adapter": {
+      "seconds": 76.61115474998951,
+      "peak_driver_gib": 4.47576904296875,
+      "max_swap_growth_mib": 0.0,
+      "truncated": 0
+    }
+  },
+  "review_sha256": "753503abae34e62a467468d8e6142424aa9c9bd9d492c5a07e4eb5a0b31d4a4c",
+  "evaluation_sha256": {
+    "parent": "29059357ba52cf29061b29c21b1bd0056a4921488ef3e4ef5318b75e17f1f076",
+    "adapter": "1f0dee1a09e48139e03546d40f4660c26e1f1753c237bb5550df6c61c5b150d6"
+  }
+}

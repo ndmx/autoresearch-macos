@@ -1,0 +1,66 @@
+{
+  "drop_order-0-0": {
+    "pass": false,
+    "reason": "Correct source studio, but Iris is not explicitly moved to the attic before using the compass there; fails explicit-movement requirement."
+  },
+  "drop_order-0-1": {
+    "pass": false,
+    "reason": "Iris is in studio; travel to pantry before retrieval is omitted."
+  },
+  "recipient-0-0": {
+    "pass": false,
+    "reason": "Compass is carried by Felix in pantry, not available to Iris in studio."
+  },
+  "recipient-0-1": {
+    "pass": false,
+    "reason": "Compass is carried by Cora in attic, not available to Iris in studio."
+  },
+  "object_identity-0-0": {
+    "pass": false,
+    "reason": "Compass is carried by Felix in pantry, not in attic."
+  },
+  "object_identity-0-1": {
+    "pass": false,
+    "reason": "Pickup in attic is valid, but Felix remains in pantry; required travel before handoff is omitted."
+  },
+  "return_trip-0-0": {
+    "pass": false,
+    "reason": "Felix already carries compass in attic; retrieval from attic is redundant and handoff to Iris omits co-location."
+  },
+  "return_trip-0-1": {
+    "pass": false,
+    "reason": "Cora is in studio; travel to pantry before retrieval is omitted."
+  },
+  "drop_order-1-0": {
+    "pass": true,
+    "reason": "Tomas is in garage, retrieves dropped lantern there, and uses it to light the way toward library."
+  },
+  "drop_order-1-1": {
+    "pass": false,
+    "reason": "Tomas is in garage; travel to library before retrieval is omitted."
+  },
+  "recipient-1-0": {
+    "pass": false,
+    "reason": "Lantern is held by Zara in library, not available to Tomas in garage."
+  },
+  "recipient-1-1": {
+    "pass": false,
+    "reason": "Lantern is held by Hugo in cellar, not available to Tomas in garage."
+  },
+  "object_identity-1-0": {
+    "pass": false,
+    "reason": "Lantern is held by Zara in library, not in cellar."
+  },
+  "object_identity-1-1": {
+    "pass": true,
+    "reason": "Tomas is in cellar, retrieves dropped lantern there and uses it to light the way toward library."
+  },
+  "return_trip-1-0": {
+    "pass": false,
+    "reason": "Zara already carries lantern in cellar; retrieval from library contradicts current object location."
+  },
+  "return_trip-1-1": {
+    "pass": false,
+    "reason": "Zara is in cellar; return to library before retrieval is omitted."
+  }
+}

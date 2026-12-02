@@ -1,0 +1,18 @@
+{
+  "status": "swap_stopped",
+  "driver_cap_gib": 11,
+  "peak_driver_gib": 8.82586669921875,
+  "peak_rss_gib": 2.556182861328125,
+  "swap_before_mib": 2089.38,
+  "max_swap_growth_mib": 2223.3099999999995,
+  "critic_reviews": 5,
+  "correct_approvals": 4,
+  "false_approvals": 1,
+  "revisions": 0,
+  "efficacy_conclusion": null,
+  "advance_pipeline": false,
+  "evaluation_sha256": "1e5fed0fb72276d71f4ba9d6c6d0860f6512dd388e0b63140379f10118d11c37",
+  "review_sha256": "717471a727136957caaea945659ac723aeee60e482f7dd11d69256265617f5f8",
+  "first_three_critics_reproduced": true,
+  "post_failure_weight_hash_available": false
+}

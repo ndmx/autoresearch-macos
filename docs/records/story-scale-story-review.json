@@ -1,0 +1,237 @@
+{
+  "run": "story-scale-20260925T165227Z-84d6fa",
+  "reviewer": "Codex",
+  "method": "All32 final completions rated in hash-label order with arm and seed key unopened. Grammar/coherence/nonrepetition0/1/2; cutoff alone not penalized. Saved before opening key.",
+  "rubric": {
+    "grammar": "0: pervasive malformed clauses;1: material errors mixed with readable clauses;2: mostly grammatical.",
+    "coherence": "0: unstable referents, contradictions or disconnected events;1: understandable local episode but loses premise or progression;2: consistent premise and sensible progression.",
+    "nonrepetition": "0: dominant repeated clauses or event loop;1: noticeable unnecessary repetition;2: no material repetition."
+  },
+  "limitation": "One subjective reviewer and eight greedy prompts per model; style can reveal likely arm despite hidden labels. Not a strong blinded study or general benchmark.",
+  "ratings": [
+    {
+      "label": "04d762a17392",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "note": "Repeated rainbow clauses contradict finding versus not finding it; no sustained progression."
+    },
+    {
+      "label": "080cd423b870",
+      "grammar": 2,
+      "coherence": 1,
+      "nonrepetition": 1,
+      "note": "Readable park and swing episode, but drops the lost-ball problem; redundant climbing."
+    },
+    {
+      "label": "0822dc09f3da",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Repeated opening; friends are already at the park then go there together; borrowed umbrella disappears."
+    },
+    {
+      "label": "0c7d66336d43",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "note": "Broken clauses and repeated rainbow disappearance with incompatible emotional shifts."
+    },
+    {
+      "label": "1103a8c0fe0e",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "note": "Bear identities and approach/escape become confused; the same fear dialogue repeats."
+    },
+    {
+      "label": "11642b76b1ce",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 2,
+      "note": "Malformed clauses and unintroduced dad/Max derail the lost-ball story."
+    },
+    {
+      "label": "2733bd46ed5f",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Broken noun/adjective clauses; boat moves from pond to tree to inside itself."
+    },
+    {
+      "label": "286eef71e118",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "note": "Treats borrow as place, actor and container; repetitive running with no stable referent."
+    },
+    {
+      "label": "2c0963a6fe57",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Bear turns into she, then an old man and an unintroduced mother appear; repeated crying."
+    },
+    {
+      "label": "2dfdf58c3cbe",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 2,
+      "note": "Malformed clauses and invented word; umbrella promise replaced by disconnected bird/snowman events."
+    },
+    {
+      "label": "364bfc8839a4",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Fragmented grammar and invented forms; fox replaced by unstable monster and bear roles."
+    },
+    {
+      "label": "39a1a8bf1265",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 2,
+      "note": "Severe syntax errors and abrupt unrelated dog/family/ball narrative."
+    },
+    {
+      "label": "4508999f4836",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Nina changes to Amanda/Ella; malformed clauses and repeated conflicting plant descriptions."
+    },
+    {
+      "label": "576150931d43",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 2,
+      "note": "Malformed opening followed by disconnected tower, dog, star and injury events."
+    },
+    {
+      "label": "5a05e79af8bb",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Mostly grammatical but nonsensical size relation, flight/climbing sequence and unexplained change of problem."
+    },
+    {
+      "label": "712e4e36b4f0",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 2,
+      "note": "Short completion has broken subordinate clauses and no clear continuation of the umbrella promise."
+    },
+    {
+      "label": "7e6f5429a9ef",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Bear changes into girl; girl helps herself and picks up a cave to place it inside itself."
+    },
+    {
+      "label": "7f6ca1ac1742",
+      "grammar": 1,
+      "coherence": 1,
+      "nonrepetition": 2,
+      "note": "Understandable fish-game episode but abandons sunken boat; malformed fastest-fish clause."
+    },
+    {
+      "label": "a14f064d2f73",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 2,
+      "note": "Fish swimming in fish and broken dialogue do not explain the noise investigation."
+    },
+    {
+      "label": "b3af613f4f96",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "note": "Lost ball is already being played with without recovery; repeated identical play dialogue."
+    },
+    {
+      "label": "ba2b329160d9",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Bird searches for itself; unintroduced kids and nonsensical strength relation replace river crossing."
+    },
+    {
+      "label": "c16c2a21209c",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "note": "Boat actor/container roles collapse into each other; repeated sadness and boat references."
+    },
+    {
+      "label": "c3aade833332",
+      "grammar": 2,
+      "coherence": 1,
+      "nonrepetition": 1,
+      "note": "Locally understandable monster encounter, but seed/planting premise is dropped; repeated excitement."
+    },
+    {
+      "label": "cb8275fe823c",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Unintroduced speaking boat/duck, changing containers and sentence fragments."
+    },
+    {
+      "label": "d3394f14b3e9",
+      "grammar": 2,
+      "coherence": 1,
+      "nonrepetition": 0,
+      "note": "Consistent children going to park and finding ball, but rainbow search dropped and tree discovery loops."
+    },
+    {
+      "label": "de0334a32d34",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Awkward tense/phrasing, unexplained magic cat and unstable bird identities."
+    },
+    {
+      "label": "e10de90ccf93",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Broken clauses and unrelated wind/bird story replace Nina and the seed."
+    },
+    {
+      "label": "e469c59ac8d3",
+      "grammar": 2,
+      "coherence": 1,
+      "nonrepetition": 0,
+      "note": "Recognizable fox-box-rock scene, but opening/discovery repeats without progression."
+    },
+    {
+      "label": "e89760e9d9e5",
+      "grammar": 2,
+      "coherence": 2,
+      "nonrepetition": 2,
+      "note": "Stable fox and box; moves to park and opens box to discover a balloon. Cutoff alone not penalized."
+    },
+    {
+      "label": "ece947a5abef",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Bird talks to and thanks itself, then gets its own wing; no consistent injury/crossing progression."
+    },
+    {
+      "label": "f099efa5670c",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "note": "Book search, ball search and ball possession switch without explanation; awkward location phrases."
+    },
+    {
+      "label": "f8936b83c4ff",
+      "grammar": 2,
+      "coherence": 1,
+      "nonrepetition": 1,
+      "note": "Understandable mother/child tree-climbing episode but drops planted-seed premise; redundant climbing."
+    }
+  ]
+}

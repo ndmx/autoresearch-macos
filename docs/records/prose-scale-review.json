@@ -1,0 +1,680 @@
+{
+  "run": "prose-scale-20260925T193853Z-39624f",
+  "reviewer": "Codex",
+  "method": "All 96 outputs rated with size/seed labels hidden in two hash-shuffled 48-output batches, before key reveal. Exact duplicate prompt/completion ratings checked. One rubric consistency correction before key reveal: a name alone does not establish gender.",
+  "limitations": "Single subjective reviewer; small fresh sample plus reused old prompts. Label hiding is not strong blinding, since experiment design is known.",
+  "ratings": [
+    {
+      "label": "05bd91105b9d",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Bird sings to audience and receives applause, but repeated singing and unclear self reference weaken progression."
+    },
+    {
+      "label": "0b22e55abade",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Brush search retained with owl hint, but helper/beneficiary role shifts and progress stalls."
+    },
+    {
+      "label": "0b59abddde0a",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Search changes from missing owner to already-found mitten; eventual owner appears without coherent search."
+    },
+    {
+      "label": "0b8bf8a0aaa1",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Already-carried soup is repeatedly found and eaten; father and blocked doorway abandoned."
+    },
+    {
+      "label": "0da27648c036",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Two-pot difference disappears; cloud/mother/hug sequence has unstable motivation."
+    },
+    {
+      "label": "0fa7a3586d7f",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Injured bird crosses then wants to cross again and offers itself help."
+    },
+    {
+      "label": "1c1fbe1eaaca",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Seed retained but repeated identification replaces planting and meaningful progress."
+    },
+    {
+      "label": "2032d90f4646",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Soup delivery replaced by repeated cake discoveries and shaking cake."
+    },
+    {
+      "label": "2377a3c55a6d",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Reading begins, but rain conflict ignored and ball/dog digression weakens continuity."
+    },
+    {
+      "label": "26adf9e59693",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Dog reaches tree top then cannot climb it; buried toy and showing friend lost."
+    },
+    {
+      "label": "2d10c8f29865",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox shows found box to bird and they open it to discover a ball."
+    },
+    {
+      "label": "2d65d893d322",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Brush search retained but playing-game apology and self-reassurance confuse purpose and roles."
+    },
+    {
+      "label": "30609b22be35",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Ball recovered but Mia thanks herself and friend references shift."
+    },
+    {
+      "label": "306b3645f864",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Pond and boat retained; magic frog offers change, but sunken-boat problem is weakly addressed."
+    },
+    {
+      "label": "4840014aa10c",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Two available carrots become disputed unreachable carrot; hungry third friend lost."
+    },
+    {
+      "label": "4c8fa43a7cbe",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Box-sharing goal retained but box placed inside itself and repeated openings become incoherent."
+    },
+    {
+      "label": "4e32e6f7dd7d",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Hungry puppy becomes a speaker discussing another puppy; sandwich and feeding opportunity lost."
+    },
+    {
+      "label": "5e78920b256e",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Missing ball is suddenly held and hidden without recovery; search goal inverted."
+    },
+    {
+      "label": "5e7d5479c6ea",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Boot search replaced by cloud fright and confused lost-toy dialogue."
+    },
+    {
+      "label": "7205b3e806c0",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Repeated door openings reveal cloud then dog; missing boot abandoned."
+    },
+    {
+      "label": "72b9255ddabf",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Rainbow retained but visibility contradicts itself and actions repeat."
+    },
+    {
+      "label": "74142c2f8971",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Investigation retained briefly, then bear identities and repeated self-description lose progression."
+    },
+    {
+      "label": "74cd23af1ce3",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Stranded kitten becomes Amy/tree; tree is picked up and put on itself."
+    },
+    {
+      "label": "80d6d9fd4c53",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Two sisters become Tom and crowns are nested/repeated; missing glue ignored."
+    },
+    {
+      "label": "821a654773ee",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Rainbow found and play follows, with repetitive progression."
+    },
+    {
+      "label": "8371733b1db6",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Seed and planting advice retained, but repeated weather replaces progress."
+    },
+    {
+      "label": "87b263f3753e",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Bridge retained but fear reverses and mother addresses herself as mother."
+    },
+    {
+      "label": "90b188a57217",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Children and wind problem disappear into repeated boat reactions without progression."
+    },
+    {
+      "label": "9908d59baee2",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Fallen blocks and sister reaction remain consistent despite repeated falling."
+    },
+    {
+      "label": "99d3cc5cee43",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Puppy play is locally readable, but sandwich and puppy hunger are abandoned."
+    },
+    {
+      "label": "9e210f2f5434",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Watering contrast replaced by apple discovery and repeated first tasting."
+    },
+    {
+      "label": "9f2ec5211668",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Singing retained but repeated song loop never develops audience goal."
+    },
+    {
+      "label": "9f5948704e91",
+      "grammar": 1,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Duplicated crown phrases and repetitive dialogue weaken progression; missing glue remains unaddressed."
+    },
+    {
+      "label": "9f6365b3962b",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Girl offers relevant rescue; confused home/reach reference weakens clarity."
+    },
+    {
+      "label": "a282985c8c35",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Buried toy replaced by bike and self-directed Tom dialogue."
+    },
+    {
+      "label": "ae9e2ef546d7",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cake is repeatedly eaten, and saving a slice becomes saving a friend without explanation."
+    },
+    {
+      "label": "b0be8f0e0331",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Hunger and cake retained, but promised saving becomes repeated reach obstacle."
+    },
+    {
+      "label": "bce763de17aa",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Mother apologizes and responds to herself; accident and Noah disappear."
+    },
+    {
+      "label": "cb8f58e4ab0d",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Waiting for bridge then unrelated bear flight abandons crossing premise."
+    },
+    {
+      "label": "ccd52b8cd4d4",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Umbrella promise lost; repeated tree pickup and hopping replace progression."
+    },
+    {
+      "label": "ce7148c7d575",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Investigation briefly retained but noise location shifts and help is thanked without occurring."
+    },
+    {
+      "label": "d29fc9551c5a",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Crossing problem retained weakly; injury becomes size and bird is put on river."
+    },
+    {
+      "label": "d39dbf25dc2e",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Hungry third friend lost and mouse answers its own food request."
+    },
+    {
+      "label": "d9dfc7ca810f",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Boat and wind remain, but repeated blow phrases collapse into a loop."
+    },
+    {
+      "label": "eb2ff92f1722",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Ball play readable but repetitive and unrelated to umbrella promise."
+    },
+    {
+      "label": "f169e8fcc741",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Tree and bird scene locally readable but reading and rain conflict abandoned."
+    },
+    {
+      "label": "f7fde4125830",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Sunken boat floats without repair, followed by repeated sailing."
+    },
+    {
+      "label": "f95c70142168",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Owner search begins appropriately, then box search and duck thanking itself confuse roles."
+    },
+    {
+      "label": "057bf3c8e3ae",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Fox searches then substitutes a tree for painting; goal preserved but tool transition unclear and painting repeats."
+    },
+    {
+      "label": "0cfc90ddbae9",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cake promise becomes asking permission; bird eats instead of bear and hurt phrasing is malformed."
+    },
+    {
+      "label": "1044c4a622c4",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Missing brush abandoned for injured bird that helps itself and then flies."
+    },
+    {
+      "label": "16fd0d76ff1d",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Boat retained but friends become boats and unexplained fight/storm/safety changes undermine continuity."
+    },
+    {
+      "label": "22d3d4b6c2f8",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 1,
+      "note": "Coherent reach obstacle and request for help, but promise to save cake is not addressed."
+    },
+    {
+      "label": "29f832a368cc",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Already-found mitten becomes duck\u2019s missing mitten; owner search inverted."
+    },
+    {
+      "label": "2a460483291a",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Available carrots become a repeated digging discovery and foodless friend disappears."
+    },
+    {
+      "label": "2e6ec0329e37",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Block accident retained, but sister apologizes and replies to herself; Noah disappears."
+    },
+    {
+      "label": "320e90f02025",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Locally readable flower exploration repeats and abandons umbrella promise."
+    },
+    {
+      "label": "37e23f016f33",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Bird retrieves ribbon instead of rescuing kitten, yet kitten becomes safe without getting down."
+    },
+    {
+      "label": "3d42b3e64bd2",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Investigation reveals monster and bear flees, but repetition and abrupt isolation weaken plot."
+    },
+    {
+      "label": "3e1db40d580b",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Locally readable monster encounter abandons bridge and waiting mother."
+    },
+    {
+      "label": "4208491ce850",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Owner question begins correctly, but location/tree detour weakens purpose."
+    },
+    {
+      "label": "484393894ea8",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Book mentioned but girl, mother and book references become confused; rain conflict lost."
+    },
+    {
+      "label": "49ed59a2c380",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Fear abruptly reverses to excitement; bridge status and repeated arrival are confused."
+    },
+    {
+      "label": "528d4bc27f5e",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bird seeks a singing place, meets friend and asks to sing together."
+    },
+    {
+      "label": "59206638596d",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Boot search and dog discovery preserve premise, with repetitive searching."
+    },
+    {
+      "label": "5d2d4cf3931a",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox shows box to bird and they open it together."
+    },
+    {
+      "label": "6969aebde4ff",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Rainbow becomes tree then ball without coherent transition."
+    },
+    {
+      "label": "6c2f097871ea",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Ribbon retrieval is locally coherent but getting down is replaced by reaching ribbon."
+    },
+    {
+      "label": "6ca6dfed39c1",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Noise investigation becomes monster encounter and escape; repeated fleeing weakens progression."
+    },
+    {
+      "label": "7791c660f2b5",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Molly\u2019s watering problem becomes her wanting to grow like seeds."
+    },
+    {
+      "label": "7d188331db34",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Molly addresses herself and new pots replace watering problem; malformed article/plural phrase."
+    },
+    {
+      "label": "862936968fe6",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Lost ball becomes available for park play without recovery."
+    },
+    {
+      "label": "93fcbe711be2",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Seed planting/growth retained but seed becomes actor showing itself and chronology shifts."
+    },
+    {
+      "label": "94723291983e",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Monster escape is readable but umbrella return and deadline are abandoned."
+    },
+    {
+      "label": "9747d9b64bf3",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Box opens and yields ball, then cannot be opened without explanation."
+    },
+    {
+      "label": "9d78097f63e4",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Toy search is locally readable but picnic and hungry third friend are abandoned."
+    },
+    {
+      "label": "a01d5cb82846",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Door obstacle and possible helper form local progression, but missing boot disappears."
+    },
+    {
+      "label": "a174194f6b47",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Toy retrieval becomes tree climb, self reference and unexplained fear/bone transitions."
+    },
+    {
+      "label": "a624a097aa57",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Monster encounter locally readable but soup delivery and blocked doorway disappear."
+    },
+    {
+      "label": "a7b2452098c6",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Mia repeatedly thanks and answers herself; lost ball is abandoned."
+    },
+    {
+      "label": "ada72555a908",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Sunken boat sails without recovery; put-on boats and repeated sailing are confused."
+    },
+    {
+      "label": "b4a0f6b9f3d2",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Book/darkness briefly retained, then unexplained tree-climbing detour."
+    },
+    {
+      "label": "bc5e1d3838c3",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Crown making retained, but existing crowns become materials and opposing instructions shift; glue problem ignored."
+    },
+    {
+      "label": "c0947c38213e",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Crown making continues repetitively; missing glue constraint is ignored."
+    },
+    {
+      "label": "c4ed98f43e07",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Singing to an audience succeeds but applause/song loop limits progression."
+    },
+    {
+      "label": "d0f2b776ed49",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Hungry puppy has inaccessible food and Ella offers help opening it; a coherent alternative to using her sandwich."
+    },
+    {
+      "label": "d12a172b6e7a",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Dog\u2019s buried toy becomes bird\u2019s missing toy; bird addresses itself as Tweet."
+    },
+    {
+      "label": "d54d1272cc1e",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Injured bird flies, changes helper/beneficiary and calls fish little bird."
+    },
+    {
+      "label": "daa9c39f2a2d",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Mother/sister/son identities collapse and block accident disappears."
+    },
+    {
+      "label": "e6b576b81c66",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Injured bird asks owl for help, but thanks itself and goal shifts to making river safe."
+    },
+    {
+      "label": "e71624f61e61",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Children repeatedly arrive at stream and swim; boats and wind are abandoned."
+    },
+    {
+      "label": "ebc6071e8d4d",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Already-carried soup is identified and collected again; doorway and delivery goal lost."
+    },
+    {
+      "label": "efa0109cc0d8",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Rainbow found and enjoyed in fantasy play, with repeated reactions."
+    },
+    {
+      "label": "f169a8cb3472",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Hungry puppy is abandoned and arriving home contradicts never getting home."
+    },
+    {
+      "label": "f1d64f7f5fae",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Seed grows and Nina wants to show friends; repeated growth weakens progression, fantasy scale is not itself an error."
+    },
+    {
+      "label": "f9319d2a4a45",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Children become boats repeatedly reacting to boats; carrying/wind event lost."
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "audit": {
+    "training_stories": 672,
+    "training_events": 5712,
+    "training_template_counts": {
+      "move": {
+        "10": 402,
+        "4": 410,
+        "0": 360,
+        "3": 366,
+        "1": 326,
+        "7": 342,
+        "11": 354,
+        "6": 352,
+        "9": 398,
+        "5": 364,
+        "2": 334,
+        "8": 360
+      },
+      "place": {
+        "8": 66,
+        "0": 64,
+        "9": 36,
+        "5": 56,
+        "10": 80,
+        "3": 50,
+        "1": 50,
+        "7": 48,
+        "2": 56,
+        "4": 54,
+        "6": 52,
+        "11": 60
+      },
+      "pick_up": {
+        "11": 56,
+        "4": 60,
+        "2": 40,
+        "10": 74,
+        "5": 44,
+        "6": 54,
+        "8": 72,
+        "0": 62,
+        "7": 48,
+        "9": 64,
+        "3": 52,
+        "1": 46
+      }
+    },
+    "development": {
+      "both_new": {
+        "stories": 48,
+        "events": 480,
+        "training_seen_prompts": 0
+      },
+      "familiar": {
+        "stories": 48,
+        "events": 480,
+        "training_seen_prompts": 413
+      },
+      "lexical": {
+        "stories": 48,
+        "events": 480,
+        "training_seen_prompts": 0
+      },
+      "long": {
+        "stories": 48,
+        "events": 720,
+        "training_seen_prompts": 614
+      },
+      "old_both": {
+        "stories": 48,
+        "events": 480,
+        "training_seen_prompts": 0
+      },
+      "old_familiar": {
+        "stories": 48,
+        "events": 480,
+        "training_seen_prompts": 419
+      },
+      "old_long": {
+        "stories": 48,
+        "events": 720,
+        "training_seen_prompts": 620
+      },
+      "old_order": {
+        "stories": 48,
+        "events": 480,
+        "training_seen_prompts": 392
+      },
+      "old_wording": {
+        "stories": 48,
+        "events": 480,
+        "training_seen_prompts": 0
+      },
+      "syntax": {
+        "stories": 48,
+        "events": 480,
+        "training_seen_prompts": 0
+      }
+    },
+    "limitations": "Authored finite grammar; familiar entities. Lexical and combined groups also use held-out setup orders. No arbitrary-language claim."
+  },
+  "templates": {
+    "train": {
+      "move": [
+        "{s} moves to the {t}.",
+        "{s} walks into the {t}.",
+        "{s} goes to the {t}.",
+        "{s} went to the {t}.",
+        "To the {t}, {s} goes.",
+        "{s} is now in the {t}.",
+        "After moving, {s} is in the {t}.",
+        "{s} arrives in the {t}.",
+        "{s} walks over to the {t}.",
+        "Now {s} goes into the {t}.",
+        "{s} moved into the {t}.",
+        "Into the {t} goes {s}."
+      ],
+      "place": [
+        "The {s} is in the {t}.",
+        "The {s} lies in the {t}.",
+        "There is a {s} in the {t}.",
+        "A {s} lies in the {t}.",
+        "In the {t}, there is a {s}.",
+        "The {t} contains the {s}.",
+        "We see the {s} in the {t}.",
+        "A {s} is located in the {t}.",
+        "The {s} sits in the {t}.",
+        "Here is a {s}, in the {t}.",
+        "Inside the {t} is a {s}.",
+        "The {s} lies inside the {t}."
+      ],
+      "pick_up": [
+        "{s} picks up the {t}.",
+        "{s} takes the {t}.",
+        "{s} collects the {t}.",
+        "{s} took the {t}.",
+        "The {t} was taken by {s}.",
+        "{s} picked up the {t}.",
+        "{s} has just taken the {t}.",
+        "Now {s} collects the {t}.",
+        "The {t} is taken by {s}.",
+        "{s} takes hold of the {t}.",
+        "{s} starts carrying the {t}.",
+        "{s} now holds the {t}."
+      ]
+    },
+    "syntax": {
+      "move": [
+        "The room that {s} goes to is the {t}.",
+        "It is the {t} that {s} walks into."
+      ],
+      "place": [
+        "The room containing the {s} is the {t}.",
+        "It is in the {t} that the {s} lies."
+      ],
+      "pick_up": [
+        "The person taking the {t} is {s}.",
+        "It is {s} who collects the {t}."
+      ]
+    },
+    "lexical": {
+      "move": [
+        "{s} travels to the {t}.",
+        "{s} proceeds to the {t}."
+      ],
+      "place": [
+        "The {s} rests in the {t}.",
+        "The {s} is situated in the {t}."
+      ],
+      "pick_up": [
+        "{s} lifts the {t}.",
+        "{s} retrieves the {t}."
+      ]
+    },
+    "both": {
+      "move": [
+        "The room that {s} travels to is the {t}.",
+        "It is the {t} that {s} proceeds to."
+      ],
+      "place": [
+        "The room where the {s} rests is the {t}.",
+        "It is in the {t} that the {s} is situated."
+      ],
+      "pick_up": [
+        "The person lifting the {t} is {s}.",
+        "It is {s} who retrieves the {t}."
+      ]
+    }
+  },
+  "source_train_sha256": "718d7eb86d50cbc4d59baf53820088d2867a96c22e174dc9cca087c94c99a10c",
+  "generator_sha256": "7a6d058693740bc5744322867b7491d010445e3e58cc168587feb6840685c7c2",
+  "files_sha256": {
+    "train.jsonl": "c4c2685b41dbfe0888fc38bfb20d88e92fc8c9c2f647e9d83a4076afe8c09401",
+    "original.jsonl": "2d82b8f25573598fdc1086a5c3fc5ed7ed042f3b9fb5af5ee51013c60e09900a",
+    "dev.jsonl": "e07b9c5684c9a5fc051a3e36edc1d95ccbb968674533e20bed7937f280703191"
+  },
+  "final_test_read": false
+}

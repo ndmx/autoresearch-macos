@@ -1,0 +1,34 @@
+{
+  "id": "confirm-ownership-0-0",
+  "family": "ownership",
+  "branch": 0,
+  "initial": {
+    "family": "ownership",
+    "item": "ukulele",
+    "actor": "Amira",
+    "other": "Dario",
+    "owner": "Amira",
+    "holder": "Amira"
+  },
+  "events": [
+    {
+      "op": "finish_use",
+      "actor": "Amira"
+    }
+  ],
+  "story": "Amira is holding the ukulele after finishing the job. The owner is Amira. Finish by having the owner store it. A user who is not the owner must hand it back first.",
+  "verified_state": {
+    "family": "ownership",
+    "item": "ukulele",
+    "actor": "Amira",
+    "other": "Dario",
+    "owner": "Amira",
+    "holder": "Amira"
+  },
+  "verified_plan": [
+    {
+      "op": "store",
+      "actor": "Amira"
+    }
+  ]
+}

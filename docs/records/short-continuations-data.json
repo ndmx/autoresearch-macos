@@ -1,0 +1,547 @@
+{
+  "counts": {
+    "train": 3072,
+    "combinations": 96,
+    "arrangements": 96
+  },
+  "sha256": {
+    "train.jsonl": "4c314109da3456c1cec10de3c5b3585548ae46c6c95bc172b153dd3a1171c029",
+    "arrangements.jsonl": "ea7f99a214eb742daed29f3f5bd3240e7beffe903594f14e8682b02ee2d7f52c",
+    "combinations.jsonl": "9dfd3bb5324c7a0c433f397deb2e3bd3bacfee9014d20d39946c223f40f10b9f"
+  },
+  "generator_sha256": "76dead5aa255d6d079cea0a7dc17ded140b267437f93e92f80713c7f24febc7e",
+  "tokenizer_sha256": {
+    "data/reconstructed-v1/cache/tokenizer/token_bytes.pt": "b228f4c9ce69913626039cbb046fb20de27fdef122d37d7be8c3305d56a829aa",
+    "data/reconstructed-v1/cache/tokenizer/tokenizer.pkl": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5"
+  },
+  "source": "Authored templates and symbolic legal trajectories; no external downloads",
+  "held_out": "Whole unordered character triples; arrangements paired with same withheld cases",
+  "review_examples": [
+    {
+      "kind": "deliver",
+      "people": [
+        "Maya",
+        "Lily",
+        "Ben"
+      ],
+      "object": "ball",
+      "rooms": [
+        "garden",
+        "hall",
+        "kitchen"
+      ],
+      "variant": 0,
+      "initial": {
+        "people": {
+          "Maya": "garden",
+          "Lily": "hall",
+          "Ben": "garden"
+        },
+        "objects": {
+          "ball": [
+            "person",
+            "Maya"
+          ],
+          "key": [
+            "person",
+            "Lily"
+          ]
+        }
+      },
+      "prefix_events": [],
+      "target_events": [
+        [
+          "move",
+          "Maya",
+          "hall"
+        ],
+        [
+          "give",
+          "Maya",
+          "ball",
+          "Lily"
+        ]
+      ],
+      "goal": [
+        "ball",
+        "Lily"
+      ],
+      "distractor": "key",
+      "prompt": "Maya was in the garden with a ball. Lily was in the hall. Ben was in the garden. Lily held a key. Lily needed the ball. Maya promised to bring the ball to Lily.",
+      "completion": " Maya walked to the hall. Maya gave the ball to Lily.",
+      "negatives": {
+        "character": " Lily walked to the hall. Maya gave the ball to Lily.",
+        "object": " Maya walked to the hall. Maya gave the key to Lily.",
+        "goal": " Maya walked to the kitchen. Maya gave the ball to Lily."
+      },
+      "id": "77185614e53d89c7"
+    },
+    {
+      "kind": "collect",
+      "people": [
+        "Nora",
+        "Maya",
+        "Lily"
+      ],
+      "object": "ball",
+      "rooms": [
+        "garden",
+        "hall",
+        "kitchen"
+      ],
+      "variant": 0,
+      "initial": {
+        "people": {
+          "Nora": "garden",
+          "Maya": "hall",
+          "Lily": "garden"
+        },
+        "objects": {
+          "ball": [
+            "room",
+            "garden"
+          ],
+          "key": [
+            "person",
+            "Maya"
+          ]
+        }
+      },
+      "prefix_events": [],
+      "target_events": [
+        [
+          "pickup",
+          "Nora",
+          "ball"
+        ],
+        [
+          "move",
+          "Nora",
+          "hall"
+        ],
+        [
+          "give",
+          "Nora",
+          "ball",
+          "Maya"
+        ]
+      ],
+      "goal": [
+        "ball",
+        "Maya"
+      ],
+      "distractor": "key",
+      "prompt": "Nora was in the garden. A ball lay in the garden. Maya was in the hall. Lily was in the garden. Maya held a key. Maya needed the ball. Nora promised to bring the ball to Maya.",
+      "completion": " Nora picked up the ball. Nora walked to the hall. Nora gave the ball to Maya.",
+      "negatives": {
+        "character": " Maya picked up the ball. Nora walked to the hall. Nora gave the ball to Maya.",
+        "object": " Nora picked up the key. Nora walked to the hall. Nora gave the key to Maya.",
+        "goal": " Nora picked up the ball. Nora walked to the kitchen. Nora gave the ball to Maya."
+      },
+      "id": "cb4ba632b3b5de8e"
+    },
+    {
+      "kind": "recover",
+      "people": [
+        "Ben",
+        "Lily",
+        "Nora"
+      ],
+      "object": "cup",
+      "rooms": [
+        "kitchen",
+        "garden",
+        "hall"
+      ],
+      "variant": 0,
+      "initial": {
+        "people": {
+          "Ben": "kitchen",
+          "Lily": "garden",
+          "Nora": "kitchen"
+        },
+        "objects": {
+          "cup": [
+            "person",
+            "Ben"
+          ],
+          "ball": [
+            "person",
+            "Lily"
+          ]
+        }
+      },
+      "prefix_events": [
+        [
+          "drop",
+          "Ben",
+          "cup"
+        ],
+        [
+          "move",
+          "Ben",
+          "garden"
+        ]
+      ],
+      "target_events": [
+        [
+          "pickup",
+          "Nora",
+          "cup"
+        ],
+        [
+          "move",
+          "Nora",
+          "garden"
+        ],
+        [
+          "give",
+          "Nora",
+          "cup",
+          "Lily"
+        ]
+      ],
+      "goal": [
+        "cup",
+        "Lily"
+      ],
+      "distractor": "ball",
+      "prompt": "Ben was in the kitchen with a cup. Lily was in the garden. Nora was in the kitchen. Ben put down the cup. Ben walked to the garden. Lily held a ball. Lily needed the cup. Nora promised to bring the cup to Lily.",
+      "completion": " Nora picked up the cup. Nora walked to the garden. Nora gave the cup to Lily.",
+      "negatives": {
+        "character": " Lily picked up the cup. Nora walked to the garden. Nora gave the cup to Lily.",
+        "object": " Nora picked up the ball. Nora walked to the garden. Nora gave the ball to Lily.",
+        "goal": " Nora picked up the cup. Nora walked to the hall. Nora gave the cup to Lily."
+      },
+      "id": "c7dca67fa875665f"
+    },
+    {
+      "kind": "relay",
+      "people": [
+        "Lily",
+        "Leo",
+        "Sam"
+      ],
+      "object": "cup",
+      "rooms": [
+        "kitchen",
+        "garden",
+        "hall"
+      ],
+      "variant": 0,
+      "initial": {
+        "people": {
+          "Lily": "kitchen",
+          "Leo": "garden",
+          "Sam": "kitchen"
+        },
+        "objects": {
+          "cup": [
+            "person",
+            "Lily"
+          ],
+          "ball": [
+            "person",
+            "Leo"
+          ]
+        }
+      },
+      "prefix_events": [],
+      "target_events": [
+        [
+          "give",
+          "Lily",
+          "cup",
+          "Sam"
+        ],
+        [
+          "move",
+          "Sam",
+          "garden"
+        ],
+        [
+          "give",
+          "Sam",
+          "cup",
+          "Leo"
+        ]
+      ],
+      "goal": [
+        "cup",
+        "Leo"
+      ],
+      "distractor": "ball",
+      "prompt": "Lily was in the kitchen with a cup. Leo was in the garden. Sam was in the kitchen. Leo held a ball. Lily asked Sam to bring the cup to Leo.",
+      "completion": " Lily gave the cup to Sam. Sam walked to the garden. Sam gave the cup to Leo.",
+      "negatives": {
+        "character": " Leo gave the cup to Sam. Sam walked to the garden. Sam gave the cup to Leo.",
+        "object": " Lily gave the ball to Sam. Sam walked to the garden. Sam gave the ball to Leo.",
+        "goal": " Lily gave the cup to Sam. Sam walked to the hall. Sam gave the cup to Leo."
+      },
+      "id": "e99657f0161e4eed"
+    },
+    {
+      "kind": "deliver",
+      "people": [
+        "Maya",
+        "Lily",
+        "Sam"
+      ],
+      "object": "key",
+      "rooms": [
+        "garden",
+        "kitchen",
+        "hall"
+      ],
+      "variant": 1,
+      "initial": {
+        "people": {
+          "Maya": "garden",
+          "Lily": "kitchen",
+          "Sam": "garden"
+        },
+        "objects": {
+          "key": [
+            "person",
+            "Maya"
+          ],
+          "book": [
+            "person",
+            "Lily"
+          ]
+        }
+      },
+      "prefix_events": [],
+      "target_events": [
+        [
+          "move",
+          "Maya",
+          "kitchen"
+        ],
+        [
+          "give",
+          "Maya",
+          "key",
+          "Lily"
+        ]
+      ],
+      "goal": [
+        "key",
+        "Lily"
+      ],
+      "distractor": "book",
+      "prompt": "Maya was in the garden with a key. Lily was in the kitchen. Sam was in the garden. Lily needed the key. Maya promised to bring the key to Lily. Lily held a book.",
+      "completion": " Maya walked to the kitchen. Maya gave the key to Lily.",
+      "negatives": {
+        "character": " Lily walked to the kitchen. Maya gave the key to Lily.",
+        "object": " Maya walked to the kitchen. Maya gave the book to Lily.",
+        "goal": " Maya walked to the hall. Maya gave the key to Lily."
+      },
+      "id": "eed98704561202e1"
+    },
+    {
+      "kind": "collect",
+      "people": [
+        "Ben",
+        "Lily",
+        "Sam"
+      ],
+      "object": "book",
+      "rooms": [
+        "garden",
+        "hall",
+        "kitchen"
+      ],
+      "variant": 1,
+      "initial": {
+        "people": {
+          "Ben": "garden",
+          "Lily": "hall",
+          "Sam": "garden"
+        },
+        "objects": {
+          "book": [
+            "room",
+            "garden"
+          ],
+          "cup": [
+            "person",
+            "Lily"
+          ]
+        }
+      },
+      "prefix_events": [],
+      "target_events": [
+        [
+          "pickup",
+          "Ben",
+          "book"
+        ],
+        [
+          "move",
+          "Ben",
+          "hall"
+        ],
+        [
+          "give",
+          "Ben",
+          "book",
+          "Lily"
+        ]
+      ],
+      "goal": [
+        "book",
+        "Lily"
+      ],
+      "distractor": "cup",
+      "prompt": "Ben was in the garden. A book lay in the garden. Lily was in the hall. Sam was in the garden. Lily needed the book. Ben promised to bring the book to Lily. Lily held a cup.",
+      "completion": " Ben picked up the book. Ben walked to the hall. Ben gave the book to Lily.",
+      "negatives": {
+        "character": " Lily picked up the book. Ben walked to the hall. Ben gave the book to Lily.",
+        "object": " Ben picked up the cup. Ben walked to the hall. Ben gave the cup to Lily.",
+        "goal": " Ben picked up the book. Ben walked to the kitchen. Ben gave the book to Lily."
+      },
+      "id": "a856733ceaba084b"
+    },
+    {
+      "kind": "recover",
+      "people": [
+        "Ben",
+        "Nora",
+        "Leo"
+      ],
+      "object": "key",
+      "rooms": [
+        "kitchen",
+        "garden",
+        "hall"
+      ],
+      "variant": 1,
+      "initial": {
+        "people": {
+          "Ben": "kitchen",
+          "Nora": "garden",
+          "Leo": "kitchen"
+        },
+        "objects": {
+          "key": [
+            "person",
+            "Ben"
+          ],
+          "book": [
+            "person",
+            "Nora"
+          ]
+        }
+      },
+      "prefix_events": [
+        [
+          "drop",
+          "Ben",
+          "key"
+        ],
+        [
+          "move",
+          "Ben",
+          "garden"
+        ]
+      ],
+      "target_events": [
+        [
+          "pickup",
+          "Leo",
+          "key"
+        ],
+        [
+          "move",
+          "Leo",
+          "garden"
+        ],
+        [
+          "give",
+          "Leo",
+          "key",
+          "Nora"
+        ]
+      ],
+      "goal": [
+        "key",
+        "Nora"
+      ],
+      "distractor": "book",
+      "prompt": "Ben was in the kitchen with a key. Nora was in the garden. Leo was in the kitchen. Nora needed the key. Leo promised to bring the key to Nora. Ben put down the key. Ben walked to the garden. Nora held a book.",
+      "completion": " Leo picked up the key. Leo walked to the garden. Leo gave the key to Nora.",
+      "negatives": {
+        "character": " Nora picked up the key. Leo walked to the garden. Leo gave the key to Nora.",
+        "object": " Leo picked up the book. Leo walked to the garden. Leo gave the book to Nora.",
+        "goal": " Leo picked up the key. Leo walked to the hall. Leo gave the key to Nora."
+      },
+      "id": "096f906a80097174"
+    },
+    {
+      "kind": "relay",
+      "people": [
+        "Lily",
+        "Maya",
+        "Sam"
+      ],
+      "object": "cup",
+      "rooms": [
+        "garden",
+        "hall",
+        "kitchen"
+      ],
+      "variant": 1,
+      "initial": {
+        "people": {
+          "Lily": "garden",
+          "Maya": "hall",
+          "Sam": "garden"
+        },
+        "objects": {
+          "cup": [
+            "person",
+            "Lily"
+          ],
+          "ball": [
+            "person",
+            "Maya"
+          ]
+        }
+      },
+      "prefix_events": [],
+      "target_events": [
+        [
+          "give",
+          "Lily",
+          "cup",
+          "Sam"
+        ],
+        [
+          "move",
+          "Sam",
+          "hall"
+        ],
+        [
+          "give",
+          "Sam",
+          "cup",
+          "Maya"
+        ]
+      ],
+      "goal": [
+        "cup",
+        "Maya"
+      ],
+      "distractor": "ball",
+      "prompt": "Lily was in the garden with a cup. Maya was in the hall. Sam was in the garden. Lily asked Sam to bring the cup to Maya. Maya held a ball.",
+      "completion": " Lily gave the cup to Sam. Sam walked to the hall. Sam gave the cup to Maya.",
+      "negatives": {
+        "character": " Maya gave the cup to Sam. Sam walked to the hall. Sam gave the cup to Maya.",
+        "object": " Lily gave the ball to Sam. Sam walked to the hall. Sam gave the ball to Maya.",
+        "goal": " Lily gave the cup to Sam. Sam walked to the kitchen. Sam gave the cup to Maya."
+      },
+      "id": "cda855f892ea287b"
+    }
+  ]
+}

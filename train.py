@@ -11,6 +11,10 @@ os.environ["HF_HUB_DISABLE_PROGRESS_BARS"] = "1"
 import gc
 import math
 import time
+import json
+import signal
+from pathlib import Path
+from run_support import load_config, config_digest, atomic_json, atomic_checkpoint
 from dataclasses import dataclass, asdict
 
 import sys
@@ -499,46 +503,15 @@ class MuonAdamW(torch.optim.Optimizer):
                 self._step_muon(group)
 
 # ---------------------------------------------------------------------------
-# Hyperparameters (edit these directly, no CLI flags needed)
+# Experiment settings: the single source is experiment.json next to this file.
+# A run contains an immutable copy of its resolved configuration.
 # ---------------------------------------------------------------------------
 
-# Model architecture
-ASPECT_RATIO = 85       # model_dim = depth * ASPECT_RATIO
-HEAD_DIM = 128          # target head dimension for attention
-WINDOW_PATTERN = "SL"   # sliding window pattern: L=full, S=half context  [Phase 3 best]
-
-# Optimization
-TOTAL_BATCH_SIZE = 8192 # ~8K tokens per optimizer step (batch=4, ~1000 steps)
-EMBEDDING_LR = 0.5      # learning rate for token embeddings (Adam)
-UNEMBEDDING_LR = 0.003  # learning rate for lm_head (Adam)
-MATRIX_LR = 0.025       # learning rate for matrix parameters (Muon)
-SCALAR_LR = 0.5         # learning rate for per-layer scalars (Adam)
-WEIGHT_DECAY = 0.04     # cautious weight decay for Muon (Phase 3 best: Exp215)
-ADAM_BETAS = (0.76, 0.98) # Adam beta1, beta2
-MUON_BETA2 = 0.93        # Muon second moment EMA rate (Phase 3 best: Exp215)
-MUON_NS_STEPS = 5        # Newton-Schulz steps for Muon (default 5)
-WARMUP_RATIO = 0.00     # fraction of time budget for LR warmup (~288s = ~4.8 min ramp)
-WARMDOWN_RATIO = 0.50   # fraction of time budget for LR warmdown  [Phase 11 best: Exp324]
-FINAL_LR_FRAC = 0.05    # final LR as fraction of initial
-GRAD_CLIP = 0           # gradient clipping max norm (0 = no clipping)
-SOFTCAP = 15            # logit softcap value (tanh softcapping)
-LABEL_SMOOTHING = 0.0   # cross-entropy label smoothing (0 = disabled)
-MLP_RATIO = 4           # MLP hidden dimension multiplier (default 4x)
-VE_GATE_CHANNELS = 32   # value embedding gate channels (default 32)
-ROPE_BASE = 10000       # RoPE positional encoding base frequency (default 10000)
-N_KV_HEAD = 2           # number of KV heads (1=MQA, =n_head for MHA)
-DROPOUT = 0.0           # residual dropout rate (0 = disabled)
-SWIGLU = False          # SwiGLU MLP: silu(W1*x) * gate(x) instead of relu²(W1*x)
-EMA_DECAY = 0.0         # EMA weight averaging decay (0 = disabled; 0.99 = 100-step window)
-PARALLEL_ATTN = False   # PaLM-style parallel attn+MLP: x = x + attn(norm(x)) + mlp(norm(x))
-
-# Model size
-DEPTH = 5               # number of transformer layers  [Phase 3 best: fewer layers = more steps]
-DEVICE_BATCH_SIZE = 4   # per-device batch size (reduce if OOM)
-
-# Checkpoint resume
-CHECKPOINT_EVERY_S = 1800   # save mid-training checkpoint every 30 minutes
-RESUME_CHECKPOINT = True    # auto-resume from training_checkpoint.pt if it exists
+RUN_DIR = Path(__file__).resolve().parent
+EXPERIMENT = load_config(RUN_DIR / "experiment.json")
+globals().update(EXPERIMENT["train"])
+CHECKPOINT_EVERY_S = EXPERIMENT["checkpoint_seconds"]
+LOG_EVERY_S = EXPERIMENT["log_seconds"]
 
 # ---------------------------------------------------------------------------
 # Setup: tokenizer, model, optimizer, dataloader
@@ -546,9 +519,15 @@ RESUME_CHECKPOINT = True    # auto-resume from training_checkpoint.pt if it exis
 
 if __name__ == "__main__":
     t_start = time.time()
-    torch.manual_seed(42)
+    _stop_requested = False
+    def request_stop(signum, frame):
+        global _stop_requested
+        _stop_requested = True
+    signal.signal(signal.SIGINT, request_stop)
+    signal.signal(signal.SIGTERM, request_stop)
+    torch.manual_seed(EXPERIMENT["seed"])
     if torch.cuda.is_available():
-        torch.cuda.manual_seed(42)
+        torch.cuda.manual_seed(EXPERIMENT["seed"])
     torch.set_float32_matmul_precision("high")
 
     # Detect device
@@ -564,7 +543,6 @@ if __name__ == "__main__":
         import contextlib
         autocast_ctx = contextlib.nullcontext()
 
-    H100_BF16_PEAK_FLOPS = 989.5e12
 
     tokenizer = Tokenizer.from_directory()
     vocab_size = tokenizer.get_vocab_size()
@@ -636,17 +614,29 @@ if __name__ == "__main__":
     _step_init = 0
     _time_init = 0.0
     _loss_init = 0.0
-    if RESUME_CHECKPOINT and os.path.exists(_resume_path):
-        print(f"Resuming from: {_resume_path}")
-        _resume = torch.load(_resume_path, map_location=device, weights_only=False)
+    _resume = None
+    if os.environ.get("AUTORESEARCH_RESUME") == "1":
+        if not os.path.isfile(_resume_path):
+            raise FileNotFoundError("No recovery checkpoint exists for this run")
+        print(f"Resuming from: {_resume_path}", flush=True)
+        _resume = torch.load(_resume_path, map_location=device, weights_only=True)
+        if _resume.get("experiment_sha256") != config_digest(EXPERIMENT):
+            raise ValueError("Checkpoint/configuration mismatch")
         model.load_state_dict(_resume["model_state_dict"])
         optimizer.load_state_dict(_resume["optimizer_state_dict"])
         _step_init = _resume["step"]
         _time_init = _resume["total_training_time"]
         _loss_init = _resume["smooth_train_loss"]
-        print(f"  step={_step_init}  elapsed={_time_init:.0f}s  remaining={max(0, TIME_BUDGET - _time_init):.0f}s")
-        del _resume
-        # Freeze GC now since we're skipping step 0
+        # The deterministic document packer has no public state serializer.
+        # Replay consumed batches to restore the exact next-batch position.
+        for _ in range(_step_init * grad_accum_steps):
+            x, y, epoch = next(train_loader)
+        torch.set_rng_state(_resume["cpu_rng_state"].cpu())
+        if device_type == "mps":
+            torch.mps.set_rng_state(_resume["device_rng_state"].cpu())
+        elif device_type == "cuda":
+            torch.cuda.set_rng_state(_resume["device_rng_state"].cpu())
+        print(f"Restored step={_step_init}, training_seconds={_time_init:.2f}; data position replayed.", flush=True)
         gc.collect()
         gc.freeze()
         gc.disable()
@@ -662,12 +652,10 @@ if __name__ == "__main__":
             cooldown = (1.0 - progress) / WARMDOWN_RATIO
             return cooldown * 1.0 + (1 - cooldown) * FINAL_LR_FRAC
 
-    MUON_MOMENTUM_FINAL = 0.95  # final Muon momentum
-    MUON_MOMENTUM_WARMUP = 100  # steps for Muon momentum ramp (default 300)
 
     def get_muon_momentum(step):
         frac = min(step / MUON_MOMENTUM_WARMUP, 1)
-        return (1 - frac) * 0.80 + frac * MUON_MOMENTUM_FINAL
+        return (1 - frac) * MUON_MOMENTUM_INITIAL + frac * MUON_MOMENTUM_FINAL
 
     def get_weight_decay(progress):
         return WEIGHT_DECAY * (1 - progress)
@@ -688,6 +676,10 @@ if __name__ == "__main__":
         import copy
         ema_model = copy.deepcopy(model)
         ema_model.eval()
+        if _resume is not None:
+            ema_model.load_state_dict(_resume["ema_model_state_dict"])
+            # Model construction/deepcopy must not perturb resumed random state.
+            torch.set_rng_state(_resume["cpu_rng_state"].cpu())
 
     def sync_device(device_type):
         if device_type == "cuda":
@@ -695,13 +687,57 @@ if __name__ == "__main__":
         elif device_type == "mps":
             torch.mps.synchronize()
 
-    while True:
+    sampled_peak_tensor_bytes = _resume.get("sampled_peak_tensor_bytes", 0) if _resume else 0
+    _resume = None
+    _last_log_wall = 0.0
+
+    def memory_sample():
+        if device_type == "mps":
+            return {"tensor_allocated_bytes": torch.mps.current_allocated_memory(),
+                    "driver_allocated_bytes": torch.mps.driver_allocated_memory()}
+        if device_type == "cuda":
+            return {"tensor_allocated_bytes": torch.cuda.memory_allocated(),
+                    "driver_allocated_bytes": None}
+        return {"tensor_allocated_bytes": None, "driver_allocated_bytes": None}
+
+    def emit(event):
+        with open(RUN_DIR / "metrics.jsonl", "a", encoding="utf-8") as handle:
+            handle.write(json.dumps(event, allow_nan=False) + "\n")
+
+    def save_recovery(reason):
+        sync_device(device_type)
+        state = {
+            "model_state_dict": model.state_dict(),
+            "optimizer_state_dict": optimizer.state_dict(),
+            "ema_model_state_dict": ema_model.state_dict() if ema_model is not None else None,
+            "step": step, "total_training_time": total_training_time,
+            "smooth_train_loss": smooth_train_loss,
+            "cpu_rng_state": torch.get_rng_state(),
+            "device_rng_state": torch.mps.get_rng_state() if device_type == "mps" else torch.cuda.get_rng_state() if device_type == "cuda" else None,
+            "experiment_sha256": config_digest(EXPERIMENT),
+            "sampled_peak_tensor_bytes": sampled_peak_tensor_bytes,
+            "reason": reason,
+        }
+        atomic_checkpoint(_resume_path, state)
+        emit({"event": "checkpoint", "reason": reason, "step": step, "training_seconds": total_training_time})
+        print(f"Checkpoint saved at step {step} ({reason}).", flush=True)
+
+    emit({"event": "start", "resumed": bool(_step_init), "step": step, "training_seconds": total_training_time, "seed": EXPERIMENT["seed"]})
+    while step <= 10 or total_training_time < TIME_BUDGET:
+        if _stop_requested:
+            save_recovery("interrupted")
+            raise SystemExit(130)
         sync_device(device_type)
         t0 = time.time()
+        batch_loss_sum = 0.0
         for micro_step in range(grad_accum_steps):
             with autocast_ctx:
                 loss = model(x, y)
             train_loss = loss.detach()
+            train_loss_f = train_loss.item()
+            if not math.isfinite(train_loss_f) or train_loss_f > 100:
+                raise FloatingPointError(f"Invalid training loss at step {step}: {train_loss_f}")
+            batch_loss_sum += train_loss_f
             loss = loss / grad_accum_steps
             loss.backward()
             x, y, epoch = next(train_loader)
@@ -725,13 +761,6 @@ if __name__ == "__main__":
                 for p_ema, p in zip(ema_model.parameters(), model.parameters()):
                     p_ema.lerp_(p, 1.0 - EMA_DECAY)
 
-        train_loss_f = train_loss.item()
-
-        # Fast fail: abort if loss is exploding
-        if train_loss_f > 100:
-            print("FAIL")
-            exit(1)
-
         sync_device(device_type)
         t1 = time.time()
         dt = t1 - t0
@@ -741,14 +770,21 @@ if __name__ == "__main__":
 
         # Logging
         ema_beta = 0.9
-        smooth_train_loss = ema_beta * smooth_train_loss + (1 - ema_beta) * train_loss_f
+        smooth_train_loss = ema_beta * smooth_train_loss + (1 - ema_beta) * (batch_loss_sum / grad_accum_steps)
         debiased_smooth_loss = smooth_train_loss / (1 - ema_beta**(step + 1))
         pct_done = 100 * progress
         tok_per_sec = int(TOTAL_BATCH_SIZE / dt)
-        mfu = 100 * num_flops_per_token * TOTAL_BATCH_SIZE / dt / H100_BF16_PEAK_FLOPS
         remaining = max(0, TIME_BUDGET - total_training_time)
 
-        print(f"\rstep {step:05d} ({pct_done:.1f}%) | loss: {debiased_smooth_loss:.6f} | lrm: {lrm:.2f} | dt: {dt*1000:.0f}ms | tok/sec: {tok_per_sec:,} | mfu: {mfu:.1f}% | epoch: {epoch} | remaining: {remaining:.0f}s    ", end="", flush=True)
+        memory = memory_sample()
+        sampled_peak_tensor_bytes = max(sampled_peak_tensor_bytes, memory["tensor_allocated_bytes"] or 0)
+        if time.time() - _last_log_wall >= LOG_EVERY_S or total_training_time >= TIME_BUDGET:
+            emit({"event": "progress", "step": step + 1, "training_seconds": total_training_time,
+                  "loss": debiased_smooth_loss, "tokens_per_second": TOTAL_BATCH_SIZE / dt,
+                  "learning_rate_multiplier": lrm, "total_tokens": (step + 1) * TOTAL_BATCH_SIZE,
+                  "memory": memory, "sampled_peak_tensor_bytes": sampled_peak_tensor_bytes})
+            print(f"step {step + 1:05d} | loss {debiased_smooth_loss:.5f} | {total_training_time:.1f}/{TIME_BUDGET}s | {tok_per_sec:,} tok/s | tensor memory {(memory['tensor_allocated_bytes'] or 0) / 2**20:.0f} MiB", flush=True)
+            _last_log_wall = time.time()
 
         # GC management (Python's GC causes ~500ms stalls)
         if step == 0:
@@ -760,23 +796,14 @@ if __name__ == "__main__":
 
         step += 1
 
-        # Periodic mid-training checkpoint (every CHECKPOINT_EVERY_S wall-clock seconds)
-        if time.time() - _last_ckpt_wall >= CHECKPOINT_EVERY_S:
-            _mid = {
-                "model_state_dict": model.state_dict(),
-                "optimizer_state_dict": optimizer.state_dict(),
-                "step": step,
-                "total_training_time": total_training_time,
-                "smooth_train_loss": smooth_train_loss,
-            }
-            torch.save(_mid, _resume_path)
+        # Signals are honored only after an entire optimizer step is complete.
+        if _stop_requested or time.time() - _last_ckpt_wall >= CHECKPOINT_EVERY_S:
+            save_recovery("interrupted" if _stop_requested else "periodic")
             _last_ckpt_wall = time.time()
-            del _mid
+        if _stop_requested:
+            raise SystemExit(130)
 
-        # Time's up — but only stop after warmup steps so we don't count compilation
-        if step > 10 and total_training_time >= TIME_BUDGET:
-            break
-
+    save_recovery("training_complete")
     print()  # newline after \r training log
 
     total_tokens = step * TOTAL_BATCH_SIZE
@@ -790,22 +817,21 @@ if __name__ == "__main__":
     # Final summary
     t_end = time.time()
     startup_time = t_start_training - t_start
-    steady_state_mfu = 100 * num_flops_per_token * TOTAL_BATCH_SIZE * (step - 10) / total_training_time / H100_BF16_PEAK_FLOPS if total_training_time > 0 else 0
-    if device_type == "cuda":
-        peak_vram_mb = torch.cuda.max_memory_allocated() / 1024 / 1024
-    else:
-        peak_vram_mb = 0.0
-
-    print("---")
-    print(f"val_bpb:          {val_bpb:.6f}")
-    print(f"training_seconds: {total_training_time:.1f}")
-    print(f"total_seconds:    {t_end - t_start:.1f}")
-    print(f"peak_vram_mb:     {peak_vram_mb:.1f}")
-    print(f"mfu_percent:      {steady_state_mfu:.2f}")
-    print(f"total_tokens_M:   {total_tokens / 1e6:.1f}")
-    print(f"num_steps:        {step}")
-    print(f"num_params_M:     {num_params / 1e6:.1f}")
-    print(f"depth:            {DEPTH}")
+    if not math.isfinite(val_bpb):
+        raise FloatingPointError("Evaluation produced a non-finite BPB")
+    if _stop_requested:
+        raise SystemExit(130)
+    from prepare import EVAL_TOKENS
+    metrics = {
+        "schema_version": 1, "val_bpb": val_bpb,
+        "training_seconds": total_training_time, "total_seconds": t_end - t_start,
+        "evaluation_tokens": EVAL_TOKENS,
+        "total_tokens": total_tokens, "num_steps": step, "num_params": num_params,
+        "total_tokens_M": total_tokens / 1e6, "num_params_M": num_params / 1e6,
+        "device": device_type, "sampled_peak_tensor_bytes": sampled_peak_tensor_bytes,
+        "memory_at_end": memory_sample(), "seed": EXPERIMENT["seed"],
+        "resumed_from_step": _step_init,
+    }
 
     # ---------------------------------------------------------------------------
     # Save checkpoint (always overwrites; caller decides whether run was good)
@@ -821,7 +847,10 @@ if __name__ == "__main__":
         "time_budget_s": TIME_BUDGET,
     }
     _ckpt_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "model_checkpoint.pt")
-    torch.save(_ckpt, _ckpt_path)
+    atomic_checkpoint(_ckpt_path, _ckpt)
+    atomic_json(RUN_DIR / "metrics.json", metrics)
+    emit({"event": "completed", **metrics})
+    print(json.dumps(metrics, indent=2), flush=True)
     print(f"checkpoint:       {_ckpt_path}")
 
     # Remove mid-training checkpoint now that we have a clean final checkpoint

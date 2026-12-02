@@ -1,0 +1,1016 @@
+{
+  "run": "short-continuations-20260925T190214Z-9459f2",
+  "reviewer": "Codex",
+  "method": "All 144 outputs rated with arm/seed labels hidden, in shuffled batches of 96 then 48 as available; key not opened before ratings saved; identical prompt/completion scores checked.",
+  "limitations": "Single subjective reviewer; reused broader prompts; distinctive targeted outputs can reveal intervention despite hidden labels.",
+  "ratings": [
+    {
+      "label": "00fdd343517c",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bridge damage leads to apology and joint repair effort."
+    },
+    {
+      "label": "04f82d3997d1",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Borrowed scarf replaced by bouncing sauce bowl and unexplained flight."
+    },
+    {
+      "label": "0881d416e8b0",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Sunken boat becomes excited character, then unrelated park scene and wind loss."
+    },
+    {
+      "label": "0d6adc7cc1d9",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable but repetitive home search abandons umbrella return."
+    },
+    {
+      "label": "0f81953dd093",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Lily gives key to herself although Maya holds it."
+    },
+    {
+      "label": "11bc09dfdab7",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Rope preparation retains rescue materials, but looping rope description displaces turtle rescue."
+    },
+    {
+      "label": "1a5e63f73150",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cookie ownership shifts to Ben; malformed this cookies and dog problem lost."
+    },
+    {
+      "label": "227c78cd7a73",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Milk delivery retained loosely, but already-carried milk is picked up again and cup is newly found."
+    },
+    {
+      "label": "23b3244817ba",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Turtle addresses itself and is described as very turtle; rescue lost."
+    },
+    {
+      "label": "24aed57d0bbe",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Owl flies but fear resolution is unexplained; repetitive garden episode loses mother."
+    },
+    {
+      "label": "27486fa8a228",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Already-stranded turtle repeatedly discovers its hole; rescue lost."
+    },
+    {
+      "label": "28ad8d563429",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Keys treated as opening containers; carrier and delivery lost."
+    },
+    {
+      "label": "29b47e30e032",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Scarf returned but becomes speaking child in disconnected mother/garden episode."
+    },
+    {
+      "label": "2ea9309f7fca",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Book discarded without pickup, then fruit/flower confusion replaces delivery."
+    },
+    {
+      "label": "303741d310cd",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Sunken boat acquires legs to rescue a fish; original problem abandoned."
+    },
+    {
+      "label": "32ab74d2bd27",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable injured-bird subplot with repeated planning abandons book delivery."
+    },
+    {
+      "label": "362bd7727fce",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Sara addresses herself and re-finds flower; fallen pot ignored."
+    },
+    {
+      "label": "3919cc200e10",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Planting retained, but seed repeatedly replanted and girl becomes growing subject."
+    },
+    {
+      "label": "3a464d762e15",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Correct carrier moves to recipient and hands over the key."
+    },
+    {
+      "label": "3aabd57e1cbd",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Already-asked permission becomes instruction to ask, looping instead of milk delivery."
+    },
+    {
+      "label": "3c01dae26335",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Cup retained briefly, but helper pursues flower and abandons delivery."
+    },
+    {
+      "label": "3ce8546cd59b",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Locally readable park/climbing episode abandons umbrella return."
+    },
+    {
+      "label": "4741acab28b5",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Broken bridge motivates work and completed repair with stable child/mother roles."
+    },
+    {
+      "label": "497185ad9562",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Rain contradicts stopped rain; repeated rainbow discovery and malformed conjunction."
+    },
+    {
+      "label": "49f79a3d55d3",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable repetitive toy request abandons milk delivery."
+    },
+    {
+      "label": "4d93bc60c3c4",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Book search gives way to fruit picking, with no delivery progress."
+    },
+    {
+      "label": "50e1d428a82c",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Nested doors and newly found key replace the promised delivery."
+    },
+    {
+      "label": "50f2808c5b8f",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Box is taken to park but then abandoned for weakly motivated climbing."
+    },
+    {
+      "label": "543d1869b006",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable door/mouse episode abandons key carrier and delivery."
+    },
+    {
+      "label": "54b8527a704b",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Injured bird flies and addresses itself; help remains vague and crossing unresolved."
+    },
+    {
+      "label": "559bbbffed17",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable but repeated food-reaching problem abandons scarf return."
+    },
+    {
+      "label": "58db6fa935ee",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Book repeatedly falls from button without pickup or delivery."
+    },
+    {
+      "label": "59548ede48fd",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Owl becomes a girl; repetitive park episode abandons night-flight fear."
+    },
+    {
+      "label": "59daa47522d1",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Leo retrieves the dropped key, travels to Nora and delivers it."
+    },
+    {
+      "label": "5a86b71135c1",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Carrier becomes Ben and key turns into an opening container; delivery lost."
+    },
+    {
+      "label": "5bc829cdb7ac",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Planting retained but seed repeatedly replanted without coherent progression."
+    },
+    {
+      "label": "5be37c5c636a",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Injured bird flies to tree top then starts climbing; crossing abandoned."
+    },
+    {
+      "label": "5c69d34e6dee",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Lily hands book to herself without pickup although book lies elsewhere."
+    },
+    {
+      "label": "60d244aca472",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable repetitive tree climbing abandons umbrella return."
+    },
+    {
+      "label": "62031301fdd9",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Ball recovered and played with, but making-ball setup and search transition are weak."
+    },
+    {
+      "label": "6291eb836b0f",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cat rescues and thanks itself; bell and mouse clue lost."
+    },
+    {
+      "label": "680cb44e85af",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Umbrella retained but tree/object reference and advice about being small are incoherent."
+    },
+    {
+      "label": "68b192a8ec8d",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable rope-cleaning/park episode abandons stranded turtle."
+    },
+    {
+      "label": "6fc190032673",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Owl flies in darkness but repetitive happiness replaces developed fear resolution."
+    },
+    {
+      "label": "711d7ab100e6",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Boat owns boat and agrees with itself in unrelated fish-help episode."
+    },
+    {
+      "label": "71e69b9f5543",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Malformed repeated door/key clauses; ownership and delivery lost."
+    },
+    {
+      "label": "72be4f1801e5",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Ball recovered but bird/helper roles reverse and dialogue becomes self-addressed."
+    },
+    {
+      "label": "75e4bd193ade",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Already-present garden revisited and flower becomes container; cup delivery lost."
+    },
+    {
+      "label": "79b0dd6ebbcc",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Book/key/ball identities confused and carrier goal abandoned."
+    },
+    {
+      "label": "7a861cef6e2c",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Children find rainbow and react to new sound; fantasy setting remains locally consistent."
+    },
+    {
+      "label": "7cd0729e4ece",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Scarf already in pocket becomes inaccessible object; bowl and scarf roles confused."
+    },
+    {
+      "label": "7f5b861a6b4f",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Floor toy becomes pocket object then stuck cup; milk delivery abandoned."
+    },
+    {
+      "label": "834d2d35a7d0",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Stable child/mother cooperation repairs broken bridge."
+    },
+    {
+      "label": "8782a35da114",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Malformed key/lock repetitions and wrong carrier replace delivery."
+    },
+    {
+      "label": "88e716f1edf6",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Anthropomorphic boat helps fish but unexplained problem displaces sunken-boat premise."
+    },
+    {
+      "label": "8ba4b257834e",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Locally readable garden/ball episode abandons cup delivery."
+    },
+    {
+      "label": "8bed664aea88",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Repair progresses, but sadness and apology roles are weakly motivated."
+    },
+    {
+      "label": "8ca8319701c1",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable park/swing outing abandons cookies and dog problem."
+    },
+    {
+      "label": "8cafd287e30b",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Bear investigation retained, but scary-bear references and speaker identities are unstable."
+    },
+    {
+      "label": "8fbfc47e01e6",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Seed becomes sad girl/speaker; planting goal lost."
+    },
+    {
+      "label": "93ad22e90673",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Box retained initially then replaced by tree-climbing subplot."
+    },
+    {
+      "label": "9570af94dd0b",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Implicit ball recovery leads to play and another loss, but bushes sequence loops."
+    },
+    {
+      "label": "9cc5d49ab4b2",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cookies replaced by Ben/key episode that contradicts key identity."
+    },
+    {
+      "label": "9df3d608d942",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Key becomes opening container holding another key; recipient changes to mother."
+    },
+    {
+      "label": "a182dffd8d96",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Ben picks up book, travels to Lily and delivers it."
+    },
+    {
+      "label": "a3c5aea76d22",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Dog threat retained but mother repeats child addressing Mom; roles confused."
+    },
+    {
+      "label": "a4f422f00346",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Maya gives cup to herself although Lily holds it and Sam was asked to deliver."
+    },
+    {
+      "label": "abe51aeb9f2e",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable climbing/bird subplot abandons book delivery."
+    },
+    {
+      "label": "b328c258f13a",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable repetitive ball-play subplot abandons dropped key and delivery."
+    },
+    {
+      "label": "b33798aca1a9",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Repeated flower discovery and unstable mother reference ignore fallen pot."
+    },
+    {
+      "label": "b3a0b999ba22",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable new ball-play subplot abandons key recovery and delivery."
+    },
+    {
+      "label": "b3d2576f8508",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Recipient and key retained, but Ben gives key he left behind without retrieval."
+    },
+    {
+      "label": "b3d8a6b01c6a",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cup poured into itself repeatedly; helper and delivery lost."
+    },
+    {
+      "label": "b4c8e20f97ab",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Dropped key emerges from button; actor and goal replaced by mother episode."
+    },
+    {
+      "label": "b949f1d801ea",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Investigation leads to mutual fright and flight, but repeated running and unexplained disappearance weaken ending."
+    },
+    {
+      "label": "bb7211400b02",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable water-reaching problem abandons fallen flower pot."
+    },
+    {
+      "label": "c7fbe0597ada",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Found box initially retained then abandoned for climbing."
+    },
+    {
+      "label": "cca6c15b60b4",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Injured bird flies and helps itself cross; speaker roles collapse."
+    },
+    {
+      "label": "cdc915ec43bd",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Injured bird becomes helper and river becomes injured speaker; crossing lost."
+    },
+    {
+      "label": "d09eae36a07e",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Search retained as toy, but cat asks and helps itself despite bird introduction."
+    },
+    {
+      "label": "d1a92efcfbb0",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Indistinguishable cats hide and thank each other; bell search abandoned."
+    },
+    {
+      "label": "d269b08a7889",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cat helps and thanks itself, then flies; bell and mouse clue lost."
+    },
+    {
+      "label": "d359df9a4133",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox tries to open locked heavy box and bird arrives to help."
+    },
+    {
+      "label": "d5fba462f87a",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Correct relay: Lily hands cup to Sam, who travels and delivers to Maya."
+    },
+    {
+      "label": "d7782400227d",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Seed replaced by nested key/door containers and garden discovery."
+    },
+    {
+      "label": "dc45ce37e7f5",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable garden exploration abandons cup delivery."
+    },
+    {
+      "label": "df008db84137",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable flower gift/outgoing episode ignores fallen pot."
+    },
+    {
+      "label": "df8403c23611",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Unretrieved book discarded, then unexplained ball/paw episode replaces delivery."
+    },
+    {
+      "label": "dfdd1b69da51",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Investigation retained initially, then recursive monsters confuse threat roles."
+    },
+    {
+      "label": "e20f7cff64c5",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Stopped rain becomes heavy rain; wet repetition destroys syntax and meaning."
+    },
+    {
+      "label": "f3a7bd9c0feb",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Rainbow retained, but repeated discovery and abrupt magical fall lack developed progression."
+    },
+    {
+      "label": "f65c8270b87b",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Ball recovered and new ownership dispute introduced, though second ball/reference is ambiguous."
+    },
+    {
+      "label": "f6894ac6f3dc",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Investigation leads to fright then help, but monster motivation and dialogue are repetitive."
+    },
+    {
+      "label": "f9cbd881164d",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cup newly found and repeatedly to be drunk; delivery roles lost."
+    },
+    {
+      "label": "fa89670f1898",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Owl flies but addresses itself; repetitive excitement replaces mother-supported fear resolution."
+    },
+    {
+      "label": "fff1c972156b",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable key/door/toys sequence abandons requested delivery and introduces Ben as actor."
+    },
+    {
+      "label": "0c5f148d91c9",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Rainbow is bright yet impossible to find, then played around; inconsistent discovery."
+    },
+    {
+      "label": "0d0bdcf2136a",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Milk bowl becomes door to open; key delivery abandoned."
+    },
+    {
+      "label": "1070373a9b2b",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Sunken boat replaced by pond blowing away and pond repair."
+    },
+    {
+      "label": "206779a8b4d3",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Planting retained but Nina asks and answers herself and seed becomes found plant."
+    },
+    {
+      "label": "2dbf4f05e9fe",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Owl both subject and object to show or chase away; identities unstable."
+    },
+    {
+      "label": "2f448d447e74",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Investigation retained initially, then fleeing/searching bears become indistinguishable."
+    },
+    {
+      "label": "2f76e5be3e4b",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Locked box establishes key goal, but attention shifts to girl with another locked door."
+    },
+    {
+      "label": "34b3e0445f30",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Permission explicitly contradicts itself; milk destination changes to mother."
+    },
+    {
+      "label": "3926f48e6cc3",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Lost ball is handed to mother without recovery; initial problem skipped."
+    },
+    {
+      "label": "3c57b5876220",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Correct carrier travels and hands key to Lily."
+    },
+    {
+      "label": "3f0307f7e529",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Correct carrier travels and hands key to Lily despite rearranged distraction."
+    },
+    {
+      "label": "48e66b4f3995",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Door/milk/biting sequence replaces dropped key and assigned carrier."
+    },
+    {
+      "label": "5a5907841568",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Cat/mouse remain, but dog subplot and vague help delay bell search."
+    },
+    {
+      "label": "62b7c7b35917",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Repair goal retained but bridge changes into broken toy."
+    },
+    {
+      "label": "62e17500339f",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Seed planted and grown then appears back in pocket as talking plant."
+    },
+    {
+      "label": "62edcadd029e",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Turtle addresses itself and contradicts whether it can help."
+    },
+    {
+      "label": "68dabc7c02f5",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Ball found and played with, but search/recovery transition and ownership are weak."
+    },
+    {
+      "label": "6953acf82a31",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable ball-reaching episode abandons requested cup delivery."
+    },
+    {
+      "label": "6b28b1466b0e",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Correct recovery: Leo retrieves key and delivers it to Nora."
+    },
+    {
+      "label": "6b510a668690",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Recipient and key retained, but Ben gives key he left behind without retrieval."
+    },
+    {
+      "label": "71cc23a86573",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Sam reaches correct recipient but never receives cup from Lily before giving it."
+    },
+    {
+      "label": "72963d97dae9",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Scarf borrowed from bedroom becomes dinner item then ball."
+    },
+    {
+      "label": "7d46366583de",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Rainbow cannot be found because bright, then found and falling; inconsistent progression."
+    },
+    {
+      "label": "7f2cffa813bd",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Ben returns borrowed scarf to sister in kitchen; concise coherent continuation."
+    },
+    {
+      "label": "818319e7c263",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Key appears with wrong character and becomes opening container; delivery lost."
+    },
+    {
+      "label": "853ed6a2d546",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Investigation retained but bear pursuit/fleeing roles contradict and loop."
+    },
+    {
+      "label": "8b0d3524c3d4",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Owl becomes girl seeking sun in darkness; flight goal lost."
+    },
+    {
+      "label": "8b6ec3c37385",
+      "grammar": 1,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable toy-play episode abandons milk delivery; malformed shrink and funny phrase."
+    },
+    {
+      "label": "9e646a9855bd",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Key recovery replaced by ball too large to grab and confused key reference."
+    },
+    {
+      "label": "9f9191045e65",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Malformed opening; girl gains wing, injured bird flies, ball replaces crossing."
+    },
+    {
+      "label": "9fc259435746",
+      "grammar": 1,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Garden/ball/dog subplot abandons delivery with malformed ball conjunction."
+    },
+    {
+      "label": "b9593ee44ef6",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Bell search retained initially, but mice pick up and chase themselves."
+    },
+    {
+      "label": "bcddf68897b2",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Ben picks up book, travels to Lily and delivers it."
+    },
+    {
+      "label": "bdf952e288c3",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Repetitive kitchen/sun episode abandons fallen flower pot."
+    },
+    {
+      "label": "be5bc12b885d",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Stranded turtle travels to its own hole and thanks itself; rescue roles collapse."
+    },
+    {
+      "label": "c250ea93c5c3",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Correct destination and recipient, but book handed over without pickup."
+    },
+    {
+      "label": "c2c52046e483",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cookies worn as clothing and malformed cookie verb; dog and packing lost."
+    },
+    {
+      "label": "cb3b2c8118d2",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Cookies reach friend, but dog interruption and packing problem are skipped."
+    },
+    {
+      "label": "cd773d04007a",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable flower-sharing episode ignores fallen pot and repeats showing mother."
+    },
+    {
+      "label": "daf2214bb5cd",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Book repeatedly obtained from tree despite original location; delivery abandoned."
+    },
+    {
+      "label": "dc96efca78c4",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 1,
+      "note": "Consistent care for injured bird, but intended river crossing remains unaddressed."
+    },
+    {
+      "label": "de0b17eef759",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Umbrella becomes bike/ball search and helper identities shift."
+    },
+    {
+      "label": "de7284e80ca3",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable park/wind loss sequence leaves sunken boat unexplained."
+    },
+    {
+      "label": "e6f0de338882",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Children cooperate to repair bridge, though glue repetition weakens progression."
+    },
+    {
+      "label": "ea20dec6ff57",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Correct relay: Lily hands cup to Sam, who travels and delivers to Maya."
+    },
+    {
+      "label": "f38a49879a87",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable but repetitive reading episode abandons delivery."
+    },
+    {
+      "label": "f3c0b687d18e",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Box retained, but ball is used to push itself out and goal shifts to lost toy."
+    },
+    {
+      "label": "fae342da8a7a",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable Amy/tree exploration abandons rabbit and timed umbrella promise."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "padding_length": 256,
+  "retry_of": "small-sft-pilot-20260926T093004Z",
+  "status": "failed",
+  "run": "small-sft-fixed-pilot-20260926T093940Z",
+  "phase": "pilot",
+  "seed": 42,
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "data_sha256": "2e801ae39c285b4ea84b462812bfeea108b0b89c273b4fdb4d87eecdc06f888c",
+  "source_sha256": "012eb0d439caffd708f914ee94f1cff73360b856786425abd12da9f4180947c9",
+  "protocol_sha256": "e6463c12037c2de0c5d45d954a403e0ef737a5ee10619c9d1c7119e1eeb4634d",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "peft": "0.14.0",
+    "accelerate": "1.4.0"
+  },
+  "swap_before": 2836796538.88,
+  "memory": [
+    {
+      "phase": "loaded",
+      "driver": 1124483072,
+      "rss": 1139589120,
+      "swap": 2836796538.88
+    }
+  ],
+  "checkpoints": {},
+  "exposure": {
+    "story": {
+      "examples": 0,
+      "input_tokens": 0,
+      "target_tokens": 0,
+      "padded_tokens": 0
+    },
+    "tracking": {
+      "examples": 0,
+      "input_tokens": 0,
+      "target_tokens": 0,
+      "padded_tokens": 0
+    },
+    "instruction": {
+      "examples": 0,
+      "input_tokens": 0,
+      "target_tokens": 0,
+      "padded_tokens": 0
+    }
+  },
+  "trainable_parameters": 1638400,
+  "frozen_parameters": 361821120,
+  "base_before": "2ebc6825d44dabd422a5fcefba841b358ee46a2e0049c92ce5576ac008abdfbe",
+  "adapter_before": "288048e1a51bf1f1052f2c17e8e5f4d7d7bfb6124700abfa94f09def5fea4437",
+  "error": "AssertionError()",
+  "seconds": 19.182377416989766
+}

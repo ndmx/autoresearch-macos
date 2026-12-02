@@ -1,0 +1,12 @@
+{
+  "patterns": [
+    "test_tracker_*.py",
+    "test_*tool*.py",
+    "test_direct_events.py",
+    "test_entity_constraints.py"
+  ],
+  "tests": 101,
+  "failures": 0,
+  "errors": 0,
+  "successful": true
+}

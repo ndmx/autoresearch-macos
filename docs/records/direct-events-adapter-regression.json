@@ -1,0 +1,7 @@
+{
+  "status": "completed",
+  "run": "direct-events-adapter-regression-20260928T194054Z",
+  "sha256": "edae7f343e1462e6951edaa7308a382c2998b0c0d99e0a8ab8704a6263170a03",
+  "correct": 6,
+  "total": 8
+}

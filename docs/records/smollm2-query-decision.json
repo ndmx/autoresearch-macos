@@ -1,0 +1,832 @@
+{
+  "evaluation_run": "smollm2-query-evaluation-20260926T084051Z",
+  "evaluation_sha256": "50ceffe33978a7d7ef9598c9c6d60e183e73b7019b22216db531a1eed6160cfb",
+  "scores": {
+    "seed42-starting": {
+      "evaluation": {
+        "all": {
+          "correct": 85,
+          "total": 128,
+          "exact": 85,
+          "format_valid": 127,
+          "complete_worlds": 8,
+          "worlds": 32
+        },
+        "slot0": {
+          "correct": 59,
+          "total": 64,
+          "exact": 59,
+          "format_valid": 63,
+          "complete_worlds": 27,
+          "worlds": 32
+        },
+        "slot1": {
+          "correct": 26,
+          "total": 64,
+          "exact": 26,
+          "format_valid": 64,
+          "complete_worlds": 9,
+          "worlds": 32
+        },
+        "holder": {
+          "correct": 41,
+          "total": 64,
+          "exact": 41,
+          "format_valid": 64,
+          "complete_worlds": 9,
+          "worlds": 32
+        },
+        "location": {
+          "correct": 44,
+          "total": 64,
+          "exact": 44,
+          "format_valid": 63,
+          "complete_worlds": 14,
+          "worlds": 32
+        }
+      },
+      "composition": {
+        "all": {
+          "correct": 18,
+          "total": 32,
+          "exact": 18,
+          "format_valid": 32,
+          "complete_worlds": 0,
+          "worlds": 8
+        },
+        "slot0": {
+          "correct": 10,
+          "total": 16,
+          "exact": 10,
+          "format_valid": 16,
+          "complete_worlds": 2,
+          "worlds": 8
+        },
+        "slot1": {
+          "correct": 8,
+          "total": 16,
+          "exact": 8,
+          "format_valid": 16,
+          "complete_worlds": 1,
+          "worlds": 8
+        },
+        "holder": {
+          "correct": 7,
+          "total": 16,
+          "exact": 7,
+          "format_valid": 16,
+          "complete_worlds": 0,
+          "worlds": 8
+        },
+        "location": {
+          "correct": 11,
+          "total": 16,
+          "exact": 11,
+          "format_valid": 16,
+          "complete_worlds": 3,
+          "worlds": 8
+        }
+      },
+      "fit": {
+        "all": {
+          "correct": 49,
+          "total": 64,
+          "exact": 49,
+          "format_valid": 64,
+          "complete_worlds": 6,
+          "worlds": 16
+        },
+        "slot0": {
+          "correct": 32,
+          "total": 32,
+          "exact": 32,
+          "format_valid": 32,
+          "complete_worlds": 16,
+          "worlds": 16
+        },
+        "slot1": {
+          "correct": 17,
+          "total": 32,
+          "exact": 17,
+          "format_valid": 32,
+          "complete_worlds": 6,
+          "worlds": 16
+        },
+        "holder": {
+          "correct": 24,
+          "total": 32,
+          "exact": 24,
+          "format_valid": 32,
+          "complete_worlds": 8,
+          "worlds": 16
+        },
+        "location": {
+          "correct": 25,
+          "total": 32,
+          "exact": 25,
+          "format_valid": 32,
+          "complete_worlds": 9,
+          "worlds": 16
+        }
+      }
+    },
+    "seed42-first": {
+      "evaluation": {
+        "all": {
+          "correct": 86,
+          "total": 128,
+          "exact": 86,
+          "format_valid": 126,
+          "complete_worlds": 7,
+          "worlds": 32
+        },
+        "slot0": {
+          "correct": 60,
+          "total": 64,
+          "exact": 60,
+          "format_valid": 62,
+          "complete_worlds": 28,
+          "worlds": 32
+        },
+        "slot1": {
+          "correct": 26,
+          "total": 64,
+          "exact": 26,
+          "format_valid": 64,
+          "complete_worlds": 10,
+          "worlds": 32
+        },
+        "holder": {
+          "correct": 42,
+          "total": 64,
+          "exact": 42,
+          "format_valid": 64,
+          "complete_worlds": 10,
+          "worlds": 32
+        },
+        "location": {
+          "correct": 44,
+          "total": 64,
+          "exact": 44,
+          "format_valid": 62,
+          "complete_worlds": 13,
+          "worlds": 32
+        }
+      },
+      "composition": {
+        "all": {
+          "correct": 22,
+          "total": 32,
+          "exact": 22,
+          "format_valid": 32,
+          "complete_worlds": 0,
+          "worlds": 8
+        },
+        "slot0": {
+          "correct": 11,
+          "total": 16,
+          "exact": 11,
+          "format_valid": 16,
+          "complete_worlds": 4,
+          "worlds": 8
+        },
+        "slot1": {
+          "correct": 11,
+          "total": 16,
+          "exact": 11,
+          "format_valid": 16,
+          "complete_worlds": 4,
+          "worlds": 8
+        },
+        "holder": {
+          "correct": 8,
+          "total": 16,
+          "exact": 8,
+          "format_valid": 16,
+          "complete_worlds": 0,
+          "worlds": 8
+        },
+        "location": {
+          "correct": 14,
+          "total": 16,
+          "exact": 14,
+          "format_valid": 16,
+          "complete_worlds": 6,
+          "worlds": 8
+        }
+      },
+      "fit": {
+        "all": {
+          "correct": 45,
+          "total": 64,
+          "exact": 45,
+          "format_valid": 64,
+          "complete_worlds": 4,
+          "worlds": 16
+        },
+        "slot0": {
+          "correct": 32,
+          "total": 32,
+          "exact": 32,
+          "format_valid": 32,
+          "complete_worlds": 16,
+          "worlds": 16
+        },
+        "slot1": {
+          "correct": 13,
+          "total": 32,
+          "exact": 13,
+          "format_valid": 32,
+          "complete_worlds": 4,
+          "worlds": 16
+        },
+        "holder": {
+          "correct": 20,
+          "total": 32,
+          "exact": 20,
+          "format_valid": 32,
+          "complete_worlds": 4,
+          "worlds": 16
+        },
+        "location": {
+          "correct": 25,
+          "total": 32,
+          "exact": 25,
+          "format_valid": 32,
+          "complete_worlds": 9,
+          "worlds": 16
+        }
+      }
+    },
+    "seed42-balanced": {
+      "evaluation": {
+        "all": {
+          "correct": 118,
+          "total": 128,
+          "exact": 118,
+          "format_valid": 128,
+          "complete_worlds": 23,
+          "worlds": 32
+        },
+        "slot0": {
+          "correct": 63,
+          "total": 64,
+          "exact": 63,
+          "format_valid": 64,
+          "complete_worlds": 31,
+          "worlds": 32
+        },
+        "slot1": {
+          "correct": 55,
+          "total": 64,
+          "exact": 55,
+          "format_valid": 64,
+          "complete_worlds": 23,
+          "worlds": 32
+        },
+        "holder": {
+          "correct": 64,
+          "total": 64,
+          "exact": 64,
+          "format_valid": 64,
+          "complete_worlds": 32,
+          "worlds": 32
+        },
+        "location": {
+          "correct": 54,
+          "total": 64,
+          "exact": 54,
+          "format_valid": 64,
+          "complete_worlds": 23,
+          "worlds": 32
+        }
+      },
+      "composition": {
+        "all": {
+          "correct": 28,
+          "total": 32,
+          "exact": 28,
+          "format_valid": 32,
+          "complete_worlds": 4,
+          "worlds": 8
+        },
+        "slot0": {
+          "correct": 13,
+          "total": 16,
+          "exact": 13,
+          "format_valid": 16,
+          "complete_worlds": 5,
+          "worlds": 8
+        },
+        "slot1": {
+          "correct": 15,
+          "total": 16,
+          "exact": 15,
+          "format_valid": 16,
+          "complete_worlds": 7,
+          "worlds": 8
+        },
+        "holder": {
+          "correct": 16,
+          "total": 16,
+          "exact": 16,
+          "format_valid": 16,
+          "complete_worlds": 8,
+          "worlds": 8
+        },
+        "location": {
+          "correct": 12,
+          "total": 16,
+          "exact": 12,
+          "format_valid": 16,
+          "complete_worlds": 4,
+          "worlds": 8
+        }
+      },
+      "fit": {
+        "all": {
+          "correct": 64,
+          "total": 64,
+          "exact": 64,
+          "format_valid": 64,
+          "complete_worlds": 16,
+          "worlds": 16
+        },
+        "slot0": {
+          "correct": 32,
+          "total": 32,
+          "exact": 32,
+          "format_valid": 32,
+          "complete_worlds": 16,
+          "worlds": 16
+        },
+        "slot1": {
+          "correct": 32,
+          "total": 32,
+          "exact": 32,
+          "format_valid": 32,
+          "complete_worlds": 16,
+          "worlds": 16
+        },
+        "holder": {
+          "correct": 32,
+          "total": 32,
+          "exact": 32,
+          "format_valid": 32,
+          "complete_worlds": 16,
+          "worlds": 16
+        },
+        "location": {
+          "correct": 32,
+          "total": 32,
+          "exact": 32,
+          "format_valid": 32,
+          "complete_worlds": 16,
+          "worlds": 16
+        }
+      }
+    },
+    "seed43-starting": {
+      "evaluation": {
+        "all": {
+          "correct": 86,
+          "total": 128,
+          "exact": 86,
+          "format_valid": 128,
+          "complete_worlds": 9,
+          "worlds": 32
+        },
+        "slot0": {
+          "correct": 61,
+          "total": 64,
+          "exact": 61,
+          "format_valid": 64,
+          "complete_worlds": 30,
+          "worlds": 32
+        },
+        "slot1": {
+          "correct": 25,
+          "total": 64,
+          "exact": 25,
+          "format_valid": 64,
+          "complete_worlds": 10,
+          "worlds": 32
+        },
+        "holder": {
+          "correct": 41,
+          "total": 64,
+          "exact": 41,
+          "format_valid": 64,
+          "complete_worlds": 9,
+          "worlds": 32
+        },
+        "location": {
+          "correct": 45,
+          "total": 64,
+          "exact": 45,
+          "format_valid": 64,
+          "complete_worlds": 14,
+          "worlds": 32
+        }
+      },
+      "composition": {
+        "all": {
+          "correct": 23,
+          "total": 32,
+          "exact": 23,
+          "format_valid": 32,
+          "complete_worlds": 1,
+          "worlds": 8
+        },
+        "slot0": {
+          "correct": 12,
+          "total": 16,
+          "exact": 12,
+          "format_valid": 16,
+          "complete_worlds": 5,
+          "worlds": 8
+        },
+        "slot1": {
+          "correct": 11,
+          "total": 16,
+          "exact": 11,
+          "format_valid": 16,
+          "complete_worlds": 4,
+          "worlds": 8
+        },
+        "holder": {
+          "correct": 10,
+          "total": 16,
+          "exact": 10,
+          "format_valid": 16,
+          "complete_worlds": 2,
+          "worlds": 8
+        },
+        "location": {
+          "correct": 13,
+          "total": 16,
+          "exact": 13,
+          "format_valid": 16,
+          "complete_worlds": 5,
+          "worlds": 8
+        }
+      },
+      "fit": {
+        "all": {
+          "correct": 45,
+          "total": 64,
+          "exact": 45,
+          "format_valid": 64,
+          "complete_worlds": 5,
+          "worlds": 16
+        },
+        "slot0": {
+          "correct": 32,
+          "total": 32,
+          "exact": 32,
+          "format_valid": 32,
+          "complete_worlds": 16,
+          "worlds": 16
+        },
+        "slot1": {
+          "correct": 13,
+          "total": 32,
+          "exact": 13,
+          "format_valid": 32,
+          "complete_worlds": 5,
+          "worlds": 16
+        },
+        "holder": {
+          "correct": 21,
+          "total": 32,
+          "exact": 21,
+          "format_valid": 32,
+          "complete_worlds": 5,
+          "worlds": 16
+        },
+        "location": {
+          "correct": 24,
+          "total": 32,
+          "exact": 24,
+          "format_valid": 32,
+          "complete_worlds": 8,
+          "worlds": 16
+        }
+      }
+    },
+    "seed43-first": {
+      "evaluation": {
+        "all": {
+          "correct": 90,
+          "total": 128,
+          "exact": 90,
+          "format_valid": 128,
+          "complete_worlds": 11,
+          "worlds": 32
+        },
+        "slot0": {
+          "correct": 61,
+          "total": 64,
+          "exact": 61,
+          "format_valid": 64,
+          "complete_worlds": 29,
+          "worlds": 32
+        },
+        "slot1": {
+          "correct": 29,
+          "total": 64,
+          "exact": 29,
+          "format_valid": 64,
+          "complete_worlds": 12,
+          "worlds": 32
+        },
+        "holder": {
+          "correct": 45,
+          "total": 64,
+          "exact": 45,
+          "format_valid": 64,
+          "complete_worlds": 13,
+          "worlds": 32
+        },
+        "location": {
+          "correct": 45,
+          "total": 64,
+          "exact": 45,
+          "format_valid": 64,
+          "complete_worlds": 14,
+          "worlds": 32
+        }
+      },
+      "composition": {
+        "all": {
+          "correct": 24,
+          "total": 32,
+          "exact": 24,
+          "format_valid": 32,
+          "complete_worlds": 1,
+          "worlds": 8
+        },
+        "slot0": {
+          "correct": 13,
+          "total": 16,
+          "exact": 13,
+          "format_valid": 16,
+          "complete_worlds": 5,
+          "worlds": 8
+        },
+        "slot1": {
+          "correct": 11,
+          "total": 16,
+          "exact": 11,
+          "format_valid": 16,
+          "complete_worlds": 4,
+          "worlds": 8
+        },
+        "holder": {
+          "correct": 13,
+          "total": 16,
+          "exact": 13,
+          "format_valid": 16,
+          "complete_worlds": 5,
+          "worlds": 8
+        },
+        "location": {
+          "correct": 11,
+          "total": 16,
+          "exact": 11,
+          "format_valid": 16,
+          "complete_worlds": 3,
+          "worlds": 8
+        }
+      },
+      "fit": {
+        "all": {
+          "correct": 49,
+          "total": 64,
+          "exact": 49,
+          "format_valid": 64,
+          "complete_worlds": 7,
+          "worlds": 16
+        },
+        "slot0": {
+          "correct": 32,
+          "total": 32,
+          "exact": 32,
+          "format_valid": 32,
+          "complete_worlds": 16,
+          "worlds": 16
+        },
+        "slot1": {
+          "correct": 17,
+          "total": 32,
+          "exact": 17,
+          "format_valid": 32,
+          "complete_worlds": 7,
+          "worlds": 16
+        },
+        "holder": {
+          "correct": 24,
+          "total": 32,
+          "exact": 24,
+          "format_valid": 32,
+          "complete_worlds": 8,
+          "worlds": 16
+        },
+        "location": {
+          "correct": 25,
+          "total": 32,
+          "exact": 25,
+          "format_valid": 32,
+          "complete_worlds": 9,
+          "worlds": 16
+        }
+      }
+    },
+    "seed43-balanced": {
+      "evaluation": {
+        "all": {
+          "correct": 114,
+          "total": 128,
+          "exact": 114,
+          "format_valid": 128,
+          "complete_worlds": 22,
+          "worlds": 32
+        },
+        "slot0": {
+          "correct": 59,
+          "total": 64,
+          "exact": 59,
+          "format_valid": 64,
+          "complete_worlds": 28,
+          "worlds": 32
+        },
+        "slot1": {
+          "correct": 55,
+          "total": 64,
+          "exact": 55,
+          "format_valid": 64,
+          "complete_worlds": 23,
+          "worlds": 32
+        },
+        "holder": {
+          "correct": 58,
+          "total": 64,
+          "exact": 58,
+          "format_valid": 64,
+          "complete_worlds": 26,
+          "worlds": 32
+        },
+        "location": {
+          "correct": 56,
+          "total": 64,
+          "exact": 56,
+          "format_valid": 64,
+          "complete_worlds": 25,
+          "worlds": 32
+        }
+      },
+      "composition": {
+        "all": {
+          "correct": 22,
+          "total": 32,
+          "exact": 22,
+          "format_valid": 32,
+          "complete_worlds": 2,
+          "worlds": 8
+        },
+        "slot0": {
+          "correct": 11,
+          "total": 16,
+          "exact": 11,
+          "format_valid": 16,
+          "complete_worlds": 3,
+          "worlds": 8
+        },
+        "slot1": {
+          "correct": 11,
+          "total": 16,
+          "exact": 11,
+          "format_valid": 16,
+          "complete_worlds": 3,
+          "worlds": 8
+        },
+        "holder": {
+          "correct": 11,
+          "total": 16,
+          "exact": 11,
+          "format_valid": 16,
+          "complete_worlds": 3,
+          "worlds": 8
+        },
+        "location": {
+          "correct": 11,
+          "total": 16,
+          "exact": 11,
+          "format_valid": 16,
+          "complete_worlds": 3,
+          "worlds": 8
+        }
+      },
+      "fit": {
+        "all": {
+          "correct": 61,
+          "total": 64,
+          "exact": 61,
+          "format_valid": 64,
+          "complete_worlds": 14,
+          "worlds": 16
+        },
+        "slot0": {
+          "correct": 30,
+          "total": 32,
+          "exact": 30,
+          "format_valid": 32,
+          "complete_worlds": 14,
+          "worlds": 16
+        },
+        "slot1": {
+          "correct": 31,
+          "total": 32,
+          "exact": 31,
+          "format_valid": 32,
+          "complete_worlds": 15,
+          "worlds": 16
+        },
+        "holder": {
+          "correct": 30,
+          "total": 32,
+          "exact": 30,
+          "format_valid": 32,
+          "complete_worlds": 14,
+          "worlds": 16
+        },
+        "location": {
+          "correct": 31,
+          "total": 32,
+          "exact": 31,
+          "format_valid": 32,
+          "complete_worlds": 15,
+          "worlds": 16
+        }
+      }
+    }
+  },
+  "gates": {
+    "42": {
+      "second_slot_gain": true,
+      "first_slot_vs_control": true,
+      "first_slot_vs_start": true,
+      "composition": true,
+      "retention": true
+    },
+    "43": {
+      "second_slot_gain": true,
+      "first_slot_vs_control": true,
+      "first_slot_vs_start": true,
+      "composition": true,
+      "retention": true
+    }
+  },
+  "retention": {
+    "seed42-starting": {
+      "grammar": 2.0,
+      "coherence": 1.875,
+      "premise": 1.75,
+      "full": 5
+    },
+    "seed42-first": {
+      "grammar": 2.0,
+      "coherence": 1.75,
+      "premise": 1.875,
+      "full": 6
+    },
+    "seed42-balanced": {
+      "grammar": 2.0,
+      "coherence": 1.75,
+      "premise": 1.875,
+      "full": 6
+    },
+    "seed43-starting": {
+      "grammar": 2.0,
+      "coherence": 1.625,
+      "premise": 1.75,
+      "full": 5
+    },
+    "seed43-first": {
+      "grammar": 2.0,
+      "coherence": 1.75,
+      "premise": 1.75,
+      "full": 4
+    },
+    "seed43-balanced": {
+      "grammar": 2.0,
+      "coherence": 1.75,
+      "premise": 2.0,
+      "full": 6
+    }
+  },
+  "retention_status": "completed",
+  "confirmed": true,
+  "scorer_sha256": "4e88ab1f4a42ff2e82f5b80a89116c093f3f1ce0bd015950314b5260f9bb624c",
+  "source_sha256": "ff259e1290072f538df2c010d1698cb649bd33caa2d0961d3b99f79b30d79516"
+}

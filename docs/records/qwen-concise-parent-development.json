@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-concise-parent-development-20260928T124208Z",
+  "sha256": "25735abe24ff18dedb67837cc0a5003611bc4ab8f12817edd71c8b2ae7c47f04",
+  "correct": 21,
+  "total": 24,
+  "truncated": 1,
+  "seconds": 400.7161501669325,
+  "error": null
+}

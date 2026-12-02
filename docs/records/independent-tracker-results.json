@@ -1,0 +1,336 @@
+{
+  "status": "completed",
+  "records": {
+    "baseline": {
+      "status": "completed",
+      "run": "independent-tracker-baseline-20260929T133839Z",
+      "sha256": "8e1575940178fbf187b1169e8900610e9181e2ba0ede75af4a2a15746e9caf97",
+      "counts": {
+        "fresh": {
+          "correct": 95,
+          "total": 96
+        },
+        "retention": {
+          "correct": 64,
+          "total": 64
+        },
+        "stories": {
+          "correct": 4,
+          "total": 4
+        },
+        "regression": {
+          "correct": 6,
+          "total": 8
+        }
+      }
+    },
+    "constrained": {
+      "status": "completed",
+      "run": "independent-tracker-constrained-20260929T134341Z",
+      "sha256": "4ccc35ac624b25ef823b71cfd76fc4c544cde79e66e6c95e11d787162ed37079",
+      "counts": {
+        "fresh": {
+          "correct": 95,
+          "total": 96
+        },
+        "retention": {
+          "correct": 64,
+          "total": 64
+        },
+        "stories": {
+          "correct": 4,
+          "total": 4
+        },
+        "regression": {
+          "correct": 6,
+          "total": 8
+        }
+      }
+    },
+    "copy": {
+      "status": "completed",
+      "run": "independent-tracker-copy-20260929T134706Z",
+      "sha256": "599a348ad9f7370c0960fc0284e14ed2a5476c79f4435e2407f7b8dc372919d4",
+      "counts": {
+        "fresh": {
+          "correct": 96,
+          "total": 96
+        },
+        "retention": {
+          "correct": 64,
+          "total": 64
+        },
+        "stories": {
+          "correct": 4,
+          "total": 4
+        },
+        "regression": {
+          "correct": 4,
+          "total": 8
+        }
+      }
+    }
+  },
+  "preserved_implementation_failure": {
+    "status": "failed",
+    "run": "independent-tracker-constrained-20260929T134157Z",
+    "sha256": "1b5bfa200852486c573ef0ae09a0a562fecc5afcc7bf3fde40ccb47a89582b33",
+    "counts": {
+      "fresh": {
+        "correct": 0,
+        "total": 0
+      },
+      "retention": {
+        "correct": 0,
+        "total": 0
+      },
+      "stories": {
+        "correct": 0,
+        "total": 0
+      },
+      "regression": {
+        "correct": 0,
+        "total": 0
+      }
+    }
+  },
+  "summary": {
+    "baseline": {
+      "fresh": {
+        "correct": 95,
+        "total": 96,
+        "schema_valid": 95
+      },
+      "retention": {
+        "correct": 64,
+        "total": 64,
+        "schema_valid": 64
+      },
+      "stories": {
+        "correct": 4,
+        "total": 4,
+        "schema_valid": 4
+      },
+      "regression": {
+        "correct": 6,
+        "total": 6,
+        "schema_valid": 8
+      },
+      "seconds": 197.5962480000453,
+      "tokens": 14283
+    },
+    "constrained": {
+      "fresh": {
+        "correct": 95,
+        "total": 96,
+        "schema_valid": 96
+      },
+      "retention": {
+        "correct": 64,
+        "total": 64,
+        "schema_valid": 64
+      },
+      "stories": {
+        "correct": 4,
+        "total": 4,
+        "schema_valid": 4
+      },
+      "regression": {
+        "correct": 6,
+        "total": 6,
+        "schema_valid": 8
+      },
+      "seconds": 205.35309858305845,
+      "tokens": 14283
+    },
+    "copy": {
+      "fresh": {
+        "correct": 96,
+        "total": 96,
+        "schema_valid": 96
+      },
+      "retention": {
+        "correct": 64,
+        "total": 64,
+        "schema_valid": 64
+      },
+      "stories": {
+        "correct": 4,
+        "total": 4,
+        "schema_valid": 4
+      },
+      "regression": {
+        "correct": 4,
+        "total": 6,
+        "schema_valid": 8
+      },
+      "seconds": 189.6291098750662,
+      "tokens": 13681
+    }
+  },
+  "comparisons": {
+    "constrained": {
+      "paired": {
+        "fresh": {
+          "fixes": [],
+          "regressions": [],
+          "net_fixes": 0
+        },
+        "retention": {
+          "fixes": [],
+          "regressions": [],
+          "net_fixes": 0
+        },
+        "regression": {
+          "fixes": [],
+          "regressions": [],
+          "net_fixes": 0
+        }
+      },
+      "gates": {
+        "fresh_accuracy": true,
+        "net_gain": false,
+        "fresh_regressions": true,
+        "retention": true,
+        "stories": true,
+        "objective": true,
+        "prose": true
+      },
+      "promote": false
+    },
+    "copy": {
+      "paired": {
+        "fresh": {
+          "fixes": [
+            "3102-035"
+          ],
+          "regressions": [],
+          "net_fixes": 1
+        },
+        "retention": {
+          "fixes": [],
+          "regressions": [],
+          "net_fixes": 0
+        },
+        "regression": {
+          "fixes": [],
+          "regressions": [
+            "mul",
+            "sort"
+          ],
+          "net_fixes": -2
+        }
+      },
+      "gates": {
+        "fresh_accuracy": true,
+        "net_gain": false,
+        "fresh_regressions": true,
+        "retention": true,
+        "stories": true,
+        "objective": false,
+        "prose": false
+      },
+      "promote": false
+    }
+  },
+  "raw_generations_verified": 744,
+  "constrained_calls": 240,
+  "matched_reasoning_prefixes": {
+    "equal": 248,
+    "total": 248
+  },
+  "training": {
+    "run": "copying-pilot-20260929T133319Z",
+    "updates": 136,
+    "examples": 544,
+    "seconds": 296.70360620797146,
+    "adapter": "runs/copying-pilot-20260929T133319Z/adapter",
+    "adapter_sha256": "2c55f67278e2b3b86c00de2f02a7df52d3399f51c57518f6786e3aa4ecdbc6fd",
+    "base_unchanged": true,
+    "adapter_changed": true,
+    "peak_gib": 1.4672909453511238
+  },
+  "resources": {
+    "active_gib": 1.1945177614688873,
+    "rss_gib": 1.3215789794921875,
+    "swap_growth_mib": 0.0
+  },
+  "history_demo": {
+    "task": "runs/tracker-acceptance-20260929T025942Z/2301-20-task.json",
+    "journal": "runs/tracker-acceptance-20260929T025942Z/2301-20-full-journal.json",
+    "journal_sha256": "dcd64fa1fc4a0d922ec40ee01a0ff541ac992975261a4dc890d35a5f93505e19",
+    "queries": [
+      {
+        "kind": "location",
+        "entity": "amber bead",
+        "at_step": 0
+      },
+      {
+        "kind": "location",
+        "entity": "amber bead",
+        "at_step": 4
+      },
+      {
+        "kind": "holder",
+        "entity": "amber bead",
+        "before_step": 10
+      }
+    ],
+    "answers": [
+      {
+        "kind": "location",
+        "entity": "amber bead",
+        "value": "unknown",
+        "status": "unknown",
+        "evidence": [],
+        "source": "validated_journal_replay",
+        "at_step": 0,
+        "committed_steps": 20,
+        "full_story_complete": true
+      },
+      {
+        "kind": "location",
+        "entity": "amber bead",
+        "value": "rear den",
+        "status": "known",
+        "evidence": [
+          {
+            "step": 4,
+            "sentence": "The amber bead is in the rear den."
+          }
+        ],
+        "source": "validated_journal_replay",
+        "at_step": 4,
+        "committed_steps": 20,
+        "full_story_complete": true
+      },
+      {
+        "kind": "holder",
+        "entity": "amber bead",
+        "value": "Belan",
+        "status": "held",
+        "evidence": [
+          {
+            "step": 2,
+            "sentence": "Belan moves to the rear den."
+          },
+          {
+            "step": 4,
+            "sentence": "The amber bead is in the rear den."
+          },
+          {
+            "step": 7,
+            "sentence": "Belan picks up the amber bead."
+          }
+        ],
+        "source": "validated_journal_replay",
+        "at_step": 9,
+        "committed_steps": 20,
+        "full_story_complete": true
+      }
+    ],
+    "journal_unchanged": true,
+    "model_loaded": false
+  },
+  "limitation": "One baseline fresh error leaves at most one net fix; the predeclared two-net-fix gain gate is unachievable on this frozen suite. No post-hoc test replacement."
+}

@@ -1,0 +1,176 @@
+{
+  "source_sha256": "be199e53126943a1f7f76e26e1a02756b5c83485989a243a33141baba8204db2",
+  "reviewer": "Single unblinded Codex final-answer review; all failures inspected",
+  "correct": 20,
+  "total": 24,
+  "rows": [
+    {
+      "id": "development-arithmetic-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-tracking-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-planning-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-planning-0007",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "E,A,D uses nonexistent A->D."
+    },
+    {
+      "id": "development-arithmetic-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-planning-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-planning-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-tracking-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-planning-0005",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "B,F,D,A,E uses nonexistent A->E."
+    },
+    {
+      "id": "development-tracking-0006",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Answers hall; final ring move is to kitchen. Generated trace also omits/misstates events."
+    },
+    {
+      "id": "development-arithmetic-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-tracking-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-planning-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-tracking-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-planning-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-tracking-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0000",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "207-7 should be200, not199; final1140, not1134. Completed but still incorrect."
+    },
+    {
+      "id": "development-tracking-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-tracking-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "development-planning-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    }
+  ]
+}

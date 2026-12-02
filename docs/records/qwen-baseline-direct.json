@@ -1,0 +1,12 @@
+{
+  "run": "qwen-baseline-direct-20260928T021636Z",
+  "sha256": "acd79f6722c8f812a9b56a3f9f539363fe55d695335de9e1517522ffd933f1c6",
+  "status": "completed",
+  "correct": 18,
+  "total": 24,
+  "truncated": 0,
+  "seconds": 261.3630103330361,
+  "peak_driver_gib": 4.34442138671875,
+  "peak_rss_gib": 2.2842559814453125,
+  "positive_swap_growth_mib": 0
+}

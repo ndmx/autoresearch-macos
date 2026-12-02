@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-mlx-smoke-thinking-20260928T023131Z",
+  "sha256": "d64604655c0d46eb9a12a99cbaff94de44c054fea8bdecdd3651c43f6ba95277",
+  "correct": 2,
+  "total": 2,
+  "truncated": 0,
+  "seconds": 24.2810388749931,
+  "error": null
+}

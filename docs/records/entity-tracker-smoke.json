@@ -1,0 +1,18 @@
+{
+  "parameters": 562,
+  "steps": 2,
+  "device": "cpu",
+  "reload_matches": true,
+  "reload_stories": 12,
+  "changed_heads": {
+    "update_net": true,
+    "readout_net": true
+  },
+  "evaluated_counts": {
+    "train": 4,
+    "dev": 12
+  },
+  "run": "entity-tracker-20260925T125754Z-d9b830",
+  "tests_passed": 93,
+  "hashes_verified": true
+}

@@ -1,0 +1,13 @@
+{
+  "people": ["Maya", "Leo"],
+  "rooms": ["garden", "hall"],
+  "objects": ["key", "book"],
+  "sentences": [
+    "Maya moves to the garden.",
+    "The key is in the garden.",
+    "Maya picks up the key.",
+    "Maya moves to the hall.",
+    "Maya drops the key.",
+    "Maya moves to the garden."
+  ]
+}

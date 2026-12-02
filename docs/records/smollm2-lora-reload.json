@@ -1,0 +1,12 @@
+{
+  "run": "smollm2-lora-pilot-20260926T003455Z-029381",
+  "adapter_sha256": "27f840288c4b8f7dff085678efd3ff7a92900904eea3557371512a82671fe8d4",
+  "source_sha256": "2b8b987d9c3497e26ead52e229aa22ade8532de6b6e5d9037d900aed17bf7a82",
+  "token_ids": [
+    38308,
+    2
+  ],
+  "completion": "office",
+  "reproduced": true,
+  "scope": "one held-out answer after fresh disk reload"
+}

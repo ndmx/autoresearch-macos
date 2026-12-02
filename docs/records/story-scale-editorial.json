@@ -1,0 +1,59 @@
+{
+  "selection": "20 lowest SHA256(editorial-scale-v1:ID) training records",
+  "ids": [
+    "448b89d7025d57615fd5a56cfa1782e6155cf476940f362c77dac3c91f1866a5",
+    "2d2db4e0d384ed08398972fdbe26468d17fd6edc7cc5e2c39c03b6197993bf3c",
+    "4bc4372702fff33bbbd1ac18e31ed88f033034ef0acf061351cffcce89bfb0e2",
+    "8d8e6ed642d1e84dfc9a881e635d07e1ff102324f44166e9a20c047ffe3cbe40",
+    "2c78a76194a9cf93ee61f78b2a2c6c2226285982146ad7bb8f6a804b710ebad3",
+    "c3aa3caf868834b9ca28c1a498184b029512adfdb02ec680a2410aef10f7fc4f",
+    "f4c701bb554b3777c9c37079fde54fce1abebd878344a957637cec0242ed4c3a",
+    "101e433447109a2f4f00d46b60d7a372cd4765d04fa22d91d7bb0ac26dccb8b7",
+    "7b899ea41480f291a5779a426dba4dbb4cfd447380f147a97aff9cbaa047eb73",
+    "a6beab0cdf7f8eec72f7cb6504986ed5628787cb0664bfd09a95b54269878339",
+    "d8b1147ac0cf680b90914616ffce99397ef2afb787f2025e0c2c95dbce239f1e",
+    "08c52ecef8f338d6e3b896930947e8d3a84944dd2959119f6c4a910e5b6f9b38",
+    "b3f98493e66bd2732428928becfaa3c4d4569857243eadcbe3dea978b9f57252",
+    "c2a760806a146025455243b19aa80f1750b6dcc64f0f29706331d59da57bf485",
+    "f46e19057c6435aa765f77766b365c61e288ab2cfdb2bf6e796d3c62561c69fb",
+    "f4d7e5c7fd673dd607c6de9d58b8ce00ee9eba37db73cc13446db12ad5bf0b87",
+    "f3656c8e034c9b77c426ae8f37230121ab7df5836d03b78dcd44976620a57144",
+    "46448bb37ffa4e6c2afae633f4a1252ed951bb2e15da3c2e7faf1c78c2a16214",
+    "17eea5d028bfdba86b7421354f5359acb6230af8cc5111d6a9494511fabccb70",
+    "7c97eaa9707706b4580b9df03b92adc76bbb47269759aa4de805d6a5fbbbb0e1"
+  ],
+  "review": "complete",
+  "policy": "See STORY_SCALE.md; minor defects retained, no selective editing",
+  "decision": "Proceed under declared research-corpus policy; no sample triggers rejection. Retain minor defects consistently; no selective training or validation edits.",
+  "findings": [
+    {
+      "index": 0,
+      "issue": "Tense inconsistency in reported speech."
+    },
+    {
+      "index": 2,
+      "issue": "Implausible mooing/water-level causality and abrupt non-graphic death ending."
+    },
+    {
+      "index": 3,
+      "issue": "Cap breaking on falling is poorly explained."
+    },
+    {
+      "index": 6,
+      "issue": "Learning is asserted to solve a threat without explaining how."
+    },
+    {
+      "index": 7,
+      "issue": "Toy train disappears without causal explanation; sad non-graphic ending."
+    },
+    {
+      "index": 15,
+      "issue": "Abrupt unexplained emotional changes."
+    },
+    {
+      "index": 17,
+      "issue": "File setup abruptly becomes a monster; no causal explanation."
+    }
+  ],
+  "limitation": "Twenty training stories are not a full-corpus quality or safety certification. Fiction with weak causal writing remains; not factual/instructional ground truth."
+}

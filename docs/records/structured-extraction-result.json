@@ -1,0 +1,1464 @@
+{
+  "runs": [
+    {
+      "run": "structured-extraction-20260925T144330Z-9c663d",
+      "seed": 42,
+      "parameters": 2523591,
+      "steps": 2000,
+      "training_seconds": 72.6173696249025,
+      "supervised_labels": 96000,
+      "event_occurrences": 32000,
+      "comparison": {
+        "primary": {
+          "overall": {
+            "count": 240,
+            "correct": 213,
+            "accuracy": 0.8875,
+            "pairs": 120,
+            "both_correct": 106,
+            "pair_accuracy": 0.8833333333333333
+          },
+          "both_new": {
+            "count": 48,
+            "correct": 36,
+            "accuracy": 0.75,
+            "pairs": 24,
+            "both_correct": 18,
+            "pair_accuracy": 0.75
+          },
+          "familiar": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "lexical": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "long": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "syntax": {
+            "count": 48,
+            "correct": 33,
+            "accuracy": 0.6875,
+            "pairs": 24,
+            "both_correct": 16,
+            "pair_accuracy": 0.6666666666666666
+          }
+        },
+        "baseline_primary": {
+          "overall": {
+            "count": 240,
+            "correct": 146,
+            "accuracy": 0.6083333333333333,
+            "pairs": 120,
+            "both_correct": 50,
+            "pair_accuracy": 0.4166666666666667
+          },
+          "both_new": {
+            "count": 48,
+            "correct": 15,
+            "accuracy": 0.3125,
+            "pairs": 24,
+            "both_correct": 0,
+            "pair_accuracy": 0.0
+          },
+          "familiar": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "lexical": {
+            "count": 48,
+            "correct": 10,
+            "accuracy": 0.20833333333333334,
+            "pairs": 24,
+            "both_correct": 1,
+            "pair_accuracy": 0.041666666666666664
+          },
+          "long": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "syntax": {
+            "count": 48,
+            "correct": 25,
+            "accuracy": 0.5208333333333334,
+            "pairs": 24,
+            "both_correct": 1,
+            "pair_accuracy": 0.041666666666666664
+          }
+        },
+        "unseen": {
+          "overall": {
+            "count": 144,
+            "correct": 117,
+            "accuracy": 0.8125,
+            "pairs": 72,
+            "both_correct": 58,
+            "pair_accuracy": 0.8055555555555556
+          },
+          "both_new": {
+            "count": 48,
+            "correct": 36,
+            "accuracy": 0.75,
+            "pairs": 24,
+            "both_correct": 18,
+            "pair_accuracy": 0.75
+          },
+          "lexical": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "syntax": {
+            "count": 48,
+            "correct": 33,
+            "accuracy": 0.6875,
+            "pairs": 24,
+            "both_correct": 16,
+            "pair_accuracy": 0.6666666666666666
+          }
+        },
+        "baseline_unseen": {
+          "overall": {
+            "count": 144,
+            "correct": 50,
+            "accuracy": 0.3472222222222222,
+            "pairs": 72,
+            "both_correct": 2,
+            "pair_accuracy": 0.027777777777777776
+          },
+          "both_new": {
+            "count": 48,
+            "correct": 15,
+            "accuracy": 0.3125,
+            "pairs": 24,
+            "both_correct": 0,
+            "pair_accuracy": 0.0
+          },
+          "lexical": {
+            "count": 48,
+            "correct": 10,
+            "accuracy": 0.20833333333333334,
+            "pairs": 24,
+            "both_correct": 1,
+            "pair_accuracy": 0.041666666666666664
+          },
+          "syntax": {
+            "count": 48,
+            "correct": 25,
+            "accuracy": 0.5208333333333334,
+            "pairs": 24,
+            "both_correct": 1,
+            "pair_accuracy": 0.041666666666666664
+          }
+        },
+        "unseen_improvement": 0.4652777777777778,
+        "improvement_passed": true,
+        "reliability_passed": false
+      },
+      "training": {
+        "overall": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        },
+        "curated": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        }
+      },
+      "training_fields": {
+        "overall": {
+          "events": 5712,
+          "action": 5712,
+          "subject": 5712,
+          "target": 5712,
+          "arguments": 5712,
+          "exact": 5712
+        },
+        "curated": {
+          "events": 5712,
+          "action": 5712,
+          "subject": 5712,
+          "target": 5712,
+          "arguments": 5712,
+          "exact": 5712
+        }
+      },
+      "all_scores": {
+        "overall": {
+          "count": 480,
+          "correct": 377,
+          "accuracy": 0.7854166666666667,
+          "pairs": 240,
+          "both_correct": 185,
+          "pair_accuracy": 0.7708333333333334
+        },
+        "both_new": {
+          "count": 48,
+          "correct": 36,
+          "accuracy": 0.75,
+          "pairs": 24,
+          "both_correct": 18,
+          "pair_accuracy": 0.75
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "lexical": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "long": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_both": {
+          "count": 48,
+          "correct": 9,
+          "accuracy": 0.1875,
+          "pairs": 24,
+          "both_correct": 3,
+          "pair_accuracy": 0.125
+        },
+        "old_familiar": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_long": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_order": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_wording": {
+          "count": 48,
+          "correct": 11,
+          "accuracy": 0.22916666666666666,
+          "pairs": 24,
+          "both_correct": 4,
+          "pair_accuracy": 0.16666666666666666
+        },
+        "syntax": {
+          "count": 48,
+          "correct": 33,
+          "accuracy": 0.6875,
+          "pairs": 24,
+          "both_correct": 16,
+          "pair_accuracy": 0.6666666666666666
+        }
+      },
+      "baseline_all_scores": {
+        "overall": {
+          "count": 480,
+          "correct": 336,
+          "accuracy": 0.7,
+          "pairs": 240,
+          "both_correct": 122,
+          "pair_accuracy": 0.5083333333333333
+        },
+        "both_new": {
+          "count": 48,
+          "correct": 15,
+          "accuracy": 0.3125,
+          "pairs": 24,
+          "both_correct": 0,
+          "pair_accuracy": 0.0
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "lexical": {
+          "count": 48,
+          "correct": 10,
+          "accuracy": 0.20833333333333334,
+          "pairs": 24,
+          "both_correct": 1,
+          "pair_accuracy": 0.041666666666666664
+        },
+        "long": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_both": {
+          "count": 48,
+          "correct": 23,
+          "accuracy": 0.4791666666666667,
+          "pairs": 24,
+          "both_correct": 0,
+          "pair_accuracy": 0.0
+        },
+        "old_familiar": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_long": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_order": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_wording": {
+          "count": 48,
+          "correct": 23,
+          "accuracy": 0.4791666666666667,
+          "pairs": 24,
+          "both_correct": 0,
+          "pair_accuracy": 0.0
+        },
+        "syntax": {
+          "count": 48,
+          "correct": 25,
+          "accuracy": 0.5208333333333334,
+          "pairs": 24,
+          "both_correct": 1,
+          "pair_accuracy": 0.041666666666666664
+        }
+      },
+      "fields": {
+        "overall": {
+          "events": 5280,
+          "action": 5067,
+          "subject": 5264,
+          "target": 5264,
+          "arguments": 5264,
+          "exact": 5067
+        },
+        "both_new": {
+          "events": 480,
+          "action": 462,
+          "subject": 472,
+          "target": 472,
+          "arguments": 472,
+          "exact": 462
+        },
+        "familiar": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "lexical": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "long": {
+          "events": 720,
+          "action": 720,
+          "subject": 720,
+          "target": 720,
+          "arguments": 720,
+          "exact": 720
+        },
+        "old_both": {
+          "events": 480,
+          "action": 380,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 380
+        },
+        "old_familiar": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "old_long": {
+          "events": 720,
+          "action": 720,
+          "subject": 720,
+          "target": 720,
+          "arguments": 720,
+          "exact": 720
+        },
+        "old_order": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "old_wording": {
+          "events": 480,
+          "action": 403,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 403
+        },
+        "syntax": {
+          "events": 480,
+          "action": 462,
+          "subject": 472,
+          "target": 472,
+          "arguments": 472,
+          "exact": 462
+        }
+      },
+      "baseline_fields": {
+        "overall": {
+          "events": 5280,
+          "action": 4189,
+          "subject": 4241,
+          "target": 5154,
+          "arguments": 4223,
+          "exact": 4189
+        },
+        "both_new": {
+          "events": 480,
+          "action": 244,
+          "subject": 268,
+          "target": 444,
+          "arguments": 256,
+          "exact": 244
+        },
+        "familiar": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "lexical": {
+          "events": 480,
+          "action": 251,
+          "subject": 279,
+          "target": 454,
+          "arguments": 273,
+          "exact": 251
+        },
+        "long": {
+          "events": 720,
+          "action": 720,
+          "subject": 720,
+          "target": 720,
+          "arguments": 720,
+          "exact": 720
+        },
+        "old_both": {
+          "events": 480,
+          "action": 274,
+          "subject": 274,
+          "target": 456,
+          "arguments": 274,
+          "exact": 274
+        },
+        "old_familiar": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "old_long": {
+          "events": 720,
+          "action": 720,
+          "subject": 720,
+          "target": 720,
+          "arguments": 720,
+          "exact": 720
+        },
+        "old_order": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "old_wording": {
+          "events": 480,
+          "action": 268,
+          "subject": 268,
+          "target": 458,
+          "arguments": 268,
+          "exact": 268
+        },
+        "syntax": {
+          "events": 480,
+          "action": 272,
+          "subject": 272,
+          "target": 462,
+          "arguments": 272,
+          "exact": 272
+        }
+      },
+      "states": {
+        "overall": {
+          "stories": 480,
+          "invalid": 103,
+          "whole_states_correct": 377
+        },
+        "both_new": {
+          "stories": 48,
+          "invalid": 12,
+          "whole_states_correct": 36
+        },
+        "familiar": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "lexical": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "long": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_both": {
+          "stories": 48,
+          "invalid": 39,
+          "whole_states_correct": 9
+        },
+        "old_familiar": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_long": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_order": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_wording": {
+          "stories": 48,
+          "invalid": 37,
+          "whole_states_correct": 11
+        },
+        "syntax": {
+          "stories": 48,
+          "invalid": 15,
+          "whole_states_correct": 33
+        }
+      },
+      "baseline_states": {
+        "overall": {
+          "stories": 480,
+          "invalid": 48,
+          "whole_states_correct": 240
+        },
+        "both_new": {
+          "stories": 48,
+          "invalid": 18,
+          "whole_states_correct": 0
+        },
+        "familiar": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "lexical": {
+          "stories": 48,
+          "invalid": 30,
+          "whole_states_correct": 0
+        },
+        "long": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_both": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 0
+        },
+        "old_familiar": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_long": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_order": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_wording": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 0
+        },
+        "syntax": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 0
+        }
+      },
+      "memory": [
+        {
+          "label": "before_training",
+          "before": {
+            "tensor_bytes": 11405824,
+            "driver_bytes": 71204864
+          },
+          "after": {
+            "tensor_bytes": 11405824,
+            "driver_bytes": 54427648
+          }
+        },
+        {
+          "label": "after_training",
+          "before": {
+            "tensor_bytes": 11405824,
+            "driver_bytes": 193445888
+          },
+          "after": {
+            "tensor_bytes": 11405824,
+            "driver_bytes": 84393984
+          }
+        },
+        {
+          "label": "after_model_release",
+          "before": {
+            "tensor_bytes": 0,
+            "driver_bytes": 219447296
+          },
+          "after": {
+            "tensor_bytes": 0,
+            "driver_bytes": 85229568
+          }
+        }
+      ],
+      "full_reload_matches": true
+    },
+    {
+      "run": "structured-extraction-20260925T144513Z-824b5b",
+      "seed": 43,
+      "parameters": 2523591,
+      "steps": 2000,
+      "training_seconds": 73.56361495796591,
+      "supervised_labels": 96000,
+      "event_occurrences": 32000,
+      "comparison": {
+        "primary": {
+          "overall": {
+            "count": 240,
+            "correct": 224,
+            "accuracy": 0.9333333333333333,
+            "pairs": 120,
+            "both_correct": 112,
+            "pair_accuracy": 0.9333333333333333
+          },
+          "both_new": {
+            "count": 48,
+            "correct": 40,
+            "accuracy": 0.8333333333333334,
+            "pairs": 24,
+            "both_correct": 20,
+            "pair_accuracy": 0.8333333333333334
+          },
+          "familiar": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "lexical": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "long": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "syntax": {
+            "count": 48,
+            "correct": 40,
+            "accuracy": 0.8333333333333334,
+            "pairs": 24,
+            "both_correct": 20,
+            "pair_accuracy": 0.8333333333333334
+          }
+        },
+        "baseline_primary": {
+          "overall": {
+            "count": 240,
+            "correct": 166,
+            "accuracy": 0.6916666666666667,
+            "pairs": 120,
+            "both_correct": 67,
+            "pair_accuracy": 0.5583333333333333
+          },
+          "both_new": {
+            "count": 48,
+            "correct": 14,
+            "accuracy": 0.2916666666666667,
+            "pairs": 24,
+            "both_correct": 0,
+            "pair_accuracy": 0.0
+          },
+          "familiar": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "lexical": {
+            "count": 48,
+            "correct": 13,
+            "accuracy": 0.2708333333333333,
+            "pairs": 24,
+            "both_correct": 0,
+            "pair_accuracy": 0.0
+          },
+          "long": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "syntax": {
+            "count": 48,
+            "correct": 43,
+            "accuracy": 0.8958333333333334,
+            "pairs": 24,
+            "both_correct": 19,
+            "pair_accuracy": 0.7916666666666666
+          }
+        },
+        "unseen": {
+          "overall": {
+            "count": 144,
+            "correct": 128,
+            "accuracy": 0.8888888888888888,
+            "pairs": 72,
+            "both_correct": 64,
+            "pair_accuracy": 0.8888888888888888
+          },
+          "both_new": {
+            "count": 48,
+            "correct": 40,
+            "accuracy": 0.8333333333333334,
+            "pairs": 24,
+            "both_correct": 20,
+            "pair_accuracy": 0.8333333333333334
+          },
+          "lexical": {
+            "count": 48,
+            "correct": 48,
+            "accuracy": 1.0,
+            "pairs": 24,
+            "both_correct": 24,
+            "pair_accuracy": 1.0
+          },
+          "syntax": {
+            "count": 48,
+            "correct": 40,
+            "accuracy": 0.8333333333333334,
+            "pairs": 24,
+            "both_correct": 20,
+            "pair_accuracy": 0.8333333333333334
+          }
+        },
+        "baseline_unseen": {
+          "overall": {
+            "count": 144,
+            "correct": 70,
+            "accuracy": 0.4861111111111111,
+            "pairs": 72,
+            "both_correct": 19,
+            "pair_accuracy": 0.2638888888888889
+          },
+          "both_new": {
+            "count": 48,
+            "correct": 14,
+            "accuracy": 0.2916666666666667,
+            "pairs": 24,
+            "both_correct": 0,
+            "pair_accuracy": 0.0
+          },
+          "lexical": {
+            "count": 48,
+            "correct": 13,
+            "accuracy": 0.2708333333333333,
+            "pairs": 24,
+            "both_correct": 0,
+            "pair_accuracy": 0.0
+          },
+          "syntax": {
+            "count": 48,
+            "correct": 43,
+            "accuracy": 0.8958333333333334,
+            "pairs": 24,
+            "both_correct": 19,
+            "pair_accuracy": 0.7916666666666666
+          }
+        },
+        "unseen_improvement": 0.40277777777777773,
+        "improvement_passed": false,
+        "reliability_passed": false
+      },
+      "training": {
+        "overall": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        },
+        "curated": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        }
+      },
+      "training_fields": {
+        "overall": {
+          "events": 5712,
+          "action": 5712,
+          "subject": 5712,
+          "target": 5712,
+          "arguments": 5712,
+          "exact": 5712
+        },
+        "curated": {
+          "events": 5712,
+          "action": 5712,
+          "subject": 5712,
+          "target": 5712,
+          "arguments": 5712,
+          "exact": 5712
+        }
+      },
+      "all_scores": {
+        "overall": {
+          "count": 480,
+          "correct": 438,
+          "accuracy": 0.9125,
+          "pairs": 240,
+          "both_correct": 219,
+          "pair_accuracy": 0.9125
+        },
+        "both_new": {
+          "count": 48,
+          "correct": 40,
+          "accuracy": 0.8333333333333334,
+          "pairs": 24,
+          "both_correct": 20,
+          "pair_accuracy": 0.8333333333333334
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "lexical": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "long": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_both": {
+          "count": 48,
+          "correct": 34,
+          "accuracy": 0.7083333333333334,
+          "pairs": 24,
+          "both_correct": 17,
+          "pair_accuracy": 0.7083333333333334
+        },
+        "old_familiar": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_long": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_order": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_wording": {
+          "count": 48,
+          "correct": 36,
+          "accuracy": 0.75,
+          "pairs": 24,
+          "both_correct": 18,
+          "pair_accuracy": 0.75
+        },
+        "syntax": {
+          "count": 48,
+          "correct": 40,
+          "accuracy": 0.8333333333333334,
+          "pairs": 24,
+          "both_correct": 20,
+          "pair_accuracy": 0.8333333333333334
+        }
+      },
+      "baseline_all_scores": {
+        "overall": {
+          "count": 480,
+          "correct": 366,
+          "accuracy": 0.7625,
+          "pairs": 240,
+          "both_correct": 164,
+          "pair_accuracy": 0.6833333333333333
+        },
+        "both_new": {
+          "count": 48,
+          "correct": 14,
+          "accuracy": 0.2916666666666667,
+          "pairs": 24,
+          "both_correct": 0,
+          "pair_accuracy": 0.0
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "lexical": {
+          "count": 48,
+          "correct": 13,
+          "accuracy": 0.2708333333333333,
+          "pairs": 24,
+          "both_correct": 0,
+          "pair_accuracy": 0.0
+        },
+        "long": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_both": {
+          "count": 48,
+          "correct": 29,
+          "accuracy": 0.6041666666666666,
+          "pairs": 24,
+          "both_correct": 13,
+          "pair_accuracy": 0.5416666666666666
+        },
+        "old_familiar": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_long": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_order": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "old_wording": {
+          "count": 48,
+          "correct": 27,
+          "accuracy": 0.5625,
+          "pairs": 24,
+          "both_correct": 12,
+          "pair_accuracy": 0.5
+        },
+        "syntax": {
+          "count": 48,
+          "correct": 43,
+          "accuracy": 0.8958333333333334,
+          "pairs": 24,
+          "both_correct": 19,
+          "pair_accuracy": 0.7916666666666666
+        }
+      },
+      "fields": {
+        "overall": {
+          "events": 5280,
+          "action": 5238,
+          "subject": 5238,
+          "target": 5238,
+          "arguments": 5238,
+          "exact": 5238
+        },
+        "both_new": {
+          "events": 480,
+          "action": 472,
+          "subject": 472,
+          "target": 472,
+          "arguments": 472,
+          "exact": 472
+        },
+        "familiar": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "lexical": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "long": {
+          "events": 720,
+          "action": 720,
+          "subject": 720,
+          "target": 720,
+          "arguments": 720,
+          "exact": 720
+        },
+        "old_both": {
+          "events": 480,
+          "action": 466,
+          "subject": 466,
+          "target": 466,
+          "arguments": 466,
+          "exact": 466
+        },
+        "old_familiar": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "old_long": {
+          "events": 720,
+          "action": 720,
+          "subject": 720,
+          "target": 720,
+          "arguments": 720,
+          "exact": 720
+        },
+        "old_order": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "old_wording": {
+          "events": 480,
+          "action": 468,
+          "subject": 468,
+          "target": 468,
+          "arguments": 468,
+          "exact": 468
+        },
+        "syntax": {
+          "events": 480,
+          "action": 472,
+          "subject": 472,
+          "target": 472,
+          "arguments": 472,
+          "exact": 472
+        }
+      },
+      "baseline_fields": {
+        "overall": {
+          "events": 5280,
+          "action": 5116,
+          "subject": 5194,
+          "target": 5116,
+          "arguments": 5116,
+          "exact": 5116
+        },
+        "both_new": {
+          "events": 480,
+          "action": 432,
+          "subject": 454,
+          "target": 432,
+          "arguments": 432,
+          "exact": 432
+        },
+        "familiar": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "lexical": {
+          "events": 480,
+          "action": 432,
+          "subject": 462,
+          "target": 432,
+          "arguments": 432,
+          "exact": 432
+        },
+        "long": {
+          "events": 720,
+          "action": 720,
+          "subject": 720,
+          "target": 720,
+          "arguments": 720,
+          "exact": 720
+        },
+        "old_both": {
+          "events": 480,
+          "action": 450,
+          "subject": 462,
+          "target": 450,
+          "arguments": 450,
+          "exact": 450
+        },
+        "old_familiar": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "old_long": {
+          "events": 720,
+          "action": 720,
+          "subject": 720,
+          "target": 720,
+          "arguments": 720,
+          "exact": 720
+        },
+        "old_order": {
+          "events": 480,
+          "action": 480,
+          "subject": 480,
+          "target": 480,
+          "arguments": 480,
+          "exact": 480
+        },
+        "old_wording": {
+          "events": 480,
+          "action": 452,
+          "subject": 466,
+          "target": 452,
+          "arguments": 452,
+          "exact": 452
+        },
+        "syntax": {
+          "events": 480,
+          "action": 470,
+          "subject": 470,
+          "target": 470,
+          "arguments": 470,
+          "exact": 470
+        }
+      },
+      "states": {
+        "overall": {
+          "stories": 480,
+          "invalid": 42,
+          "whole_states_correct": 438
+        },
+        "both_new": {
+          "stories": 48,
+          "invalid": 8,
+          "whole_states_correct": 40
+        },
+        "familiar": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "lexical": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "long": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_both": {
+          "stories": 48,
+          "invalid": 14,
+          "whole_states_correct": 34
+        },
+        "old_familiar": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_long": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_order": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_wording": {
+          "stories": 48,
+          "invalid": 12,
+          "whole_states_correct": 36
+        },
+        "syntax": {
+          "stories": 48,
+          "invalid": 8,
+          "whole_states_correct": 40
+        }
+      },
+      "baseline_states": {
+        "overall": {
+          "stories": 480,
+          "invalid": 44,
+          "whole_states_correct": 324
+        },
+        "both_new": {
+          "stories": 48,
+          "invalid": 10,
+          "whole_states_correct": 0
+        },
+        "familiar": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "lexical": {
+          "stories": 48,
+          "invalid": 12,
+          "whole_states_correct": 0
+        },
+        "long": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_both": {
+          "stories": 48,
+          "invalid": 10,
+          "whole_states_correct": 22
+        },
+        "old_familiar": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_long": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_order": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 48
+        },
+        "old_wording": {
+          "stories": 48,
+          "invalid": 12,
+          "whole_states_correct": 24
+        },
+        "syntax": {
+          "stories": 48,
+          "invalid": 0,
+          "whole_states_correct": 38
+        }
+      },
+      "memory": [
+        {
+          "label": "before_training",
+          "before": {
+            "tensor_bytes": 11405824,
+            "driver_bytes": 71204864
+          },
+          "after": {
+            "tensor_bytes": 11405824,
+            "driver_bytes": 54427648
+          }
+        },
+        {
+          "label": "after_training",
+          "before": {
+            "tensor_bytes": 11405824,
+            "driver_bytes": 227000320
+          },
+          "after": {
+            "tensor_bytes": 11405824,
+            "driver_bytes": 84393984
+          }
+        },
+        {
+          "label": "after_model_release",
+          "before": {
+            "tensor_bytes": 0,
+            "driver_bytes": 219447296
+          },
+          "after": {
+            "tensor_bytes": 0,
+            "driver_bytes": 85229568
+          }
+        }
+      ],
+      "full_reload_matches": true
+    }
+  ],
+  "improvement_passed": false,
+  "reliability_passed": false,
+  "final_test_read": false,
+  "verified": "Source/data/output hashes, dataset regeneration, exact event batch exposure, Adam counters, field/story scores and full tracker replay. Workers regenerated all development triples/answers after reload; reporter replays saved triples."
+}

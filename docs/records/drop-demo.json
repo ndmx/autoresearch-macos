@@ -1,0 +1,138 @@
+{
+  "kind": "learned_model_predictions",
+  "scope": "Legal canonical stories only; no semantic legality validation",
+  "columns": [
+    "Leo",
+    "Maya",
+    "key"
+  ],
+  "history": [
+    {
+      "previous": [
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "event": "Maya moves to the kitchen.",
+      "state": [
+        "unknown",
+        "kitchen",
+        "unknown"
+      ],
+      "answer": "unknown"
+    },
+    {
+      "previous": [
+        "unknown",
+        "kitchen",
+        "unknown"
+      ],
+      "event": "Leo moves to the garden.",
+      "state": [
+        "garden",
+        "kitchen",
+        "unknown"
+      ],
+      "answer": "unknown"
+    },
+    {
+      "previous": [
+        "garden",
+        "kitchen",
+        "unknown"
+      ],
+      "event": "The key is in the kitchen.",
+      "state": [
+        "garden",
+        "kitchen",
+        "kitchen"
+      ],
+      "answer": "kitchen"
+    },
+    {
+      "previous": [
+        "garden",
+        "kitchen",
+        "kitchen"
+      ],
+      "event": "Maya picks up the key.",
+      "state": [
+        "garden",
+        "kitchen",
+        "Maya"
+      ],
+      "answer": "kitchen"
+    },
+    {
+      "previous": [
+        "garden",
+        "kitchen",
+        "Maya"
+      ],
+      "event": "Maya moves to the garden.",
+      "state": [
+        "garden",
+        "garden",
+        "Maya"
+      ],
+      "answer": "garden"
+    },
+    {
+      "previous": [
+        "garden",
+        "garden",
+        "Maya"
+      ],
+      "event": "Maya drops the key.",
+      "state": [
+        "garden",
+        "garden",
+        "garden"
+      ],
+      "answer": "garden"
+    },
+    {
+      "previous": [
+        "garden",
+        "garden",
+        "garden"
+      ],
+      "event": "Maya moves to the hall.",
+      "state": [
+        "garden",
+        "hall",
+        "garden"
+      ],
+      "answer": "garden"
+    },
+    {
+      "previous": [
+        "garden",
+        "hall",
+        "garden"
+      ],
+      "event": "Leo picks up the key.",
+      "state": [
+        "garden",
+        "hall",
+        "Leo"
+      ],
+      "answer": "garden"
+    },
+    {
+      "previous": [
+        "garden",
+        "hall",
+        "Leo"
+      ],
+      "event": "Leo moves to the kitchen.",
+      "state": [
+        "kitchen",
+        "hall",
+        "Leo"
+      ],
+      "answer": "kitchen"
+    }
+  ],
+  "answer": "kitchen"
+}

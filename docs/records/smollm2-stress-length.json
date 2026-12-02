@@ -1,0 +1,3135 @@
+{
+  "status": "completed",
+  "run": "smollm2-stress-length-20260926T022329Z",
+  "stage": "length",
+  "data_sha256": "8bfe619d175ebf79d4c3b0315f3fc1517f701ce0dd884918dd027b89f741a6d4",
+  "source_sha256": "1a74a2e30e7a13f34c21ceccd5952c026c5fab9e44c683cba6decbf9ee764222",
+  "protocol_sha256": "7ea16f87c1df7377f280e4f3fabef96f0f0d5ab897ff930df2cf82b0718d7b95",
+  "seeds": {
+    "42": {
+      "source_run": "smollm2-lora-extend-seed42-pilot-20260926T013831Z-1ef19d",
+      "adapter_sha256": "a1c82670be6cbbbd023c06114849febd2cc2ce529e18311ac262e0af9fbf8194",
+      "weights_before": "8a8879d3854c2b33f3b8c2cd2804c5d83bea89d73ec970c1befcbbceca71ed09",
+      "weights_after": "8a8879d3854c2b33f3b8c2cd2804c5d83bea89d73ec970c1befcbbceca71ed09",
+      "outputs_sha256": "1b1ea6a76a80f41f5de6d7587f324d9ae6f2b47da997090b9e6b53ee0c8311f6",
+      "outputs": [
+        {
+          "case_id": "length0-4-key",
+          "pair": "length0",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWhere is the key now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "office",
+            "bedroom",
+            "bathroom"
+          ],
+          "condition": "4",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 4,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 97
+        },
+        {
+          "case_id": "length0-4-key",
+          "pair": "length0",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWho is carrying the key now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Nora",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 4,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 102
+        },
+        {
+          "case_id": "length0-8-key",
+          "pair": "length0",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWhere is the key now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "office",
+            "bedroom",
+            "bathroom"
+          ],
+          "condition": "8",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 8,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 127
+        },
+        {
+          "case_id": "length0-8-key",
+          "pair": "length0",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWho is carrying the key now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Nora",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Sam",
+          "token_ids": [
+            22750,
+            2
+          ],
+          "prompt_tokens": 132
+        },
+        {
+          "case_id": "length0-16-key",
+          "pair": "length0",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWhere is the key now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "office",
+            "bedroom",
+            "bathroom"
+          ],
+          "condition": "16",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 16,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 187
+        },
+        {
+          "case_id": "length0-16-key",
+          "pair": "length0",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWho is carrying the key now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Nora",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Sam",
+          "token_ids": [
+            22750,
+            2
+          ],
+          "prompt_tokens": 192
+        },
+        {
+          "case_id": "length1-4-book",
+          "pair": "length1",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWhere is the book now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "kitchen",
+            "garden",
+            "office"
+          ],
+          "condition": "4",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 4,
+          "completion": "office",
+          "token_ids": [
+            38308,
+            2
+          ],
+          "prompt_tokens": 94
+        },
+        {
+          "case_id": "length1-4-book",
+          "pair": "length1",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Ben",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 4,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 99
+        },
+        {
+          "case_id": "length1-8-book",
+          "pair": "length1",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWhere is the book now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "kitchen",
+            "garden",
+            "office"
+          ],
+          "condition": "8",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 8,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 122
+        },
+        {
+          "case_id": "length1-8-book",
+          "pair": "length1",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Ben",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 127
+        },
+        {
+          "case_id": "length1-16-book",
+          "pair": "length1",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWhere is the book now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "kitchen",
+            "garden",
+            "office"
+          ],
+          "condition": "16",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 16,
+          "completion": "kitchen",
+          "token_ids": [
+            14838,
+            7554,
+            2
+          ],
+          "prompt_tokens": 178
+        },
+        {
+          "case_id": "length1-16-book",
+          "pair": "length1",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Ben",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 183
+        },
+        {
+          "case_id": "length2-4-ball",
+          "pair": "length2",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "bathroom",
+            "bedroom",
+            "garden"
+          ],
+          "condition": "4",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 4,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 97
+        },
+        {
+          "case_id": "length2-4-ball",
+          "pair": "length2",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ava",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 4,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 102
+        },
+        {
+          "case_id": "length2-8-ball",
+          "pair": "length2",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "bathroom",
+            "bedroom",
+            "garden"
+          ],
+          "condition": "8",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 8,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 127
+        },
+        {
+          "case_id": "length2-8-ball",
+          "pair": "length2",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ava",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Sam",
+          "token_ids": [
+            22750,
+            2
+          ],
+          "prompt_tokens": 132
+        },
+        {
+          "case_id": "length2-16-ball",
+          "pair": "length2",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "bathroom",
+            "bedroom",
+            "garden"
+          ],
+          "condition": "16",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 16,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 187
+        },
+        {
+          "case_id": "length2-16-ball",
+          "pair": "length2",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ava",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Sam",
+          "token_ids": [
+            22750,
+            2
+          ],
+          "prompt_tokens": 192
+        },
+        {
+          "case_id": "length3-4-coin",
+          "pair": "length3",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "office",
+          "choices": [
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "condition": "4",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 4,
+          "completion": "office",
+          "token_ids": [
+            38308,
+            2
+          ],
+          "prompt_tokens": 94
+        },
+        {
+          "case_id": "length3-4-coin",
+          "pair": "length3",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 4,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 99
+        },
+        {
+          "case_id": "length3-8-coin",
+          "pair": "length3",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "office",
+          "choices": [
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "condition": "8",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 8,
+          "completion": "office",
+          "token_ids": [
+            38308,
+            2
+          ],
+          "prompt_tokens": 122
+        },
+        {
+          "case_id": "length3-8-coin",
+          "pair": "length3",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 127
+        },
+        {
+          "case_id": "length3-16-coin",
+          "pair": "length3",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "office",
+          "choices": [
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "condition": "16",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 16,
+          "completion": "office",
+          "token_ids": [
+            38308,
+            2
+          ],
+          "prompt_tokens": 178
+        },
+        {
+          "case_id": "length3-16-coin",
+          "pair": "length3",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 183
+        },
+        {
+          "case_id": "length4-4-ball",
+          "pair": "length4",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bedroom",
+            "garden",
+            "kitchen"
+          ],
+          "condition": "4",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 4,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 98
+        },
+        {
+          "case_id": "length4-4-ball",
+          "pair": "length4",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 4,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 103
+        },
+        {
+          "case_id": "length4-8-ball",
+          "pair": "length4",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bedroom",
+            "garden",
+            "kitchen"
+          ],
+          "condition": "8",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 8,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 126
+        },
+        {
+          "case_id": "length4-8-ball",
+          "pair": "length4",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Ava",
+          "token_ids": [
+            49,
+            8042,
+            2
+          ],
+          "prompt_tokens": 131
+        },
+        {
+          "case_id": "length4-16-ball",
+          "pair": "length4",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bedroom",
+            "garden",
+            "kitchen"
+          ],
+          "condition": "16",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 16,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 182
+        },
+        {
+          "case_id": "length4-16-ball",
+          "pair": "length4",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Ava",
+          "token_ids": [
+            49,
+            8042,
+            2
+          ],
+          "prompt_tokens": 187
+        },
+        {
+          "case_id": "length5-4-book",
+          "pair": "length5",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWhere is the book now? Reply with only the room name.",
+          "answer": "kitchen",
+          "choices": [
+            "bedroom",
+            "kitchen",
+            "hall"
+          ],
+          "condition": "4",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 4,
+          "completion": "kitchen",
+          "token_ids": [
+            14838,
+            7554,
+            2
+          ],
+          "prompt_tokens": 94
+        },
+        {
+          "case_id": "length5-4-book",
+          "pair": "length5",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Ava",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 4,
+          "completion": "Ava",
+          "token_ids": [
+            49,
+            8042,
+            2
+          ],
+          "prompt_tokens": 99
+        },
+        {
+          "case_id": "length5-8-book",
+          "pair": "length5",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWhere is the book now? Reply with only the room name.",
+          "answer": "kitchen",
+          "choices": [
+            "bedroom",
+            "kitchen",
+            "hall"
+          ],
+          "condition": "8",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 8,
+          "completion": "kitchen",
+          "token_ids": [
+            14838,
+            7554,
+            2
+          ],
+          "prompt_tokens": 122
+        },
+        {
+          "case_id": "length5-8-book",
+          "pair": "length5",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Ava",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Ava",
+          "token_ids": [
+            49,
+            8042,
+            2
+          ],
+          "prompt_tokens": 127
+        },
+        {
+          "case_id": "length5-16-book",
+          "pair": "length5",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWhere is the book now? Reply with only the room name.",
+          "answer": "kitchen",
+          "choices": [
+            "bedroom",
+            "kitchen",
+            "hall"
+          ],
+          "condition": "16",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 16,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 178
+        },
+        {
+          "case_id": "length5-16-book",
+          "pair": "length5",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Ava",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Ava",
+          "token_ids": [
+            49,
+            8042,
+            2
+          ],
+          "prompt_tokens": 183
+        },
+        {
+          "case_id": "length6-4-coin",
+          "pair": "length6",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "bathroom",
+          "choices": [
+            "hall",
+            "bathroom",
+            "office"
+          ],
+          "condition": "4",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 4,
+          "completion": "bathroom",
+          "token_ids": [
+            19158,
+            3066,
+            2
+          ],
+          "prompt_tokens": 100
+        },
+        {
+          "case_id": "length6-4-coin",
+          "pair": "length6",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Maya",
+            "Ava",
+            "Nora",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 4,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 105
+        },
+        {
+          "case_id": "length6-8-coin",
+          "pair": "length6",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "bathroom",
+          "choices": [
+            "hall",
+            "bathroom",
+            "office"
+          ],
+          "condition": "8",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 8,
+          "completion": "bathroom",
+          "token_ids": [
+            19158,
+            3066,
+            2
+          ],
+          "prompt_tokens": 128
+        },
+        {
+          "case_id": "length6-8-coin",
+          "pair": "length6",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Maya",
+            "Ava",
+            "Nora",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 8,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 133
+        },
+        {
+          "case_id": "length6-16-coin",
+          "pair": "length6",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "bathroom",
+          "choices": [
+            "hall",
+            "bathroom",
+            "office"
+          ],
+          "condition": "16",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 16,
+          "completion": "bathroom",
+          "token_ids": [
+            19158,
+            3066,
+            2
+          ],
+          "prompt_tokens": 184
+        },
+        {
+          "case_id": "length6-16-coin",
+          "pair": "length6",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Maya",
+            "Ava",
+            "Nora",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 16,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 189
+        },
+        {
+          "case_id": "length7-4-hat",
+          "pair": "length7",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWhere is the hat now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bathroom",
+            "garden",
+            "office"
+          ],
+          "condition": "4",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 4,
+          "completion": "office",
+          "token_ids": [
+            38308,
+            2
+          ],
+          "prompt_tokens": 93
+        },
+        {
+          "case_id": "length7-4-hat",
+          "pair": "length7",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+          "answer": "Ben",
+          "choices": [
+            "Sam",
+            "Ben",
+            "Ava",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 4,
+          "completion": "Ben",
+          "token_ids": [
+            14414,
+            2
+          ],
+          "prompt_tokens": 98
+        },
+        {
+          "case_id": "length7-8-hat",
+          "pair": "length7",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWhere is the hat now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bathroom",
+            "garden",
+            "office"
+          ],
+          "condition": "8",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 8,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 119
+        },
+        {
+          "case_id": "length7-8-hat",
+          "pair": "length7",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+          "answer": "Ben",
+          "choices": [
+            "Sam",
+            "Ben",
+            "Ava",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Ben",
+          "token_ids": [
+            14414,
+            2
+          ],
+          "prompt_tokens": 124
+        },
+        {
+          "case_id": "length7-16-hat",
+          "pair": "length7",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWhere is the hat now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bathroom",
+            "garden",
+            "office"
+          ],
+          "condition": "16",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 16,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 171
+        },
+        {
+          "case_id": "length7-16-hat",
+          "pair": "length7",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+          "answer": "Ben",
+          "choices": [
+            "Sam",
+            "Ben",
+            "Ava",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Ben",
+          "token_ids": [
+            14414,
+            2
+          ],
+          "prompt_tokens": 176
+        }
+      ]
+    },
+    "43": {
+      "source_run": "smollm2-lora-extend-seed43-pilot-20260926T014109Z-094e30",
+      "adapter_sha256": "9f46c636a2c1c29f49d97148d2c8641592b7dc9983661594044d68cfc7a18f42",
+      "weights_before": "e3c8325482cc71a902fc2d051ee3bb489f9f66e95bc32b03dcdbed5e9bec3f6c",
+      "weights_after": "e3c8325482cc71a902fc2d051ee3bb489f9f66e95bc32b03dcdbed5e9bec3f6c",
+      "outputs_sha256": "066fe6f7e476e88252beedfe6e463e93f2eff43a2be875abc3a65e7f9a37eed3",
+      "outputs": [
+        {
+          "case_id": "length0-4-key",
+          "pair": "length0",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWhere is the key now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "office",
+            "bedroom",
+            "bathroom"
+          ],
+          "condition": "4",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 4,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 97
+        },
+        {
+          "case_id": "length0-4-key",
+          "pair": "length0",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWho is carrying the key now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Nora",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 4,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 102
+        },
+        {
+          "case_id": "length0-8-key",
+          "pair": "length0",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWhere is the key now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "office",
+            "bedroom",
+            "bathroom"
+          ],
+          "condition": "8",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 8,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 127
+        },
+        {
+          "case_id": "length0-8-key",
+          "pair": "length0",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWho is carrying the key now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Nora",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 8,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 132
+        },
+        {
+          "case_id": "length0-16-key",
+          "pair": "length0",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWhere is the key now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "office",
+            "bedroom",
+            "bathroom"
+          ],
+          "condition": "16",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 16,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 187
+        },
+        {
+          "case_id": "length0-16-key",
+          "pair": "length0",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Nora, Sam, and Leo are in the office. Nora is carrying the key and the hat. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam hands the key to Nora. Nora walks to the bathroom. Nora walks to the office. Nora hands the key to Sam. Sam walks to the bedroom. Sam puts the key down in the bedroom. Leo walks to the bathroom.\nWho is carrying the key now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Nora",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length0",
+          "object": "key",
+          "primary": true,
+          "event_count": 16,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 192
+        },
+        {
+          "case_id": "length1-4-book",
+          "pair": "length1",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWhere is the book now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "kitchen",
+            "garden",
+            "office"
+          ],
+          "condition": "4",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 4,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 94
+        },
+        {
+          "case_id": "length1-4-book",
+          "pair": "length1",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Ben",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 4,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 99
+        },
+        {
+          "case_id": "length1-8-book",
+          "pair": "length1",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWhere is the book now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "kitchen",
+            "garden",
+            "office"
+          ],
+          "condition": "8",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 8,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 122
+        },
+        {
+          "case_id": "length1-8-book",
+          "pair": "length1",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Ben",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 127
+        },
+        {
+          "case_id": "length1-16-book",
+          "pair": "length1",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWhere is the book now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "kitchen",
+            "garden",
+            "office"
+          ],
+          "condition": "16",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 16,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 178
+        },
+        {
+          "case_id": "length1-16-book",
+          "pair": "length1",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Ben are in the kitchen. Maya is carrying the book and the ball. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora hands the book to Maya. Maya walks to the office. Maya walks to the kitchen. Maya hands the book to Nora. Nora walks to the garden. Ben walks to the office. Maya walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Ben",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length1",
+          "object": "book",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 183
+        },
+        {
+          "case_id": "length2-4-ball",
+          "pair": "length2",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "bathroom",
+            "bedroom",
+            "garden"
+          ],
+          "condition": "4",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 4,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 97
+        },
+        {
+          "case_id": "length2-4-ball",
+          "pair": "length2",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ava",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 4,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 102
+        },
+        {
+          "case_id": "length2-8-ball",
+          "pair": "length2",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "bathroom",
+            "bedroom",
+            "garden"
+          ],
+          "condition": "8",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 8,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 127
+        },
+        {
+          "case_id": "length2-8-ball",
+          "pair": "length2",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ava",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 8,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 132
+        },
+        {
+          "case_id": "length2-16-ball",
+          "pair": "length2",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "bedroom",
+          "choices": [
+            "bathroom",
+            "bedroom",
+            "garden"
+          ],
+          "condition": "16",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 16,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 187
+        },
+        {
+          "case_id": "length2-16-ball",
+          "pair": "length2",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ava, Sam, and Leo are in the bathroom. Ava is carrying the ball and the hat. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam hands the ball to Ava. Ava walks to the garden. Ava walks to the bathroom. Ava hands the ball to Sam. Sam walks to the bedroom. Sam puts the ball down in the bedroom. Leo walks to the garden.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ava",
+            "Sam",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length2",
+          "object": "ball",
+          "primary": true,
+          "event_count": 16,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 192
+        },
+        {
+          "case_id": "length3-4-coin",
+          "pair": "length3",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "office",
+          "choices": [
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "condition": "4",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 4,
+          "completion": "office",
+          "token_ids": [
+            38308,
+            2
+          ],
+          "prompt_tokens": 94
+        },
+        {
+          "case_id": "length3-4-coin",
+          "pair": "length3",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 4,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 99
+        },
+        {
+          "case_id": "length3-8-coin",
+          "pair": "length3",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "office",
+          "choices": [
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "condition": "8",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 8,
+          "completion": "office",
+          "token_ids": [
+            38308,
+            2
+          ],
+          "prompt_tokens": 122
+        },
+        {
+          "case_id": "length3-8-coin",
+          "pair": "length3",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 127
+        },
+        {
+          "case_id": "length3-16-coin",
+          "pair": "length3",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "office",
+          "choices": [
+            "hall",
+            "office",
+            "kitchen"
+          ],
+          "condition": "16",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 16,
+          "completion": "office",
+          "token_ids": [
+            38308,
+            2
+          ],
+          "prompt_tokens": 178
+        },
+        {
+          "case_id": "length3-16-coin",
+          "pair": "length3",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Nora, and Sam are in the hall. Maya is carrying the coin and the book. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora hands the coin to Maya. Maya walks to the kitchen. Maya walks to the hall. Maya hands the coin to Nora. Nora walks to the office. Sam walks to the kitchen. Maya walks to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "Nora",
+          "choices": [
+            "Maya",
+            "Nora",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length3",
+          "object": "coin",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Nora",
+          "token_ids": [
+            62,
+            7138,
+            2
+          ],
+          "prompt_tokens": 183
+        },
+        {
+          "case_id": "length4-4-ball",
+          "pair": "length4",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bedroom",
+            "garden",
+            "kitchen"
+          ],
+          "condition": "4",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 4,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 98
+        },
+        {
+          "case_id": "length4-4-ball",
+          "pair": "length4",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 4,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 103
+        },
+        {
+          "case_id": "length4-8-ball",
+          "pair": "length4",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bedroom",
+            "garden",
+            "kitchen"
+          ],
+          "condition": "8",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 8,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 126
+        },
+        {
+          "case_id": "length4-8-ball",
+          "pair": "length4",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Ava",
+          "token_ids": [
+            49,
+            8042,
+            2
+          ],
+          "prompt_tokens": 131
+        },
+        {
+          "case_id": "length4-16-ball",
+          "pair": "length4",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWhere is the ball now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bedroom",
+            "garden",
+            "kitchen"
+          ],
+          "condition": "16",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 16,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 182
+        },
+        {
+          "case_id": "length4-16-ball",
+          "pair": "length4",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Sam are in the bedroom. Ben is carrying the ball and the hat. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava hands the ball to Ben. Ben walks to the kitchen. Ben walks to the bedroom. Ben hands the ball to Ava. Ava walks to the garden. Ava puts the ball down in the garden. Sam walks to the kitchen.\nWho is carrying the ball now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Sam",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length4",
+          "object": "ball",
+          "primary": true,
+          "event_count": 16,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 187
+        },
+        {
+          "case_id": "length5-4-book",
+          "pair": "length5",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWhere is the book now? Reply with only the room name.",
+          "answer": "kitchen",
+          "choices": [
+            "bedroom",
+            "kitchen",
+            "hall"
+          ],
+          "condition": "4",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 4,
+          "completion": "kitchen",
+          "token_ids": [
+            14838,
+            7554,
+            2
+          ],
+          "prompt_tokens": 94
+        },
+        {
+          "case_id": "length5-4-book",
+          "pair": "length5",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Ava",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 4,
+          "completion": "Ava",
+          "token_ids": [
+            49,
+            8042,
+            2
+          ],
+          "prompt_tokens": 99
+        },
+        {
+          "case_id": "length5-8-book",
+          "pair": "length5",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWhere is the book now? Reply with only the room name.",
+          "answer": "kitchen",
+          "choices": [
+            "bedroom",
+            "kitchen",
+            "hall"
+          ],
+          "condition": "8",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 8,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 122
+        },
+        {
+          "case_id": "length5-8-book",
+          "pair": "length5",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Ava",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Ava",
+          "token_ids": [
+            49,
+            8042,
+            2
+          ],
+          "prompt_tokens": 127
+        },
+        {
+          "case_id": "length5-16-book",
+          "pair": "length5",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWhere is the book now? Reply with only the room name.",
+          "answer": "kitchen",
+          "choices": [
+            "bedroom",
+            "kitchen",
+            "hall"
+          ],
+          "condition": "16",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 16,
+          "completion": "bedroom",
+          "token_ids": [
+            5776,
+            3066,
+            2
+          ],
+          "prompt_tokens": 178
+        },
+        {
+          "case_id": "length5-16-book",
+          "pair": "length5",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Ben, Ava, and Leo are in the bedroom. Ben is carrying the book and the hat. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava hands the book to Ben. Ben walks to the hall. Ben walks to the bedroom. Ben hands the book to Ava. Ava walks to the kitchen. Leo walks to the hall. Ben walks to the hall.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+          "answer": "Ava",
+          "choices": [
+            "Ben",
+            "Ava",
+            "Leo",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length5",
+          "object": "book",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Ava",
+          "token_ids": [
+            49,
+            8042,
+            2
+          ],
+          "prompt_tokens": 183
+        },
+        {
+          "case_id": "length6-4-coin",
+          "pair": "length6",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "bathroom",
+          "choices": [
+            "hall",
+            "bathroom",
+            "office"
+          ],
+          "condition": "4",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 4,
+          "completion": "bathroom",
+          "token_ids": [
+            19158,
+            3066,
+            2
+          ],
+          "prompt_tokens": 100
+        },
+        {
+          "case_id": "length6-4-coin",
+          "pair": "length6",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Maya",
+            "Ava",
+            "Nora",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 4,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 105
+        },
+        {
+          "case_id": "length6-8-coin",
+          "pair": "length6",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "bathroom",
+          "choices": [
+            "hall",
+            "bathroom",
+            "office"
+          ],
+          "condition": "8",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 8,
+          "completion": "bathroom",
+          "token_ids": [
+            19158,
+            3066,
+            2
+          ],
+          "prompt_tokens": 128
+        },
+        {
+          "case_id": "length6-8-coin",
+          "pair": "length6",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Maya",
+            "Ava",
+            "Nora",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 8,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 133
+        },
+        {
+          "case_id": "length6-16-coin",
+          "pair": "length6",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWhere is the coin now? Reply with only the room name.",
+          "answer": "bathroom",
+          "choices": [
+            "hall",
+            "bathroom",
+            "office"
+          ],
+          "condition": "16",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 16,
+          "completion": "bathroom",
+          "token_ids": [
+            19158,
+            3066,
+            2
+          ],
+          "prompt_tokens": 184
+        },
+        {
+          "case_id": "length6-16-coin",
+          "pair": "length6",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Maya, Ava, and Nora are in the hall. Maya is carrying the coin and the cup. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava hands the coin to Maya. Maya walks to the office. Maya walks to the hall. Maya hands the coin to Ava. Ava walks to the bathroom. Ava puts the coin down in the bathroom. Nora walks to the office.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+          "answer": "nobody",
+          "choices": [
+            "Maya",
+            "Ava",
+            "Nora",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length6",
+          "object": "coin",
+          "primary": true,
+          "event_count": 16,
+          "completion": "nobody",
+          "token_ids": [
+            32870,
+            1043,
+            2
+          ],
+          "prompt_tokens": 189
+        },
+        {
+          "case_id": "length7-4-hat",
+          "pair": "length7",
+          "task": "location",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWhere is the hat now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bathroom",
+            "garden",
+            "office"
+          ],
+          "condition": "4",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 4,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 93
+        },
+        {
+          "case_id": "length7-4-hat",
+          "pair": "length7",
+          "task": "holder",
+          "category": "4",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+          "answer": "Ben",
+          "choices": [
+            "Sam",
+            "Ben",
+            "Ava",
+            "nobody"
+          ],
+          "condition": "4",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 4,
+          "completion": "Ben",
+          "token_ids": [
+            14414,
+            2
+          ],
+          "prompt_tokens": 98
+        },
+        {
+          "case_id": "length7-8-hat",
+          "pair": "length7",
+          "task": "location",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWhere is the hat now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bathroom",
+            "garden",
+            "office"
+          ],
+          "condition": "8",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 8,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 119
+        },
+        {
+          "case_id": "length7-8-hat",
+          "pair": "length7",
+          "task": "holder",
+          "category": "8",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+          "answer": "Ben",
+          "choices": [
+            "Sam",
+            "Ben",
+            "Ava",
+            "nobody"
+          ],
+          "condition": "8",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 8,
+          "completion": "Ben",
+          "token_ids": [
+            14414,
+            2
+          ],
+          "prompt_tokens": 124
+        },
+        {
+          "case_id": "length7-16-hat",
+          "pair": "length7",
+          "task": "location",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWhere is the hat now? Reply with only the room name.",
+          "answer": "garden",
+          "choices": [
+            "bathroom",
+            "garden",
+            "office"
+          ],
+          "condition": "16",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 16,
+          "completion": "garden",
+          "token_ids": [
+            22456,
+            264,
+            2
+          ],
+          "prompt_tokens": 171
+        },
+        {
+          "case_id": "length7-16-hat",
+          "pair": "length7",
+          "task": "holder",
+          "category": "16",
+          "entity_group": "shared",
+          "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+          "prompt": "Sam, Ben, and Ava are in the bathroom. Sam is carrying the hat and the coin. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben hands the hat to Sam. Sam walks to the office. Sam walks to the bathroom. Sam hands the hat to Ben. Ben walks to the garden. Ava walks to the office. Sam walks to the office.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+          "answer": "Ben",
+          "choices": [
+            "Sam",
+            "Ben",
+            "Ava",
+            "nobody"
+          ],
+          "condition": "16",
+          "group": "length7",
+          "object": "hat",
+          "primary": true,
+          "event_count": 16,
+          "completion": "Ben",
+          "token_ids": [
+            14414,
+            2
+          ],
+          "prompt_tokens": 176
+        }
+      ]
+    }
+  },
+  "memory": [
+    {
+      "driver": 4383014912,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4401217536,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4411785216,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4414095360,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4490002432,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4545118208,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4546314240,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4547641344,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4549640192,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4549640192,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4553818112,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4558225408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4559470592,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4560863232,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4562944000,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4565336064,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4569628672,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4569628672,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4569661440,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4569661440,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4569661440,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4569661440,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4569661440,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4569661440,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4570972160,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4572463104,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4574609408,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4576985088,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4581376000,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4586061824,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4587208704,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4587208704,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4589109248,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4591124480,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4594991104,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4599021568,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4594827264,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4594827264,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4594827264,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4594827264,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4599021568,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    },
+    {
+      "driver": 4615847936,
+      "rss": 3808329728,
+      "swap": 2376398274.56
+    }
+  ],
+  "swap_before": 2376398274.56,
+  "seconds": 42.98227479099296,
+  "swap_after": 2376398274.56
+}

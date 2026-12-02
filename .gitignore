@@ -18,3 +18,18 @@ AGENTS.md
 
 # Experimental code/artifacts
 dev/
+
+# Local corpora and tokenizer cache
+data/
+
+# Reconstructed baseline snapshots, logs, and trained weights
+runs/
+*.pt
+
+# Locally supplied Bible source files
+/kjv.csv
+/EN-English/
+.DS_Store
+
+# Preserve repository-specific session guidance
+!/AGENTS.md

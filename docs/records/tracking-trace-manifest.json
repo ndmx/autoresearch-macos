@@ -1,0 +1,25 @@
+{
+  "name": "tracking-traces-v1",
+  "examples": 672,
+  "steps_per_story": 5,
+  "source_sha256": {
+    "manifest.json": "00fc6f58672e7be876284e8fb9723bfddb52ecb475641ba789fe9e632e7e173f",
+    "train.jsonl": "3a273fa37e8f43d86825f5e4f715431e180d119afcf9a741b1679d8f47823d9c",
+    "dev.jsonl": "7228a0e4a3c1ab49fb458d16cdc6ff1107504218484afc73a647e88fc4b353c6"
+  },
+  "files_sha256": {
+    "train.audit.jsonl": "d0c0b195705f727307fada5633f091f5a2f95f1911128a1e0bcc36b4a2c3bbfd",
+    "train.messages.jsonl": "694f487d8b84eb46f53033c720bdae9784dca26893fe7e3191cbfce0c3abf3a0"
+  },
+  "code_sha256": {
+    "tracking_trace.py": "a252ffdb2d6c5b4ebfca71f6e927a9223350154abe70affa83f157e547565be5",
+    "scripts/build_tracking_trace_pack.py": "1ec0be56dbc051cbe15f3e6ab8263496840ed2ec47f6a3dab298b53c38ef130e",
+    "lessons/mini_world.py": "107b255c9a68a3d4132344c6f6e319ede37cd0c4cb511a3610e34331046ede87"
+  },
+  "final_test_read": false,
+  "limitations": [
+    "Same full training stories, longer simulator targets",
+    "Two-person five-event carrier pilot; no new difficulty or gold trace injected at inference",
+    "Prefix states can repeat across stories; evaluation units remain whole held-out stories"
+  ]
+}

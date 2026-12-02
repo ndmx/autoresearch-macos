@@ -1,0 +1,32 @@
+{
+  "steps": 2,
+  "reload_predictions_match": true,
+  "reload_examples": 12,
+  "evaluated_counts": {
+    "train": 4,
+    "dev": 12
+  },
+  "preflight": {
+    "train": {
+      "examples": 3360,
+      "max_prompt_tokens": 79,
+      "max_training_tokens": 93,
+      "max_target_tokens": 16
+    },
+    "dev": {
+      "examples": 3360,
+      "max_prompt_tokens": 79,
+      "max_training_tokens": 93,
+      "max_target_tokens": 16
+    }
+  },
+  "run": "tracking-transition-20260925T122657Z-d5b190",
+  "tests_passed": 86,
+  "hashes_verified": true,
+  "max_sampled_driver_bytes": 1342488576,
+  "end_memory": {
+    "tensor_bytes": 0,
+    "driver_bytes": 184860672
+  },
+  "limitation": "Untrained outputs invalid, so neural smoke stops at first event; five-step routing is verified by unit tests. Not learning evidence."
+}

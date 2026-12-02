@@ -1,0 +1,186 @@
+{
+  "points": [
+    {
+      "label": "startup",
+      "stage": "startup",
+      "seconds": 0.0005771249998360872,
+      "tensor_bytes": 0,
+      "driver_bytes": 393216
+    },
+    {
+      "label": "fresh_model",
+      "stage": "startup",
+      "seconds": 0.2050468750530854,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 59244544
+    },
+    {
+      "label": "after_initial_evaluation",
+      "stage": "initial_untrained_evaluation",
+      "seconds": 29.94990029197652,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 11679940608
+    },
+    {
+      "label": "after_training_50",
+      "stage": "training_probe",
+      "seconds": 48.86191029206384,
+      "tensor_bytes": 76393728,
+      "driver_bytes": 13195755520
+    },
+    {
+      "label": "after_training_100",
+      "stage": "training_probe",
+      "seconds": 59.220737499999814,
+      "tensor_bytes": 76086528,
+      "driver_bytes": 13280346112
+    },
+    {
+      "label": "after_training_150",
+      "stage": "training_probe",
+      "seconds": 62.866198042058386,
+      "tensor_bytes": 76082432,
+      "driver_bytes": 13454639104
+    },
+    {
+      "label": "after_training_200",
+      "stage": "training_probe",
+      "seconds": 65.73605433304328,
+      "tensor_bytes": 76332288,
+      "driver_bytes": 13523845120
+    },
+    {
+      "label": "after_training_empty_cache_live_optimizer",
+      "stage": "training_probe",
+      "seconds": 66.15253737499006,
+      "tensor_bytes": 76332288,
+      "driver_bytes": 5957320704
+    },
+    {
+      "label": "optimizer_released",
+      "stage": "training_probe",
+      "seconds": 66.19245254201815,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 5957320704
+    },
+    {
+      "label": "optimizer_released_empty_cache",
+      "stage": "training_probe",
+      "seconds": 66.29377966700122,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 2685763584
+    },
+    {
+      "label": "trained_checkpoint_loaded",
+      "stage": "checkpoint_load",
+      "seconds": 66.36535954196006,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 2685763584
+    },
+    {
+      "label": "after_trained_evaluation_first",
+      "stage": "trained_evaluation_first",
+      "seconds": 69.31344745797105,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 5915377664
+    },
+    {
+      "label": "after_trained_evaluation_repeat",
+      "stage": "trained_evaluation_repeat_without_clear",
+      "seconds": 70.98595125006977,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 5766479872
+    },
+    {
+      "label": "after_evaluation_empty_cache",
+      "stage": "trained_evaluation_repeat_without_clear",
+      "seconds": 71.05422183300834,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 2494922752
+    },
+    {
+      "label": "after_trained_evaluation_post_clear",
+      "stage": "trained_evaluation_repeat_after_clear",
+      "seconds": 72.83279954199679,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 5766479872
+    },
+    {
+      "label": "second_model_reload_and_generation",
+      "stage": "second_model_reload",
+      "seconds": 72.98162391700316,
+      "tensor_bytes": 38267136,
+      "driver_bytes": 5766479872
+    },
+    {
+      "label": "all_models_deleted",
+      "stage": "cleanup",
+      "seconds": 73.02109916706104,
+      "tensor_bytes": 0,
+      "driver_bytes": 5766479872
+    },
+    {
+      "label": "all_models_deleted_empty_cache",
+      "stage": "cleanup",
+      "seconds": 73.08744745806325,
+      "tensor_bytes": 0,
+      "driver_bytes": 2444591104
+    }
+  ],
+  "training_probe_steps": 200,
+  "predictions_match_original_all_400_three_passes": true,
+  "final_test_read": false,
+  "elapsed_seconds": 73.08861862507183,
+  "torch": "2.6.0",
+  "python": "3.10.20 (main, Jun 23 2026, 15:45:03) [Clang 22.1.3 ]",
+  "limitations": [
+    "200 training updates, not a full 2000-update reproduction",
+    "Sampled synchronized allocations, not continuous peaks or physical resident memory",
+    "Forward hooks add synchronization and may affect timing",
+    "No checkpoint changes saved; temporary training only probes memory"
+  ],
+  "run": "mini-world-memory-20260925T092139Z-c2c6bc",
+  "source_run": "mini-world-train-20260925T091214Z-698bc1",
+  "stage_summary": {
+    "initial_untrained_evaluation": {
+      "samples": 200,
+      "shapes": 50,
+      "max_sampled_driver_bytes": 11680448512,
+      "max_sampled_tensor_bytes": 190452480
+    },
+    "training_probe": {
+      "samples": 400,
+      "shapes": 20,
+      "max_sampled_driver_bytes": 13530136576,
+      "max_sampled_tensor_bytes": 503727872
+    },
+    "trained_evaluation_first": {
+      "samples": 87,
+      "shapes": 27,
+      "max_sampled_driver_bytes": 5915377664,
+      "max_sampled_tensor_bytes": 187572992
+    },
+    "trained_evaluation_repeat_without_clear": {
+      "samples": 87,
+      "shapes": 27,
+      "max_sampled_driver_bytes": 5915377664,
+      "max_sampled_tensor_bytes": 187572992
+    },
+    "trained_evaluation_repeat_after_clear": {
+      "samples": 87,
+      "shapes": 27,
+      "max_sampled_driver_bytes": 5766479872,
+      "max_sampled_tensor_bytes": 187572992
+    }
+  },
+  "verification": {
+    "input_hashes": true,
+    "result_hash": true,
+    "final_test_absent": true
+  },
+  "failed_attempt": "mini-world-memory-20260925T092110Z-03b3c1: hook returned measurement dictionary instead of None; fixed and regression-tested before successful rerun",
+  "fresh_process_after_diagnostic": {
+    "tensor_bytes": 0,
+    "driver_bytes": 393216
+  }
+}

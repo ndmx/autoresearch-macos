@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-mlx-budget4096-direct-20260928T023740Z",
+  "sha256": "602a40a3d4d55cfec4981973a8224aca7c35ff3398dbc0474483bf6fc89fd886",
+  "correct": 12,
+  "total": 24,
+  "truncated": 0,
+  "seconds": 27.819783749990165,
+  "error": null
+}

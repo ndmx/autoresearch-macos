@@ -1,0 +1,158 @@
+{
+  "base_precision": "float32",
+  "padding_length": 256,
+  "padding_mode": "causal-right-padding-loss-mask-only",
+  "retry_of": "small-sft-pilot-20260926T093004Z",
+  "status": "completed",
+  "run": "small-sft-fp32-smoke-20260926T114638Z",
+  "phase": "smoke",
+  "seed": 42,
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "data_sha256": "2e801ae39c285b4ea84b462812bfeea108b0b89c273b4fdb4d87eecdc06f888c",
+  "source_sha256": "7cc99c4f09e8a99de601d58890b1f3cc1e54492f05ca193b9b1d0b35a30504fe",
+  "protocol_sha256": "f4ea0d462b879fe3d798cef590e82372901f840388fad2ab2420fd849d3379e2",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "peft": "0.14.0",
+    "accelerate": "1.4.0"
+  },
+  "swap_before": 2660635770.88,
+  "memory": [
+    {
+      "phase": "loaded",
+      "driver": 1485176832,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2826387456,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2859941888,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "step",
+      "driver": 2868379648,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2876768256,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "step",
+      "driver": 2916614144,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2920808448,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2920808448,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "step",
+      "driver": 2920808448,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2920808448,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2920808448,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "step",
+      "driver": 2920808448,
+      "rss": 1242513408,
+      "swap": 2660635770.88
+    }
+  ],
+  "checkpoints": {},
+  "exposure": {
+    "story": {
+      "examples": 4,
+      "input_tokens": 600,
+      "target_tokens": 412,
+      "padded_tokens": 1024
+    },
+    "tracking": {
+      "examples": 2,
+      "input_tokens": 194,
+      "target_tokens": 6,
+      "padded_tokens": 512
+    },
+    "instruction": {
+      "examples": 2,
+      "input_tokens": 74,
+      "target_tokens": 4,
+      "padded_tokens": 512
+    }
+  },
+  "trainable_parameters": 1638400,
+  "frozen_parameters": 361821120,
+  "base_before": "d1f2674614e630422f199203fce4604a674acea4d382da98706ca9e96ef016c2",
+  "adapter_before": "3ccffc71f07c7ac08b187a842ec796efdf5dcc874dce5d6400444f238420b262",
+  "base_after": "d1f2674614e630422f199203fce4604a674acea4d382da98706ca9e96ef016c2",
+  "adapter_after": "024943fd22d20e5077b34796d1afd04da165fc137d6d983eb602a11491d3e3d9",
+  "steps": 4,
+  "losses": [
+    {
+      "step": 1,
+      "loss": 1.617965817451477,
+      "lr": 3.3333333333333333e-06,
+      "grad_norm": 0.39963433146476746
+    },
+    {
+      "step": 2,
+      "loss": 1.589769959449768,
+      "lr": 6.666666666666667e-06,
+      "grad_norm": 6.399955749511719
+    },
+    {
+      "step": 3,
+      "loss": 0.9175485074520111,
+      "lr": 1e-05,
+      "grad_norm": 4.109145641326904
+    },
+    {
+      "step": 4,
+      "loss": 1.6165748238563538,
+      "lr": 1.3333333333333333e-05,
+      "grad_norm": 0.39340391755104065
+    }
+  ],
+  "stream_sha256": "cf879103a3114e4df6db2827713c9abc8af1cdd27b255b7896c47e7e15390bec",
+  "seconds": 6.93938029196579,
+  "swap_after": 2660635770.88
+}

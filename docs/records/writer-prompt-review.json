@@ -1,0 +1,235 @@
+{
+  "evaluation_sha256": "777c13727f4b1823c5fdd3c2c7ee486f490fa4b95c9cec96342949a9deb81d28",
+  "reviewer": "Codex,single unblinded review,not independent",
+  "baseline_review": "State/readability ratings reused only after exact message/completion equality; plan compliance reviewed for both arms.",
+  "ratings": {
+    "legacy": [
+      {
+        "id": "supply-0-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Refills before recipient drinks; sequence is physically consistent although drinking goes beyond supplied plan.",
+        "plan_compliant": false
+      },
+      {
+        "id": "supply-0-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Pours available cup for correct recipient.",
+        "plan_compliant": true
+      },
+      {
+        "id": "supply-1-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Refills then correct recipient receives cup.",
+        "plan_compliant": true
+      },
+      {
+        "id": "supply-1-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Pours existing cider to Joel.",
+        "plan_compliant": true
+      },
+      {
+        "id": "location-0-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves from correct attic, then explicitly transports object; extra action beyond plan.",
+        "plan_compliant": false
+      },
+      {
+        "id": "location-0-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves from moved bag then explicitly puts object in attic; extra move, not unexplained teleport.",
+        "plan_compliant": false
+      },
+      {
+        "id": "location-1-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves medal from correct attic; Joel subsequently transporting it is an extra action.",
+        "plan_compliant": false
+      },
+      {
+        "id": "location-1-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves from bag location and explicitly moves to attic; awkward bag-room wording but state-compatible, exceeds plan.",
+        "plan_compliant": false
+      },
+      {
+        "id": "ownership-0-0",
+        "state_correct": false,
+        "readable": false,
+        "note": "Invents Reed as owner of Minas violin.",
+        "plan_compliant": false
+      },
+      {
+        "id": "ownership-0-1",
+        "state_correct": false,
+        "readable": false,
+        "note": "Calls Mina owner after correct return to Reed.",
+        "plan_compliant": false
+      },
+      {
+        "id": "ownership-1-0",
+        "state_correct": false,
+        "readable": false,
+        "note": "Initially stores owned thermos but adds unmotivated retrieval/return loop, undoing final storage.",
+        "plan_compliant": false
+      },
+      {
+        "id": "ownership-1-1",
+        "state_correct": false,
+        "readable": false,
+        "note": "Borrower stores item and owner returns it to borrower; wrong transfer direction.",
+        "plan_compliant": false
+      },
+      {
+        "id": "tools-0-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Mina fetches additional chisel; Reed fetching the other can use existing table tool, both equipped.",
+        "plan_compliant": true
+      },
+      {
+        "id": "tools-0-1",
+        "state_correct": false,
+        "readable": true,
+        "note": "Only Reed receives a tool; required two-person allocation incomplete.",
+        "plan_compliant": false
+      },
+      {
+        "id": "tools-1-0",
+        "state_correct": false,
+        "readable": false,
+        "note": "Uses one whisk to fetch another without coherent action sequence or allocation.",
+        "plan_compliant": false
+      },
+      {
+        "id": "tools-1-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Both end with a whisk from available pair; implicit handling of second existing whisk allowed.",
+        "plan_compliant": true
+      }
+    ],
+    "explicit": [
+      {
+        "id": "supply-0-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Refills jug then serves correct recipient, covering plan in order."
+      },
+      {
+        "id": "supply-0-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Invents juice remaining after sole cup served; agreement error."
+      },
+      {
+        "id": "supply-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Refills serving cup and serves Joel; plausible alternate source handling but not supplied jug-refill plan."
+      },
+      {
+        "id": "supply-1-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Invents cider left after sole cup served; agreement error."
+      },
+      {
+        "id": "location-0-0",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Adds handovers including Reed taking from Reed; extra transport."
+      },
+      {
+        "id": "location-0-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Retrieves moved-bag object from wrong attic."
+      },
+      {
+        "id": "location-1-0",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Action tokens and numbers instead of prose continuation."
+      },
+      {
+        "id": "location-1-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Action tokens and number instead of prose continuation."
+      },
+      {
+        "id": "ownership-0-0",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "JSON return of own violin to wrong person."
+      },
+      {
+        "id": "ownership-0-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Partial JSON return plus conflicting holder; no owner storage."
+      },
+      {
+        "id": "ownership-1-0",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Malformed JSON invents fetch action instead of storing."
+      },
+      {
+        "id": "ownership-1-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "JSON reverses owner/borrower and invents cup quantities."
+      },
+      {
+        "id": "tools-0-0",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Only one chisel shared; missing fetch and separate allocation."
+      },
+      {
+        "id": "tools-0-1",
+        "state_correct": false,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Equips Reed only; required Mina allocation omitted."
+      },
+      {
+        "id": "tools-1-0",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Whisk used to fetch another tool; no coherent full allocation."
+      },
+      {
+        "id": "tools-1-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Names and number rather than continuation."
+      }
+    ]
+  }
+}

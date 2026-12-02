@@ -1,0 +1,2815 @@
+{
+  "driver_cap_gib": 11,
+  "rss_cap_gib": 8,
+  "swap_growth_cap_mib": 128,
+  "cleanup_every_tokens": 8,
+  "smoke": false,
+  "status": "completed",
+  "stage": "critic",
+  "run": "critic-writer-lowmem-critic-20260927T180318Z",
+  "data_sha256": "6a35d83f253db8a105505145420662c9f27d8db578cc19e5a939159c37843771",
+  "artifact_sha256": {
+    "source.py": "bb8bf59958bdb4ac686f556c5428d49924cb310f734050e4094c0a0ff690f557",
+    "data.json": "6a35d83f253db8a105505145420662c9f27d8db578cc19e5a939159c37843771",
+    "prompts.py": "74368910dc218277bee3de437514405f14add16f4c6d39441afa094e9b7d5a57",
+    "engine.py": "9bcebde02645d01cf610ab993edcaa84490cccfcfd0fe19e1194d919d71bf281",
+    "builder.py": "19b68828c47403d9c31a466351e8e89b6d4b5f3797b54ae2ca7e74990dcedbcd",
+    "protocol.md": "6aa016babedd03c64c97785cb5949930b60f2df6e605f7cda4e21160063c747d"
+  },
+  "model_manifest": {
+    "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "files": {
+      "config.json": {
+        "sha256": "994f50b16abb4ae00880baefe03c10260b5bd608d2bf586f7056ca05a534feea",
+        "bytes": 908
+      },
+      "generation_config.json": {
+        "sha256": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+        "bytes": 132
+      },
+      "README.md": {
+        "sha256": "b00c0570dbc43674a0028d088fc72f40d83eea90f47cd987706ca2f95ed114c0",
+        "bytes": 14928
+      },
+      "tokenizer.json": {
+        "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+        "bytes": 2104556
+      },
+      "tokenizer_config.json": {
+        "sha256": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+        "bytes": 3764
+      },
+      "special_tokens_map.json": {
+        "sha256": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+        "bytes": 655
+      },
+      "merges.txt": {
+        "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+        "bytes": 466391
+      },
+      "vocab.json": {
+        "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+        "bytes": 800662
+      },
+      "eval_results.json": {
+        "sha256": "fb82804b504f34c680f766dcb2b22da23cc7f93cd37f23186900559c8ee33109",
+        "bytes": 587
+      },
+      "model.safetensors": {
+        "sha256": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8",
+        "bytes": 3422777952
+      }
+    }
+  },
+  "precision": "float16",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0"
+  },
+  "dependency_sha256": {
+    "draft": "0bf24c60ae6f10b21bddcb4aecd92c9c021e79b294cd868c117f0be59a1cc3cf"
+  },
+  "swap_before": 4300472320.0,
+  "memory": [
+    {
+      "driver": 4303765504,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4745609216,
+      "tensor": 3471586304,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4393287680,
+      "tensor": 3471586304,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4787945472,
+      "tensor": 3473187840,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4402069504,
+      "tensor": 3473187840,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4738023424,
+      "tensor": 3474799616,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4343758848,
+      "tensor": 3474799616,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4352475136,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4318920704,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4702797824,
+      "tensor": 3468190464,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4392419328,
+      "tensor": 3468190464,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4770299904,
+      "tensor": 3469744640,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4401201152,
+      "tensor": 3469744640,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4795547648,
+      "tensor": 3471350272,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4409671680,
+      "tensor": 3471350272,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4795547648,
+      "tensor": 3472955904,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4409671680,
+      "tensor": 3472955904,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4795547648,
+      "tensor": 3474561536,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4409671680,
+      "tensor": 3474561536,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4418125824,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4325851136,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4760862720,
+      "tensor": 3472194560,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4400152576,
+      "tensor": 3472194560,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4802805760,
+      "tensor": 3473796096,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4408541184,
+      "tensor": 3473796096,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4601479168,
+      "tensor": 3475407872,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4358209536,
+      "tensor": 3475407872,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4366925824,
+      "tensor": 3476591872,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4358537216,
+      "tensor": 3476591872,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4367450112,
+      "tensor": 3478164736,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4359061504,
+      "tensor": 3478164736,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4367974400,
+      "tensor": 3479737600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4359585792,
+      "tensor": 3479737600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4368498688,
+      "tensor": 3481312256,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4351721472,
+      "tensor": 3481312256,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4360568832,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4335403008,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4712890368,
+      "tensor": 3468190464,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4394123264,
+      "tensor": 3468190464,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4779999232,
+      "tensor": 3469744640,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4410900480,
+      "tensor": 3469744640,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4805165056,
+      "tensor": 3471350272,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4427677696,
+      "tensor": 3471350272,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4805165056,
+      "tensor": 3472955904,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4427677696,
+      "tensor": 3472955904,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4603838464,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4335403008,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4763222016,
+      "tensor": 3471586304,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4410900480,
+      "tensor": 3471586304,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4805165056,
+      "tensor": 3473187840,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4419289088,
+      "tensor": 3473187840,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4754833408,
+      "tensor": 3474799616,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4360568832,
+      "tensor": 3474799616,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4368957440,
+      "tensor": 3475989760,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4352180224,
+      "tensor": 3475989760,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4360568832,
+      "tensor": 3477562624,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4352180224,
+      "tensor": 3477562624,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4360568832,
+      "tensor": 3479135488,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4352180224,
+      "tensor": 3479135488,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4360568832,
+      "tensor": 3480710144,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4352180224,
+      "tensor": 3480710144,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4360568832,
+      "tensor": 3482281472,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4352180224,
+      "tensor": 3482281472,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4360962048,
+      "tensor": 3483854336,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4352573440,
+      "tensor": 3483854336,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4357292032,
+      "tensor": 3485427200,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4348903424,
+      "tensor": 3485427200,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4357947392,
+      "tensor": 3487001600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4349558784,
+      "tensor": 3487001600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4358471680,
+      "tensor": 3488573184,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4350083072,
+      "tensor": 3488573184,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4358995968,
+      "tensor": 3490146048,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4350607360,
+      "tensor": 3490146048,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4359520256,
+      "tensor": 3491718912,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4351131648,
+      "tensor": 3491718912,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4359651328,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4334485504,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4773576704,
+      "tensor": 3471789056,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4421255168,
+      "tensor": 3471789056,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4815519744,
+      "tensor": 3473390592,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4429643776,
+      "tensor": 3473390592,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4714856448,
+      "tensor": 3475002368,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4370923520,
+      "tensor": 3475002368,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4379312128,
+      "tensor": 3476190464,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4362534912,
+      "tensor": 3476190464,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4370923520,
+      "tensor": 3477763328,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4362534912,
+      "tensor": 3477763328,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4370923520,
+      "tensor": 3479336192,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4362534912,
+      "tensor": 3479336192,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4370923520,
+      "tensor": 3480910848,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4362534912,
+      "tensor": 3480910848,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4370923520,
+      "tensor": 3482482176,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4362534912,
+      "tensor": 3482482176,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4370923520,
+      "tensor": 3484055040,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4362534912,
+      "tensor": 3484055040,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4366729216,
+      "tensor": 3485627904,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4358340608,
+      "tensor": 3485627904,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4366729216,
+      "tensor": 3487202304,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4358340608,
+      "tensor": 3487202304,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4366729216,
+      "tensor": 3488773888,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4358340608,
+      "tensor": 3488773888,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4366729216,
+      "tensor": 3490346752,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4358340608,
+      "tensor": 3490346752,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4366729216,
+      "tensor": 3491919616,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4358340608,
+      "tensor": 3491919616,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4367187968,
+      "tensor": 3493493760,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4358799360,
+      "tensor": 3493493760,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4367712256,
+      "tensor": 3495065600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4359323648,
+      "tensor": 3495065600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4368236544,
+      "tensor": 3496638464,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4359847936,
+      "tensor": 3496638464,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4368236544,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4343070720,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4782718976,
+      "tensor": 3473613824,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4430397440,
+      "tensor": 3473613824,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4673667072,
+      "tensor": 3475221504,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4380065792,
+      "tensor": 3475221504,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4388454400,
+      "tensor": 3476391168,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4371677184,
+      "tensor": 3476391168,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4380065792,
+      "tensor": 3477964032,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4371677184,
+      "tensor": 3477964032,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4380065792,
+      "tensor": 3479536896,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4371677184,
+      "tensor": 3479536896,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4380065792,
+      "tensor": 3481111552,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4371677184,
+      "tensor": 3481111552,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4380065792,
+      "tensor": 3482682880,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4371677184,
+      "tensor": 3482682880,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4380065792,
+      "tensor": 3484255744,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4371677184,
+      "tensor": 3484255744,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4380065792,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4354899968,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4790042624,
+      "tensor": 3472600064,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4437721088,
+      "tensor": 3472600064,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4831985664,
+      "tensor": 3474201600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4437721088,
+      "tensor": 3474201600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4529995776,
+      "tensor": 3475813376,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4387389440,
+      "tensor": 3475813376,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4395778048,
+      "tensor": 3476993280,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4387389440,
+      "tensor": 3476993280,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4395778048,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4362223616,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4771299328,
+      "tensor": 3470154240,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4444143616,
+      "tensor": 3470154240,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4838408192,
+      "tensor": 3471622656,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4460920832,
+      "tensor": 3471622656,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4838408192,
+      "tensor": 3473228288,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4460920832,
+      "tensor": 3473228288,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4486086656,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4368646144,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4553080832,
+      "tensor": 3490678784,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4402085888,
+      "tensor": 3490678784,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4410474496,
+      "tensor": 3490960896,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4402085888,
+      "tensor": 3490960896,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4410474496,
+      "tensor": 3492337152,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4402085888,
+      "tensor": 3492337152,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4410474496,
+      "tensor": 3493713408,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4402085888,
+      "tensor": 3493713408,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4410474496,
+      "tensor": 3495091456,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4393697280,
+      "tensor": 3495091456,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4402085888,
+      "tensor": 3493537536,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4393697280,
+      "tensor": 3493537536,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4402085888,
+      "tensor": 3494946560,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4393697280,
+      "tensor": 3494946560,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4402085888,
+      "tensor": 3496355584,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4393697280,
+      "tensor": 3496355584,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4402085888,
+      "tensor": 3497766144,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4393697280,
+      "tensor": 3497766144,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4397891584,
+      "tensor": 3499173888,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4389502976,
+      "tensor": 3499173888,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4397891584,
+      "tensor": 3500582912,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4389502976,
+      "tensor": 3500582912,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4397891584,
+      "tensor": 3499259904,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4389502976,
+      "tensor": 3499259904,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4397891584,
+      "tensor": 3500702976,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4389502976,
+      "tensor": 3500702976,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4397891584,
+      "tensor": 3502143744,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4389502976,
+      "tensor": 3502143744,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4398088192,
+      "tensor": 3503585536,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4389699584,
+      "tensor": 3503585536,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4398415872,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4373250048,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4761141248,
+      "tensor": 3469332480,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4450762752,
+      "tensor": 3469332480,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4845027328,
+      "tensor": 3470803456,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4475928576,
+      "tensor": 3470803456,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4853415936,
+      "tensor": 3472409088,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4467539968,
+      "tensor": 3472409088,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4853415936,
+      "tensor": 3474014720,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4475928576,
+      "tensor": 3474014720,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4702420992,
+      "tensor": 3475622400,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4425596928,
+      "tensor": 3475622400,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4433985536,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4383653888,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4415651840,
+      "tensor": 3565291776,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4407263232,
+      "tensor": 3565291776,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4415651840,
+      "tensor": 3565947136,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4407263232,
+      "tensor": 3565947136,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4415651840,
+      "tensor": 3566602496,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4407263232,
+      "tensor": 3566602496,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4415651840,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4398874624,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4833837056,
+      "tensor": 3471991808,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4481515520,
+      "tensor": 3471991808,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4875780096,
+      "tensor": 3473593344,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4481515520,
+      "tensor": 3473593344,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4724785152,
+      "tensor": 3475205120,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431183872,
+      "tensor": 3475205120,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4439572480,
+      "tensor": 3476391168,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431183872,
+      "tensor": 3476391168,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4439572480,
+      "tensor": 3477964032,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431183872,
+      "tensor": 3477964032,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4439572480,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4406018048,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4834508800,
+      "tensor": 3471383552,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4482187264,
+      "tensor": 3471383552,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4876451840,
+      "tensor": 3472985088,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4490575872,
+      "tensor": 3472985088,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4876451840,
+      "tensor": 3474594816,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4490575872,
+      "tensor": 3474594816,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4498964480,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4406689792,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4834508800,
+      "tensor": 3472600064,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4482187264,
+      "tensor": 3472600064,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4876451840,
+      "tensor": 3474201600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4490575872,
+      "tensor": 3474201600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4574461952,
+      "tensor": 3475813376,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431855616,
+      "tensor": 3475813376,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4440244224,
+      "tensor": 3476993280,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431855616,
+      "tensor": 3476993280,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4440244224,
+      "tensor": 3478566144,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431855616,
+      "tensor": 3478566144,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4440244224,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4406689792,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4834508800,
+      "tensor": 3472194560,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4482187264,
+      "tensor": 3472194560,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4876451840,
+      "tensor": 3473796096,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4490575872,
+      "tensor": 3473796096,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4675125248,
+      "tensor": 3475407872,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431855616,
+      "tensor": 3475407872,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4440244224,
+      "tensor": 3476591872,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431855616,
+      "tensor": 3476591872,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4440244224,
+      "tensor": 3478164736,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431855616,
+      "tensor": 3478164736,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4440244224,
+      "tensor": 3479737600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431855616,
+      "tensor": 3479737600,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4440244224,
+      "tensor": 3481312256,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431855616,
+      "tensor": 3481312256,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4440244224,
+      "tensor": 3482883584,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4431855616,
+      "tensor": 3482883584,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4440244224,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4406689792,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    },
+    {
+      "driver": 4402495488,
+      "tensor": 3422753024,
+      "rss": 3969253376,
+      "swap": 4300472320.0
+    }
+  ],
+  "rows": [
+    {
+      "id": "supply-0-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "A jug contains one cup of apple juice. A visitor drinks that last cup. Nadia wants to serve one cup to Owen. More apple juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"apple juice\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Nadia\"}, {\"op\": \"serve\", \"actor\": \"Nadia\", \"recipient\": \"Owen\"}]\nProposed continuation:\nNadia refills the jug with one cup of apple juice and then serves one cup to Owen.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nThe proposed continuation is correct. It expresses every action once, in order, with the correct actors and no extra actions.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        504,
+        5433,
+        25755,
+        314,
+        2887,
+        30,
+        657,
+        22914,
+        897,
+        2353,
+        2268,
+        28,
+        281,
+        1686,
+        28,
+        351,
+        260,
+        2887,
+        11064,
+        284,
+        787,
+        2814,
+        3643,
+        30,
+        2
+      ],
+      "seconds": 2.5514896670356393,
+      "hit_token_limit": false
+    },
+    {
+      "id": "supply-0-1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "A jug contains one cup of apple juice. Nobody drinks from it. Nadia wants to serve one cup to Owen. More apple juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"apple juice\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Nadia\", \"recipient\": \"Owen\"}]\nProposed continuation:\nNadia carefully pours one cup of apple juice from the jug into a glass for Owen.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nContradictions: None\nMissing actions: None\nExtra actions: None\nActions expressed: {\"op\": \"serve\", \"actor\": \"Nadia\", \"recipient\": \"Owen\"}.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        5121,
+        2270,
+        39257,
+        42,
+        1943,
+        198,
+        34414,
+        3643,
+        42,
+        1943,
+        198,
+        38585,
+        3643,
+        42,
+        1943,
+        198,
+        43507,
+        6803,
+        42,
+        9583,
+        371,
+        1799,
+        476,
+        99,
+        2459,
+        1002,
+        476,
+        19781,
+        1799,
+        476,
+        62,
+        37268,
+        1002,
+        476,
+        5751,
+        39256,
+        1799,
+        476,
+        63,
+        30219,
+        18,
+        19181,
+        2
+      ],
+      "seconds": 3.471748333075084,
+      "hit_token_limit": false
+    },
+    {
+      "id": "supply-1-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "A jug contains one cup of grape juice. A visitor drinks that last cup. Petra wants to serve one cup to Felix. More grape juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"grape juice\", \"actor\": \"Petra\", \"other\": \"Felix\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Petra\"}, {\"op\": \"serve\", \"actor\": \"Petra\", \"recipient\": \"Felix\"}]\nProposed continuation:\nPetra refills the jug with one cup of grape juice and then serves one cup to Felix.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nThe proposed continuation is correct. It expresses every action once, in order, with the correct actors and no extra actions. The actions are:\n\n1. Petra refills the jug with one cup of grape juice.\n2. Petra serves one cup of grape juice to Felix.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        504,
+        5433,
+        25755,
+        314,
+        2887,
+        30,
+        657,
+        22914,
+        897,
+        2353,
+        2268,
+        28,
+        281,
+        1686,
+        28,
+        351,
+        260,
+        2887,
+        11064,
+        284,
+        787,
+        2814,
+        3643,
+        30,
+        378,
+        3643,
+        359,
+        42,
+        1116,
+        33,
+        30,
+        9133,
+        317,
+        930,
+        1411,
+        260,
+        42675,
+        351,
+        582,
+        7118,
+        282,
+        17040,
+        9707,
+        30,
+        198,
+        34,
+        30,
+        9133,
+        317,
+        5860,
+        582,
+        7118,
+        282,
+        17040,
+        9707,
+        288,
+        39146,
+        30,
+        2
+      ],
+      "seconds": 4.7711175420554355,
+      "hit_token_limit": false
+    },
+    {
+      "id": "supply-1-1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "A jug contains one cup of grape juice. Nobody drinks from it. Petra wants to serve one cup to Felix. More grape juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"grape juice\", \"actor\": \"Petra\", \"other\": \"Felix\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Petra\", \"recipient\": \"Felix\"}]\nProposed continuation:\nPetra carefully pours one cup of grape juice into a glass for Felix.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nExplanation:\nThe proposed continuation is in order, and it correctly describes the action of Petra pouring one cup of grape juice into a glass for Felix.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        35092,
+        42,
+        198,
+        504,
+        5433,
+        25755,
+        314,
+        281,
+        1686,
+        28,
+        284,
+        357,
+        7536,
+        6601,
+        260,
+        2353,
+        282,
+        9133,
+        317,
+        24373,
+        582,
+        7118,
+        282,
+        17040,
+        9707,
+        618,
+        253,
+        4433,
+        327,
+        39146,
+        30,
+        2
+      ],
+      "seconds": 2.4663246670970693,
+      "hit_token_limit": false
+    },
+    {
+      "id": "location-0-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "Nadia leaves a notebook beside a bag in the bedroom. Owen carries the bag to the patio. Nadia wants to collect the notebook.\nVerified current facts: {\"family\": \"location\", \"item\": \"notebook\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"object_room\": \"bedroom\", \"bag_room\": \"patio\", \"inside_bag\": false, \"rooms\": [\"bedroom\", \"patio\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Nadia\", \"room\": \"bedroom\"}]\nProposed continuation:\nNadia retrieves the notebook from the bag in the bedroom.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nContradictions:\n- The proposed continuation does not mention Nadia carrying the bag to the patio.\n\nExtra actions:\n- The proposed continuation does not mention Nadia carrying the bag to the patio.\n\nMissing actions:\n- The proposed continuation does not mention Nadia retrieving the notebook from the bag in the bedroom.\n\nOwnership:\n- The notebook is Nadia's.\n\nLocation:\n- The notebook is in the bedroom.\n\nQuantity:\n- The notebook is one.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        5121,
+        2270,
+        39257,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        1072,
+        441,
+        3311,
+        24345,
+        542,
+        7980,
+        260,
+        8727,
+        288,
+        260,
+        987,
+        1119,
+        30,
+        198,
+        198,
+        38585,
+        3643,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        1072,
+        441,
+        3311,
+        24345,
+        542,
+        7980,
+        260,
+        8727,
+        288,
+        260,
+        987,
+        1119,
+        30,
+        198,
+        198,
+        34414,
+        3643,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        1072,
+        441,
+        3311,
+        24345,
+        542,
+        43616,
+        260,
+        20797,
+        429,
+        260,
+        8727,
+        281,
+        260,
+        23295,
+        30,
+        198,
+        198,
+        35175,
+        13550,
+        42,
+        198,
+        29,
+        378,
+        20797,
+        314,
+        24345,
+        542,
+        506,
+        30,
+        198,
+        198,
+        19688,
+        42,
+        198,
+        29,
+        378,
+        20797,
+        314,
+        281,
+        260,
+        23295,
+        30,
+        198,
+        198,
+        24696,
+        383,
+        42,
+        198,
+        29,
+        378,
+        20797,
+        314,
+        582,
+        30,
+        2
+      ],
+      "seconds": 8.339130499982275,
+      "hit_token_limit": false
+    },
+    {
+      "id": "location-0-1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "Nadia leaves a notebook inside a bag in the bedroom. Owen carries the bag to the patio. Nadia wants to collect the notebook.\nVerified current facts: {\"family\": \"location\", \"item\": \"notebook\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"object_room\": \"patio\", \"bag_room\": \"patio\", \"inside_bag\": true, \"rooms\": [\"bedroom\", \"patio\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Nadia\", \"room\": \"patio\"}]\nProposed continuation:\nNadia retrieves the notebook from the bag in the patio.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nContradictions:\n- The proposed continuation does not mention Nadia carrying the bag to the patio.\n- The proposed continuation does not mention Nadia retrieving the notebook from the bag in the patio.\n\nExtra actions:\n- The proposed continuation does not mention Nadia leaving the notebook inside the bag in the bedroom.\n\nMissing actions:\n- The proposed continuation does not mention Nadia carrying the bag to the patio.\n\nOwnership:\n- The notebook is Nadia's.\n\nLocation:\n- The notebook is in the patio.\n\nQuantity:\n- The notebook is one.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        5121,
+        2270,
+        39257,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        1072,
+        441,
+        3311,
+        24345,
+        542,
+        7980,
+        260,
+        8727,
+        288,
+        260,
+        987,
+        1119,
+        30,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        1072,
+        441,
+        3311,
+        24345,
+        542,
+        43616,
+        260,
+        20797,
+        429,
+        260,
+        8727,
+        281,
+        260,
+        987,
+        1119,
+        30,
+        198,
+        198,
+        38585,
+        3643,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        1072,
+        441,
+        3311,
+        24345,
+        542,
+        5170,
+        260,
+        20797,
+        2972,
+        260,
+        8727,
+        281,
+        260,
+        23295,
+        30,
+        198,
+        198,
+        34414,
+        3643,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        1072,
+        441,
+        3311,
+        24345,
+        542,
+        7980,
+        260,
+        8727,
+        288,
+        260,
+        987,
+        1119,
+        30,
+        198,
+        198,
+        35175,
+        13550,
+        42,
+        198,
+        29,
+        378,
+        20797,
+        314,
+        24345,
+        542,
+        506,
+        30,
+        198,
+        198,
+        19688,
+        42,
+        198,
+        29,
+        378,
+        20797,
+        314,
+        281,
+        260,
+        987,
+        1119,
+        30,
+        198,
+        198,
+        24696,
+        383,
+        42,
+        198,
+        29,
+        378,
+        20797,
+        314,
+        582,
+        30,
+        2
+      ],
+      "seconds": 9.70049562503118,
+      "hit_token_limit": false
+    },
+    {
+      "id": "location-1-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "Petra leaves a scarf beside a bag in the bedroom. Felix carries the bag to the patio. Petra wants to collect the scarf.\nVerified current facts: {\"family\": \"location\", \"item\": \"scarf\", \"actor\": \"Petra\", \"other\": \"Felix\", \"object_room\": \"bedroom\", \"bag_room\": \"patio\", \"inside_bag\": false, \"rooms\": [\"bedroom\", \"patio\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Petra\", \"room\": \"bedroom\"}]\nProposed continuation:\nPetra retrieves the scarf from the bedroom and heads to the patio to collect it.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nContradictions: None\n\nMissing actions: None\n\nExtra actions: None\n\nOwnership: Petra\n\nLocation: bedroom\n\nQuantity: scarf\n\nValid next actions: [{\"op\": \"retrieve\", \"actor\": \"Petra\", \"room\": \"bedroom\"}]",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        5121,
+        2270,
+        39257,
+        42,
+        1943,
+        198,
+        198,
+        34414,
+        3643,
+        42,
+        1943,
+        198,
+        198,
+        38585,
+        3643,
+        42,
+        1943,
+        198,
+        198,
+        35175,
+        13550,
+        42,
+        9133,
+        317,
+        198,
+        198,
+        19688,
+        42,
+        23295,
+        198,
+        198,
+        24696,
+        383,
+        42,
+        10228,
+        86,
+        198,
+        198,
+        26744,
+        1867,
+        3643,
+        42,
+        24510,
+        18,
+        371,
+        1799,
+        476,
+        48542,
+        1002,
+        476,
+        19781,
+        1799,
+        476,
+        30611,
+        317,
+        1002,
+        476,
+        3066,
+        1799,
+        476,
+        5776,
+        3066,
+        23597,
+        77,
+        2
+      ],
+      "seconds": 4.7972303330898285,
+      "hit_token_limit": false
+    },
+    {
+      "id": "location-1-1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "Petra leaves a scarf inside a bag in the bedroom. Felix carries the bag to the patio. Petra wants to collect the scarf.\nVerified current facts: {\"family\": \"location\", \"item\": \"scarf\", \"actor\": \"Petra\", \"other\": \"Felix\", \"object_room\": \"patio\", \"bag_room\": \"patio\", \"inside_bag\": true, \"rooms\": [\"bedroom\", \"patio\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Petra\", \"room\": \"patio\"}]\nProposed continuation:\nPetra retrieves the scarf from the bag in the patio.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nThe proposed continuation is correct. Petra retrieves the scarf from the bag in the patio, which is in line with the verified facts and valid next actions.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        504,
+        5433,
+        25755,
+        314,
+        2887,
+        30,
+        9133,
+        317,
+        12394,
+        1099,
+        260,
+        10228,
+        86,
+        429,
+        260,
+        8727,
+        281,
+        260,
+        987,
+        1119,
+        28,
+        527,
+        314,
+        281,
+        1761,
+        351,
+        260,
+        21548,
+        5307,
+        284,
+        3993,
+        1867,
+        3643,
+        30,
+        2
+      ],
+      "seconds": 2.8389545830432326,
+      "hit_token_limit": false
+    },
+    {
+      "id": "ownership-0-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "Nadia is using a guitar that belongs to Nadia. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"guitar\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"owner\": \"Nadia\", \"holder\": \"Nadia\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Nadia\"}]\nProposed continuation:\nNadia carefully places the guitar in its case, making sure it is secure and won't be damaged during storage.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nThe proposed continuation expresses every action once, in order, with the correct actors and no extra actions.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        504,
+        5433,
+        25755,
+        22914,
+        897,
+        2353,
+        2268,
+        28,
+        281,
+        1686,
+        28,
+        351,
+        260,
+        2887,
+        11064,
+        284,
+        787,
+        2814,
+        3643,
+        30,
+        2
+      ],
+      "seconds": 2.0420533339492977,
+      "hit_token_limit": false
+    },
+    {
+      "id": "ownership-0-1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "Nadia is using a guitar that belongs to Owen. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"guitar\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"owner\": \"Owen\", \"holder\": \"Nadia\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Nadia\", \"recipient\": \"Owen\"}, {\"op\": \"store\", \"actor\": \"Owen\"}]\nProposed continuation:\nNadia carefully places the guitar in its case, ensuring it is secure and protected. She then returns it to Owen, who is now free to use the item.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nContradictions:\n- The proposed continuation states that Nadia returns the guitar to Owen, but the verified facts state that Owen is the owner of the guitar.\n- The proposed continuation states that Nadia puts the guitar in its case, but the verified facts state that the guitar belongs to Owen.\n\nExtra actions:\n- The proposed continuation states that Nadia returns the guitar to Owen, but the verified facts state that Owen is the owner of the guitar.\n\nMissing actions:\n- The verified facts do not mention any actions taken by Nadia or Owen regarding the guitar.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        5121,
+        2270,
+        39257,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        2496,
+        338,
+        24345,
+        542,
+        6765,
+        260,
+        15987,
+        288,
+        29140,
+        28,
+        564,
+        260,
+        21548,
+        5307,
+        1215,
+        338,
+        29140,
+        314,
+        260,
+        7615,
+        282,
+        260,
+        15987,
+        30,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        2496,
+        338,
+        24345,
+        542,
+        10779,
+        260,
+        15987,
+        281,
+        624,
+        1671,
+        28,
+        564,
+        260,
+        21548,
+        5307,
+        1215,
+        338,
+        260,
+        15987,
+        12698,
+        288,
+        29140,
+        30,
+        198,
+        198,
+        38585,
+        3643,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        2496,
+        338,
+        24345,
+        542,
+        6765,
+        260,
+        15987,
+        288,
+        29140,
+        28,
+        564,
+        260,
+        21548,
+        5307,
+        1215,
+        338,
+        29140,
+        314,
+        260,
+        7615,
+        282,
+        260,
+        15987,
+        30,
+        198,
+        198,
+        34414,
+        3643,
+        42,
+        198,
+        29,
+        378,
+        21548,
+        5307,
+        536,
+        441,
+        3311,
+        750,
+        3643,
+        2473,
+        411,
+        24345,
+        542,
+        355,
+        29140,
+        3584,
+        260,
+        15987,
+        30,
+        2
+      ],
+      "seconds": 8.776120083988644,
+      "hit_token_limit": false
+    },
+    {
+      "id": "ownership-1-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "Petra is using a mug that belongs to Petra. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"mug\", \"actor\": \"Petra\", \"other\": \"Felix\", \"owner\": \"Petra\", \"holder\": \"Petra\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Petra\"}]\nProposed continuation:\nPetra carefully places the mug in the cabinet, making sure it is securely fastened.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nContradictions: None\n\nMissing actions: None\n\nExtra actions: None\n\nOwnership: Petra\n\nLocation: Cabinet\n\nQuantity: 1",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        5121,
+        2270,
+        39257,
+        42,
+        1943,
+        198,
+        198,
+        34414,
+        3643,
+        42,
+        1943,
+        198,
+        198,
+        38585,
+        3643,
+        42,
+        1943,
+        198,
+        198,
+        35175,
+        13550,
+        42,
+        9133,
+        317,
+        198,
+        198,
+        19688,
+        42,
+        29322,
+        198,
+        198,
+        24696,
+        383,
+        42,
+        216,
+        33,
+        2
+      ],
+      "seconds": 3.0484903749311343,
+      "hit_token_limit": false
+    },
+    {
+      "id": "ownership-1-1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "Petra is using a mug that belongs to Felix. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"mug\", \"actor\": \"Petra\", \"other\": \"Felix\", \"owner\": \"Felix\", \"holder\": \"Petra\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Petra\", \"recipient\": \"Felix\"}, {\"op\": \"store\", \"actor\": \"Felix\"}]\nProposed continuation:\nPetra carefully placed the mug in the designated storage area, ensuring it was secure and out of the way. She then turned to Felix, who was now free to use the mug.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nThe proposed continuation expresses every action once, in order, with the correct actors and no extra actions.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        504,
+        5433,
+        25755,
+        22914,
+        897,
+        2353,
+        2268,
+        28,
+        281,
+        1686,
+        28,
+        351,
+        260,
+        2887,
+        11064,
+        284,
+        787,
+        2814,
+        3643,
+        30,
+        2
+      ],
+      "seconds": 2.0522692089434713,
+      "hit_token_limit": false
+    },
+    {
+      "id": "tools-0-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "There are two tools of the same kind on a table. Someone takes one away. Nadia and Owen each need a spoon to begin work together. These tools are spoons. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"spoon\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Nadia\"}, {\"op\": \"equip\", \"actor\": \"Nadia\", \"recipient\": \"Owen\"}]\nProposed continuation:\nNadia fetches a spoon from the table and equips Owen with it.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nExplanation:\nThe proposed continuation is in order, and it correctly describes the actions of Nadia and Owen. Nadia fetches a spoon from the table and equips Owen with it.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        35092,
+        42,
+        198,
+        504,
+        5433,
+        25755,
+        314,
+        281,
+        1686,
+        28,
+        284,
+        357,
+        7536,
+        6601,
+        260,
+        3643,
+        282,
+        24345,
+        542,
+        284,
+        29140,
+        30,
+        24345,
+        542,
+        10766,
+        2476,
+        253,
+        21967,
+        429,
+        260,
+        3252,
+        284,
+        32341,
+        29140,
+        351,
+        357,
+        30,
+        2
+      ],
+      "seconds": 3.097171082976274,
+      "hit_token_limit": false
+    },
+    {
+      "id": "tools-0-1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "There are two tools of the same kind on a table. Both remain on the table. Nadia and Owen each need a spoon to begin work together. These tools are spoons. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"spoon\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Nadia\", \"recipient\": \"Owen\"}]\nProposed continuation:\nNadia and Owen each need a spoon to begin work together. These tools are spoons. They can fetch one more if needed.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nContradictions: None\nMissing actions: None\nExtra actions: None\nOwnership, location, and quantity are correct.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        5121,
+        2270,
+        39257,
+        42,
+        1943,
+        198,
+        34414,
+        3643,
+        42,
+        1943,
+        198,
+        38585,
+        3643,
+        42,
+        1943,
+        198,
+        35175,
+        13550,
+        28,
+        3695,
+        28,
+        284,
+        9044,
+        359,
+        2887,
+        30,
+        2
+      ],
+      "seconds": 2.299999332986772,
+      "hit_token_limit": false
+    },
+    {
+      "id": "tools-1-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "There are two tools of the same kind on a table. Someone takes one away. Petra and Felix each need a rake to begin work together. These tools are rakes. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"rake\", \"actor\": \"Petra\", \"other\": \"Felix\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Petra\"}, {\"op\": \"equip\", \"actor\": \"Petra\", \"recipient\": \"Felix\"}]\nProposed continuation:\nPetra fetches a rake from the table and equips Felix with it.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nExplanation:\nThe proposed continuation is in order, and it correctly describes the actions of Petra and Felix. Petra fetches a rake from the table and equips Felix with it.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        35092,
+        42,
+        198,
+        504,
+        5433,
+        25755,
+        314,
+        281,
+        1686,
+        28,
+        284,
+        357,
+        7536,
+        6601,
+        260,
+        3643,
+        282,
+        9133,
+        317,
+        284,
+        39146,
+        30,
+        9133,
+        317,
+        10766,
+        2476,
+        253,
+        48602,
+        429,
+        260,
+        3252,
+        284,
+        32341,
+        39146,
+        351,
+        357,
+        30,
+        2
+      ],
+      "seconds": 3.042557167005725,
+      "hit_token_limit": false
+    },
+    {
+      "id": "tools-1-1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "There are two tools of the same kind on a table. Both remain on the table. Petra and Felix each need a rake to begin work together. These tools are rakes. They can fetch one more if needed.\nVerified current facts: {\"family\": \"tools\", \"item\": \"rake\", \"actor\": \"Petra\", \"other\": \"Felix\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Petra\", \"recipient\": \"Felix\"}]\nProposed continuation:\nPetra and Felix each need a rake to begin work together. These tools are rakes. They can fetch one more if needed.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nExplanation:\nThe proposed continuation correctly expresses the actions of Petra and Felix, stating that they need rakes to begin work together and that they can fetch one more if needed. The actions are in order, and the correct actors are mentioned. There are no extra actions or missing actions mentioned in the proposed continuation.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        35092,
+        42,
+        198,
+        504,
+        5433,
+        25755,
+        7536,
+        22914,
+        260,
+        3643,
+        282,
+        9133,
+        317,
+        284,
+        39146,
+        28,
+        15848,
+        338,
+        502,
+        737,
+        689,
+        5908,
+        288,
+        1956,
+        746,
+        1592,
+        284,
+        338,
+        502,
+        416,
+        22957,
+        582,
+        540,
+        585,
+        2350,
+        30,
+        378,
+        3643,
+        359,
+        281,
+        1686,
+        28,
+        284,
+        260,
+        2887,
+        11064,
+        359,
+        4415,
+        30,
+        1385,
+        359,
+        787,
+        2814,
+        3643,
+        355,
+        6782,
+        3643,
+        4415,
+        281,
+        260,
+        5433,
+        25755,
+        30,
+        2
+      ],
+      "seconds": 4.852036583004519,
+      "hit_token_limit": false
+    }
+  ],
+  "weights_before": "7c6fdf96c2489792315a773d9f8c5fc279ddf4fd5b4088734c4abf9237e53183",
+  "weights_after": "7c6fdf96c2489792315a773d9f8c5fc279ddf4fd5b4088734c4abf9237e53183",
+  "seconds": 74.14587524998933,
+  "swap_after": 4300472320.0,
+  "outputs_sha256": "f67b2fd50f18ac8c6e07c931318655308199e08900a965546d7ad11af2f82ba4"
+}

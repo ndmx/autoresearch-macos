@@ -1,0 +1,37 @@
+{
+  "id": "supply-0-0",
+  "family": "supply",
+  "branch": 0,
+  "initial": {
+    "family": "supply",
+    "item": "mango juice",
+    "actor": "Mina",
+    "other": "Reed",
+    "amount": 1
+  },
+  "events": [
+    {
+      "op": "consume",
+      "amount": 1
+    }
+  ],
+  "story": "A jug contains one cup of mango juice. A visitor drinks that last cup. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+  "verified_state": {
+    "family": "supply",
+    "item": "mango juice",
+    "actor": "Mina",
+    "other": "Reed",
+    "amount": 0
+  },
+  "verified_plan": [
+    {
+      "op": "refill",
+      "actor": "Mina"
+    },
+    {
+      "op": "serve",
+      "actor": "Mina",
+      "recipient": "Reed"
+    }
+  ]
+}

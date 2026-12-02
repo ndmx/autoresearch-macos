@@ -1,0 +1,113 @@
+{
+  "status": "all_48_outcomes_verified",
+  "run": "project-memory-continuation-20261001T155859049041Z",
+  "runner_status": "failed",
+  "runner_error": "AssertionError()",
+  "inherited": 3,
+  "new_generations": 45,
+  "summary": {
+    "raw": {
+      "total": 24,
+      "correct": 0,
+      "answer_correct": 0,
+      "citations_correct": 0,
+      "unsupported_cases": 8,
+      "exact_queries": 0,
+      "categories": {
+        "change_boundary": {
+          "correct": 0,
+          "total": 4
+        },
+        "clarification": {
+          "correct": 0,
+          "total": 4
+        },
+        "conflict": {
+          "correct": 0,
+          "total": 4
+        },
+        "corrected_past": {
+          "correct": 0,
+          "total": 4
+        },
+        "knowledge_cutoff": {
+          "correct": 0,
+          "total": 4
+        },
+        "unknown": {
+          "correct": 0,
+          "total": 4
+        }
+      }
+    },
+    "memory": {
+      "total": 24,
+      "correct": 9,
+      "answer_correct": 9,
+      "citations_correct": 9,
+      "unsupported_cases": 10,
+      "exact_queries": 7,
+      "categories": {
+        "change_boundary": {
+          "correct": 3,
+          "total": 4
+        },
+        "clarification": {
+          "correct": 0,
+          "total": 4
+        },
+        "conflict": {
+          "correct": 2,
+          "total": 4
+        },
+        "corrected_past": {
+          "correct": 2,
+          "total": 4
+        },
+        "knowledge_cutoff": {
+          "correct": 0,
+          "total": 4
+        },
+        "unknown": {
+          "correct": 2,
+          "total": 4
+        }
+      }
+    },
+    "fixes": 9,
+    "regressions": 0,
+    "gates": {
+      "complete": true,
+      "primary": false,
+      "gain": true,
+      "no_regressions": true,
+      "conflicts": false,
+      "clarification": false,
+      "unsupported": false
+    }
+  },
+  "memory_peaks": {
+    "active_gib": 2.001898556947708,
+    "live_plus_cache_gib": 1.6317137908190489,
+    "rss_gib": 1.3206787109375,
+    "swap_growth_mib": 0.0
+  },
+  "seconds": 597.3138819169253,
+  "swap_allowance_mib": 2560,
+  "formats": {
+    "raw": {
+      "completed": 8,
+      "generation_failed": 12,
+      "invalid_action": 4
+    },
+    "memory": {
+      "completed": 21,
+      "tool_error": 3
+    }
+  },
+  "generation_errors": {
+    "Response token limit": 11,
+    "unfinished_thinking": 1
+  },
+  "acceptance_passed": false
+}

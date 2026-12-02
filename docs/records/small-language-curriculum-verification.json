@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "counts": {
+    "train": {
+      "records": 2845,
+      "sampled_1000_document_token_counts": {
+        "stories": 31394,
+        "arithmetic": 10402,
+        "tracking": 10480
+      }
+    },
+    "validation": {
+      "records": 467,
+      "sampled_1000_document_token_counts": {
+        "stories": 32015,
+        "arithmetic": 10626,
+        "tracking": 10682
+      }
+    }
+  },
+  "primary_arithmetic_task_examples": 38,
+  "checks": [
+    "source/output hashes",
+    "selection regeneration",
+    "problem-group split",
+    "all token records",
+    "existing loader and packing"
+  ],
+  "trained": false,
+  "limitation": "Does not certify downloaded story semantics or factuality."
+}

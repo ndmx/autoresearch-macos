@@ -1,0 +1,19 @@
+{
+  "original_record_sha256": "01b7c6f47f5ebf4b7b5abc9c94a8f24a56830df9c73424ffa749c68a92091bb1",
+  "scorer_sha256": "e3d1719b0df458f3cd39faa9d90720beac42b7ab9ab6b184f75b7f803145ae34",
+  "reason": "Room case normalization; not a model error",
+  "rows": [
+    {
+      "id": "development-arithmetic-0007",
+      "correct": true,
+      "answer": "26718",
+      "error": null
+    },
+    {
+      "id": "development-tracking-0005",
+      "correct": true,
+      "answer": "KITCHEN",
+      "error": null
+    }
+  ]
+}

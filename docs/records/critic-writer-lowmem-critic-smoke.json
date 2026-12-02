@@ -1,0 +1,407 @@
+{
+  "driver_cap_gib": 11,
+  "rss_cap_gib": 8,
+  "swap_growth_cap_mib": 128,
+  "cleanup_every_tokens": 8,
+  "smoke": true,
+  "status": "completed",
+  "stage": "critic",
+  "run": "critic-writer-lowmem-critic-smoke-20260927T180230Z",
+  "data_sha256": "6a35d83f253db8a105505145420662c9f27d8db578cc19e5a939159c37843771",
+  "artifact_sha256": {
+    "source.py": "bb8bf59958bdb4ac686f556c5428d49924cb310f734050e4094c0a0ff690f557",
+    "data.json": "6a35d83f253db8a105505145420662c9f27d8db578cc19e5a939159c37843771",
+    "prompts.py": "74368910dc218277bee3de437514405f14add16f4c6d39441afa094e9b7d5a57",
+    "engine.py": "9bcebde02645d01cf610ab993edcaa84490cccfcfd0fe19e1194d919d71bf281",
+    "builder.py": "19b68828c47403d9c31a466351e8e89b6d4b5f3797b54ae2ca7e74990dcedbcd",
+    "protocol.md": "6aa016babedd03c64c97785cb5949930b60f2df6e605f7cda4e21160063c747d"
+  },
+  "model_manifest": {
+    "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "files": {
+      "config.json": {
+        "sha256": "994f50b16abb4ae00880baefe03c10260b5bd608d2bf586f7056ca05a534feea",
+        "bytes": 908
+      },
+      "generation_config.json": {
+        "sha256": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+        "bytes": 132
+      },
+      "README.md": {
+        "sha256": "b00c0570dbc43674a0028d088fc72f40d83eea90f47cd987706ca2f95ed114c0",
+        "bytes": 14928
+      },
+      "tokenizer.json": {
+        "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+        "bytes": 2104556
+      },
+      "tokenizer_config.json": {
+        "sha256": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+        "bytes": 3764
+      },
+      "special_tokens_map.json": {
+        "sha256": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+        "bytes": 655
+      },
+      "merges.txt": {
+        "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+        "bytes": 466391
+      },
+      "vocab.json": {
+        "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+        "bytes": 800662
+      },
+      "eval_results.json": {
+        "sha256": "fb82804b504f34c680f766dcb2b22da23cc7f93cd37f23186900559c8ee33109",
+        "bytes": 587
+      },
+      "model.safetensors": {
+        "sha256": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8",
+        "bytes": 3422777952
+      }
+    }
+  },
+  "precision": "float16",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0"
+  },
+  "dependency_sha256": {
+    "draft": "0bf24c60ae6f10b21bddcb4aecd92c9c021e79b294cd868c117f0be59a1cc3cf"
+  },
+  "swap_before": 4317249536.0,
+  "memory": [
+    {
+      "driver": 4303765504,
+      "tensor": 3422753024,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4745609216,
+      "tensor": 3471586304,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4393287680,
+      "tensor": 3471586304,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4787945472,
+      "tensor": 3473187840,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4402069504,
+      "tensor": 3473187840,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4738023424,
+      "tensor": 3474799616,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4343758848,
+      "tensor": 3474799616,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4352671744,
+      "tensor": 3475989760,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4344283136,
+      "tensor": 3475989760,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4353196032,
+      "tensor": 3477562624,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4336418816,
+      "tensor": 3477562624,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4345331712,
+      "tensor": 3479135488,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4336943104,
+      "tensor": 3479135488,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4345856000,
+      "tensor": 3480710144,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4337467392,
+      "tensor": 3480710144,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4346380288,
+      "tensor": 3482281472,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4337991680,
+      "tensor": 3482281472,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4342710272,
+      "tensor": 3483854336,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4334321664,
+      "tensor": 3483854336,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4343234560,
+      "tensor": 3485427200,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4334845952,
+      "tensor": 3485427200,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4343758848,
+      "tensor": 3487001600,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4335370240,
+      "tensor": 3487001600,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4344283136,
+      "tensor": 3488573184,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4335894528,
+      "tensor": 3488573184,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4344807424,
+      "tensor": 3490146048,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4336418816,
+      "tensor": 3490146048,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4345462784,
+      "tensor": 3491718912,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4337074176,
+      "tensor": 3491718912,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4345593856,
+      "tensor": 3422753024,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4320428032,
+      "tensor": 3422753024,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    },
+    {
+      "driver": 4320428032,
+      "tensor": 3422753024,
+      "rss": 3971907584,
+      "swap": 4317249536.0
+    }
+  ],
+  "rows": [
+    {
+      "id": "location-0-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "Nadia leaves a notebook beside a bag in the bedroom. Owen carries the bag to the patio. Nadia wants to collect the notebook.\nVerified current facts: {\"family\": \"location\", \"item\": \"notebook\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"object_room\": \"bedroom\", \"bag_room\": \"patio\", \"inside_bag\": false, \"rooms\": [\"bedroom\", \"patio\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Nadia\", \"room\": \"bedroom\"}]\nProposed continuation:\nNadia retrieves the notebook from the bag in the bedroom.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nContradictions:\n- The proposed continuation does not mention Nadia carrying the bag to the patio.\n\nExtra actions:\n- The proposed continuation does not mention Nadia carrying the bag to the patio.\n\nMissing actions:\n- The proposed continuation does not mention Nadia retrieving the notebook from the bag in the bedroom.\n\nOwnership:\n- The notebook is Nadia's.\n\nLocation:\n- The notebook is in the bedroom.\n\nQuantity:\n- The notebook is one.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        5121,
+        2270,
+        39257,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        1072,
+        441,
+        3311,
+        24345,
+        542,
+        7980,
+        260,
+        8727,
+        288,
+        260,
+        987,
+        1119,
+        30,
+        198,
+        198,
+        38585,
+        3643,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        1072,
+        441,
+        3311,
+        24345,
+        542,
+        7980,
+        260,
+        8727,
+        288,
+        260,
+        987,
+        1119,
+        30,
+        198,
+        198,
+        34414,
+        3643,
+        42,
+        198,
+        29,
+        378,
+        5433,
+        25755,
+        1072,
+        441,
+        3311,
+        24345,
+        542,
+        43616,
+        260,
+        20797,
+        429,
+        260,
+        8727,
+        281,
+        260,
+        23295,
+        30,
+        198,
+        198,
+        35175,
+        13550,
+        42,
+        198,
+        29,
+        378,
+        20797,
+        314,
+        24345,
+        542,
+        506,
+        30,
+        198,
+        198,
+        19688,
+        42,
+        198,
+        29,
+        378,
+        20797,
+        314,
+        281,
+        260,
+        23295,
+        30,
+        198,
+        198,
+        24696,
+        383,
+        42,
+        198,
+        29,
+        378,
+        20797,
+        314,
+        582,
+        30,
+        2
+      ],
+      "seconds": 9.412832667003386,
+      "hit_token_limit": false
+    }
+  ],
+  "weights_before": "7c6fdf96c2489792315a773d9f8c5fc279ddf4fd5b4088734c4abf9237e53183",
+  "weights_after": "7c6fdf96c2489792315a773d9f8c5fc279ddf4fd5b4088734c4abf9237e53183",
+  "seconds": 14.495859291986562,
+  "swap_after": 4317249536.0,
+  "outputs_sha256": "4f45d6a5bf8eb11d757de25d7fb8a22b14a635bb3711b5d80a7c12a3d2324d4b"
+}

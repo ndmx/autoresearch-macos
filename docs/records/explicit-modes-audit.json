@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "cases": 336,
+  "generations": 367,
+  "replayed_calls": 58,
+  "host_rendered_answers": 26,
+  "host_clarifications": 0,
+  "legacy_outputs_identical": 72,
+  "specialist_outputs_identical": 32,
+  "gold_history_answers_independently_checked": 16,
+  "dataset_files": 27,
+  "adapters_unchanged": true
+}

@@ -1,0 +1,16 @@
+{
+  "status": "running_at_last_check",
+  "checked_at": "2026-09-26T09:36:58.879797+00:00",
+  "training_run": "small-sft-pilot-20260926T093004Z",
+  "latest_verified_step": 200,
+  "target_steps": 1200,
+  "training_pid": 81324,
+  "completion_monitor_pid": 82748,
+  "training_log": "/tmp/small-sft-pilot.log",
+  "completion_log": "/tmp/small-sft-finish.log",
+  "training_record": "docs/records/small-sft-pilot.json",
+  "evaluation_record": "docs/records/small-sft-evaluation.json",
+  "decision_record": "docs/records/small-sft-decision.json",
+  "story_review": "pending_after_generation",
+  "model_revision": "a10cc1512eabd3dde888204e902eca88bddb4951"
+}

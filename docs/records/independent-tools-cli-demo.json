@@ -1,0 +1,66 @@
+{
+  "constrained": {
+    "result_sha256": "36483b6e727a2ac6fd7f3587bf71e7f3f4c6846532e5e369d292924d23c60969",
+    "journal_sha256": "95a7b37cdd814a86908fdf671cc9017d8eb3c6ec93bb8db1b7f35c359420e930",
+    "historical_answer": {
+      "kind": "holder",
+      "entity": "key",
+      "value": "Maya",
+      "status": "held",
+      "evidence": [
+        {
+          "step": 1,
+          "sentence": "Maya moves to the garden."
+        },
+        {
+          "step": 2,
+          "sentence": "The key is in the garden."
+        },
+        {
+          "step": 3,
+          "sentence": "Maya picks up the key."
+        },
+        {
+          "step": 4,
+          "sentence": "Maya moves to the hall."
+        }
+      ],
+      "source": "validated_journal_replay",
+      "at_step": 4,
+      "committed_steps": 6,
+      "full_story_complete": true
+    }
+  },
+  "copy": {
+    "result_sha256": "68add96a4cd949ab7f656e212d5f010873660a527446f68a32d2b311a5130a2c",
+    "journal_sha256": "7463bd6dcd9bd74681078f130544524b14dc07057e4c8b7f65cc488a632d629b",
+    "historical_answer": {
+      "kind": "holder",
+      "entity": "key",
+      "value": "Maya",
+      "status": "held",
+      "evidence": [
+        {
+          "step": 1,
+          "sentence": "Maya moves to the garden."
+        },
+        {
+          "step": 2,
+          "sentence": "The key is in the garden."
+        },
+        {
+          "step": 3,
+          "sentence": "Maya picks up the key."
+        },
+        {
+          "step": 4,
+          "sentence": "Maya moves to the hall."
+        }
+      ],
+      "source": "validated_journal_replay",
+      "at_step": 4,
+      "committed_steps": 6,
+      "full_story_complete": true
+    }
+  }
+}

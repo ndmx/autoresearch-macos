@@ -1,0 +1,576 @@
+{
+  "phase_cleanups": [
+    {
+      "label": "after_initial_evaluation",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 11677843456
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 881704960
+      }
+    },
+    {
+      "label": "after_training_release",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 3778379776
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 2629140480
+      }
+    },
+    {
+      "label": "after_evaluation",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 5919571968
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 2648014848
+      }
+    }
+  ],
+  "phase_cleanup": true,
+  "points": [
+    {
+      "label": "startup",
+      "stage": "startup",
+      "seconds": 0.0010504579404368997,
+      "tensor_bytes": 0,
+      "driver_bytes": 393216
+    },
+    {
+      "label": "fresh_model",
+      "stage": "startup",
+      "seconds": 0.2043093329994008,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 59244544
+    },
+    {
+      "label": "after_initial_evaluation",
+      "stage": "initial_untrained_evaluation",
+      "seconds": 14.12726770795416,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 11677843456
+    },
+    {
+      "label": "after_initial_evaluation_cleanup",
+      "stage": "initial_untrained_evaluation",
+      "seconds": 14.704854040988721,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 881704960
+    },
+    {
+      "label": "after_training_50",
+      "stage": "training_probe",
+      "seconds": 20.48990516597405,
+      "tensor_bytes": 66441984,
+      "driver_bytes": 3490136064
+    },
+    {
+      "label": "after_training_100",
+      "stage": "training_probe",
+      "seconds": 23.483391082962044,
+      "tensor_bytes": 64492288,
+      "driver_bytes": 4803657728
+    },
+    {
+      "label": "after_training_150",
+      "stage": "training_probe",
+      "seconds": 26.541191458003595,
+      "tensor_bytes": 64492288,
+      "driver_bytes": 4982145024
+    },
+    {
+      "label": "after_training_200",
+      "stage": "training_probe",
+      "seconds": 29.05781379097607,
+      "tensor_bytes": 64492288,
+      "driver_bytes": 4902453248
+    },
+    {
+      "label": "after_training_empty_cache_live_optimizer",
+      "stage": "training_probe",
+      "seconds": 29.101382999913767,
+      "tensor_bytes": 64492288,
+      "driver_bytes": 3778379776
+    },
+    {
+      "label": "optimizer_released",
+      "stage": "training_probe",
+      "seconds": 29.136399665963836,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 3778379776
+    },
+    {
+      "label": "optimizer_released_empty_cache",
+      "stage": "training_probe",
+      "seconds": 29.180268374970183,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 2629140480
+    },
+    {
+      "label": "trained_checkpoint_loaded",
+      "stage": "checkpoint_load",
+      "seconds": 29.198084999923594,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 2629140480
+    },
+    {
+      "label": "after_trained_evaluation_first",
+      "stage": "trained_evaluation_first",
+      "seconds": 31.181998874992132,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 5919571968
+    },
+    {
+      "label": "after_trained_evaluation_repeat",
+      "stage": "trained_evaluation_repeat_without_clear",
+      "seconds": 32.78658837499097,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 5919571968
+    },
+    {
+      "label": "after_evaluation_empty_cache",
+      "stage": "trained_evaluation_repeat_without_clear",
+      "seconds": 32.85411049996037,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 2648014848
+    },
+    {
+      "label": "after_trained_evaluation_post_clear",
+      "stage": "trained_evaluation_repeat_after_clear",
+      "seconds": 34.58536516595632,
+      "tensor_bytes": 15467264,
+      "driver_bytes": 5766479872
+    },
+    {
+      "label": "second_model_reload_and_generation",
+      "stage": "second_model_reload",
+      "seconds": 34.70482162490953,
+      "tensor_bytes": 38267136,
+      "driver_bytes": 5766479872
+    },
+    {
+      "label": "all_models_deleted",
+      "stage": "cleanup",
+      "seconds": 34.74194579094183,
+      "tensor_bytes": 0,
+      "driver_bytes": 5766479872
+    },
+    {
+      "label": "all_models_deleted_empty_cache",
+      "stage": "cleanup",
+      "seconds": 34.80456154095009,
+      "tensor_bytes": 0,
+      "driver_bytes": 2444591104
+    }
+  ],
+  "training_probe_steps": 200,
+  "predictions_match_original_all_400_three_passes": true,
+  "final_test_read": false,
+  "elapsed_seconds": 34.80565975001082,
+  "torch": "2.6.0",
+  "python": "3.10.20 (main, Jun 23 2026, 15:45:03) [Clang 22.1.3 ]",
+  "limitations": [
+    "200 training updates, not a full 2000-update reproduction",
+    "Sampled synchronized allocations, not continuous peaks or physical resident memory",
+    "Forward hooks add synchronization and may affect timing",
+    "No checkpoint changes saved; temporary training only probes memory"
+  ],
+  "run": "mini-world-memory-20260925T092628Z-4fbfb4",
+  "smoke_run": "mini-world-smoke-20260925T092606Z-840b4e",
+  "smoke_result": {
+    "mode": "tiny_training_memorization_check",
+    "parameters": 3539012,
+    "steps": 200,
+    "training_seconds": 7.295516542042606,
+    "supervised_tokens": 4400,
+    "initial_probe_loss": 9.008452415466309,
+    "final_probe_loss": 0.014109053649008274,
+    "losses": [
+      9.008452415466309,
+      8.861931800842285,
+      8.684266090393066,
+      8.480711936950684,
+      8.269542694091797,
+      8.058747291564941,
+      7.848714828491211,
+      7.637509346008301,
+      7.423564434051514,
+      7.206963062286377,
+      6.988087177276611,
+      6.767360210418701,
+      6.5448832511901855,
+      6.320939540863037,
+      6.095937728881836,
+      5.870164394378662,
+      5.64384651184082,
+      5.417236804962158,
+      5.190847396850586,
+      4.965381145477295,
+      4.741413116455078,
+      4.519657611846924,
+      4.300817489624023,
+      4.085855484008789,
+      3.8758339881896973,
+      3.6716957092285156,
+      3.474473714828491,
+      3.2852895259857178,
+      3.105099678039551,
+      2.934713125228882,
+      2.774689197540283,
+      2.6253156661987305,
+      2.4863619804382324,
+      2.3576104640960693,
+      2.238128900527954,
+      2.1273205280303955,
+      2.024170398712158,
+      1.9279567003250122,
+      1.8378269672393799,
+      1.7530804872512817,
+      1.6737933158874512,
+      1.5999003648757935,
+      1.5285407304763794,
+      1.4569147825241089,
+      1.395155906677246,
+      1.3307089805603027,
+      1.2733701467514038,
+      1.21662437915802,
+      1.1639076471328735,
+      1.1142209768295288,
+      1.0661187171936035,
+      1.0221238136291504,
+      0.9786304235458374,
+      0.9392547607421875,
+      0.9003792405128479,
+      0.8640077710151672,
+      0.829282820224762,
+      0.7950285077095032,
+      0.7621322274208069,
+      0.7302455306053162,
+      0.6981668472290039,
+      0.6668997406959534,
+      0.6364513039588928,
+      0.6056511402130127,
+      0.5744571089744568,
+      0.5436923503875732,
+      0.5134616494178772,
+      0.48309507966041565,
+      0.45284298062324524,
+      0.4236433804035187,
+      0.3951796591281891,
+      0.36713093519210815,
+      0.34045061469078064,
+      0.31508418917655945,
+      0.29077741503715515,
+      0.2681208550930023,
+      0.2469419538974762,
+      0.22715486586093903,
+      0.2091204971075058,
+      0.19236518442630768,
+      0.17726030945777893,
+      0.16339851915836334,
+      0.15096859633922577,
+      0.13965970277786255,
+      0.12953855097293854,
+      0.12039076536893845,
+      0.11220984160900116,
+      0.10482713580131531,
+      0.0982198640704155,
+      0.09227157384157181,
+      0.08691119402647018,
+      0.08209799230098724,
+      0.07774233818054199,
+      0.0738038718700409,
+      0.07024203985929489,
+      0.0670008510351181,
+      0.06405487656593323,
+      0.061369117349386215,
+      0.05890597030520439,
+      0.05665242671966553,
+      0.054584816098213196,
+      0.05267463997006416,
+      0.0509115606546402,
+      0.049282871186733246,
+      0.04776964336633682,
+      0.04636199772357941,
+      0.045052263885736465,
+      0.04382774606347084,
+      0.0426802895963192,
+      0.041605520993471146,
+      0.04059574007987976,
+      0.039643242955207825,
+      0.0387444868683815,
+      0.037895772606134415,
+      0.037091709673404694,
+      0.03632836043834686,
+      0.03560316935181618,
+      0.03491324186325073,
+      0.03425515815615654,
+      0.03362683206796646,
+      0.03302638232707977,
+      0.03245154395699501,
+      0.03190015256404877,
+      0.03137091547250748,
+      0.030862493440508842,
+      0.030373388901352882,
+      0.029902011156082153,
+      0.02944750338792801,
+      0.02900894731283188,
+      0.028585130348801613,
+      0.028175270184874535,
+      0.027778513729572296,
+      0.027394156903028488,
+      0.027021700516343117,
+      0.02666020393371582,
+      0.026309043169021606,
+      0.02596800960600376,
+      0.025636309757828712,
+      0.025313643738627434,
+      0.024999499320983887,
+      0.024693625047802925,
+      0.024395357817411423,
+      0.024104567244648933,
+      0.023820795118808746,
+      0.023543886840343475,
+      0.023273451253771782,
+      0.02300925739109516,
+      0.02275109849870205,
+      0.022498613223433495,
+      0.022251660004258156,
+      0.022010093554854393,
+      0.021773474290966988,
+      0.02154192514717579,
+      0.021315129473805428,
+      0.021092912182211876,
+      0.020875073969364166,
+      0.020661605522036552,
+      0.02045227400958538,
+      0.020246833562850952,
+      0.020045429468154907,
+      0.019847625866532326,
+      0.01965358667075634,
+      0.01946309395134449,
+      0.01927601359784603,
+      0.01909228414297104,
+      0.01891179196536541,
+      0.018734408542513847,
+      0.018560143187642097,
+      0.018388746306300163,
+      0.01822035200893879,
+      0.018054721876978874,
+      0.017891786992549896,
+      0.017731593921780586,
+      0.017574042081832886,
+      0.017418967559933662,
+      0.01726638525724411,
+      0.017116278409957886,
+      0.0169683825224638,
+      0.016822924837470055,
+      0.016679713502526283,
+      0.01653856225311756,
+      0.016399569809436798,
+      0.016262736171483994,
+      0.016128022223711014,
+      0.015995174646377563,
+      0.015864228829741478,
+      0.015735335648059845,
+      0.01560822781175375,
+      0.01548298355191946,
+      0.015359527431428432,
+      0.015237828716635704,
+      0.015117808245122433,
+      0.014999470673501492,
+      0.014882790856063366,
+      0.014767690561711788,
+      0.014654132537543774,
+      0.014542195945978165,
+      0.014431729912757874,
+      0.01432278472930193,
+      0.014215274713933468
+    ],
+    "initial_score": {
+      "overall": {
+        "count": 8,
+        "correct": 0,
+        "accuracy": 0.0,
+        "answer_counts": {
+          "garden": 2,
+          "hall": 2,
+          "kitchen": 2,
+          "unknown": 2
+        }
+      },
+      "familiar": {
+        "count": 6,
+        "correct": 0,
+        "accuracy": 0.0,
+        "answer_counts": {
+          "garden": 2,
+          "hall": 2,
+          "kitchen": 2
+        }
+      },
+      "unknown": {
+        "count": 2,
+        "correct": 0,
+        "accuracy": 0.0,
+        "answer_counts": {
+          "unknown": 2
+        }
+      }
+    },
+    "final_score": {
+      "overall": {
+        "count": 8,
+        "correct": 8,
+        "accuracy": 1.0,
+        "answer_counts": {
+          "garden": 2,
+          "hall": 2,
+          "kitchen": 2,
+          "unknown": 2
+        }
+      },
+      "familiar": {
+        "count": 6,
+        "correct": 6,
+        "accuracy": 1.0,
+        "answer_counts": {
+          "garden": 2,
+          "hall": 2,
+          "kitchen": 2
+        }
+      },
+      "unknown": {
+        "count": 2,
+        "correct": 2,
+        "accuracy": 1.0,
+        "answer_counts": {
+          "unknown": 2
+        }
+      }
+    },
+    "majority_answer": "hall",
+    "majority_baseline": {
+      "overall": {
+        "count": 8,
+        "correct": 2,
+        "accuracy": 0.25,
+        "answer_counts": {
+          "garden": 2,
+          "hall": 2,
+          "kitchen": 2,
+          "unknown": 2
+        }
+      },
+      "familiar": {
+        "count": 6,
+        "correct": 2,
+        "accuracy": 0.3333333333333333,
+        "answer_counts": {
+          "garden": 2,
+          "hall": 2,
+          "kitchen": 2
+        }
+      },
+      "unknown": {
+        "count": 2,
+        "correct": 0,
+        "accuracy": 0.0,
+        "answer_counts": {
+          "unknown": 2
+        }
+      }
+    },
+    "criterion_met": true,
+    "checkpoint_sha256": "0d52e617b6e5de0d5c3af276ad03c26f0106256d7f8f88bf68844c94fb7e8add",
+    "reload_predictions_match": true,
+    "reload_examples": 8,
+    "memory_phases": [
+      {
+        "label": "after_initial_evaluation",
+        "before": {
+          "tensor_bytes": 15467264,
+          "driver_bytes": 1191297024
+        },
+        "after": {
+          "tensor_bytes": 15467264,
+          "driver_bytes": 75612160
+        }
+      },
+      {
+        "label": "after_training_release",
+        "before": {
+          "tensor_bytes": 15467264,
+          "driver_bytes": 1271627776
+        },
+        "after": {
+          "tensor_bytes": 15467264,
+          "driver_bytes": 155942912
+        }
+      },
+      {
+        "label": "after_evaluation_and_model_release",
+        "before": {
+          "tensor_bytes": 0,
+          "driver_bytes": 1246461952
+        },
+        "after": {
+          "tensor_bytes": 0,
+          "driver_bytes": 105611264
+        }
+      },
+      {
+        "label": "after_reload_release",
+        "before": {
+          "tensor_bytes": 0,
+          "driver_bytes": 1246461952
+        },
+        "after": {
+          "tensor_bytes": 0,
+          "driver_bytes": 105611264
+        }
+      }
+    ],
+    "memory": {
+      "mps_allocated_bytes": 0,
+      "mps_driver_bytes": 105611264
+    },
+    "runtime": {
+      "python": "3.10.20 (main, Jun 23 2026, 15:45:03) [Clang 22.1.3 ]",
+      "torch": "2.6.0",
+      "platform": "macOS-27.0-arm64-arm-64bit"
+    },
+    "preflight": {
+      "train": {
+        "examples": 1200,
+        "max_prompt_tokens": 146,
+        "max_training_tokens": 149,
+        "supervised_tokens": 3351
+      },
+      "dev": {
+        "examples": 400,
+        "max_prompt_tokens": 325,
+        "max_training_tokens": 327,
+        "supervised_tokens": 1106
+      }
+    }
+  },
+  "comparison": {
+    "previous_driver_after_200_bytes": 13523845120,
+    "cleanup_driver_after_200_bytes": 4902453248,
+    "reduction_fraction": 0.6374956083495875,
+    "scope": "separate 200-update diagnostics; not continuous peak comparison"
+  },
+  "checks": {
+    "source_input_result_hashes": true,
+    "smoke_predictions_match_prior": true,
+    "tests_passed": 56
+  }
+}

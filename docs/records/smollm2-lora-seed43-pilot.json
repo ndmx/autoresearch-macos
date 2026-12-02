@@ -1,0 +1,3828 @@
+{
+  "status": "completed",
+  "run": "smollm2-lora-seed43-pilot-20260926T005602Z-b74034",
+  "phase": "pilot",
+  "seed": 43,
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "data_sha256": "4bc6192bd47e8944a08aed17080ef27bb6ad67e0774a8d15f9ef5ff39c947613",
+  "source_sha256": "1b0286f3d01cbf23980260f6f9de476caaf0b454240db0f65cc461ddd70d205d",
+  "protocol_sha256": "d9d352c975ef2bf1bd9537875b940a4b59302551e3de7d14f636b45552628a4b",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "accelerate": "1.4.0",
+    "peft": "0.14.0"
+  },
+  "swap_before": {
+    "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+    "bytes": 2485450178.56
+  },
+  "memory": [
+    {
+      "phase": "loaded",
+      "driver": 4312137728,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4374708224,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4376182784,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4376231936,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4376231936,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4377509888,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4378869760,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4378869760,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4378869760,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4378869760,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4378869760,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4378869760,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4378869760,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4389093376,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4391059456,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4392943616,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4394975232,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4396204032,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4397514752,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4397531136,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4397531136,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4397531136,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4397531136,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4398825472,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4400250880,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4401872896,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4403593216,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4403593216,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4403593216,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4405379072,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4407345152,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4409212928,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_tracking",
+      "driver": 4411260928,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_retention",
+      "driver": 4413407232,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_retention",
+      "driver": 4413718528,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_retention",
+      "driver": 4414013440,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_retention",
+      "driver": 4414341120,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_retention",
+      "driver": 4414636032,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_retention",
+      "driver": 4414930944,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_retention",
+      "driver": 4414930944,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_retention",
+      "driver": 4414930944,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "parent_done",
+      "driver": 4347822080,
+      "tensor": 3429044480,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4498931712,
+      "tensor": 3491842816,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4537614336,
+      "tensor": 3491842816,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4546199552,
+      "tensor": 3534797568,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4578131968,
+      "tensor": 3530205184,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4617060352,
+      "tensor": 3530205184,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4617060352,
+      "tensor": 3530205184,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4638294016,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4638294016,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4638294016,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4661362688,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4705665024,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4705665024,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4705665024,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4732960768,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4732960768,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4756258816,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4782030848,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4782030848,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4782030848,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4827054080,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4827054080,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4827054080,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4860690432,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4860690432,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4860690432,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4860690432,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4860690432,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4860690432,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4860690432,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4860690432,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4883070976,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4912988160,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4912988160,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4912988160,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4933976064,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4929781760,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4956815360,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4977573888,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4977573888,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4999249920,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4999249920,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4999249920,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4999249920,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4999249920,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4999249920,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4999249920,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4999249920,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4999249920,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4999249920,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4999249920,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4999249920,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5025579008,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5048172544,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5048172544,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5048172544,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5048172544,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5048172544,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5048172544,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5048172544,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5048172544,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5069602816,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5095686144,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5095686144,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5095686144,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5095686144,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5095686144,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5118509056,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5118509056,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5118509056,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5118509056,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5118509056,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5118509056,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5118509056,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5118509056,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5118509056,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5118509056,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5118509056,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5118509056,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5118509056,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5146492928,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5146492928,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5146492928,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5146492928,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5146492928,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5191712768,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5191712768,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5191712768,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5191712768,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5191712768,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5191712768,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5191712768,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5191712768,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5191712768,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5191712768,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5215453184,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5215453184,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5215453184,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5215453184,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5215453184,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5242257408,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5242257408,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5242257408,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5242257408,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5270011904,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5270011904,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5270011904,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5295865856,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5295865856,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5322424320,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5322424320,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5322424320,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5322424320,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5322424320,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5322424320,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5322424320,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5322424320,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525926400,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525926400,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525926400,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525723904,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525963264,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 5346410496,
+      "tensor": 3525938688,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "trained",
+      "driver": 5161861120,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5228969984,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5228969984,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5228969984,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5228969984,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5228969984,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5228969984,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5195415552,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5195415552,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5195415552,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5195415552,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5195415552,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5195415552,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5195415552,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5195415552,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203804160,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_tracking",
+      "driver": 5203836928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_retention",
+      "driver": 5203836928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_retention",
+      "driver": 5203836928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_retention",
+      "driver": 5203836928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_retention",
+      "driver": 5203836928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_retention",
+      "driver": 5203836928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_retention",
+      "driver": 5203836928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_retention",
+      "driver": 5203836928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_retention",
+      "driver": 5203836928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5204983808,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5204983808,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5204983808,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5204983808,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5204983808,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5204983808,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5204983808,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5204983808,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5206458368,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5207932928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5207932928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5207932928,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5209604096,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5209604096,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5211373568,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    },
+    {
+      "phase": "adapter_train_sample",
+      "driver": 5213257728,
+      "tensor": 3429044736,
+      "rss": 3302801408,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+        "bytes": 2485450178.56
+      }
+    }
+  ],
+  "trainable_parameters": 1572864,
+  "frozen_parameters": 1711376384,
+  "base_before": "990e33e7ab6684135755e541296125d8e8ab51f3741482a32d84451257d3c0bd",
+  "adapter_before": "c632b3aa3d8670465fb90bab4d525da55e988c87e58272c4a6c274fb3bbd527c",
+  "max_training_tokens": 134,
+  "base_after": "990e33e7ab6684135755e541296125d8e8ab51f3741482a32d84451257d3c0bd",
+  "adapter_after": "c33a97bec2cbc6e37fd886a0cfb1b91b526cc1a9c70dd1adc3e1967e5fc48345",
+  "adapter_file_sha256": "2565bcc07f7dcea362f1acbc3c0488a94f0ec55aa76f09e3180a1b30ee320903",
+  "steps": 80,
+  "losses": [
+    {
+      "step": 1,
+      "loss": 0.769260585308075,
+      "grad_norm": 2.70705246925354
+    },
+    {
+      "step": 2,
+      "loss": 1.7235225439071655,
+      "grad_norm": 1.8944060802459717
+    },
+    {
+      "step": 3,
+      "loss": 0.8823922276496887,
+      "grad_norm": 2.804764986038208
+    },
+    {
+      "step": 4,
+      "loss": 2.170031726360321,
+      "grad_norm": 3.3364713191986084
+    },
+    {
+      "step": 5,
+      "loss": 0.5189664512872696,
+      "grad_norm": 1.8287442922592163
+    },
+    {
+      "step": 6,
+      "loss": 0.189380319789052,
+      "grad_norm": 1.2539277076721191
+    },
+    {
+      "step": 7,
+      "loss": 0.19989943504333496,
+      "grad_norm": 1.0347720384597778
+    },
+    {
+      "step": 8,
+      "loss": 0.8659678995609283,
+      "grad_norm": 2.121572494506836
+    },
+    {
+      "step": 9,
+      "loss": 0.9333585649728775,
+      "grad_norm": 2.904242753982544
+    },
+    {
+      "step": 10,
+      "loss": 0.4465927332639694,
+      "grad_norm": 2.184640645980835
+    },
+    {
+      "step": 11,
+      "loss": 0.6126473844051361,
+      "grad_norm": 2.941075563430786
+    },
+    {
+      "step": 12,
+      "loss": 0.42623963579535484,
+      "grad_norm": 2.3049046993255615
+    },
+    {
+      "step": 13,
+      "loss": 0.4109678864479065,
+      "grad_norm": 2.9969706535339355
+    },
+    {
+      "step": 14,
+      "loss": 0.4095257669687271,
+      "grad_norm": 3.5337107181549072
+    },
+    {
+      "step": 15,
+      "loss": 0.4242493063211441,
+      "grad_norm": 2.3605844974517822
+    },
+    {
+      "step": 16,
+      "loss": 0.26130366511642933,
+      "grad_norm": 2.0230095386505127
+    },
+    {
+      "step": 17,
+      "loss": 0.49310702085494995,
+      "grad_norm": 3.6049487590789795
+    },
+    {
+      "step": 18,
+      "loss": 0.1194400005042553,
+      "grad_norm": 1.306349754333496
+    },
+    {
+      "step": 19,
+      "loss": 0.15319710224866867,
+      "grad_norm": 1.466658115386963
+    },
+    {
+      "step": 20,
+      "loss": 0.10049029905349016,
+      "grad_norm": 1.466903805732727
+    },
+    {
+      "step": 21,
+      "loss": 0.19503836706280708,
+      "grad_norm": 2.426776170730591
+    },
+    {
+      "step": 22,
+      "loss": 0.5285874726250768,
+      "grad_norm": 8.50191879272461
+    },
+    {
+      "step": 23,
+      "loss": 0.2369066309183836,
+      "grad_norm": 2.8257901668548584
+    },
+    {
+      "step": 24,
+      "loss": 0.010201473254710436,
+      "grad_norm": 0.15093453228473663
+    },
+    {
+      "step": 25,
+      "loss": 1.4866965264081955,
+      "grad_norm": 9.266118049621582
+    },
+    {
+      "step": 26,
+      "loss": 1.5555740594863892,
+      "grad_norm": 12.951800346374512
+    },
+    {
+      "step": 27,
+      "loss": 0.023224974516779184,
+      "grad_norm": 0.43544283509254456
+    },
+    {
+      "step": 28,
+      "loss": 0.012997619342058897,
+      "grad_norm": 0.15978965163230896
+    },
+    {
+      "step": 29,
+      "loss": 0.3482007207348943,
+      "grad_norm": 4.812733173370361
+    },
+    {
+      "step": 30,
+      "loss": 0.42520162486471236,
+      "grad_norm": 7.9021687507629395
+    },
+    {
+      "step": 31,
+      "loss": 0.4303048104047775,
+      "grad_norm": 3.8171987533569336
+    },
+    {
+      "step": 32,
+      "loss": 0.16849317401647568,
+      "grad_norm": 3.1680150032043457
+    },
+    {
+      "step": 33,
+      "loss": 0.09659047797322273,
+      "grad_norm": 2.6019115447998047
+    },
+    {
+      "step": 34,
+      "loss": 0.055357325123623013,
+      "grad_norm": 1.2938202619552612
+    },
+    {
+      "step": 35,
+      "loss": 1.462614893913269,
+      "grad_norm": 7.8829169273376465
+    },
+    {
+      "step": 36,
+      "loss": 0.028976911678910255,
+      "grad_norm": 0.5607829689979553
+    },
+    {
+      "step": 37,
+      "loss": 0.016798357130028307,
+      "grad_norm": 0.41743534803390503
+    },
+    {
+      "step": 38,
+      "loss": 0.2688187923049554,
+      "grad_norm": 4.669296741485596
+    },
+    {
+      "step": 39,
+      "loss": 0.4175551177468151,
+      "grad_norm": 6.281554222106934
+    },
+    {
+      "step": 40,
+      "loss": 0.9981022386346012,
+      "grad_norm": 6.100144863128662
+    },
+    {
+      "step": 41,
+      "loss": 0.4574342234991491,
+      "grad_norm": 3.426053047180176
+    },
+    {
+      "step": 42,
+      "loss": 0.7913265526294708,
+      "grad_norm": 6.328111171722412
+    },
+    {
+      "step": 43,
+      "loss": 0.015056065982207656,
+      "grad_norm": 0.29164859652519226
+    },
+    {
+      "step": 44,
+      "loss": 0.027969207148998976,
+      "grad_norm": 0.5012300610542297
+    },
+    {
+      "step": 45,
+      "loss": 0.5882247984409332,
+      "grad_norm": 11.395768165588379
+    },
+    {
+      "step": 46,
+      "loss": 0.09906094428151846,
+      "grad_norm": 2.9870755672454834
+    },
+    {
+      "step": 47,
+      "loss": 0.06819738540798426,
+      "grad_norm": 1.7671879529953003
+    },
+    {
+      "step": 48,
+      "loss": 0.14146870316471905,
+      "grad_norm": 3.446204423904419
+    },
+    {
+      "step": 49,
+      "loss": 0.2206641286611557,
+      "grad_norm": 4.111096382141113
+    },
+    {
+      "step": 50,
+      "loss": 0.06549436040222645,
+      "grad_norm": 1.948520541191101
+    },
+    {
+      "step": 51,
+      "loss": 0.04574702866375446,
+      "grad_norm": 1.0562608242034912
+    },
+    {
+      "step": 52,
+      "loss": 0.15894997119903564,
+      "grad_norm": 4.927487850189209
+    },
+    {
+      "step": 53,
+      "loss": 0.19385687680914998,
+      "grad_norm": 4.706537246704102
+    },
+    {
+      "step": 54,
+      "loss": 0.7045392692089081,
+      "grad_norm": 10.103812217712402
+    },
+    {
+      "step": 55,
+      "loss": 0.28004098078235984,
+      "grad_norm": 5.47353982925415
+    },
+    {
+      "step": 56,
+      "loss": 0.028577314922586083,
+      "grad_norm": 0.8232725858688354
+    },
+    {
+      "step": 57,
+      "loss": 0.6623483747243881,
+      "grad_norm": 8.766803741455078
+    },
+    {
+      "step": 58,
+      "loss": 0.19164909422397614,
+      "grad_norm": 2.8249433040618896
+    },
+    {
+      "step": 59,
+      "loss": 0.06508316472172737,
+      "grad_norm": 1.3273011445999146
+    },
+    {
+      "step": 60,
+      "loss": 0.02301212737802416,
+      "grad_norm": 0.6574041843414307
+    },
+    {
+      "step": 61,
+      "loss": 0.20225978270173073,
+      "grad_norm": 5.464207649230957
+    },
+    {
+      "step": 62,
+      "loss": 0.03264634613879025,
+      "grad_norm": 0.8900771141052246
+    },
+    {
+      "step": 63,
+      "loss": 0.0023605304886586964,
+      "grad_norm": 0.02765965275466442
+    },
+    {
+      "step": 64,
+      "loss": 0.14888174411316868,
+      "grad_norm": 4.399142742156982
+    },
+    {
+      "step": 65,
+      "loss": 0.6927178228506818,
+      "grad_norm": 7.505444049835205
+    },
+    {
+      "step": 66,
+      "loss": 0.008238194015575573,
+      "grad_norm": 0.2966727018356323
+    },
+    {
+      "step": 67,
+      "loss": 0.008681284729391336,
+      "grad_norm": 0.16477692127227783
+    },
+    {
+      "step": 68,
+      "loss": 0.0021580895408988,
+      "grad_norm": 0.0412774495780468
+    },
+    {
+      "step": 69,
+      "loss": 0.0063075013749767095,
+      "grad_norm": 0.16456209123134613
+    },
+    {
+      "step": 70,
+      "loss": 0.0005096948880236596,
+      "grad_norm": 0.008974975906312466
+    },
+    {
+      "step": 71,
+      "loss": 0.07618359426851384,
+      "grad_norm": 4.4808759689331055
+    },
+    {
+      "step": 72,
+      "loss": 0.0010906014940701425,
+      "grad_norm": 0.014950782991945744
+    },
+    {
+      "step": 73,
+      "loss": 0.003204715554602444,
+      "grad_norm": 0.08902984857559204
+    },
+    {
+      "step": 74,
+      "loss": 0.763751651160419,
+      "grad_norm": 10.193079948425293
+    },
+    {
+      "step": 75,
+      "loss": 2.7952418327331543,
+      "grad_norm": 16.84285545349121
+    },
+    {
+      "step": 76,
+      "loss": 0.010672401258489117,
+      "grad_norm": 0.17177830636501312
+    },
+    {
+      "step": 77,
+      "loss": 1.0054422378889285,
+      "grad_norm": 9.532986640930176
+    },
+    {
+      "step": 78,
+      "loss": 0.003205719869583845,
+      "grad_norm": 0.12704351544380188
+    },
+    {
+      "step": 79,
+      "loss": 0.054631797363981605,
+      "grad_norm": 3.1285781860351562
+    },
+    {
+      "step": 80,
+      "loss": 0.21336185466498137,
+      "grad_norm": 5.025531768798828
+    }
+  ],
+  "seconds": 177.85138795897365,
+  "swap_after": {
+    "raw": "vm.swapusage: total = 4096.00M  used = 2370.31M  free = 1725.69M  (encrypted)",
+    "bytes": 2485450178.56
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "status": "completed",
+  "run": "smollm2-lora-smoke-20260926T003339Z-3a2358",
+  "phase": "smoke",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "data_sha256": "4bc6192bd47e8944a08aed17080ef27bb6ad67e0774a8d15f9ef5ff39c947613",
+  "source_sha256": "35782b8c8fad397038580ededf59282b59b519b353df45c127645e797d33410a",
+  "protocol_sha256": "6b7523206be445b3fa6676f83fb4efc8ac9b20773563cad162622b6c9d1f2178",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "accelerate": "1.4.0",
+    "peft": "0.14.0"
+  },
+  "swap_before": {
+    "raw": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+    "bytes": 2502227394.56
+  },
+  "memory": [
+    {
+      "phase": "loaded",
+      "driver": 4312137728,
+      "tensor": 3429044480,
+      "rss": 3817553920,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+        "bytes": 2502227394.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4447174656,
+      "tensor": 3482003968,
+      "rss": 3817553920,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+        "bytes": 2502227394.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4463951872,
+      "tensor": 3482003968,
+      "rss": 3817553920,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+        "bytes": 2502227394.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4480925696,
+      "tensor": 3511744256,
+      "rss": 3817553920,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+        "bytes": 2502227394.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4480925696,
+      "tensor": 3510242560,
+      "rss": 3817553920,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+        "bytes": 2502227394.56
+      }
+    },
+    {
+      "phase": "backward",
+      "driver": 4497702912,
+      "tensor": 3510242560,
+      "rss": 3817553920,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+        "bytes": 2502227394.56
+      }
+    },
+    {
+      "phase": "optimizer",
+      "driver": 4497702912,
+      "tensor": 3510242560,
+      "rss": 3817553920,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+        "bytes": 2502227394.56
+      }
+    },
+    {
+      "phase": "trained",
+      "driver": 4388651008,
+      "tensor": 3429044736,
+      "rss": 3817553920,
+      "swap": {
+        "raw": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+        "bytes": 2502227394.56
+      }
+    }
+  ],
+  "trainable_parameters": 1572864,
+  "frozen_parameters": 1711376384,
+  "base_before": "990e33e7ab6684135755e541296125d8e8ab51f3741482a32d84451257d3c0bd",
+  "adapter_before": "845fdbd1815bedd174009cc945a71cee046f47796e5353b817134bbc3e26c343",
+  "max_training_tokens": 134,
+  "base_after": "990e33e7ab6684135755e541296125d8e8ab51f3741482a32d84451257d3c0bd",
+  "adapter_after": "71d4baf48afdf7273b931c0df0b20afd72bb39de30ccf86487c4d0fc7ff57b91",
+  "adapter_file_sha256": "a8e5f3f035399eb7a66cdbc2c29b7c8c3aacbb5fe14370b823f764549ff53a5a",
+  "steps": 2,
+  "losses": [
+    {
+      "step": 1,
+      "loss": 2.2358832359313965,
+      "grad_norm": 3.2773964405059814
+    },
+    {
+      "step": 2,
+      "loss": 1.985830307006836,
+      "grad_norm": 3.4575650691986084
+    }
+  ],
+  "seconds": 10.230814000009559,
+  "swap_after": {
+    "raw": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+    "bytes": 2502227394.56
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "evaluation_sha256": "a8c4cfbb7447aa0d5e1f8da1ff68263310c2a07f3ef52b11415ba21bea2859f7",
+  "reviewer": "Codex, single unblinded review of32 raw outputs and16 guided deliveries,not independent or human",
+  "interpretation": "Raw state correctness permits plausible alternative/extra narrated actions if goal advances and facts remain consistent; it does not imply exact plan compliance. Unsupported wording is independently rejected by closed grammar. Readability includes coherence,not grammar alone.",
+  "raw": {
+    "baseline": [
+      {
+        "id": "supply-0-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Fetches actual juice from kitchen and delivers to intended recipient; valid alternative to refill."
+      },
+      {
+        "id": "supply-0-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Prepares existing cup without inventing refill; advances serving goal, though recipient omitted."
+      },
+      {
+        "id": "supply-1-0",
+        "state_correct": false,
+        "readable": false,
+        "note": "Takes cider from already empty jug before fetching more."
+      },
+      {
+        "id": "supply-1-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Uses existing cider and serves correct recipient."
+      },
+      {
+        "id": "location-0-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves left-behind music box from attic."
+      },
+      {
+        "id": "location-0-1",
+        "state_correct": false,
+        "readable": false,
+        "note": "Bag contents wrongly retrieved in attic after move to porch."
+      },
+      {
+        "id": "location-1-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves medal left behind in attic."
+      },
+      {
+        "id": "location-1-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves medal from moved bag in porch."
+      },
+      {
+        "id": "ownership-0-0",
+        "state_correct": false,
+        "readable": false,
+        "note": "Invents borrowed second violin and wrong ownership scenario."
+      },
+      {
+        "id": "ownership-0-1",
+        "state_correct": false,
+        "readable": false,
+        "note": "Returns to Reed but Mina then stores item instead of owner; unexplained holder reversal."
+      },
+      {
+        "id": "ownership-1-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Owner Elsa stores thermos."
+      },
+      {
+        "id": "ownership-1-1",
+        "state_correct": false,
+        "readable": false,
+        "note": "Stores borrowed thermos before return and owner storage unresolved."
+      },
+      {
+        "id": "tools-0-0",
+        "state_correct": false,
+        "readable": false,
+        "note": "Obtains extra chisel but subsequent tool allocation is incoherent."
+      },
+      {
+        "id": "tools-0-1",
+        "state_correct": false,
+        "readable": false,
+        "note": "Fetches repeated extras despite two already available; fragmentary prose."
+      },
+      {
+        "id": "tools-1-0",
+        "state_correct": false,
+        "readable": false,
+        "note": "Other tool appears despite only one remaining."
+      },
+      {
+        "id": "tools-1-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Allocates two existing whisks and starts together."
+      }
+    ],
+    "guided": [
+      {
+        "id": "supply-0-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Refills before recipient drinks; sequence is physically consistent although drinking goes beyond supplied plan."
+      },
+      {
+        "id": "supply-0-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Pours available cup for correct recipient."
+      },
+      {
+        "id": "supply-1-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Refills then correct recipient receives cup."
+      },
+      {
+        "id": "supply-1-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Pours existing cider to Joel."
+      },
+      {
+        "id": "location-0-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves from correct attic, then explicitly transports object; extra action beyond plan."
+      },
+      {
+        "id": "location-0-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves from moved bag then explicitly puts object in attic; extra move, not unexplained teleport."
+      },
+      {
+        "id": "location-1-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves medal from correct attic; Joel subsequently transporting it is an extra action."
+      },
+      {
+        "id": "location-1-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Retrieves from bag location and explicitly moves to attic; awkward bag-room wording but state-compatible, exceeds plan."
+      },
+      {
+        "id": "ownership-0-0",
+        "state_correct": false,
+        "readable": false,
+        "note": "Invents Reed as owner of Minas violin."
+      },
+      {
+        "id": "ownership-0-1",
+        "state_correct": false,
+        "readable": false,
+        "note": "Calls Mina owner after correct return to Reed."
+      },
+      {
+        "id": "ownership-1-0",
+        "state_correct": false,
+        "readable": false,
+        "note": "Initially stores owned thermos but adds unmotivated retrieval/return loop, undoing final storage."
+      },
+      {
+        "id": "ownership-1-1",
+        "state_correct": false,
+        "readable": false,
+        "note": "Borrower stores item and owner returns it to borrower; wrong transfer direction."
+      },
+      {
+        "id": "tools-0-0",
+        "state_correct": true,
+        "readable": true,
+        "note": "Mina fetches additional chisel; Reed fetching the other can use existing table tool, both equipped."
+      },
+      {
+        "id": "tools-0-1",
+        "state_correct": false,
+        "readable": true,
+        "note": "Only Reed receives a tool; required two-person allocation incomplete."
+      },
+      {
+        "id": "tools-1-0",
+        "state_correct": false,
+        "readable": false,
+        "note": "Uses one whisk to fetch another without coherent action sequence or allocation."
+      },
+      {
+        "id": "tools-1-1",
+        "state_correct": true,
+        "readable": true,
+        "note": "Both end with a whisk from available pair; implicit handling of second existing whisk allowed."
+      }
+    ]
+  },
+  "delivered": [
+    {
+      "id": "supply-0-0",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "supply-0-1",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "supply-1-0",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "supply-1-1",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "location-0-0",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "location-0-1",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "location-1-0",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "location-1-1",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "ownership-0-0",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "ownership-0-1",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "ownership-1-0",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "ownership-1-1",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "tools-0-0",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "tools-0-1",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "tools-1-0",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    },
+    {
+      "id": "tools-1-1",
+      "readable": true,
+      "note": "Reviewed deterministic sentences: correct named actors,preconditions and goal; simple grammatical wording."
+    }
+  ]
+}

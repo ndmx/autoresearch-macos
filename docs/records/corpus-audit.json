@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "run": "experiment-20260923T235002Z-3c63ae",
+  "corpus_manifest_sha256": "a0028d8d6a905b59e6f3fd4af09af1469de4e02ad6a9523010c6f889eb09503c",
+  "tokenizer_sha256": {
+    "token_bytes.pt": "b228f4c9ce69913626039cbb046fb20de27fdef122d37d7be8c3305d56a829aa",
+    "tokenizer.pkl": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5"
+  },
+  "source_provenance": {
+    "nampdn-ai/tiny-codes": {
+      "selected_rows": 10000,
+      "unique_documents": 10000,
+      "duplicates_removed": 0
+    },
+    "nampdn-ai/tiny-math-textbooks": {
+      "selected_rows": 5000,
+      "unique_documents": 5000,
+      "duplicates_removed": 0
+    },
+    "bigcode/the-stack-smol": {
+      "selected_rows": 2000,
+      "unique_documents": 2000,
+      "duplicates_removed": 0
+    },
+    "HuggingFaceTB/smoltalk": {
+      "selected_rows": 3000,
+      "unique_documents": 3000,
+      "duplicates_removed": 0
+    },
+    "microsoft/orca-math-word-problems-200k": {
+      "selected_rows": 3000,
+      "unique_documents": 2996,
+      "duplicates_removed": 4
+    },
+    "openai/gsm8k": {
+      "selected_rows": 7473,
+      "unique_documents": 7473,
+      "duplicates_removed": 0
+    },
+    "EleutherAI/hendrycks_math": {
+      "selected_rows": 1744,
+      "unique_documents": 1744,
+      "duplicates_removed": 0
+    }
+  },
+  "splits": {
+    "train": {
+      "sources": {
+        "nampdn-ai/tiny-math-textbooks": {
+          "documents": 4757,
+          "document_text_tokens": 8249167,
+          "utf8_bytes_without_join_separators": 36796503,
+          "loader_fragments": 222752,
+          "documents_split_at_blank_lines": 4757,
+          "loader_content_tokens": 7971161,
+          "loader_bos_tokens": 222752,
+          "fragments_longer_than_context_plus_one": 0
+        },
+        "microsoft/orca-math-word-problems-200k": {
+          "documents": 2846,
+          "document_text_tokens": 696551,
+          "utf8_bytes_without_join_separators": 2195384,
+          "loader_fragments": 21821,
+          "documents_split_at_blank_lines": 2846,
+          "loader_content_tokens": 671244,
+          "loader_bos_tokens": 21821,
+          "fragments_longer_than_context_plus_one": 0
+        },
+        "openai/gsm8k": {
+          "documents": 7104,
+          "document_text_tokens": 1301671,
+          "utf8_bytes_without_join_separators": 3725092,
+          "loader_fragments": 14212,
+          "documents_split_at_blank_lines": 7104,
+          "loader_content_tokens": 1294528,
+          "loader_bos_tokens": 14212,
+          "fragments_longer_than_context_plus_one": 0
+        },
+        "nampdn-ai/tiny-codes": {
+          "documents": 9506,
+          "document_text_tokens": 4485290,
+          "utf8_bytes_without_join_separators": 17926708,
+          "loader_fragments": 50008,
+          "documents_split_at_blank_lines": 9295,
+          "loader_content_tokens": 4410672,
+          "loader_bos_tokens": 50008,
+          "fragments_longer_than_context_plus_one": 0
+        },
+        "HuggingFaceTB/smoltalk": {
+          "documents": 2838,
+          "document_text_tokens": 2925771,
+          "utf8_bytes_without_join_separators": 10996476,
+          "loader_fragments": 45694,
+          "documents_split_at_blank_lines": 2838,
+          "loader_content_tokens": 2874734,
+          "loader_bos_tokens": 45694,
+          "fragments_longer_than_context_plus_one": 14
+        },
+        "EleutherAI/hendrycks_math": {
+          "documents": 1658,
+          "document_text_tokens": 335096,
+          "utf8_bytes_without_join_separators": 852001,
+          "loader_fragments": 4962,
+          "documents_split_at_blank_lines": 1658,
+          "loader_content_tokens": 330510,
+          "loader_bos_tokens": 4962,
+          "fragments_longer_than_context_plus_one": 0
+        },
+        "bigcode/the-stack-smol": {
+          "documents": 1893,
+          "document_text_tokens": 4545837,
+          "utf8_bytes_without_join_separators": 14696117,
+          "loader_fragments": 53521,
+          "documents_split_at_blank_lines": 1826,
+          "loader_content_tokens": 4433483,
+          "loader_bos_tokens": 53521,
+          "fragments_longer_than_context_plus_one": 56
+        }
+      },
+      "documents": 30602,
+      "loader_fragments": 412970,
+      "loader_content_tokens": 21986332
+    },
+    "validation": {
+      "sources": {
+        "openai/gsm8k": {
+          "documents": 369,
+          "document_text_tokens": 67351,
+          "utf8_bytes_without_join_separators": 193272,
+          "loader_fragments": 738,
+          "documents_split_at_blank_lines": 369,
+          "loader_content_tokens": 66981,
+          "loader_bos_tokens": 738,
+          "fragments_longer_than_context_plus_one": 0
+        },
+        "nampdn-ai/tiny-math-textbooks": {
+          "documents": 243,
+          "document_text_tokens": 412201,
+          "utf8_bytes_without_join_separators": 1846712,
+          "loader_fragments": 11230,
+          "documents_split_at_blank_lines": 243,
+          "loader_content_tokens": 398177,
+          "loader_bos_tokens": 11230,
+          "fragments_longer_than_context_plus_one": 0
+        },
+        "HuggingFaceTB/smoltalk": {
+          "documents": 162,
+          "document_text_tokens": 179437,
+          "utf8_bytes_without_join_separators": 676715,
+          "loader_fragments": 2609,
+          "documents_split_at_blank_lines": 162,
+          "loader_content_tokens": 176522,
+          "loader_bos_tokens": 2609,
+          "fragments_longer_than_context_plus_one": 0
+        },
+        "nampdn-ai/tiny-codes": {
+          "documents": 494,
+          "document_text_tokens": 244510,
+          "utf8_bytes_without_join_separators": 966064,
+          "loader_fragments": 2703,
+          "documents_split_at_blank_lines": 481,
+          "loader_content_tokens": 240447,
+          "loader_bos_tokens": 2703,
+          "fragments_longer_than_context_plus_one": 0
+        },
+        "bigcode/the-stack-smol": {
+          "documents": 107,
+          "document_text_tokens": 329107,
+          "utf8_bytes_without_join_separators": 1057146,
+          "loader_fragments": 3136,
+          "documents_split_at_blank_lines": 104,
+          "loader_content_tokens": 322570,
+          "loader_bos_tokens": 3136,
+          "fragments_longer_than_context_plus_one": 8
+        },
+        "EleutherAI/hendrycks_math": {
+          "documents": 86,
+          "document_text_tokens": 21749,
+          "utf8_bytes_without_join_separators": 54188,
+          "loader_fragments": 380,
+          "documents_split_at_blank_lines": 86,
+          "loader_content_tokens": 21385,
+          "loader_bos_tokens": 380,
+          "fragments_longer_than_context_plus_one": 0
+        },
+        "microsoft/orca-math-word-problems-200k": {
+          "documents": 150,
+          "document_text_tokens": 34009,
+          "utf8_bytes_without_join_separators": 109606,
+          "loader_fragments": 1085,
+          "documents_split_at_blank_lines": 150,
+          "loader_content_tokens": 32767,
+          "loader_bos_tokens": 1085,
+          "fragments_longer_than_context_plus_one": 0
+        }
+      },
+      "documents": 1611,
+      "loader_fragments": 21881,
+      "loader_content_tokens": 1258849
+    }
+  },
+  "training_replay": {
+    "batches": 582,
+    "batch_size": 4,
+    "context_tokens": 2048,
+    "target_tokens": 4767744,
+    "row_start_bos_excluded_from_targets": 2328,
+    "row_stream_sha256": "349bed6bb0674291be4f02eb5474b495b3674d0c51b83d6fe9cc648515d8a51e",
+    "verified_against_actual_loader": true,
+    "source_counts": {
+      "nampdn-ai/tiny-codes": {
+        "fragment_selections": 10637,
+        "packed_positions_including_row_start": 970644,
+        "target_tokens": 970165,
+        "target_bos_tokens": 10158,
+        "crop_events": 43,
+        "discarded_tail_tokens": 43,
+        "unique_content_tokens_seen": 960007,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 4410672,
+        "content_coverage_percent": 21.76554955798119,
+        "source_documents_touched": 2078
+      },
+      "HuggingFaceTB/smoltalk": {
+        "fragment_selections": 10253,
+        "packed_positions_including_row_start": 629222,
+        "target_tokens": 628924,
+        "target_bos_tokens": 9955,
+        "crop_events": 1,
+        "discarded_tail_tokens": 1,
+        "unique_content_tokens_seen": 618969,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 2874734,
+        "content_coverage_percent": 21.531348639561088,
+        "source_documents_touched": 637
+      },
+      "microsoft/orca-math-word-problems-200k": {
+        "fragment_selections": 4731,
+        "packed_positions_including_row_start": 147949,
+        "target_tokens": 147874,
+        "target_bos_tokens": 4656,
+        "unique_content_tokens_seen": 143218,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 671244,
+        "content_coverage_percent": 21.33620561226618,
+        "source_documents_touched": 603
+      },
+      "EleutherAI/hendrycks_math": {
+        "fragment_selections": 1163,
+        "packed_positions_including_row_start": 74455,
+        "target_tokens": 74408,
+        "target_bos_tokens": 1116,
+        "crop_events": 11,
+        "discarded_tail_tokens": 11,
+        "unique_content_tokens_seen": 73292,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 330510,
+        "content_coverage_percent": 22.175425857008864,
+        "source_documents_touched": 340
+      },
+      "nampdn-ai/tiny-math-textbooks": {
+        "fragment_selections": 47928,
+        "packed_positions_including_row_start": 1799794,
+        "target_tokens": 1798929,
+        "target_bos_tokens": 47063,
+        "crop_events": 388,
+        "discarded_tail_tokens": 388,
+        "unique_content_tokens_seen": 1751866,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 7971161,
+        "content_coverage_percent": 21.977551325333913,
+        "source_documents_touched": 1034
+      },
+      "bigcode/the-stack-smol": {
+        "fragment_selections": 11166,
+        "packed_positions_including_row_start": 871681,
+        "target_tokens": 871241,
+        "target_bos_tokens": 10726,
+        "crop_events": 4,
+        "discarded_tail_tokens": 4,
+        "unique_content_tokens_seen": 860515,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 4433483,
+        "content_coverage_percent": 19.409457530343524,
+        "source_documents_touched": 413
+      },
+      "openai/gsm8k": {
+        "fragment_selections": 2982,
+        "packed_positions_including_row_start": 276327,
+        "target_tokens": 276203,
+        "target_bos_tokens": 2858,
+        "unique_content_tokens_seen": 273345,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 1294528,
+        "content_coverage_percent": 21.115418129233202,
+        "source_documents_touched": 1491
+      }
+    },
+    "unique_fragments_loaded": 89984,
+    "unique_fragments_selected": 88860,
+    "unique_fragments_never_loaded": 322986,
+    "buffered_at_stop": 1124,
+    "selected_fragments_by_epoch": {
+      "1": 88860
+    },
+    "unique_fragments_cropped": 447
+  },
+  "validation_replay": {
+    "batches": 8,
+    "batch_size": 4,
+    "context_tokens": 2048,
+    "target_tokens": 65536,
+    "row_start_bos_excluded_from_targets": 32,
+    "row_stream_sha256": "08575e409d79617fa78852a2c06165a71169b0eb6fd1e3a60ededc3d1059b5fe",
+    "verified_against_actual_loader": true,
+    "source_counts": {
+      "bigcode/the-stack-smol": {
+        "fragment_selections": 112,
+        "packed_positions_including_row_start": 15204,
+        "target_tokens": 15197,
+        "target_bos_tokens": 105,
+        "unique_content_tokens_seen": 15092,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 322570,
+        "content_coverage_percent": 4.678674396255077,
+        "source_documents_touched": 11
+      },
+      "nampdn-ai/tiny-codes": {
+        "fragment_selections": 115,
+        "packed_positions_including_row_start": 16875,
+        "target_tokens": 16864,
+        "target_bos_tokens": 104,
+        "unique_content_tokens_seen": 16760,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 240447,
+        "content_coverage_percent": 6.970351054494338,
+        "source_documents_touched": 40
+      },
+      "nampdn-ai/tiny-math-textbooks": {
+        "fragment_selections": 165,
+        "packed_positions_including_row_start": 12490,
+        "target_tokens": 12484,
+        "target_bos_tokens": 159,
+        "crop_events": 2,
+        "discarded_tail_tokens": 2,
+        "unique_content_tokens_seen": 12325,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 398177,
+        "content_coverage_percent": 3.0953570899373894,
+        "source_documents_touched": 17
+      },
+      "HuggingFaceTB/smoltalk": {
+        "fragment_selections": 125,
+        "packed_positions_including_row_start": 16636,
+        "target_tokens": 16630,
+        "target_bos_tokens": 119,
+        "unique_content_tokens_seen": 16511,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 176522,
+        "content_coverage_percent": 9.353508344568949,
+        "source_documents_touched": 12
+      },
+      "EleutherAI/hendrycks_math": {
+        "fragment_selections": 7,
+        "packed_positions_including_row_start": 869,
+        "target_tokens": 869,
+        "target_bos_tokens": 7,
+        "unique_content_tokens_seen": 862,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 21385,
+        "content_coverage_percent": 4.03086275426701,
+        "source_documents_touched": 5
+      },
+      "openai/gsm8k": {
+        "fragment_selections": 32,
+        "packed_positions_including_row_start": 3319,
+        "target_tokens": 3317,
+        "target_bos_tokens": 30,
+        "unique_content_tokens_seen": 3287,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 66981,
+        "content_coverage_percent": 4.907361789164091,
+        "source_documents_touched": 19
+      },
+      "microsoft/orca-math-word-problems-200k": {
+        "fragment_selections": 3,
+        "packed_positions_including_row_start": 175,
+        "target_tokens": 175,
+        "target_bos_tokens": 3,
+        "unique_content_tokens_seen": 172,
+        "repeated_content_target_tokens": 0,
+        "available_content_tokens": 32767,
+        "content_coverage_percent": 0.5249183629871517,
+        "source_documents_touched": 2
+      }
+    },
+    "unique_fragments_loaded": 1664,
+    "unique_fragments_selected": 559,
+    "unique_fragments_never_loaded": 20217,
+    "buffered_at_stop": 1105,
+    "selected_fragments_by_epoch": {
+      "1": 559
+    },
+    "unique_fragments_cropped": 2
+  },
+  "definitions": {
+    "document_text_tokens": "Each rendered source record encoded intact, without added BOS or file separators.",
+    "loader_content_tokens": "Actual blank-line fragments tokenized separately, excluding BOS.",
+    "target_tokens": "Slots used by training loss, including internal BOS; excludes first BOS of each row.",
+    "unique_content_tokens_seen": "Unique fragment token positions observed as targets, excluding BOS; identical text in distinct positions still counts separately.",
+    "discarded_tail_tokens": "Tokens removed from selected fragment occurrences when cropping; excludes unselected buffered fragments.",
+    "replay": "Exact deterministic stream for saved optimizer-step count, not a fresh timed training run; unused prefetched next batch excluded."
+  },
+  "limitations": [
+    "Source categories overlap; counts attribute each exact-deduplicated record to its first source in the recipe.",
+    "Token shares depend on this tokenizer and preprocessing.",
+    "Blank-line splitting can separate questions from answers and break code blocks.",
+    "No corpus, tokenizer, source snapshot, or model checkpoint was modified."
+  ]
+}

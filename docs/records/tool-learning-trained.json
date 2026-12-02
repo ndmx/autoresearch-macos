@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "run": "tool-learning-trained-20260929T141643Z",
+  "sha256": "1b0e07a8c979ff42cbf7ed5a8bb8f8d4a2e43d78feff5d61735a56454b2d6582",
+  "counts": {
+    "eval": {
+      "correct": 23,
+      "total": 32
+    },
+    "retention": {
+      "correct": 63,
+      "total": 64
+    },
+    "regression": {
+      "correct": 5,
+      "total": 8
+    }
+  }
+}

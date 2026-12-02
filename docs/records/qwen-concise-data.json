@@ -1,0 +1,24 @@
+{
+  "splits": {
+    "train": {
+      "count": 448,
+      "sha256": "70e13a10d5b0a1714480b3a85adb1e8e95d86f2f69d07dfc8b01c3d06e7447ea"
+    },
+    "development": {
+      "count": 24,
+      "sha256": "97b61aa87e80316fa8ddb37bbdb2dea34c9d81a2a3d736c5029c5297b6dd34bd"
+    },
+    "regression": {
+      "count": 24,
+      "sha256": "df25d4bf1c780be19dd88ac36e7438351991f6b071832980896460ec9958eaa3"
+    },
+    "retention": {
+      "count": 8,
+      "sha256": "d1af0367686e09a19e341a6ec7d2193394c5ced97ccac6cc9324333f86f38d48"
+    }
+  },
+  "prose_source_sha256": "3517e71ae61bebbd95e7474353a431349d718cdbc0f5fb851b03727d22dbf3e5",
+  "builder_sha256": "19c7ce5dc60ebcd1b741fe510e5deaceae01905d0a90e1ec2ff15733ff89b3c8",
+  "independent_checks": "Arithmetic nested expression, reverse event scan, exhaustive simple-path minimality on408 reasoning rows",
+  "confirmation": "Not accessed"
+}

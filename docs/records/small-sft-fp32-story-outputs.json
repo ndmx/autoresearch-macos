@@ -1,0 +1,226 @@
+[
+  {
+    "label": "parent",
+    "index": 0,
+    "prompt": "Lena put a yellow ribbon in a drawer before going to school. Later, her brother opened the drawer to find some paper.",
+    "completion": "Lena put a yellow ribbon in a drawer before going to school. Later, her brother opened the drawer to find some paper.",
+    "category": "fresh"
+  },
+  {
+    "label": "parent",
+    "index": 1,
+    "prompt": "A rabbit promised to bring carrots to a picnic. On the way, it met a hungry mouse.",
+    "completion": "The rabbit said, \"I'll bring carrots to the picnic, but I'll have to eat them first.\"",
+    "category": "fresh"
+  },
+  {
+    "label": "parent",
+    "index": 2,
+    "prompt": "Tom lent his umbrella to Eva during the rain. When the sun came out, Tom needed to walk home.",
+    "completion": "Tom walked home, but he couldn't find Eva. He looked everywhere, but she was nowhere to be found. He called her name, but she didn't answer. He tried calling her on his phone, but it wouldn't work. He was getting worried.",
+    "category": "fresh"
+  },
+  {
+    "label": "parent",
+    "index": 3,
+    "prompt": "A small turtle wanted to deliver a letter across the pond. The letter had to stay dry.",
+    "completion": "The turtle decided to use a special kind of paper that could keep the letter dry. It was made from a special plant that only grew on the other side of the pond. The turtle carefully wrapped the letter in the paper and tied it with a string. Then, it hopped across the pond to the other side.",
+    "category": "fresh"
+  },
+  {
+    "label": "parent",
+    "index": 4,
+    "prompt": "Mina planted a flower for her grandmother. She noticed its leaves drooping on a hot afternoon.",
+    "completion": "Mina noticed her grandmother's leaves drooping on a hot afternoon.",
+    "category": "fresh"
+  },
+  {
+    "label": "parent",
+    "index": 5,
+    "prompt": "A fox hid a wooden toy under a rock. A strong wind scattered the leaves around the rock.",
+    "completion": "The fox quickly hid the toy under the rock. The strong wind scattered the leaves around the rock.",
+    "category": "fresh"
+  },
+  {
+    "label": "parent",
+    "index": 6,
+    "prompt": "Two children made three sandwiches for a trip. Their friend arrived and asked to join them.",
+    "completion": "The children decided to share the sandwiches. They each got one and handed it to their friend.",
+    "category": "fresh"
+  },
+  {
+    "label": "parent",
+    "index": 7,
+    "prompt": "A little bear dropped its lantern beside the path. It realized the lantern was missing when the forest became dark.",
+    "completion": "The bear looked around, but there was no sign of the lantern. It was as if it had vanished into thin air.",
+    "category": "fresh"
+  },
+  {
+    "label": "parent",
+    "index": 8,
+    "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+    "completion": "The little bird knew it couldn't fly, so it decided to find a way to cross the river without its wing hurting.",
+    "category": "retention"
+  },
+  {
+    "label": "parent",
+    "index": 9,
+    "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+    "completion": "They were very sad and didn't know what to do. They talked to the pond, but it didn't help. They tried to fix it, but it was too big. They were very frustrated.",
+    "category": "retention"
+  },
+  {
+    "label": "parent",
+    "index": 10,
+    "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+    "completion": "Nina planted the seed beside the door and it grew into a beautiful flower.",
+    "category": "retention"
+  },
+  {
+    "label": "parent",
+    "index": 11,
+    "prompt": "Once upon a time, a small fox found a blue box.",
+    "completion": "The fox opened the box and found a beautiful blue box inside.",
+    "category": "retention"
+  },
+  {
+    "label": "parent",
+    "index": 12,
+    "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+    "completion": "Mia's friend, Alex, helped her find the red ball. They searched the garden together.",
+    "category": "retention"
+  },
+  {
+    "label": "parent",
+    "index": 13,
+    "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+    "completion": "The rabbit promised to return the umbrella before sunset.",
+    "category": "retention"
+  },
+  {
+    "label": "parent",
+    "index": 14,
+    "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+    "completion": "The bear cautiously approached the noise, its eyes scanning the surroundings. It noticed a strange, shiny object protruding from the ground. The bear's curiosity got the better of it, and it began to investigate.",
+    "category": "retention"
+  },
+  {
+    "label": "parent",
+    "index": 15,
+    "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+    "completion": "The rain stopped, and two children went outside to look for a rainbow.",
+    "category": "retention"
+  },
+  {
+    "label": "adapter",
+    "index": 0,
+    "prompt": "Lena put a yellow ribbon in a drawer before going to school. Later, her brother opened the drawer to find some paper.",
+    "completion": "He saw the ribbon and thought it was a toy. He put the ribbon in his pocket. Later, he went to school and found the paper. He put the paper in his pocket. Lena and her brother had fun playing with the paper.",
+    "category": "fresh"
+  },
+  {
+    "label": "adapter",
+    "index": 1,
+    "prompt": "A rabbit promised to bring carrots to a picnic. On the way, it met a hungry mouse.",
+    "completion": "The rabbit said, \"I'll bring carrots for you.\" The mouse said, \"No, I want carrots too!\" The rabbit said, \"I'll bring carrots for you.\" The mouse said, \"No, I want carrots too!\" The rabbit said, \"I'll bring carrots for you.\" The mouse said, \"No, I want carrots too!\" The rabbit said, \"I'll bring carrots for you.\" The mouse said, \"No, I want carrots too!\"",
+    "category": "fresh"
+  },
+  {
+    "label": "adapter",
+    "index": 2,
+    "prompt": "Tom lent his umbrella to Eva during the rain. When the sun came out, Tom needed to walk home.",
+    "completion": "Eva helped him. They walked home together. Tom was happy.",
+    "category": "fresh"
+  },
+  {
+    "label": "adapter",
+    "index": 3,
+    "prompt": "A small turtle wanted to deliver a letter across the pond. The letter had to stay dry.",
+    "completion": "The turtle was very sad. He wanted to deliver the letter to his friend, a big frog. The turtle tried to find a dry spot to deliver the letter. He found a small tree with a hole in it. The turtle climbed up the tree and found the letter. He put the letter in the hole and waited for the frog to come. The frog came and took the letter. The turtle was happy and thanked the frog for delivering the letter. The turtle said, \"",
+    "category": "fresh"
+  },
+  {
+    "label": "adapter",
+    "index": 4,
+    "prompt": "Mina planted a flower for her grandmother. She noticed its leaves drooping on a hot afternoon.",
+    "completion": "Mina's grandmother was very happy to see her. She said, \"Mina, your flower is doing well. It's a beautiful flower.\" Mina was very happy too. She knew her grandmother was very happy with her flower. Mina's grandmother said, \"I will give you a big hug when you come home.\" Mina was very happy. She went home and gave her grandmother a big hug. Mina's grandmother was very happy too. They both had",
+    "category": "fresh"
+  },
+  {
+    "label": "adapter",
+    "index": 5,
+    "prompt": "A fox hid a wooden toy under a rock. A strong wind scattered the leaves around the rock.",
+    "completion": "The fox hid the toy under a rock. The wind blew the toy away. The fox was sad. The fox looked for the toy but couldn't find it. The fox was very sad.",
+    "category": "fresh"
+  },
+  {
+    "label": "adapter",
+    "index": 6,
+    "prompt": "Two children made three sandwiches for a trip. Their friend arrived and asked to join them.",
+    "completion": "The children said yes. They made another sandwich for their friend. They all enjoyed their sandwiches.",
+    "category": "fresh"
+  },
+  {
+    "label": "adapter",
+    "index": 7,
+    "prompt": "A little bear dropped its lantern beside the path. It realized the lantern was missing when the forest became dark.",
+    "completion": "The bear looked around and saw a big tree. It was very tall and strong. The bear thought, \"Maybe the tree is the lantern.\" The bear climbed the tree and found the lantern. It was safe and ready to use. The bear was happy and thanked the tree for its help. The bear went back to the forest and shared the lantern with all the animals. The animals were happy and thanked the bear for helping them.",
+    "category": "fresh"
+  },
+  {
+    "label": "adapter",
+    "index": 8,
+    "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+    "completion": "It was very sad. The bird had a special friend, a wise old owl. The owl said, \"Don't worry, little bird. I can help you cross the river.\" The owl took the bird's wing and helped it to cross the river. The bird was happy and safe. The owl said, \"Now you can fly to your friend's house.\" The bird flew to its friend's house and played with its friend. The owl said, \"You are safe",
+    "category": "retention"
+  },
+  {
+    "label": "adapter",
+    "index": 9,
+    "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+    "completion": "They tried to fix it, but it was too big. They had to find a small boat to use. They found a small boat and put it in the pond. It was a small boat, but it worked. They were happy and had fun.",
+    "category": "retention"
+  },
+  {
+    "label": "adapter",
+    "index": 10,
+    "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+    "completion": "She planted the seed and waited for it to grow. Nina waited for a long time, but the seed did not grow. Nina was sad and did not want to plant the seed again. Nina thought about the seed and wondered if it would grow. She decided to try again. Nina planted the seed and waited for it to grow. Nina was happy to see the seed grow and she was proud of herself. Nina planted the seed again and waited for it to grow. Nina waited",
+    "category": "retention"
+  },
+  {
+    "label": "adapter",
+    "index": 11,
+    "prompt": "Once upon a time, a small fox found a blue box.",
+    "completion": "The fox was very happy to find the box. It was a big box with many colors inside. The fox opened the box and found a big box of toys. The fox was very excited to play with the toys. The fox played with the toys for a long time. The fox even found a big box of candy. The fox was very happy and played with the candy. The fox was very happy and played with the candy.",
+    "category": "retention"
+  },
+  {
+    "label": "adapter",
+    "index": 12,
+    "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+    "completion": "They searched everywhere. Mia found the ball in the garden. She was happy to have found it. Mia and her friend played with the ball. They had a great time. Mia learned that sometimes, friends can help us find things we need.",
+    "category": "retention"
+  },
+  {
+    "label": "adapter",
+    "index": 13,
+    "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+    "completion": "The rabbit was very excited. He wanted to make sure the umbrella was safe. The rabbit went to the house to borrow the umbrella. He found it on the table. The rabbit took the umbrella and went to his house. He put the umbrella on the table. The rabbit was very happy. He was sure the umbrella was safe. The sun was setting. The rabbit was going to take the umbrella to his house. He was ready to return it. The sun was setting.",
+    "category": "retention"
+  },
+  {
+    "label": "adapter",
+    "index": 14,
+    "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+    "completion": "It saw a big, shiny object in the distance. The bear was very excited and wanted to touch it. But the object was not a toy or a ball. It was a big, shiny rock. The bear was scared and wanted to get away. The rock was very heavy and it was hard to move. The bear tried to pull it away, but it was too heavy. The bear was very sad and did not want to touch the rock anymore. The bear went back",
+    "category": "retention"
+  },
+  {
+    "label": "adapter",
+    "index": 15,
+    "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+    "completion": "They found a big, shiny rainbow in the sky. They were so happy to see it. They ran around and played with the rainbow. The rain came back, and they went back inside. They were very happy and had a good time.",
+    "category": "retention"
+  }
+]

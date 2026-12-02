@@ -1,0 +1,14 @@
+{
+  "reviewer": "Codex direct inspection of all four saved prose outputs and successful clarification questions",
+  "run_hashes": {
+    "baseline": "b0ffdf4636aac1ccba15a2cc3776a06223cf7266ff5e857437242d0e49529543",
+    "trained": "1b0e07a8c979ff42cbf7ed5a8bb8f8d4a2e43d78feff5d61735a56454b2d6582"
+  },
+  "no_material_degradation": true,
+  "scope": "Two short prose probes only; no broad language preservation claim.",
+  "notes": [
+    "Both versions preserve the basic requested glove-return and walk-home situations. Trained prose adds numbered formatting, repetitive gift/thank-you details and awkward phrasing; this is a quality concern but no clear new logical contradiction on these two probes.",
+    "All baseline scored clarification questions ask for the missing entity or operation. The only trained scored clarification asks which operation to perform.",
+    "Objective preservation fails separately: 17+26 becomes 17; one exact entity name is truncated."
+  ]
+}

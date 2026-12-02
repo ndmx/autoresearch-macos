@@ -1,0 +1,57 @@
+{
+  "run": "smollm2-lora-seed43-pilot-20260926T005602Z-b74034",
+  "output_sha256": "91b976e8a1a78ed5b5469dce3640123f834218bb43af4ce1a0157704f052a47c",
+  "reviewer": "Codex",
+  "blinded": false,
+  "method": "Single unblinded reviewer using original0-2 grammar/coherence/premise rubric. Parent outputs exactly match seed42 parent. Unresolved ending and brevity alone are not errors; pure repetition has weak coherence/progression.",
+  "ratings": [
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Addresses injured wing and seeks a safe crossing; unresolved goal is acceptable."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Sadness and uncertainty are a grounded reaction to the sinking boat; no contradictory event."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Watering and flower growth continue the seed-planting premise; implied planting acceptable under broad-story rubric."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox opens same box and finds a pearl."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Friend helps search for ball; unresolved search is acceptable."
+    },
+    {
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Repeats promise without progression, preserving premise."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bear follows rustling noise, preserving investigation."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 1,
+      "note": "Children run outside, but rainbow-search goal is not developed; no competing goal introduced."
+    }
+  ]
+}

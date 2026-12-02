@@ -1,0 +1,176 @@
+{
+  "source_sha256": "3b3d738b217ed86fe3fce1a45a2af32761dae3a4d7fb2560f458ca1515732660",
+  "reviewer": "Single unblinded Codex final-answer review; unfinished cases inspected",
+  "correct": 21,
+  "total": 24,
+  "rows": [
+    {
+      "id": "development-arithmetic-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0006",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Reached4096-token ceiling without closing reasoning and delivering a final answer."
+    },
+    {
+      "id": "development-tracking-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0003",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Reached4096-token ceiling without closing reasoning and delivering a final answer."
+    },
+    {
+      "id": "development-tracking-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0000",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Reached4096-token ceiling without closing reasoning and delivering a final answer."
+    },
+    {
+      "id": "development-tracking-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Correct final answer checked against independent task oracle; reasoning trace not certified."
+    }
+  ]
+}

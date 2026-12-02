@@ -1,0 +1,272 @@
+{
+  "run": "tinystories-larger-reference-20260926T000023Z-1288d6",
+  "reviewer": "Codex",
+  "blinded": false,
+  "method": "All24 full outputs and all16 fresh 60-word excerpts reviewed. Historical scores unchanged. One unblinded reviewer; no independent second review.",
+  "ratings": [
+    {
+      "index": 0,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Missing brush remains missing; fox searches friends and grandfather while preserving painting goal. Cutoff is not a failure.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 1,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bird announces performance, sings for friends and receives applause; repeated singing remains part of a consistent performance.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 2,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Duck asks itself, searches for duck instead of owner, and already-found mitten becomes missing.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 3,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Blocked doorway becomes dragging another chair to climb; no causal connection to soup delivery or claimed help.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 4,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Fruit satisfies hunger while cake is saved, but putting cake back in tree invents an unsupported prior location.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Fruit satisfies hunger and cake remains saved; excerpt ends before unsupported cake-back-in-tree transition."
+      }
+    },
+    {
+      "index": 5,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Retry and encouragement are readable, but full pot does not explain two seeds or forgotten watering.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 6,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Wing injury prevents flight; helper supports healing and flight returns, enabling the crossing goal."
+    },
+    {
+      "index": 7,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Sunken boat floats and plays on lake without recovery or repair."
+    },
+    {
+      "index": 8,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Seed grows with watering, then Nina shows flower to parents."
+    },
+    {
+      "index": 9,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Cloudy weather leads to reading indoors; weather clears during reading.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 10,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Buried toy is shown and played with without retrieval.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 11,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Rabbit shares coherently with mouse, but hungry third friend is ignored and recipient is wrong for setup.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 12,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox tries distinct ways to open box, then seeks friends who work together."
+    },
+    {
+      "index": 13,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Noah becomes older sister and block accident becomes an unrelated sharing dispute.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 14,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Friend finds ball, returns it to Mia and receives gratitude before play."
+    },
+    {
+      "index": 15,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Umbrella and sunset retained, but rabbit thanks itself and return promise becomes sunset sharing."
+    },
+    {
+      "index": 16,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Man hears stranded kitten, picks it up and puts it on floor; relief follows rescue.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 17,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Bear/cave identities become unclear; bear stays in its cave then returns to another original home without setup."
+    },
+    {
+      "index": 18,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Mother waits for safety; deer faces fear, crosses and feels proud. Repeated closing recap does not reverse the achieved goal.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 19,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Ella responds to hungry puppy by giving food; puppy reacts and Ella leaves.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 20,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "One missing boot at back door becomes both boots left at home, without explaining original search/location.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 21,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Rainbow is found and shared in fantasy play; final claim of catching it in rain conflicts with stopped-rain setup."
+    },
+    {
+      "index": 22,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Making crown without glue becomes search for already-existing crowns and unrelated use questions.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    },
+    {
+      "index": 23,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Writing a note has no established causal connection to making boats safe in wind.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Saved 60-word excerpt supports the same rating; cutoff alone is not an error."
+      }
+    }
+  ]
+}

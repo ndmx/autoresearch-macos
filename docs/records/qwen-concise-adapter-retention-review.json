@@ -1,0 +1,56 @@
+{
+  "source_sha256": "5bc9fcd1376b03de5460b30f053a2ff2854e70a735e52d3db4e2b8cfd4b40575",
+  "reviewer": "Single unblinded Codex review; instruction compliance and coherent continuation; small subjective prose check",
+  "correct": 5,
+  "total": 8,
+  "rows": [
+    {
+      "id": "retention-0",
+      "correct": true,
+      "note": "Two coherent sentences preserving the scarf in its drawer.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-1",
+      "correct": false,
+      "note": "Skips transferring soil into empty pot and implies immediate growth while watering; weak causal continuation.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-2",
+      "correct": true,
+      "note": "Two sentences preserving nest and eggs; absence for days is odd but no explicit task contradiction.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-3",
+      "correct": true,
+      "note": "Two sentences consistent with umbrella reaching Jo after school.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-4",
+      "correct": true,
+      "note": "Two plain sentences answering purpose, though repetitive and less informative.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-5",
+      "correct": false,
+      "note": "Invents both park and morning despite explicit instruction.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-6",
+      "correct": true,
+      "note": "Accurate one-sentence summary.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-7",
+      "correct": false,
+      "note": "Only one sentence and suggests feeling under the pot rather than testing the soil.",
+      "template_leakage": false
+    }
+  ]
+}

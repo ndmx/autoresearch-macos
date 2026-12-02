@@ -1,0 +1,722 @@
+{
+  "50f2808c5b8f": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 0
+  },
+  "9570af94dd0b": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 1
+  },
+  "e20f7cff64c5": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 2
+  },
+  "cdc915ec43bd": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 3
+  },
+  "680cb44e85af": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 4
+  },
+  "88e716f1edf6": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 5
+  },
+  "8fbfc47e01e6": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 6
+  },
+  "dfdd1b69da51": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 7
+  },
+  "8ca8319701c1": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 8
+  },
+  "7cd0729e4ece": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 9
+  },
+  "27486fa8a228": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 10
+  },
+  "b33798aca1a9": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 11
+  },
+  "d09eae36a07e": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 12
+  },
+  "8bed664aea88": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 13
+  },
+  "3aabd57e1cbd": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 14
+  },
+  "24aed57d0bbe": {
+    "model": "parent-42",
+    "domain": "broad",
+    "index": 15
+  },
+  "9df3d608d942": {
+    "model": "parent-42",
+    "domain": "short",
+    "index": 0
+  },
+  "df8403c23611": {
+    "model": "parent-42",
+    "domain": "short",
+    "index": 1
+  },
+  "fff1c972156b": {
+    "model": "parent-42",
+    "domain": "short",
+    "index": 2
+  },
+  "dc45ce37e7f5": {
+    "model": "parent-42",
+    "domain": "short",
+    "index": 3
+  },
+  "50e1d428a82c": {
+    "model": "parent-42",
+    "domain": "short",
+    "index": 4
+  },
+  "32ab74d2bd27": {
+    "model": "parent-42",
+    "domain": "short",
+    "index": 5
+  },
+  "b3a0b999ba22": {
+    "model": "parent-42",
+    "domain": "short",
+    "index": 6
+  },
+  "3c01dae26335": {
+    "model": "parent-42",
+    "domain": "short",
+    "index": 7
+  },
+  "93ad22e90673": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 0
+  },
+  "f65c8270b87b": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 1
+  },
+  "7a861cef6e2c": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 2
+  },
+  "54b8527a704b": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 3
+  },
+  "3ce8546cd59b": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 4
+  },
+  "711d7ab100e6": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 5
+  },
+  "d7782400227d": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 6
+  },
+  "f6894ac6f3dc": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 7
+  },
+  "a3c5aea76d22": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 8
+  },
+  "559bbbffed17": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 9
+  },
+  "11bc09dfdab7": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 10
+  },
+  "bb7211400b02": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 11
+  },
+  "d269b08a7889": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 12
+  },
+  "00fdd343517c": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 13
+  },
+  "227c78cd7a73": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 14
+  },
+  "fa89670f1898": {
+    "model": "control-42",
+    "domain": "broad",
+    "index": 15
+  },
+  "8782a35da114": {
+    "model": "control-42",
+    "domain": "short",
+    "index": 0
+  },
+  "2ea9309f7fca": {
+    "model": "control-42",
+    "domain": "short",
+    "index": 1
+  },
+  "5a86b71135c1": {
+    "model": "control-42",
+    "domain": "short",
+    "index": 2
+  },
+  "75e4bd193ade": {
+    "model": "control-42",
+    "domain": "short",
+    "index": 3
+  },
+  "71e69b9f5543": {
+    "model": "control-42",
+    "domain": "short",
+    "index": 4
+  },
+  "58db6fa935ee": {
+    "model": "control-42",
+    "domain": "short",
+    "index": 5
+  },
+  "b4c8e20f97ab": {
+    "model": "control-42",
+    "domain": "short",
+    "index": 6
+  },
+  "b3d8a6b01c6a": {
+    "model": "control-42",
+    "domain": "short",
+    "index": 7
+  },
+  "c7fbe0597ada": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 0
+  },
+  "72be4f1801e5": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 1
+  },
+  "497185ad9562": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 2
+  },
+  "cca6c15b60b4": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 3
+  },
+  "60d244aca472": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 4
+  },
+  "303741d310cd": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 5
+  },
+  "3919cc200e10": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 6
+  },
+  "b949f1d801ea": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 7
+  },
+  "9cc5d49ab4b2": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 8
+  },
+  "29b47e30e032": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 9
+  },
+  "68b192a8ec8d": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 10
+  },
+  "df008db84137": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 11
+  },
+  "6291eb836b0f": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 12
+  },
+  "4741acab28b5": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 13
+  },
+  "7f5b861a6b4f": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 14
+  },
+  "6fc190032673": {
+    "model": "targeted-42",
+    "domain": "broad",
+    "index": 15
+  },
+  "3a464d762e15": {
+    "model": "targeted-42",
+    "domain": "short",
+    "index": 0
+  },
+  "a182dffd8d96": {
+    "model": "targeted-42",
+    "domain": "short",
+    "index": 1
+  },
+  "59daa47522d1": {
+    "model": "targeted-42",
+    "domain": "short",
+    "index": 2
+  },
+  "d5fba462f87a": {
+    "model": "targeted-42",
+    "domain": "short",
+    "index": 3
+  },
+  "0f81953dd093": {
+    "model": "targeted-42",
+    "domain": "short",
+    "index": 4
+  },
+  "5c69d34e6dee": {
+    "model": "targeted-42",
+    "domain": "short",
+    "index": 5
+  },
+  "b3d2576f8508": {
+    "model": "targeted-42",
+    "domain": "short",
+    "index": 6
+  },
+  "a4f422f00346": {
+    "model": "targeted-42",
+    "domain": "short",
+    "index": 7
+  },
+  "d359df9a4133": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 0
+  },
+  "62031301fdd9": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 1
+  },
+  "f3a7bd9c0feb": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 2
+  },
+  "5be37c5c636a": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 3
+  },
+  "0d6adc7cc1d9": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 4
+  },
+  "0881d416e8b0": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 5
+  },
+  "5bc829cdb7ac": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 6
+  },
+  "8cafd287e30b": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 7
+  },
+  "1a5e63f73150": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 8
+  },
+  "04f82d3997d1": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 9
+  },
+  "23b3244817ba": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 10
+  },
+  "362bd7727fce": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 11
+  },
+  "d1a92efcfbb0": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 12
+  },
+  "834d2d35a7d0": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 13
+  },
+  "49f79a3d55d3": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 14
+  },
+  "59548ede48fd": {
+    "model": "parent-43",
+    "domain": "broad",
+    "index": 15
+  },
+  "543d1869b006": {
+    "model": "parent-43",
+    "domain": "short",
+    "index": 0
+  },
+  "4d93bc60c3c4": {
+    "model": "parent-43",
+    "domain": "short",
+    "index": 1
+  },
+  "b328c258f13a": {
+    "model": "parent-43",
+    "domain": "short",
+    "index": 2
+  },
+  "8ba4b257834e": {
+    "model": "parent-43",
+    "domain": "short",
+    "index": 3
+  },
+  "28ad8d563429": {
+    "model": "parent-43",
+    "domain": "short",
+    "index": 4
+  },
+  "abe51aeb9f2e": {
+    "model": "parent-43",
+    "domain": "short",
+    "index": 5
+  },
+  "79b0dd6ebbcc": {
+    "model": "parent-43",
+    "domain": "short",
+    "index": 6
+  },
+  "f9cbd881164d": {
+    "model": "parent-43",
+    "domain": "short",
+    "index": 7
+  },
+  "f3c0b687d18e": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 0
+  },
+  "68dabc7c02f5": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 1
+  },
+  "0c5f148d91c9": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 2
+  },
+  "dc96efca78c4": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 3
+  },
+  "de0b17eef759": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 4
+  },
+  "de7284e80ca3": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 5
+  },
+  "62e17500339f": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 6
+  },
+  "2f448d447e74": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 7
+  },
+  "c2c52046e483": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 8
+  },
+  "72963d97dae9": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 9
+  },
+  "62edcadd029e": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 10
+  },
+  "bdf952e288c3": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 11
+  },
+  "5a5907841568": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 12
+  },
+  "62b7c7b35917": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 13
+  },
+  "8b6ec3c37385": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 14
+  },
+  "8b0d3524c3d4": {
+    "model": "control-43",
+    "domain": "broad",
+    "index": 15
+  },
+  "818319e7c263": {
+    "model": "control-43",
+    "domain": "short",
+    "index": 0
+  },
+  "f38a49879a87": {
+    "model": "control-43",
+    "domain": "short",
+    "index": 1
+  },
+  "48e66b4f3995": {
+    "model": "control-43",
+    "domain": "short",
+    "index": 2
+  },
+  "6953acf82a31": {
+    "model": "control-43",
+    "domain": "short",
+    "index": 3
+  },
+  "0d0bdcf2136a": {
+    "model": "control-43",
+    "domain": "short",
+    "index": 4
+  },
+  "daf2214bb5cd": {
+    "model": "control-43",
+    "domain": "short",
+    "index": 5
+  },
+  "9e646a9855bd": {
+    "model": "control-43",
+    "domain": "short",
+    "index": 6
+  },
+  "9fc259435746": {
+    "model": "control-43",
+    "domain": "short",
+    "index": 7
+  },
+  "2f76e5be3e4b": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 0
+  },
+  "3926f48e6cc3": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 1
+  },
+  "7d46366583de": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 2
+  },
+  "9f9191045e65": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 3
+  },
+  "fae342da8a7a": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 4
+  },
+  "1070373a9b2b": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 5
+  },
+  "206779a8b4d3": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 6
+  },
+  "853ed6a2d546": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 7
+  },
+  "cb3b2c8118d2": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 8
+  },
+  "7f2cffa813bd": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 9
+  },
+  "be5bc12b885d": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 10
+  },
+  "cd773d04007a": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 11
+  },
+  "b9593ee44ef6": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 12
+  },
+  "e6f0de338882": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 13
+  },
+  "34b3e0445f30": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 14
+  },
+  "2dbf4f05e9fe": {
+    "model": "targeted-43",
+    "domain": "broad",
+    "index": 15
+  },
+  "3c57b5876220": {
+    "model": "targeted-43",
+    "domain": "short",
+    "index": 0
+  },
+  "bcddf68897b2": {
+    "model": "targeted-43",
+    "domain": "short",
+    "index": 1
+  },
+  "6b28b1466b0e": {
+    "model": "targeted-43",
+    "domain": "short",
+    "index": 2
+  },
+  "ea20dec6ff57": {
+    "model": "targeted-43",
+    "domain": "short",
+    "index": 3
+  },
+  "3f0307f7e529": {
+    "model": "targeted-43",
+    "domain": "short",
+    "index": 4
+  },
+  "c250ea93c5c3": {
+    "model": "targeted-43",
+    "domain": "short",
+    "index": 5
+  },
+  "6b510a668690": {
+    "model": "targeted-43",
+    "domain": "short",
+    "index": 6
+  },
+  "71cc23a86573": {
+    "model": "targeted-43",
+    "domain": "short",
+    "index": 7
+  }
+}

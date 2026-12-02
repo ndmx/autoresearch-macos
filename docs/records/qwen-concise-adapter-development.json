@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-concise-adapter-development-20260928T125346Z",
+  "sha256": "8836d14e864242e0d5c8c0671594f72f8a0b4291cc5b87ca8aa6468b70976a5b",
+  "correct": 15,
+  "total": 24,
+  "truncated": 0,
+  "seconds": 23.55656562501099,
+  "error": null
+}

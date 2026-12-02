@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-mlx-baseline-direct-20260928T023224Z",
+  "sha256": "6fffb6fa54fb645ee96d5f62f096eae635e4dcb93d7a2a4938c10fa5c44bb248",
+  "correct": 12,
+  "total": 24,
+  "truncated": 0,
+  "seconds": 27.917318542022258,
+  "error": null
+}

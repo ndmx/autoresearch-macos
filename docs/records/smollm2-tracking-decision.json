@@ -1,0 +1,119 @@
+{
+  "run": "smollm2-tracking-20260926T002646Z-9476f7",
+  "answer_correct": 0,
+  "answer_total": 16,
+  "pairs_correct": 0,
+  "pairs_total": 8,
+  "continuations_pass": 2,
+  "continuations_total": 16,
+  "answer_gate": false,
+  "continuation_gate": false,
+  "answers": {
+    "drop_order-0-0": {
+      "correct": false,
+      "expected": "studio | nobody",
+      "actual": "The compass is in the studio."
+    },
+    "drop_order-0-1": {
+      "correct": false,
+      "expected": "pantry | nobody",
+      "actual": "The compass is in the pantry."
+    },
+    "recipient-0-0": {
+      "correct": false,
+      "expected": "pantry | Felix",
+      "actual": "The compass is in the studio. Nobody is carrying it."
+    },
+    "recipient-0-1": {
+      "correct": false,
+      "expected": "attic | Cora",
+      "actual": "The compass is in the studio."
+    },
+    "object_identity-0-0": {
+      "correct": false,
+      "expected": "pantry | Felix",
+      "actual": "The compass is in the attic."
+    },
+    "object_identity-0-1": {
+      "correct": false,
+      "expected": "attic | nobody",
+      "actual": "The compass is in the attic."
+    },
+    "return_trip-0-0": {
+      "correct": false,
+      "expected": "attic | Felix",
+      "actual": "The compass is in the attic."
+    },
+    "return_trip-0-1": {
+      "correct": false,
+      "expected": "pantry | nobody",
+      "actual": "The compass is in the pantry."
+    },
+    "drop_order-1-0": {
+      "correct": false,
+      "expected": "garage | nobody",
+      "actual": "room | nobody"
+    },
+    "drop_order-1-1": {
+      "correct": false,
+      "expected": "library | nobody",
+      "actual": "room | nobody"
+    },
+    "recipient-1-0": {
+      "correct": false,
+      "expected": "library | Zara",
+      "actual": "room | nobody"
+    },
+    "recipient-1-1": {
+      "correct": false,
+      "expected": "cellar | Hugo",
+      "actual": "room | nobody"
+    },
+    "object_identity-1-0": {
+      "correct": false,
+      "expected": "library | Zara",
+      "actual": "room | nobody"
+    },
+    "object_identity-1-1": {
+      "correct": false,
+      "expected": "cellar | nobody",
+      "actual": "room | nobody"
+    },
+    "return_trip-1-0": {
+      "correct": false,
+      "expected": "cellar | Zara",
+      "actual": "The lantern is in the cellar. Nobody is carrying it."
+    },
+    "return_trip-1-1": {
+      "correct": false,
+      "expected": "library | nobody",
+      "actual": "The lantern is in the library. Tomas is carrying it."
+    }
+  },
+  "pairs": {
+    "return_trip-1": false,
+    "return_trip-0": false,
+    "object_identity-1": false,
+    "drop_order-0": false,
+    "recipient-1": false,
+    "object_identity-0": false,
+    "recipient-0": false,
+    "drop_order-1": false
+  },
+  "categories_out_of_four": {
+    "return_trip": 0,
+    "object_identity": 0,
+    "recipient": 0,
+    "drop_order": 0
+  },
+  "median_tokens_per_second": 15.51406805233804,
+  "max_driver_bytes": 5228806144,
+  "replayed": 32,
+  "no_cache_argmax_mismatches": 0,
+  "record_hashes": {
+    "smollm2-tracking-cases.json": "093dd85447787950af343e4bd1458f2da345172d2c9888f5bdc87842c4fadd64",
+    "smollm2-tracking-result.json": "a17cb3f1993abf4a38790899184a634ef9966e50e86fa8b7d451ce8742342238",
+    "smollm2-tracking-review.json": "be70f494e65e00d440eae85fb3c3d9ba15655e830add40cc0ab9ba5198f43ef1"
+  },
+  "report_sha256": "812da3a8f4da7b0d17e1425d47a70c2edbfa24a7e8992621332186636c55ff23"
+}

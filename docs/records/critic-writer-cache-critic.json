@@ -1,0 +1,298 @@
+{
+  "status": "failed",
+  "stage": "critic",
+  "run": "critic-writer-cache-critic-20260927T175344Z",
+  "data_sha256": "6a35d83f253db8a105505145420662c9f27d8db578cc19e5a939159c37843771",
+  "artifact_sha256": {
+    "source.py": "2b748000d1b295c14d6550a2711c8319de6d70e3c9373111675bc04676438dc7",
+    "data.json": "6a35d83f253db8a105505145420662c9f27d8db578cc19e5a939159c37843771",
+    "prompts.py": "74368910dc218277bee3de437514405f14add16f4c6d39441afa094e9b7d5a57",
+    "engine.py": "9bcebde02645d01cf610ab993edcaa84490cccfcfd0fe19e1194d919d71bf281",
+    "builder.py": "19b68828c47403d9c31a466351e8e89b6d4b5f3797b54ae2ca7e74990dcedbcd",
+    "protocol.md": "fc52610f45698d5f65d3fa2c7177f1fd04b29d979e063d3b9a7a673c3397dc39"
+  },
+  "model_manifest": {
+    "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "files": {
+      "config.json": {
+        "sha256": "994f50b16abb4ae00880baefe03c10260b5bd608d2bf586f7056ca05a534feea",
+        "bytes": 908
+      },
+      "generation_config.json": {
+        "sha256": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+        "bytes": 132
+      },
+      "README.md": {
+        "sha256": "b00c0570dbc43674a0028d088fc72f40d83eea90f47cd987706ca2f95ed114c0",
+        "bytes": 14928
+      },
+      "tokenizer.json": {
+        "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+        "bytes": 2104556
+      },
+      "tokenizer_config.json": {
+        "sha256": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+        "bytes": 3764
+      },
+      "special_tokens_map.json": {
+        "sha256": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+        "bytes": 655
+      },
+      "merges.txt": {
+        "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+        "bytes": 466391
+      },
+      "vocab.json": {
+        "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+        "bytes": 800662
+      },
+      "eval_results.json": {
+        "sha256": "fb82804b504f34c680f766dcb2b22da23cc7f93cd37f23186900559c8ee33109",
+        "bytes": 587
+      },
+      "model.safetensors": {
+        "sha256": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8",
+        "bytes": 3422777952
+      }
+    }
+  },
+  "precision": "float16",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0"
+  },
+  "dependency_sha256": {
+    "draft": "0bf24c60ae6f10b21bddcb4aecd92c9c021e79b294cd868c117f0be59a1cc3cf"
+  },
+  "swap_before": 2190873722.88,
+  "memory": [
+    {
+      "driver": 4303765504,
+      "rss": 3804315648,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 5501714432,
+      "rss": 3804315648,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 4318920704,
+      "rss": 3804315648,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 6297174016,
+      "rss": 3804315648,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 4325851136,
+      "rss": 3804315648,
+      "swap": 2190873722.88
+    },
+    {
+      "driver": 6604521472,
+      "rss": 3804315648,
+      "swap": 2190873722.88
+    }
+  ],
+  "rows": [
+    {
+      "id": "supply-0-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "A jug contains one cup of apple juice. A visitor drinks that last cup. Nadia wants to serve one cup to Owen. More apple juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"apple juice\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Nadia\"}, {\"op\": \"serve\", \"actor\": \"Nadia\", \"recipient\": \"Owen\"}]\nProposed continuation:\nNadia refills the jug with one cup of apple juice and then serves one cup to Owen.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nThe proposed continuation is correct. It expresses every action once, in order, with the correct actors and no extra actions.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        504,
+        5433,
+        25755,
+        314,
+        2887,
+        30,
+        657,
+        22914,
+        897,
+        2353,
+        2268,
+        28,
+        281,
+        1686,
+        28,
+        351,
+        260,
+        2887,
+        11064,
+        284,
+        787,
+        2814,
+        3643,
+        30,
+        2
+      ],
+      "seconds": 2.5968767079757527,
+      "hit_token_limit": false
+    },
+    {
+      "id": "supply-0-1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "A jug contains one cup of apple juice. Nobody drinks from it. Nadia wants to serve one cup to Owen. More apple juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"apple juice\", \"actor\": \"Nadia\", \"other\": \"Owen\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Nadia\", \"recipient\": \"Owen\"}]\nProposed continuation:\nNadia carefully pours one cup of apple juice from the jug into a glass for Owen.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nContradictions: None\nMissing actions: None\nExtra actions: None\nActions expressed: {\"op\": \"serve\", \"actor\": \"Nadia\", \"recipient\": \"Owen\"}.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        5121,
+        2270,
+        39257,
+        42,
+        1943,
+        198,
+        34414,
+        3643,
+        42,
+        1943,
+        198,
+        38585,
+        3643,
+        42,
+        1943,
+        198,
+        43507,
+        6803,
+        42,
+        9583,
+        371,
+        1799,
+        476,
+        99,
+        2459,
+        1002,
+        476,
+        19781,
+        1799,
+        476,
+        62,
+        37268,
+        1002,
+        476,
+        5751,
+        39256,
+        1799,
+        476,
+        63,
+        30219,
+        18,
+        19181,
+        2
+      ],
+      "seconds": 3.208916625007987,
+      "hit_token_limit": false
+    },
+    {
+      "id": "supply-1-0",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Check a proposed story continuation against the supplied verified facts and valid next actions. Return PASS only if it expresses every action once, in order, with the correct actors and no extra actions. Otherwise identify specific contradictions, missing actions or extra actions in a short list. Check ownership, location and quantity. Do not rewrite the story."
+        },
+        {
+          "role": "user",
+          "content": "A jug contains one cup of grape juice. A visitor drinks that last cup. Petra wants to serve one cup to Felix. More grape juice is available in the kitchen if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"grape juice\", \"actor\": \"Petra\", \"other\": \"Felix\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Petra\"}, {\"op\": \"serve\", \"actor\": \"Petra\", \"recipient\": \"Felix\"}]\nProposed continuation:\nPetra refills the jug with one cup of grape juice and then serves one cup to Felix.\nCheck this proposed continuation."
+        }
+      ],
+      "completion": "PASS\n\nThe proposed continuation is correct. It expresses every action once, in order, with the correct actors and no extra actions. The actions are:\n\n1. Petra refills the jug with one cup of grape juice.\n2. Petra serves one cup of grape juice to Felix.",
+      "token_ids": [
+        64,
+        15844,
+        198,
+        198,
+        504,
+        5433,
+        25755,
+        314,
+        2887,
+        30,
+        657,
+        22914,
+        897,
+        2353,
+        2268,
+        28,
+        281,
+        1686,
+        28,
+        351,
+        260,
+        2887,
+        11064,
+        284,
+        787,
+        2814,
+        3643,
+        30,
+        378,
+        3643,
+        359,
+        42,
+        1116,
+        33,
+        30,
+        9133,
+        317,
+        930,
+        1411,
+        260,
+        42675,
+        351,
+        582,
+        7118,
+        282,
+        17040,
+        9707,
+        30,
+        198,
+        34,
+        30,
+        9133,
+        317,
+        5860,
+        582,
+        7118,
+        282,
+        17040,
+        9707,
+        288,
+        39146,
+        30,
+        2
+      ],
+      "seconds": 4.485880249994807,
+      "hit_token_limit": false
+    }
+  ],
+  "weights_before": "7c6fdf96c2489792315a773d9f8c5fc279ddf4fd5b4088734c4abf9237e53183",
+  "error": "AssertionError()"
+}

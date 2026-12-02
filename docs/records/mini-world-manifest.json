@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "seed": 20260925,
+  "train_size": 1200,
+  "evaluation_stories_per_category": 100,
+  "people": [
+    "Maya",
+    "Leo",
+    "Nora",
+    "Sam"
+  ],
+  "objects": [
+    "key",
+    "book",
+    "coin",
+    "cup"
+  ],
+  "rooms": [
+    "kitchen",
+    "garden",
+    "hall"
+  ],
+  "reserved_pickup_pairs": {
+    "dev": [
+      "Leo",
+      "key"
+    ],
+    "test": [
+      "Maya",
+      "book"
+    ]
+  },
+  "files": {
+    "train.jsonl": "319afed59df855ca56faaf9db45414e222264b3a227aa2d1d4e682147d0a3ff5",
+    "dev.jsonl": "746b1cc4da84f0e52094f1c10dfc06023d37030f9a2b202633b1b59f84126b72",
+    "test.jsonl": "736c71788d085720cd56f91e235e4e2bdfb9cd32a0f3c1054af9802a56962acf"
+  },
+  "python": "3.10.20 (main, Jun 23 2026, 15:45:03) [Clang 22.1.3 ]",
+  "label_source": "deterministic simulator, not a model",
+  "source_sha256": {
+    "scripts/build_mini_world.py": "b368f021dd08827cf8b031b8204c257fc7c2932f005d7fd71eab9e754c0c8fab",
+    "lessons/mini_world.py": "107b255c9a68a3d4132344c6f6e319ede37cd0c4cb511a3610e34331046ede87"
+  },
+  "answer_counts": {
+    "train": {
+      "hall": 339,
+      "garden": 315,
+      "kitchen": 306,
+      "unknown": 240
+    },
+    "dev": {
+      "hall": 102,
+      "garden": 96,
+      "kitchen": 102,
+      "unknown": 100
+    },
+    "test": {
+      "garden": 101,
+      "kitchen": 101,
+      "hall": 98,
+      "unknown": 100
+    }
+  }
+}

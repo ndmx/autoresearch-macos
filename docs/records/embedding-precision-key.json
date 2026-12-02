@@ -1,0 +1,258 @@
+{
+  "b9dcff0291d4": {
+    "run": "bf16-42",
+    "prompt_index": 0
+  },
+  "7ed3eca2eee6": {
+    "run": "bf16-42",
+    "prompt_index": 1
+  },
+  "3fd867ddc69a": {
+    "run": "bf16-42",
+    "prompt_index": 2
+  },
+  "452fb51d20c3": {
+    "run": "bf16-42",
+    "prompt_index": 3
+  },
+  "2432f1d0d9bf": {
+    "run": "bf16-42",
+    "prompt_index": 4
+  },
+  "bfc7ac49039c": {
+    "run": "bf16-42",
+    "prompt_index": 5
+  },
+  "1011d226f2fc": {
+    "run": "bf16-42",
+    "prompt_index": 6
+  },
+  "3b0025c674cf": {
+    "run": "bf16-42",
+    "prompt_index": 7
+  },
+  "e6f09adfc915": {
+    "run": "bf16-42",
+    "prompt_index": 8
+  },
+  "60fb6c29280b": {
+    "run": "bf16-42",
+    "prompt_index": 9
+  },
+  "45f55a260fe8": {
+    "run": "bf16-42",
+    "prompt_index": 10
+  },
+  "a68cebbb2a99": {
+    "run": "bf16-42",
+    "prompt_index": 11
+  },
+  "1ee1b7570c72": {
+    "run": "bf16-42",
+    "prompt_index": 12
+  },
+  "be335bb96c19": {
+    "run": "bf16-42",
+    "prompt_index": 13
+  },
+  "a4848debe2ee": {
+    "run": "bf16-42",
+    "prompt_index": 14
+  },
+  "d3e0072da9aa": {
+    "run": "bf16-42",
+    "prompt_index": 15
+  },
+  "858af362da06": {
+    "run": "fp32-42",
+    "prompt_index": 0
+  },
+  "a89d88b6d460": {
+    "run": "fp32-42",
+    "prompt_index": 1
+  },
+  "f1d50cd0b789": {
+    "run": "fp32-42",
+    "prompt_index": 2
+  },
+  "6936fca42983": {
+    "run": "fp32-42",
+    "prompt_index": 3
+  },
+  "3c427db51d0f": {
+    "run": "fp32-42",
+    "prompt_index": 4
+  },
+  "cea18f638fb4": {
+    "run": "fp32-42",
+    "prompt_index": 5
+  },
+  "b9b6300e5317": {
+    "run": "fp32-42",
+    "prompt_index": 6
+  },
+  "d5b22c46ca95": {
+    "run": "fp32-42",
+    "prompt_index": 7
+  },
+  "36a0b18e2197": {
+    "run": "fp32-42",
+    "prompt_index": 8
+  },
+  "3971f8c745ca": {
+    "run": "fp32-42",
+    "prompt_index": 9
+  },
+  "8ecbf6c2b8b4": {
+    "run": "fp32-42",
+    "prompt_index": 10
+  },
+  "bd2e334234ed": {
+    "run": "fp32-42",
+    "prompt_index": 11
+  },
+  "9e0d3619256a": {
+    "run": "fp32-42",
+    "prompt_index": 12
+  },
+  "bb7326469f2c": {
+    "run": "fp32-42",
+    "prompt_index": 13
+  },
+  "6c06b6dc5000": {
+    "run": "fp32-42",
+    "prompt_index": 14
+  },
+  "def5db1c5d44": {
+    "run": "fp32-42",
+    "prompt_index": 15
+  },
+  "0ac09148c588": {
+    "run": "bf16-43",
+    "prompt_index": 0
+  },
+  "ad530964d988": {
+    "run": "bf16-43",
+    "prompt_index": 1
+  },
+  "3d306ea39f04": {
+    "run": "bf16-43",
+    "prompt_index": 2
+  },
+  "bd11f4565a1c": {
+    "run": "bf16-43",
+    "prompt_index": 3
+  },
+  "04279ac2099e": {
+    "run": "bf16-43",
+    "prompt_index": 4
+  },
+  "d40d7027b212": {
+    "run": "bf16-43",
+    "prompt_index": 5
+  },
+  "e95dc626a07a": {
+    "run": "bf16-43",
+    "prompt_index": 6
+  },
+  "4822b61ce675": {
+    "run": "bf16-43",
+    "prompt_index": 7
+  },
+  "1ebd1f9a4eac": {
+    "run": "bf16-43",
+    "prompt_index": 8
+  },
+  "4d32574a534d": {
+    "run": "bf16-43",
+    "prompt_index": 9
+  },
+  "1f5f952f17df": {
+    "run": "bf16-43",
+    "prompt_index": 10
+  },
+  "258fb04c5b08": {
+    "run": "bf16-43",
+    "prompt_index": 11
+  },
+  "fadcc0ecee4a": {
+    "run": "bf16-43",
+    "prompt_index": 12
+  },
+  "99d58d86ab83": {
+    "run": "bf16-43",
+    "prompt_index": 13
+  },
+  "6a7c6a0a9311": {
+    "run": "bf16-43",
+    "prompt_index": 14
+  },
+  "a8301a0fb309": {
+    "run": "bf16-43",
+    "prompt_index": 15
+  },
+  "85093e8b3c48": {
+    "run": "fp32-43",
+    "prompt_index": 0
+  },
+  "0f6662277fc8": {
+    "run": "fp32-43",
+    "prompt_index": 1
+  },
+  "41a6d200e678": {
+    "run": "fp32-43",
+    "prompt_index": 2
+  },
+  "ef0b2c130ff4": {
+    "run": "fp32-43",
+    "prompt_index": 3
+  },
+  "5f372e306b34": {
+    "run": "fp32-43",
+    "prompt_index": 4
+  },
+  "402f5b1f6b50": {
+    "run": "fp32-43",
+    "prompt_index": 5
+  },
+  "a04b5a4e3659": {
+    "run": "fp32-43",
+    "prompt_index": 6
+  },
+  "c39d8f0b7656": {
+    "run": "fp32-43",
+    "prompt_index": 7
+  },
+  "68e3992b3526": {
+    "run": "fp32-43",
+    "prompt_index": 8
+  },
+  "79baa013af3e": {
+    "run": "fp32-43",
+    "prompt_index": 9
+  },
+  "10621a910333": {
+    "run": "fp32-43",
+    "prompt_index": 10
+  },
+  "dedce9af17f1": {
+    "run": "fp32-43",
+    "prompt_index": 11
+  },
+  "b8611c926345": {
+    "run": "fp32-43",
+    "prompt_index": 12
+  },
+  "599c109babb9": {
+    "run": "fp32-43",
+    "prompt_index": 13
+  },
+  "775cc3b66c93": {
+    "run": "fp32-43",
+    "prompt_index": 14
+  },
+  "cf7f3f1c4096": {
+    "run": "fp32-43",
+    "prompt_index": 15
+  }
+}

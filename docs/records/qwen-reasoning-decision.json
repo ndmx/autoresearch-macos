@@ -1,0 +1,59 @@
+{
+  "status": "baseline_completed_training_deferred",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "local_precision": "MLX4-bit/group64 derivative",
+  "parameters": 1720574976,
+  "correct": {
+    "direct": 16,
+    "thinking": 21
+  },
+  "total": 24,
+  "by_family": {
+    "direct": {
+      "tracking": 3,
+      "arithmetic": 7,
+      "planning": 6
+    },
+    "thinking": {
+      "tracking": 8,
+      "arithmetic": 7,
+      "planning": 6
+    }
+  },
+  "fixes": [
+    "development-tracking-0001",
+    "development-tracking-0006",
+    "development-tracking-0002",
+    "development-tracking-0004",
+    "development-tracking-0007",
+    "development-planning-0004"
+  ],
+  "regressions": [
+    "development-planning-0006"
+  ],
+  "token_prefix_reproduction": {
+    "direct": 24,
+    "thinking": 24
+  },
+  "training_decision": "Deferred: best frozen mode21/24 leaves only3 failures; predeclared adapter gate requires at least4 additional correct answers. Easier candidate training data does not establish a useful next training objective.",
+  "training_updates": 0,
+  "confirmation": "48 cases reserved, no model inference",
+  "tests": 9,
+  "source_hashes": {
+    "scripts/eval_qwen_mlx.py": "a3812f6745c7fd704537c955f4c8a0b019cce9aa4a13188e90b10d41dc7194cc",
+    "scripts/qwen_reasoning_data.py": "e3d1719b0df458f3cd39faa9d90720beac42b7ab9ab6b184f75b7f803145ae34",
+    "scripts/report_qwen_reasoning.py": "fef739fb3ffcda071bbda5a42c53f304feff1f85084102dc696f510d64a30f87"
+  },
+  "review_hashes": {
+    "direct": "15e608212e6762a5386e34f8a79690239a25428f212ce349c25abef7d574d425",
+    "thinking": "ecd09fd323fc2d21c865b0285bdab98a011173f888a24a750f83f509833acb23"
+  },
+  "limitations": [
+    "One seed,24 synthetic tasks; not broad reasoning or general intelligence proof.",
+    "Shared conditional output instruction mentions route formatting for all families; ambiguous multiroom responses counted as failures.",
+    "All remaining thinking failures are unfinished responses at4096 tokens, not wrong completed answers.",
+    "Room tracking is explicit object relocation, not ownership or containment.",
+    "No local reasoning training or RL; pretrained reasoning capability and additional inference computation were evaluated."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "run": "explicit-modes-baseline-20260929T164753Z",
+  "sha256": "56a6b0963455b2354cd85161c8eab157abaff4cccda31c0a712d50e717b5ae37",
+  "counts": {
+    "eval": {
+      "correct": 17,
+      "total": 40
+    },
+    "retention": {
+      "correct": 64,
+      "total": 64
+    },
+    "regression": {
+      "correct": 6,
+      "total": 8
+    }
+  }
+}

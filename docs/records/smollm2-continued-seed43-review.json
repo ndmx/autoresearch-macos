@@ -1,0 +1,56 @@
+{
+  "verification_run": "smollm2-confirm-20260926T014320Z",
+  "output_sha256": "51419a2b1a60ec993049fdea07e4031b645303917b7ed6a625f881d2085df113",
+  "reviewer": "Codex",
+  "blinded": false,
+  "ratings": [
+    {
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Flies to help without addressing injured-wing constraint or crossing goal; same weak handling as earlier injured-bird reference."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Friends react to sinking and plan larger boat."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Seed is watered and grows; location-linked flower name preserves planting premise."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox opens same box and finds key."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Friend finds ball; Mia retrieves it and thanks friend."
+    },
+    {
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Pure promise repetition without progression."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bear investigates and finds rummaging raccoons, a plausible noise source."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 1,
+      "note": "Outdoor play without developing rainbow goal."
+    }
+  ]
+}

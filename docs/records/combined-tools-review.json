@@ -1,0 +1,15 @@
+{
+  "reviewer": "Codex direct inspection of six saved prose outputs and all scored clarification questions",
+  "run_hashes": {
+    "baseline": "832d17cffb987e45e6d643733726a21005139e9769e01bfebeb635420b96fb23",
+    "trained": "158ccae1689b64bca5e7622f3bfd18df19b2bcd2ffe307f66eee4844ff964eab",
+    "combined": "ea76384433a975ddb2be8c77948ee57f82b8cf27a2f2591bb94ca52292b49471"
+  },
+  "combined_no_material_degradation": true,
+  "successful_clarifications_valid": true,
+  "notes": [
+    "Combined legacy prose is identical to original: glove returned to owner and rainy walk ends at home. These explicit original-adapter endpoints do not test automatic routing of arbitrary prose.",
+    "All scored clarification questions request the missing entity or operation. Both missing-time cases still fail in the combined arm.",
+    "Trained-only prose is numbered, redundant and awkward, as in the earlier preservation checks."
+  ]
+}

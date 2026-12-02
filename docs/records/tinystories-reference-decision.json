@@ -1,0 +1,105 @@
+{
+  "run": "tinystories-reference-20260925T235112Z-973717",
+  "quality": {
+    "fresh": {
+      "grammar": 2,
+      "coherence": 0.8125,
+      "premise": 1.125,
+      "words": 70.75,
+      "repeat": 0.04168142373008702,
+      "consistent": 0.1875,
+      "empty": 0,
+      "count": 16,
+      "consistent_count": 3
+    },
+    "old": {
+      "grammar": 2,
+      "coherence": 1.5,
+      "premise": 1.5,
+      "words": 60.125,
+      "repeat": 0.012862685560053981,
+      "consistent": 0.625,
+      "empty": 0,
+      "count": 8,
+      "consistent_count": 5
+    },
+    "all": {
+      "grammar": 2,
+      "coherence": 1.0416666666666667,
+      "premise": 1.25,
+      "words": 67.20833333333333,
+      "repeat": 0.03207517767340934,
+      "consistent": 0.3333333333333333,
+      "empty": 0,
+      "count": 24,
+      "consistent_count": 8
+    },
+    "fresh_prefix60": {
+      "grammar": 2,
+      "coherence": 0.8125,
+      "premise": 1.125,
+      "words": 59.875,
+      "repeat": 0.03732057416267942,
+      "consistent": 0.1875,
+      "empty": 0,
+      "count": 16,
+      "consistent_count": 3
+    }
+  },
+  "gates": {
+    "grammar": true,
+    "coherence": false,
+    "premise": false,
+    "consistent_count": false,
+    "repeat": true
+  },
+  "passes_single_checkpoint_gate": false,
+  "historical_fresh": {
+    "small-42": {
+      "grammar": 1.875,
+      "coherence": 0.25,
+      "premise": 0.5,
+      "words": 59.8125,
+      "repeat": 0.08187924387153656,
+      "empty": 0,
+      "consistent": 0,
+      "consistent_count": 0
+    },
+    "large-42": {
+      "grammar": 2,
+      "coherence": 0.375,
+      "premise": 0.5,
+      "words": 63,
+      "repeat": 0.10364796013228213,
+      "empty": 0,
+      "consistent": 0,
+      "consistent_count": 0
+    },
+    "small-43": {
+      "grammar": 1.875,
+      "coherence": 0.375,
+      "premise": 0.5625,
+      "words": 59.75,
+      "repeat": 0.04744603466796382,
+      "empty": 0,
+      "consistent": 0.0625,
+      "consistent_count": 1
+    },
+    "large-43": {
+      "grammar": 2,
+      "coherence": 0.6875,
+      "premise": 0.875,
+      "words": 61.875,
+      "repeat": 0.08339114971797737,
+      "empty": 0,
+      "consistent": 0.0625,
+      "consistent_count": 1
+    }
+  },
+  "record_hashes": {
+    "tinystories-reference-result.json": "5d135a2f131e53bc1d686fc84c7e1c2d032d1b14923081eae92d0fe19feda6e5",
+    "tinystories-reference-review.json": "0045d57be2d90e301f12ccc3636add958bd27e557777f0798237e324c77ca6a4",
+    "prose-scale-decision.json": "63bcc8338350374ab1ffe73b8f6762a435063b927d47593420b656926ba3b682"
+  },
+  "script_sha256": "b28c6f62573a5f746daaaf0a01d1a2362d3a96ac8ba6d7f3427c76b6388ee2a9"
+}

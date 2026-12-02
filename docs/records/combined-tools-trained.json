@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "run": "combined-tools-trained-20260929T154327Z",
+  "sha256": "158ccae1689b64bca5e7622f3bfd18df19b2bcd2ffe307f66eee4844ff964eab",
+  "counts": {
+    "eval": {
+      "correct": 28,
+      "total": 40
+    },
+    "retention": {
+      "correct": 63,
+      "total": 64
+    },
+    "regression": {
+      "correct": 5,
+      "total": 8
+    }
+  }
+}

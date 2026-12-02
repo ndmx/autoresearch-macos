@@ -1,0 +1,21 @@
+{
+  "verified_buffers": [
+    "transformer.h.0.attn.attention.bias",
+    "transformer.h.0.attn.attention.masked_bias",
+    "transformer.h.1.attn.attention.bias",
+    "transformer.h.1.attn.attention.masked_bias",
+    "transformer.h.2.attn.attention.bias",
+    "transformer.h.2.attn.attention.masked_bias",
+    "transformer.h.3.attn.attention.bias",
+    "transformer.h.3.attn.attention.masked_bias",
+    "transformer.h.4.attn.attention.bias",
+    "transformer.h.4.attn.attention.masked_bias",
+    "transformer.h.5.attn.attention.bias",
+    "transformer.h.5.attn.attention.masked_bias",
+    "transformer.h.6.attn.attention.bias",
+    "transformer.h.6.attn.attention.masked_bias",
+    "transformer.h.7.attn.attention.bias",
+    "transformer.h.7.attn.attention.masked_bias"
+  ],
+  "run": "tinystories-reference-20260925T235112Z-973717"
+}

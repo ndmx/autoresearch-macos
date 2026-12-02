@@ -1,0 +1,70 @@
+{
+  "tests_passed": 36,
+  "retokenized_records_checked": 24,
+  "legacy_corpus_and_tokenizer_provenance_valid": true,
+  "mixture_prefix_checks": {
+    "train": {
+      "prefix_positions_including_bos": 4767745,
+      "group_counts": {
+        "code": 1429698,
+        "math": 1429996,
+        "conversation": 1192502,
+        "bible": 715549
+      },
+      "percentages": {
+        "code": 29.986880590300025,
+        "math": 29.993130924577553,
+        "conversation": 25.011866196703053,
+        "bible": 15.008122288419369
+      }
+    },
+    "validation": {
+      "prefix_positions_including_bos": 65537,
+      "group_counts": {
+        "code": 19213,
+        "math": 19425,
+        "conversation": 17034,
+        "bible": 9865
+      },
+      "percentages": {
+        "code": 29.316264095091324,
+        "math": 29.639745487281992,
+        "conversation": 25.9914246913957,
+        "bible": 15.052565726230984
+      }
+    }
+  },
+  "smoke_run": "experiment-20260925T080354Z-d23517",
+  "limitations": [
+    "Weights are a starting hypothesis, not an optimized mixture.",
+    "No claim that Bible prose teaches modern conversation or instruction following by itself.",
+    "New data and evaluation protocol; scores cannot be ranked against v1."
+  ],
+  "baseline_run": "experiment-20260925T080426Z-b7e4ac",
+  "metrics": {
+    "schema_version": 1,
+    "val_bpb": 1.1889983629209395,
+    "training_seconds": 300.2255482673645,
+    "total_seconds": 309.4514148235321,
+    "evaluation_tokens": 65536,
+    "total_tokens": 4907008,
+    "num_steps": 599,
+    "num_params": 19661000,
+    "total_tokens_M": 4.907008,
+    "num_params_M": 19.661,
+    "device": "mps",
+    "sampled_peak_tensor_bytes": 189172224,
+    "memory_at_end": {
+      "tensor_allocated_bytes": 189172224,
+      "driver_allocated_bytes": 5589286912
+    },
+    "seed": 42,
+    "resumed_from_step": 0
+  },
+  "checkpoint_checks": {
+    "sha256_matches": true,
+    "strict_mps_reload": true,
+    "finite_logits_and_reference_losses": true,
+    "fixed_prompt_samples": 4
+  }
+}

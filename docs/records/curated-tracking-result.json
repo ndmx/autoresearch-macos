@@ -1,0 +1,635 @@
+{
+  "runs": [
+    {
+      "run": "curated-tracking-20260925T134316Z-6c295c",
+      "arm": "original",
+      "seed": 42,
+      "steps": 2000,
+      "training_seconds": 80.54394787491765,
+      "target_tokens": 96005,
+      "scores": {
+        "overall": {
+          "count": 240,
+          "correct": 108,
+          "accuracy": 0.45,
+          "pairs": 120,
+          "both_correct": 6,
+          "pair_accuracy": 0.05
+        },
+        "both": {
+          "count": 48,
+          "correct": 21,
+          "accuracy": 0.4375,
+          "pairs": 24,
+          "both_correct": 2,
+          "pair_accuracy": 0.08333333333333333
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 18,
+          "accuracy": 0.375,
+          "pairs": 24,
+          "both_correct": 0,
+          "pair_accuracy": 0.0
+        },
+        "long": {
+          "count": 48,
+          "correct": 23,
+          "accuracy": 0.4791666666666667,
+          "pairs": 24,
+          "both_correct": 1,
+          "pair_accuracy": 0.041666666666666664
+        },
+        "order": {
+          "count": 48,
+          "correct": 22,
+          "accuracy": 0.4583333333333333,
+          "pairs": 24,
+          "both_correct": 2,
+          "pair_accuracy": 0.08333333333333333
+        },
+        "wording": {
+          "count": 48,
+          "correct": 24,
+          "accuracy": 0.5,
+          "pairs": 24,
+          "both_correct": 1,
+          "pair_accuracy": 0.041666666666666664
+        }
+      },
+      "training_scores": {
+        "overall": {
+          "count": 672,
+          "correct": 504,
+          "accuracy": 0.75,
+          "pairs": 336,
+          "both_correct": 168,
+          "pair_accuracy": 0.5
+        },
+        "original": {
+          "count": 672,
+          "correct": 504,
+          "accuracy": 0.75,
+          "pairs": 336,
+          "both_correct": 168,
+          "pair_accuracy": 0.5
+        }
+      },
+      "passed": false,
+      "extraction": null,
+      "sampled_driver_peak_bytes": 2885517312,
+      "end_memory": {
+        "tensor_bytes": 0,
+        "driver_bytes": 592969728
+      },
+      "core_sha256": {
+        "curated_tracking.py": "1891b9519c71fef38c6071bba6094ca670da2909c34226b38e519a49f767a99a",
+        "entity_tracker.py": "b823b73c28788621822a6d8d1bc46fa7afc45b1c2f5cb65213af077e21118c2a",
+        "scripts/run_curated_tracking.py": "f715c8cac1c4fbc26b3da54e669371b40bb3610c5faa0447031cbba4c6225c0e",
+        "train.py": "fff8878cbd6018fcf3f3e1da234b3ba3c8077e60db9e9fa462bc795fbb49c03f"
+      },
+      "evaluation_sha256": "f3c455de93d83c147ef99b0104be1e42e8dd2a2fc8872efc5ef5ed228624c8f1"
+    },
+    {
+      "run": "curated-tracking-20260925T134453Z-549172",
+      "arm": "curated",
+      "seed": 42,
+      "steps": 2000,
+      "training_seconds": 96.92774079099763,
+      "target_tokens": 96239,
+      "scores": {
+        "overall": {
+          "count": 240,
+          "correct": 219,
+          "accuracy": 0.9125,
+          "pairs": 120,
+          "both_correct": 100,
+          "pair_accuracy": 0.8333333333333334
+        },
+        "both": {
+          "count": 48,
+          "correct": 43,
+          "accuracy": 0.8958333333333334,
+          "pairs": 24,
+          "both_correct": 19,
+          "pair_accuracy": 0.7916666666666666
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 44,
+          "accuracy": 0.9166666666666666,
+          "pairs": 24,
+          "both_correct": 20,
+          "pair_accuracy": 0.8333333333333334
+        },
+        "long": {
+          "count": 48,
+          "correct": 42,
+          "accuracy": 0.875,
+          "pairs": 24,
+          "both_correct": 18,
+          "pair_accuracy": 0.75
+        },
+        "order": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "wording": {
+          "count": 48,
+          "correct": 42,
+          "accuracy": 0.875,
+          "pairs": 24,
+          "both_correct": 19,
+          "pair_accuracy": 0.7916666666666666
+        }
+      },
+      "training_scores": {
+        "overall": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        },
+        "curated": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        }
+      },
+      "passed": false,
+      "extraction": null,
+      "sampled_driver_peak_bytes": 4060266496,
+      "end_memory": {
+        "tensor_bytes": 0,
+        "driver_bytes": 1649164288
+      },
+      "core_sha256": {
+        "curated_tracking.py": "1891b9519c71fef38c6071bba6094ca670da2909c34226b38e519a49f767a99a",
+        "entity_tracker.py": "b823b73c28788621822a6d8d1bc46fa7afc45b1c2f5cb65213af077e21118c2a",
+        "scripts/run_curated_tracking.py": "f715c8cac1c4fbc26b3da54e669371b40bb3610c5faa0447031cbba4c6225c0e",
+        "train.py": "fff8878cbd6018fcf3f3e1da234b3ba3c8077e60db9e9fa462bc795fbb49c03f"
+      },
+      "evaluation_sha256": "f3c455de93d83c147ef99b0104be1e42e8dd2a2fc8872efc5ef5ed228624c8f1"
+    },
+    {
+      "run": "curated-tracking-20260925T134647Z-d9a8a7",
+      "arm": "hybrid",
+      "seed": 42,
+      "steps": 2000,
+      "training_seconds": 69.76892937498633,
+      "target_tokens": 186261,
+      "scores": {
+        "overall": {
+          "count": 240,
+          "correct": 144,
+          "accuracy": 0.6,
+          "pairs": 120,
+          "both_correct": 72,
+          "pair_accuracy": 0.6
+        },
+        "both": {
+          "count": 48,
+          "correct": 0,
+          "accuracy": 0.0,
+          "pairs": 24,
+          "both_correct": 0,
+          "pair_accuracy": 0.0
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "long": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "order": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "wording": {
+          "count": 48,
+          "correct": 0,
+          "accuracy": 0.0,
+          "pairs": 24,
+          "both_correct": 0,
+          "pair_accuracy": 0.0
+        }
+      },
+      "training_scores": {
+        "overall": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        },
+        "curated": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        }
+      },
+      "passed": false,
+      "extraction": {
+        "overall": {
+          "events": 2640,
+          "exact": 2182,
+          "invalid_stories": 96,
+          "all_states_correct": 144
+        },
+        "both": {
+          "events": 480,
+          "exact": 256,
+          "invalid_stories": 48,
+          "all_states_correct": 0
+        },
+        "familiar": {
+          "events": 480,
+          "exact": 480,
+          "invalid_stories": 0,
+          "all_states_correct": 48
+        },
+        "long": {
+          "events": 720,
+          "exact": 720,
+          "invalid_stories": 0,
+          "all_states_correct": 48
+        },
+        "order": {
+          "events": 480,
+          "exact": 480,
+          "invalid_stories": 0,
+          "all_states_correct": 48
+        },
+        "wording": {
+          "events": 480,
+          "exact": 246,
+          "invalid_stories": 48,
+          "all_states_correct": 0
+        }
+      },
+      "sampled_driver_peak_bytes": 1507262464,
+      "end_memory": {
+        "tensor_bytes": 0,
+        "driver_bytes": 282083328
+      },
+      "core_sha256": {
+        "curated_tracking.py": "1891b9519c71fef38c6071bba6094ca670da2909c34226b38e519a49f767a99a",
+        "entity_tracker.py": "b823b73c28788621822a6d8d1bc46fa7afc45b1c2f5cb65213af077e21118c2a",
+        "scripts/run_curated_tracking.py": "f715c8cac1c4fbc26b3da54e669371b40bb3610c5faa0447031cbba4c6225c0e",
+        "train.py": "fff8878cbd6018fcf3f3e1da234b3ba3c8077e60db9e9fa462bc795fbb49c03f"
+      },
+      "evaluation_sha256": "f3c455de93d83c147ef99b0104be1e42e8dd2a2fc8872efc5ef5ed228624c8f1"
+    },
+    {
+      "run": "curated-tracking-20260925T134820Z-352bb0",
+      "arm": "original",
+      "seed": 43,
+      "steps": 2000,
+      "training_seconds": 83.68863862508442,
+      "target_tokens": 96002,
+      "scores": {
+        "overall": {
+          "count": 240,
+          "correct": 95,
+          "accuracy": 0.3958333333333333,
+          "pairs": 120,
+          "both_correct": 6,
+          "pair_accuracy": 0.05
+        },
+        "both": {
+          "count": 48,
+          "correct": 16,
+          "accuracy": 0.3333333333333333,
+          "pairs": 24,
+          "both_correct": 1,
+          "pair_accuracy": 0.041666666666666664
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 19,
+          "accuracy": 0.3958333333333333,
+          "pairs": 24,
+          "both_correct": 1,
+          "pair_accuracy": 0.041666666666666664
+        },
+        "long": {
+          "count": 48,
+          "correct": 18,
+          "accuracy": 0.375,
+          "pairs": 24,
+          "both_correct": 0,
+          "pair_accuracy": 0.0
+        },
+        "order": {
+          "count": 48,
+          "correct": 20,
+          "accuracy": 0.4166666666666667,
+          "pairs": 24,
+          "both_correct": 2,
+          "pair_accuracy": 0.08333333333333333
+        },
+        "wording": {
+          "count": 48,
+          "correct": 22,
+          "accuracy": 0.4583333333333333,
+          "pairs": 24,
+          "both_correct": 2,
+          "pair_accuracy": 0.08333333333333333
+        }
+      },
+      "training_scores": {
+        "overall": {
+          "count": 672,
+          "correct": 522,
+          "accuracy": 0.7767857142857143,
+          "pairs": 336,
+          "both_correct": 191,
+          "pair_accuracy": 0.5684523809523809
+        },
+        "original": {
+          "count": 672,
+          "correct": 522,
+          "accuracy": 0.7767857142857143,
+          "pairs": 336,
+          "both_correct": 191,
+          "pair_accuracy": 0.5684523809523809
+        }
+      },
+      "passed": false,
+      "extraction": null,
+      "sampled_driver_peak_bytes": 2885517312,
+      "end_memory": {
+        "tensor_bytes": 0,
+        "driver_bytes": 595492864
+      },
+      "core_sha256": {
+        "curated_tracking.py": "1891b9519c71fef38c6071bba6094ca670da2909c34226b38e519a49f767a99a",
+        "entity_tracker.py": "b823b73c28788621822a6d8d1bc46fa7afc45b1c2f5cb65213af077e21118c2a",
+        "scripts/run_curated_tracking.py": "f715c8cac1c4fbc26b3da54e669371b40bb3610c5faa0447031cbba4c6225c0e",
+        "train.py": "fff8878cbd6018fcf3f3e1da234b3ba3c8077e60db9e9fa462bc795fbb49c03f"
+      },
+      "evaluation_sha256": "f3c455de93d83c147ef99b0104be1e42e8dd2a2fc8872efc5ef5ed228624c8f1"
+    },
+    {
+      "run": "curated-tracking-20260925T135001Z-d08f32",
+      "arm": "curated",
+      "seed": 43,
+      "steps": 2000,
+      "training_seconds": 100.57310354197398,
+      "target_tokens": 96237,
+      "scores": {
+        "overall": {
+          "count": 240,
+          "correct": 132,
+          "accuracy": 0.55,
+          "pairs": 120,
+          "both_correct": 23,
+          "pair_accuracy": 0.19166666666666668
+        },
+        "both": {
+          "count": 48,
+          "correct": 23,
+          "accuracy": 0.4791666666666667,
+          "pairs": 24,
+          "both_correct": 4,
+          "pair_accuracy": 0.16666666666666666
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 25,
+          "accuracy": 0.5208333333333334,
+          "pairs": 24,
+          "both_correct": 4,
+          "pair_accuracy": 0.16666666666666666
+        },
+        "long": {
+          "count": 48,
+          "correct": 27,
+          "accuracy": 0.5625,
+          "pairs": 24,
+          "both_correct": 3,
+          "pair_accuracy": 0.125
+        },
+        "order": {
+          "count": 48,
+          "correct": 34,
+          "accuracy": 0.7083333333333334,
+          "pairs": 24,
+          "both_correct": 10,
+          "pair_accuracy": 0.4166666666666667
+        },
+        "wording": {
+          "count": 48,
+          "correct": 23,
+          "accuracy": 0.4791666666666667,
+          "pairs": 24,
+          "both_correct": 2,
+          "pair_accuracy": 0.08333333333333333
+        }
+      },
+      "training_scores": {
+        "overall": {
+          "count": 672,
+          "correct": 469,
+          "accuracy": 0.6979166666666666,
+          "pairs": 336,
+          "both_correct": 144,
+          "pair_accuracy": 0.42857142857142855
+        },
+        "curated": {
+          "count": 672,
+          "correct": 469,
+          "accuracy": 0.6979166666666666,
+          "pairs": 336,
+          "both_correct": 144,
+          "pair_accuracy": 0.42857142857142855
+        }
+      },
+      "passed": false,
+      "extraction": null,
+      "sampled_driver_peak_bytes": 4083613696,
+      "end_memory": {
+        "tensor_bytes": 0,
+        "driver_bytes": 1719418880
+      },
+      "core_sha256": {
+        "curated_tracking.py": "1891b9519c71fef38c6071bba6094ca670da2909c34226b38e519a49f767a99a",
+        "entity_tracker.py": "b823b73c28788621822a6d8d1bc46fa7afc45b1c2f5cb65213af077e21118c2a",
+        "scripts/run_curated_tracking.py": "f715c8cac1c4fbc26b3da54e669371b40bb3610c5faa0447031cbba4c6225c0e",
+        "train.py": "fff8878cbd6018fcf3f3e1da234b3ba3c8077e60db9e9fa462bc795fbb49c03f"
+      },
+      "evaluation_sha256": "f3c455de93d83c147ef99b0104be1e42e8dd2a2fc8872efc5ef5ed228624c8f1"
+    },
+    {
+      "run": "curated-tracking-20260925T135157Z-1d1977",
+      "arm": "hybrid",
+      "seed": 43,
+      "steps": 2000,
+      "training_seconds": 69.37602399999741,
+      "target_tokens": 186135,
+      "scores": {
+        "overall": {
+          "count": 240,
+          "correct": 191,
+          "accuracy": 0.7958333333333333,
+          "pairs": 120,
+          "both_correct": 74,
+          "pair_accuracy": 0.6166666666666667
+        },
+        "both": {
+          "count": 48,
+          "correct": 22,
+          "accuracy": 0.4583333333333333,
+          "pairs": 24,
+          "both_correct": 0,
+          "pair_accuracy": 0.0
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "long": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "order": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "wording": {
+          "count": 48,
+          "correct": 25,
+          "accuracy": 0.5208333333333334,
+          "pairs": 24,
+          "both_correct": 2,
+          "pair_accuracy": 0.08333333333333333
+        }
+      },
+      "training_scores": {
+        "overall": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        },
+        "curated": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        }
+      },
+      "passed": false,
+      "extraction": {
+        "overall": {
+          "events": 2640,
+          "exact": 2240,
+          "invalid_stories": 4,
+          "all_states_correct": 144
+        },
+        "both": {
+          "events": 480,
+          "exact": 286,
+          "invalid_stories": 2,
+          "all_states_correct": 0
+        },
+        "familiar": {
+          "events": 480,
+          "exact": 480,
+          "invalid_stories": 0,
+          "all_states_correct": 48
+        },
+        "long": {
+          "events": 720,
+          "exact": 720,
+          "invalid_stories": 0,
+          "all_states_correct": 48
+        },
+        "order": {
+          "events": 480,
+          "exact": 480,
+          "invalid_stories": 0,
+          "all_states_correct": 48
+        },
+        "wording": {
+          "events": 480,
+          "exact": 274,
+          "invalid_stories": 2,
+          "all_states_correct": 0
+        }
+      },
+      "sampled_driver_peak_bytes": 1490485248,
+      "end_memory": {
+        "tensor_bytes": 0,
+        "driver_bytes": 282083328
+      },
+      "core_sha256": {
+        "curated_tracking.py": "1891b9519c71fef38c6071bba6094ca670da2909c34226b38e519a49f767a99a",
+        "entity_tracker.py": "b823b73c28788621822a6d8d1bc46fa7afc45b1c2f5cb65213af077e21118c2a",
+        "scripts/run_curated_tracking.py": "f715c8cac1c4fbc26b3da54e669371b40bb3610c5faa0447031cbba4c6225c0e",
+        "train.py": "fff8878cbd6018fcf3f3e1da234b3ba3c8077e60db9e9fa462bc795fbb49c03f"
+      },
+      "evaluation_sha256": "f3c455de93d83c147ef99b0104be1e42e8dd2a2fc8872efc5ef5ed228624c8f1"
+    }
+  ],
+  "deltas": {
+    "42": {
+      "curation": 0.46249999999999997,
+      "hybrid": -0.3125
+    },
+    "43": {
+      "curation": 0.15416666666666673,
+      "hybrid": 0.24583333333333324
+    }
+  },
+  "matched_2000_updates": true,
+  "curation_improvement_gate": true,
+  "hybrid_improvement_gate": false,
+  "reliable_arms": [],
+  "verified": "Source/data/output hashes, reproduced datasets, simulator labels, scores, optimizer counters, tracker replay and own-state histories.",
+  "limitation": "Saved GPT generations scored; full GPT inference not rerun by this reporter. Runner checks four reloaded examples per run.",
+  "final_test_read": false
+}

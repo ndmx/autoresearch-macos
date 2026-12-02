@@ -1,0 +1,83 @@
+{
+  "run": "story-decoding-20260925T174340Z-49e707",
+  "all64_samples_and_token_ids_reproduced": true,
+  "unchanged_weights": {
+    "42": {
+      "before": "609eef04d05ccca63db6fa7d42e515019d7b6698b06fe8a39ca1e1280b484f65",
+      "after": "609eef04d05ccca63db6fa7d42e515019d7b6698b06fe8a39ca1e1280b484f65"
+    },
+    "43": {
+      "before": "52965d67b6480e7b84f984f80b024f9f26833a8016fdd701597497cb12690de9",
+      "after": "52965d67b6480e7b84f984f80b024f9f26833a8016fdd701597497cb12690de9"
+    }
+  },
+  "parent_hashes_verified": 216,
+  "input_source_output_hashes_verified": 64,
+  "prompt_overlap": {
+    "checked_stories": 53200,
+    "exact_normalized_substring_matches": []
+  },
+  "seconds": 40.15325883298647,
+  "memory": [
+    {
+      "phase": "loaded-42",
+      "tensors": 77596160,
+      "driver": 1091092480
+    },
+    {
+      "phase": "42-greedy-None",
+      "tensors": 77596160,
+      "driver": 6576242688
+    },
+    {
+      "phase": "42-nucleus-101",
+      "tensors": 77596160,
+      "driver": 6576242688
+    },
+    {
+      "phase": "42-nucleus-202",
+      "tensors": 77596160,
+      "driver": 6576242688
+    },
+    {
+      "phase": "42-nucleus-303",
+      "tensors": 77596160,
+      "driver": 6576242688
+    },
+    {
+      "phase": "released-42",
+      "tensors": 0,
+      "driver": 75071488
+    },
+    {
+      "phase": "loaded-43",
+      "tensors": 77596160,
+      "driver": 1165590528
+    },
+    {
+      "phase": "43-greedy-None",
+      "tensors": 77596160,
+      "driver": 6576242688
+    },
+    {
+      "phase": "43-nucleus-101",
+      "tensors": 77596160,
+      "driver": 6576242688
+    },
+    {
+      "phase": "43-nucleus-202",
+      "tensors": 77596160,
+      "driver": 6576242688
+    },
+    {
+      "phase": "43-nucleus-303",
+      "tensors": 77596160,
+      "driver": 6576242688
+    },
+    {
+      "phase": "released-43",
+      "tensors": 0,
+      "driver": 75071488
+    }
+  ]
+}

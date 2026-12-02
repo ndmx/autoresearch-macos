@@ -1,0 +1,151 @@
+{
+  "status": "completed",
+  "run": "small-sft-smoke-20260926T092900Z",
+  "phase": "smoke",
+  "seed": 42,
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "data_sha256": "2e801ae39c285b4ea84b462812bfeea108b0b89c273b4fdb4d87eecdc06f888c",
+  "source_sha256": "d8622e617a2a240cc22b7aa1a850b93b4f5a693c498d8275e0b0bb79c8923c59",
+  "protocol_sha256": "b070e4e5ba504bcd8cd3295717ef41c4a59b6e07f5d7c29c2da2570fcfc3f215",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "peft": "0.14.0",
+    "accelerate": "1.4.0"
+  },
+  "swap_before": 2354252349.44,
+  "memory": [
+    {
+      "phase": "loaded",
+      "driver": 1124483072,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "backward",
+      "driver": 1338032128,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "backward",
+      "driver": 1354809344,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "step",
+      "driver": 1363247104,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "backward",
+      "driver": 1392640000,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "backward",
+      "driver": 1417805824,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "step",
+      "driver": 1417805824,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "backward",
+      "driver": 1431453696,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "backward",
+      "driver": 1431453696,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "step",
+      "driver": 1431453696,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "backward",
+      "driver": 1431453696,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "backward",
+      "driver": 1431453696,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    },
+    {
+      "phase": "step",
+      "driver": 1431453696,
+      "rss": 1139277824,
+      "swap": 2354252349.44
+    }
+  ],
+  "checkpoints": {},
+  "exposure": {
+    "story": {
+      "examples": 4,
+      "input_tokens": 888,
+      "target_tokens": 660
+    },
+    "tracking": {
+      "examples": 2,
+      "input_tokens": 280,
+      "target_tokens": 6
+    },
+    "instruction": {
+      "examples": 2,
+      "input_tokens": 132,
+      "target_tokens": 30
+    }
+  },
+  "trainable_parameters": 1638400,
+  "frozen_parameters": 361821120,
+  "base_before": "2ebc6825d44dabd422a5fcefba841b358ee46a2e0049c92ce5576ac008abdfbe",
+  "adapter_before": "288048e1a51bf1f1052f2c17e8e5f4d7d7bfb6124700abfa94f09def5fea4437",
+  "base_after": "2ebc6825d44dabd422a5fcefba841b358ee46a2e0049c92ce5576ac008abdfbe",
+  "adapter_after": "5ae1d6645d805a61feec9615e5bd433527f521624256a011ffa55e4cb271a8e5",
+  "steps": 4,
+  "losses": [
+    {
+      "step": 1,
+      "loss": 1.420091986656189,
+      "lr": 3.3333333333333333e-06,
+      "grad_norm": 0.3610019087791443
+    },
+    {
+      "step": 2,
+      "loss": 2.8791643381118774,
+      "lr": 6.666666666666667e-06,
+      "grad_norm": 3.2855234146118164
+    },
+    {
+      "step": 3,
+      "loss": 0.9138938188552856,
+      "lr": 1e-05,
+      "grad_norm": 1.1366318464279175
+    },
+    {
+      "step": 4,
+      "loss": 1.4190813302993774,
+      "lr": 1.3333333333333333e-05,
+      "grad_norm": 0.35689404606819153
+    }
+  ],
+  "stream_sha256": "6b895c87fce9874cc40ce3091c9d75f12dd513e72dc4531d23ffd544362ff006",
+  "seconds": 6.540502084069885,
+  "swap_after": 2354252349.44
+}

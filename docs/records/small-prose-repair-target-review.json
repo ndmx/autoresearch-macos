@@ -1,0 +1,19 @@
+{
+  "data_sha256": "23b9d187b2d4fc228a24ddc9bca62331a229638941a0bdb0ec8328d83b41fe4e",
+  "reviewer": "Codex, author and reviewer; not independent",
+  "reviewed_templates": 32,
+  "independent_plots": 32,
+  "name_variants": 1024,
+  "checks": [
+    "Targets explicitly advance stated goal",
+    "No unexplained object relocation or duplication found in target review",
+    "Both name placeholders reviewed",
+    "No exact train/evaluation prompt overlaps",
+    "All training examples fit 256-token budget"
+  ],
+  "limitations": [
+    "Template renaming is not narrative diversity",
+    "Semantic review is subjective",
+    "No matched replay control: this tests the repair recipe, not isolated data causality"
+  ]
+}

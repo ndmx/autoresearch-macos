@@ -1,0 +1,10 @@
+{
+  "method": "Manual unblinded review of two frozen prose prompts; not a broad language benchmark",
+  "parent_run_sha256": "fc4533a65b2ab0b6c52fe57fbca41e7ec2fc164c1358c914802053bf7ba3702e",
+  "adapter_run_sha256": "edae7f343e1462e6951edaa7308a382c2998b0c0d99e0a8ab8704a6263170a03",
+  "no_obvious_degradation": true,
+  "notes": {
+    "prose-1": "Both outputs contain two coherent sentences about returning a glove. Adapter states the decision to return it and owner thanking the child, with return implied rather than stated directly. No obvious regression.",
+    "prose-2": "Both outputs contain two coherent sentences about a rainy walk ending at home. Parent is repetitive; adapter adds an unrequested but noncontradictory warm-tea detail. No obvious degradation; neither sample demonstrates broad story consistency."
+  }
+}

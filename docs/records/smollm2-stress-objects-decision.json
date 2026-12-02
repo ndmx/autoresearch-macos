@@ -1,0 +1,313 @@
+{
+  "stage": "objects",
+  "run": "smollm2-stress-objects-20260926T022439Z",
+  "seeds": {
+    "42": {
+      "primary": {
+        "single_active": {
+          "correct": 8,
+          "total": 16,
+          "exact": 8,
+          "format_valid": 16,
+          "objects_correct": 1,
+          "objects_total": 8,
+          "worlds_correct": 1,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 4,
+              "total": 8
+            },
+            "holder": {
+              "correct": 4,
+              "total": 8
+            }
+          }
+        },
+        "two_grouped": {
+          "correct": 8,
+          "total": 16,
+          "exact": 8,
+          "format_valid": 16,
+          "objects_correct": 1,
+          "objects_total": 8,
+          "worlds_correct": 1,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 4,
+              "total": 8
+            },
+            "holder": {
+              "correct": 4,
+              "total": 8
+            }
+          }
+        },
+        "two_interleaved": {
+          "correct": 9,
+          "total": 16,
+          "exact": 9,
+          "format_valid": 16,
+          "objects_correct": 1,
+          "objects_total": 8,
+          "worlds_correct": 1,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 5,
+              "total": 8
+            },
+            "holder": {
+              "correct": 4,
+              "total": 8
+            }
+          }
+        }
+      },
+      "all_objects": {
+        "single_active": {
+          "correct": 10,
+          "total": 32,
+          "exact": 10,
+          "format_valid": 32,
+          "objects_correct": 1,
+          "objects_total": 16,
+          "worlds_correct": 0,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 6,
+              "total": 16
+            },
+            "holder": {
+              "correct": 4,
+              "total": 16
+            }
+          }
+        },
+        "two_grouped": {
+          "correct": 18,
+          "total": 32,
+          "exact": 18,
+          "format_valid": 32,
+          "objects_correct": 3,
+          "objects_total": 16,
+          "worlds_correct": 0,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 10,
+              "total": 16
+            },
+            "holder": {
+              "correct": 8,
+              "total": 16
+            }
+          }
+        },
+        "two_interleaved": {
+          "correct": 16,
+          "total": 32,
+          "exact": 16,
+          "format_valid": 32,
+          "objects_correct": 2,
+          "objects_total": 16,
+          "worlds_correct": 0,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 10,
+              "total": 16
+            },
+            "holder": {
+              "correct": 6,
+              "total": 16
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "two_grouped": {
+          "correct_to_wrong": 0,
+          "wrong_to_correct": 0,
+          "candidate_changes": 2,
+          "questions": 16,
+          "accuracy_delta": 0,
+          "fragility_flag": false
+        },
+        "two_interleaved": {
+          "correct_to_wrong": 0,
+          "wrong_to_correct": 1,
+          "candidate_changes": 3,
+          "questions": 16,
+          "accuracy_delta": 1,
+          "fragility_flag": false
+        }
+      },
+      "all_object_interleaving": {
+        "correct_to_wrong": 3,
+        "wrong_to_correct": 1,
+        "candidate_changes": 5,
+        "questions": 32,
+        "accuracy_delta": -2,
+        "fragility_flag": false
+      }
+    },
+    "43": {
+      "primary": {
+        "single_active": {
+          "correct": 12,
+          "total": 16,
+          "exact": 12,
+          "format_valid": 16,
+          "objects_correct": 4,
+          "objects_total": 8,
+          "worlds_correct": 4,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 4,
+              "total": 8
+            },
+            "holder": {
+              "correct": 8,
+              "total": 8
+            }
+          }
+        },
+        "two_grouped": {
+          "correct": 10,
+          "total": 16,
+          "exact": 10,
+          "format_valid": 16,
+          "objects_correct": 3,
+          "objects_total": 8,
+          "worlds_correct": 3,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 3,
+              "total": 8
+            },
+            "holder": {
+              "correct": 7,
+              "total": 8
+            }
+          }
+        },
+        "two_interleaved": {
+          "correct": 12,
+          "total": 16,
+          "exact": 12,
+          "format_valid": 16,
+          "objects_correct": 4,
+          "objects_total": 8,
+          "worlds_correct": 4,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 4,
+              "total": 8
+            },
+            "holder": {
+              "correct": 8,
+              "total": 8
+            }
+          }
+        }
+      },
+      "all_objects": {
+        "single_active": {
+          "correct": 13,
+          "total": 32,
+          "exact": 13,
+          "format_valid": 32,
+          "objects_correct": 4,
+          "objects_total": 16,
+          "worlds_correct": 0,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 5,
+              "total": 16
+            },
+            "holder": {
+              "correct": 8,
+              "total": 16
+            }
+          }
+        },
+        "two_grouped": {
+          "correct": 22,
+          "total": 32,
+          "exact": 22,
+          "format_valid": 32,
+          "objects_correct": 9,
+          "objects_total": 16,
+          "worlds_correct": 1,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 9,
+              "total": 16
+            },
+            "holder": {
+              "correct": 13,
+              "total": 16
+            }
+          }
+        },
+        "two_interleaved": {
+          "correct": 22,
+          "total": 32,
+          "exact": 22,
+          "format_valid": 32,
+          "objects_correct": 8,
+          "objects_total": 16,
+          "worlds_correct": 1,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 10,
+              "total": 16
+            },
+            "holder": {
+              "correct": 12,
+              "total": 16
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "two_grouped": {
+          "correct_to_wrong": 2,
+          "wrong_to_correct": 0,
+          "candidate_changes": 4,
+          "questions": 16,
+          "accuracy_delta": -2,
+          "fragility_flag": false
+        },
+        "two_interleaved": {
+          "correct_to_wrong": 0,
+          "wrong_to_correct": 0,
+          "candidate_changes": 2,
+          "questions": 16,
+          "accuracy_delta": 0,
+          "fragility_flag": false
+        }
+      },
+      "all_object_interleaving": {
+        "correct_to_wrong": 2,
+        "wrong_to_correct": 2,
+        "candidate_changes": 4,
+        "questions": 32,
+        "accuracy_delta": 0,
+        "fragility_flag": false
+      }
+    }
+  },
+  "raw_sha256": "bb838b9dd254ee061d636edba1a333ff9d8c44927a8640e4e282e61552f74fee",
+  "report_sha256": "4bc9cf3b1338544fb2f7c759f93abe75fbb2a54892e3e219e3d5628fb176d185",
+  "scorer_sha256": "4e88ab1f4a42ff2e82f5b80a89116c093f3f1ce0bd015950314b5260f9bb624c"
+}

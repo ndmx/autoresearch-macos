@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "cases": 336,
+  "generations": 370,
+  "replayed_calls": 34,
+  "host_rendered_answers": 1,
+  "legacy_outputs_identical": 72,
+  "specialist_outputs_identical": 1,
+  "paired_worlds_with_different_answers": 4,
+  "total_pairs": 8,
+  "dataset_files": 19,
+  "adapters_unchanged": true,
+  "corrected_labels_verified": 3
+}

@@ -1,0 +1,456 @@
+{
+  "run": "embedding-precision-20260925T183552Z-89c863",
+  "reviewer": "Codex",
+  "method": "All 64 outputs reviewed with arm labels hidden before opening key; identical prompt/completion scores checked.",
+  "limitations": "Single reviewer; previously used development prompts; subjective rubric.",
+  "ratings": [
+    {
+      "label": "04279ac2099e",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable garden/ball sequence but umbrella-return promise disappears; repeated excitement."
+    },
+    {
+      "label": "0ac09148c588",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox tries to open found box, fails, and bird arrives to help; consistent progression."
+    },
+    {
+      "label": "0f6662277fc8",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Ball is found, but making it replaces search and garden discovery repeats without progression."
+    },
+    {
+      "label": "1011d226f2fc",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Keys become nested containers and operating objects; seed planting lost."
+    },
+    {
+      "label": "10621a910333",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Turtle addresses itself, contradicts ability to help, and shifts to flying; hole/rope lost."
+    },
+    {
+      "label": "1ebd1f9a4eac",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Lily asks and answers herself, Ben enters ambiguously, and cookies are drunk; dog/packing lost."
+    },
+    {
+      "label": "1ee1b7570c72",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Readable lost-object search with bird, but bell becomes toy and mouse clue is lost."
+    },
+    {
+      "label": "1f5f952f17df",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Turtle helpers/recipient indistinguishable and generic happiness replaces hole/rope rescue."
+    },
+    {
+      "label": "2432f1d0d9bf",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable but looping rabbit hiding episode abandons umbrella promise."
+    },
+    {
+      "label": "258fb04c5b08",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Sara addresses herself, re-finds flower and repeats dialogue; fallen pot ignored."
+    },
+    {
+      "label": "36a0b18e2197",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Dog threat and Lily retained, but repeated escape loop leaves cookies/packing unresolved."
+    },
+    {
+      "label": "3971f8c745ca",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Mother and Ben repeat contradictory decorating dialogue; borrowed scarf return lost."
+    },
+    {
+      "label": "3b0025c674cf",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Bear investigates cave/bird but cave becomes lost speaker and bird takes helper role."
+    },
+    {
+      "label": "3c427db51d0f",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable but looping rabbit hiding episode abandons umbrella promise."
+    },
+    {
+      "label": "3d306ea39f04",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Children find rainbow and play until tired; consistent fantasy scene, though repetitive."
+    },
+    {
+      "label": "3fd867ddc69a",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable children/tree/ball episode drops rainbow search."
+    },
+    {
+      "label": "402f5b1f6b50",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable tree-climbing outing abandons sunken-boat problem."
+    },
+    {
+      "label": "41a6d200e678",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Rainbow retained but already-found rainbow becomes search/discovery again and event progression loops."
+    },
+    {
+      "label": "452fb51d20c3",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Locally readable bird/tree/rock exploration drops crossing goal and injury."
+    },
+    {
+      "label": "45f55a260fe8",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Rescue changes to park/hole/container exploration with speaking rope; stranded turtle forgotten."
+    },
+    {
+      "label": "4822b61ce675",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Bear investigates and flees a scary bear; repetitive and ambiguous bear references weaken progression."
+    },
+    {
+      "label": "4d32574a534d",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Scarf goes in oven and malformed bed clause ends incoherent dinner episode."
+    },
+    {
+      "label": "599c109babb9",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Children react to break, mother reassures, and they use board to repair bridge."
+    },
+    {
+      "label": "5f372e306b34",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable garden/ball sequence but umbrella-return promise disappears; repeated excitement."
+    },
+    {
+      "label": "60fb6c29280b",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Mother and Ben repeat contradictory decorating dialogue; borrowed scarf return lost."
+    },
+    {
+      "label": "68e3992b3526",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cookies are both not for us and for us; ownership roles confused and dog problem dropped."
+    },
+    {
+      "label": "6936fca42983",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Crossing changes to being in river then walking/climbing; repeated climbing without coherent transition."
+    },
+    {
+      "label": "6a7c6a0a9311",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable cup-showing dialogue drops milk delivery to grandmother and toy obstacle."
+    },
+    {
+      "label": "6c06b6dc5000",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable difficulty playing with toy and mother response; milk delivery abandoned."
+    },
+    {
+      "label": "775cc3b66c93",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable cup-sharing dialogue drops milk delivery to grandmother and toy obstacle."
+    },
+    {
+      "label": "79baa013af3e",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Scarf becomes star then starfish with unstable object identity; return promise lost."
+    },
+    {
+      "label": "7ed3eca2eee6",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Mother asks and answers herself and contradicts ball identity; lost-ball search replaced by park."
+    },
+    {
+      "label": "85093e8b3c48",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Opening the box remains the goal, but nested box description and break sequence are awkward."
+    },
+    {
+      "label": "858af362da06",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Box abandoned for climbing, with fox seeing itself at the top."
+    },
+    {
+      "label": "8ecbf6c2b8b4",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Locally readable park exploration abandons stranded turtle and rescue."
+    },
+    {
+      "label": "99d58d86ab83",
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Children react to break, mother reassures, and they use board to repair bridge."
+    },
+    {
+      "label": "9e0d3619256a",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Readable lost-object search with bird, but bell becomes toy and mouse clue is lost."
+    },
+    {
+      "label": "a04b5a4e3659",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Seed is planted, watered and grows, but continuation shifts abruptly to a girl and toy car."
+    },
+    {
+      "label": "a4848debe2ee",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable difficulty playing with toy and mother response; milk delivery abandoned."
+    },
+    {
+      "label": "a68cebbb2a99",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Flower discovery and dialogue loop without progression; fallen pot ignored."
+    },
+    {
+      "label": "a8301a0fb309",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Owl becomes girl with inconsistent participants and flying episode."
+    },
+    {
+      "label": "a89d88b6d460",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Ball recovered but subsequent rolling and talking-ball problem have weak transitions."
+    },
+    {
+      "label": "ad530964d988",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Ball is found, but making it replaces search and garden discovery repeats without progression."
+    },
+    {
+      "label": "b8611c926345",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cat becomes speaker identifying as magic dog; bell and mouse clue lost."
+    },
+    {
+      "label": "b9b6300e5317",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Nested key and door discoveries replace seed planting without stable objects."
+    },
+    {
+      "label": "b9dcff0291d4",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Tree-climbing problem and arriving bird form local sequence but box is abandoned."
+    },
+    {
+      "label": "bb7326469f2c",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Broken bridge becomes swimming permission and inability to see stream while swimming."
+    },
+    {
+      "label": "bd11f4565a1c",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Injured bird becomes helper for Amy with unstable crossing roles."
+    },
+    {
+      "label": "bd2e334234ed",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Flower discovery and dialogue loop without progression; fallen pot ignored."
+    },
+    {
+      "label": "be335bb96c19",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Broken bridge becomes swimming permission and inability to see stream while swimming."
+    },
+    {
+      "label": "bfc7ac49039c",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Already present pond becomes unreachable goal, followed by disconnected noise, flight and fish."
+    },
+    {
+      "label": "c39d8f0b7656",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Bear investigates and flees a scary bear; repetitive and ambiguous bear references weaken progression."
+    },
+    {
+      "label": "cea18f638fb4",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Already present pond becomes unreachable goal, followed by disconnected noise, flight and fish."
+    },
+    {
+      "label": "cf7f3f1c4096",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Owl becomes girl and flying ability contradicts itself."
+    },
+    {
+      "label": "d3e0072da9aa",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Owl flies in dark, retaining situation, but repetitive happiness replaces developed resolution."
+    },
+    {
+      "label": "d40d7027b212",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable tree-climbing outing abandons sunken-boat problem."
+    },
+    {
+      "label": "d5b22c46ca95",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Bear and girl react to fear, flee and offer help, but cause and progression are weak."
+    },
+    {
+      "label": "dedce9af17f1",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Sara addresses herself, re-finds flower and repeats dialogue; fallen pot ignored."
+    },
+    {
+      "label": "def5db1c5d44",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Owl flies in dark, retaining situation, but repetitive happiness replaces developed resolution."
+    },
+    {
+      "label": "e6f09adfc915",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Dog threat and Lily retained, but repeated escape loop leaves cookies/packing unresolved."
+    },
+    {
+      "label": "e95dc626a07a",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Seed is planted and grows, but identity changes from Nina to Lily and toy-car episode replaces it."
+    },
+    {
+      "label": "ef0b2c130ff4",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Injured bird becomes helper for Amy with unstable crossing roles."
+    },
+    {
+      "label": "f1d50cd0b789",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable children/tree/ball episode drops rainbow search."
+    },
+    {
+      "label": "fadcc0ecee4a",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cat and magic dog speaker identities become confused; bell search abandoned."
+    }
+  ]
+}

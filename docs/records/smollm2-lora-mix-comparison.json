@@ -1,0 +1,32 @@
+{
+  "confirmed": false,
+  "seeds": {
+    "42": {
+      "run": "smollm2-lora-mix-seed42-pilot-20260926T011538Z-54cbf7",
+      "tracking_gate": false,
+      "retention_gate": true,
+      "old_total": 49,
+      "revised_total": 42
+    },
+    "43": {
+      "run": "smollm2-lora-mix-seed43-pilot-20260926T012016Z-8ea65a",
+      "tracking_gate": false,
+      "retention_gate": true,
+      "old_total": 51,
+      "revised_total": 53
+    }
+  },
+  "decision": "Do not promote revised mix; preserve original candidates and diagnose fit before further training.",
+  "record_hashes": {
+    "smollm2-lora-mix-seed42-pilot.json": "794fe4a8fd0864ca35c331370396b152fc9200e83fcba99495c90fe13716625e",
+    "smollm2-lora-mix-seed42-decision.json": "43bc75ca03771741df2975c283f8b75b5114cef2181a348cd1e9e94eaa2c8924",
+    "smollm2-lora-mix-seed42-review.json": "e67eeb0794677e3a8b5c0bb8e2fb049474c6f0610c984ecfe602334c41822efe",
+    "smollm2-lora-mix-seed42-outputs.json": "56d38cf2624da375d09b30f1969f03bad37356b4574d6223f89415a8e74ca058",
+    "smollm2-lora-mix-seed42-reload.json": "e2dc3c29700ee6ebc65c174ddfb9732683a263bfa47c01497af77a87b8c6ccaf",
+    "smollm2-lora-mix-seed43-pilot.json": "52e6f829f9167caf9c786bf6dd6e3a6aa76355b4f231de1707a4f36ae81839bc",
+    "smollm2-lora-mix-seed43-decision.json": "ff67b8625407f9ac561be54b4d907785c4561d0e1e7df7999c1216fd651970c1",
+    "smollm2-lora-mix-seed43-review.json": "2cfac55b8e2597ad043d91c78a4ecc981d71f833415af998a1e4c07820cc48b0",
+    "smollm2-lora-mix-seed43-outputs.json": "72f491589128c09d23943aaf5853543b7c4ee2d98bbad82e798c93d13a857c28",
+    "smollm2-lora-mix-seed43-reload.json": "fdf8a71b97c94df59f8914788407b122143a527c90e51f6875bb97359e460e3f"
+  }
+}

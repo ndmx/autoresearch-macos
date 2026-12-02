@@ -1,0 +1,37 @@
+{
+  "name": "tracking-teaching-v1",
+  "examples": 672,
+  "unique_pairs": 336,
+  "setup_orders": {
+    "move_first": 336,
+    "other_first": 336
+  },
+  "answer_counts": {
+    "kitchen": 224,
+    "garden": 224,
+    "hall": 224
+  },
+  "source_sha256": {
+    "manifest.json": "00fc6f58672e7be876284e8fb9723bfddb52ecb475641ba789fe9e632e7e173f",
+    "train.jsonl": "3a273fa37e8f43d86825f5e4f715431e180d119afcf9a741b1679d8f47823d9c",
+    "dev.jsonl": "7228a0e4a3c1ab49fb458d16cdc6ff1107504218484afc73a647e88fc4b353c6"
+  },
+  "code_sha256": {
+    "scripts/build_tracking_teaching_pack.py": "283fca1430a7027aaf1bad3a963ebe88d4044a8316bf171928742f4f1bb4828b",
+    "lessons/mini_world.py": "107b255c9a68a3d4132344c6f6e319ede37cd0c4cb511a3610e34331046ede87",
+    "scripts/evaluate_mini_world.py": "dff7a11d9db593b1866af5d4e515971d547aa222c5bb136df894ae3d223e5bae"
+  },
+  "files_sha256": {
+    "train.messages.jsonl": "4d49f0bccc2bc3ff69ec19f7fd3a0b6f747c98168ecccab62d077499cbe94245",
+    "train.audit.jsonl": "eacdac5baa25b8d487424603b14d2b2261dffd01f0c86ff7aea40f02e168a74d"
+  },
+  "final_test_read": false,
+  "training_launched": false,
+  "limitations": [
+    "Same 672 source stories, richer supervision; not 672 new stories",
+    "Carried objects only, no drops or unknown-location targets",
+    "Template targets verified by simulator; not sampled teacher-model reasoning",
+    "Portable messages format; existing answer-only trainer needs an explicit target/prompt adapter",
+    "No measured evidence yet that these targets improve learning"
+  ]
+}

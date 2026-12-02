@@ -1,0 +1,29 @@
+{
+  "teacher_sha256": "563458e7ea97b172df1814cd933530b856c9f3cd8a4b4d001c4578b8b2298f81",
+  "review_sha256": "374bad5078aad360d3a73f6fed40b72fe7619184416083237356253ab18e4eee",
+  "train_sha256": "5d350f7d5e83e4cc8a8344e554aceeab37c1b41cdaf1998577a24a095035298b",
+  "counts": {
+    "arithmetic": 6,
+    "tracking": 3,
+    "planning": 3
+  },
+  "prose": 32,
+  "prefix_token_lengths": [
+    437,
+    569,
+    372,
+    715,
+    643,
+    539,
+    297,
+    338,
+    386,
+    455,
+    955,
+    317
+  ],
+  "max_training_tokens": 1063,
+  "examples": 56,
+  "passes": 3,
+  "max_updates": 42
+}

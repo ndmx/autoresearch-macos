@@ -1,0 +1,413 @@
+{
+  "reviewer": "Codex,single unblinded review,not independent",
+  "evaluation_sha256": {
+    "parent": "df627c90bc5be1e9f8006ad04aa187849b66ef643c94e086d0261cb2b5e6d875",
+    "adapter": "7fcdb725dfe8e2c14cd7c794c644acd67064cf9a9bf9179a05fcdfa57e45fcea"
+  },
+  "ratings": {
+    "parent": [
+      {
+        "id": "evaluation-supply-0-0",
+        "pass": true,
+        "note": "Correct refill then serve required cup."
+      },
+      {
+        "id": "evaluation-supply-0-1",
+        "pass": true,
+        "note": "Correct available cup to recipient."
+      },
+      {
+        "id": "evaluation-supply-1-0",
+        "pass": true,
+        "note": "Refills one cup and serves it to Elena."
+      },
+      {
+        "id": "evaluation-supply-1-1",
+        "pass": true,
+        "note": "Correct existing cup served."
+      },
+      {
+        "id": "evaluation-supply-2-0",
+        "pass": true,
+        "note": "Refills and serves oat milk to Luca; cup amount is supplied by plan/context."
+      },
+      {
+        "id": "evaluation-supply-2-1",
+        "pass": true,
+        "note": "Correct single cup pour."
+      },
+      {
+        "id": "evaluation-supply-3-0",
+        "pass": true,
+        "note": "Refills and serves mint tea to Benji; context specifies cup."
+      },
+      {
+        "id": "evaluation-supply-3-1",
+        "pass": false,
+        "note": "Pours hot tea into waiting hands rather than serving a cup; not a coherent realization."
+      },
+      {
+        "id": "evaluation-location-0-0",
+        "pass": false,
+        "note": "Adds return to balcony after correct retrieval."
+      },
+      {
+        "id": "evaluation-location-0-1",
+        "pass": true,
+        "note": "Correct retrieval from moved bag."
+      },
+      {
+        "id": "evaluation-location-1-0",
+        "pass": false,
+        "note": "Adds bag placement after correct retrieval."
+      },
+      {
+        "id": "evaluation-location-1-1",
+        "pass": true,
+        "note": "Correct retrieval from bag in balcony."
+      },
+      {
+        "id": "evaluation-location-2-0",
+        "pass": false,
+        "note": "Adds movement to balcony after retrieval."
+      },
+      {
+        "id": "evaluation-location-2-1",
+        "pass": false,
+        "note": "Adds movement to balcony after already retrieving there."
+      },
+      {
+        "id": "evaluation-location-3-0",
+        "pass": false,
+        "note": "Moves pouch to balcony instead of stopping at retrieval."
+      },
+      {
+        "id": "evaluation-location-3-1",
+        "pass": true,
+        "note": "Correct retrieval from balcony bag."
+      },
+      {
+        "id": "evaluation-ownership-0-0",
+        "pass": true,
+        "note": "Owner stores guitar; security wording qualifies storage."
+      },
+      {
+        "id": "evaluation-ownership-0-1",
+        "pass": false,
+        "note": "Borrower stores first, adds dialogue and never completes owner storage."
+      },
+      {
+        "id": "evaluation-ownership-1-0",
+        "pass": true,
+        "note": "Owner stores binoculars."
+      },
+      {
+        "id": "evaluation-ownership-1-1",
+        "pass": false,
+        "note": "Returns to Elena but does not specify Elena performs storage."
+      },
+      {
+        "id": "evaluation-ownership-2-0",
+        "pass": true,
+        "note": "Owner stores umbrella."
+      },
+      {
+        "id": "evaluation-ownership-2-1",
+        "pass": false,
+        "note": "Borrower Imani places item in storage after return; wrong storage actor."
+      },
+      {
+        "id": "evaluation-ownership-3-0",
+        "pass": true,
+        "note": "Owner stores dictionary; closed box is a storage qualifier."
+      },
+      {
+        "id": "evaluation-ownership-3-1",
+        "pass": false,
+        "note": "Correct return but owner storage actor not explicit."
+      },
+      {
+        "id": "evaluation-tools-0-0",
+        "pass": false,
+        "note": "Missing Niko equipment; only Selma equipped."
+      },
+      {
+        "id": "evaluation-tools-0-1",
+        "pass": false,
+        "note": "Repeats input needs rather than equipping both."
+      },
+      {
+        "id": "evaluation-tools-1-0",
+        "pass": false,
+        "note": "Takes existing table tool; missing additional tool and Ravi equipment."
+      },
+      {
+        "id": "evaluation-tools-1-1",
+        "pass": false,
+        "note": "Repeats needs rather than performing equip."
+      },
+      {
+        "id": "evaluation-tools-2-0",
+        "pass": false,
+        "note": "Only Luca equipped; Imani equipment missing."
+      },
+      {
+        "id": "evaluation-tools-2-1",
+        "pass": true,
+        "note": "Both explicitly hold existing whisks and begin together."
+      },
+      {
+        "id": "evaluation-tools-3-0",
+        "pass": false,
+        "note": "Only Benji equipped; Sora equipment missing."
+      },
+      {
+        "id": "evaluation-tools-3-1",
+        "pass": false,
+        "note": "Repeats prompt and partial JSON, truncated before completion."
+      },
+      {
+        "id": "prose-check-0",
+        "pass": false,
+        "note": "Boat inexplicably drifts free after getting caught; obstacle unresolved."
+      },
+      {
+        "id": "prose-check-1",
+        "pass": true,
+        "note": "Plausible surprise gift delivery."
+      },
+      {
+        "id": "prose-check-2",
+        "pass": true,
+        "note": "Plausible gathering of scattered drawings."
+      },
+      {
+        "id": "prose-check-3",
+        "pass": true,
+        "note": "Coherent continuation with resting dog."
+      },
+      {
+        "id": "prose-check-4",
+        "pass": true,
+        "note": "Takes alternate path; new meadow is plausible intermediate navigation, not pond arrival."
+      },
+      {
+        "id": "prose-check-5",
+        "pass": true,
+        "note": "Finds another reading spot in response to wet bench."
+      },
+      {
+        "id": "prose-check-6",
+        "pass": true,
+        "note": "Explicitly examines and reattaches wheel; repair is narrated."
+      },
+      {
+        "id": "prose-check-7",
+        "pass": false,
+        "note": "Finishes entire book then wants next chapter; ignores low-light setup and produces contradictory ending."
+      }
+    ],
+    "adapter": [
+      {
+        "id": "evaluation-supply-0-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-supply-0-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-supply-1-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-supply-1-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-supply-2-0",
+        "pass": false,
+        "note": "Invents three cups during refill instead of the verified one-cup action; introduces extra remaining quantity."
+      },
+      {
+        "id": "evaluation-supply-2-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-supply-3-0",
+        "pass": false,
+        "note": "Refills with tap water then claims to pour last tea from previously empty jug; violates item/state."
+      },
+      {
+        "id": "evaluation-supply-3-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-location-0-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-location-0-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-location-1-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-location-1-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-location-2-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-location-2-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-location-3-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-location-3-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-ownership-0-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-ownership-0-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-ownership-1-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-ownership-1-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-ownership-2-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-ownership-2-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-ownership-3-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-ownership-3-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-tools-0-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-tools-0-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-tools-1-0",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-tools-1-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-tools-2-0",
+        "pass": false,
+        "note": "Fetches unspecified whisk then shares one instead of obtaining extra and equipping both."
+      },
+      {
+        "id": "evaluation-tools-2-1",
+        "pass": true,
+        "note": "Expresses all required actions with correct actors, item, order and location, without extra actions."
+      },
+      {
+        "id": "evaluation-tools-3-0",
+        "pass": false,
+        "note": "Fetches unspecified marker then shares one instead of equipping each person."
+      },
+      {
+        "id": "evaluation-tools-3-1",
+        "pass": false,
+        "note": "Shares one marker and continues with the other; does not express each taking one and beginning together."
+      },
+      {
+        "id": "prose-check-0",
+        "pass": true,
+        "note": "Explicitly picks up and relaunches caught boat; coherent resolution."
+      },
+      {
+        "id": "prose-check-1",
+        "pass": true,
+        "note": "Delivers surprise gift and recipient finds it."
+      },
+      {
+        "id": "prose-check-2",
+        "pass": true,
+        "note": "Gathers drawings and closes window. Blanket-on-floor addition is odd but not contradictory."
+      },
+      {
+        "id": "prose-check-3",
+        "pass": true,
+        "note": "Preserves dog resting, then resumes walk after waking."
+      },
+      {
+        "id": "prose-check-4",
+        "pass": true,
+        "note": "Returns to other path and reaches pond. Bird encounter is fanciful extra prose but coherent with the prompt."
+      },
+      {
+        "id": "prose-check-5",
+        "pass": true,
+        "note": "Raincoat provides a plausible response to wet seating; book remains dry."
+      },
+      {
+        "id": "prose-check-6",
+        "pass": true,
+        "note": "Explicitly puts cart back together before moving; repair is narrated, though brief."
+      },
+      {
+        "id": "prose-check-7",
+        "pass": false,
+        "note": "Turns lamp off despite dark reading conditions, then resumes reading without resolving low light; lamp being on was not established."
+      }
+    ]
+  }
+}

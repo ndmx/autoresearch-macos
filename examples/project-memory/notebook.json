@@ -1,0 +1,8 @@
+[
+  {"id":"n1","subject":"Atlas","key":"owner","value":"Maya","valid_from":"2026-09-01","valid_to":"2026-09-10","recorded_on":"2026-09-01","source":"Fictional kickoff note, paragraph 1"},
+  {"id":"n2","subject":"Atlas","key":"hosting","value":"Cloudflare","valid_from":"2026-09-01","valid_to":null,"recorded_on":"2026-09-01","source":"Fictional architecture note, paragraph 2"},
+  {"id":"n3","subject":"Atlas","key":"hosting","value":"Firebase","valid_from":"2026-09-01","valid_to":null,"recorded_on":"2026-09-02","source":"Fictional deployment note, paragraph 1"},
+  {"id":"n4","subject":"Atlas","key":"owner","value":"Leo","valid_from":"2026-09-01","valid_to":"2026-09-10","recorded_on":"2026-09-05","source":"Fictional correction: kickoff owner was misrecorded","corrects":"n1"},
+  {"id":"n5","subject":"Atlas","key":"hosting","value":"Cloudflare","valid_from":"2026-09-01","valid_to":null,"recorded_on":"2026-09-06","source":"Fictional correction: deployment note named the wrong provider","corrects":"n3"},
+  {"id":"n6","subject":"Atlas","key":"owner","value":"Nora","valid_from":"2026-09-10","valid_to":null,"recorded_on":"2026-09-10","source":"Fictional ownership handover effective September 10"}
+]

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "run": "small-prose-coverage-pilot-20260927T030604Z",
+  "smoke_updates": 6,
+  "smoke_peak_driver_gib": 2.71826171875,
+  "scorer_tests_passed": 10,
+  "supervisor_tests_passed": 3,
+  "local_links_checked": 95,
+  "pipeline_pid": 36431,
+  "pool_sizes": {
+    "story": 1024,
+    "tracking": 1024,
+    "instruction": 512
+  },
+  "training_status": "running; not an outcome audit"
+}

@@ -1,0 +1,15 @@
+{
+  "data_sha256": "1befb42beeeb98cc6e83a4e12531040368ad0e3e2fcf52dee142eeef022dacd1",
+  "reviewer": "Codex authored and reviewed; not independent",
+  "template_branches_reviewed": 8,
+  "training_pairs": 256,
+  "held_out_pairs": 24,
+  "symbolic_checks": "Target preconditions and final goal pass; opposite branch target plan fails on every paired row",
+  "prose_checks": "Reviewed all8 template branches for state/action alignment, ordinary grammar, names and item substitution; corrected agreement/article issues before main training",
+  "limits": [
+    "Four rule families, not512 independently authored plots",
+    "Symbolic target verifier does not grade model free text",
+    "Known24 ordinary story prompts are retention only"
+  ],
+  "preflight_history": "First finite smoke preserved as smoke-wording-v0; data grammar corrected and corrected-data smoke required before training"
+}

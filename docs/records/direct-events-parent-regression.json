@@ -1,0 +1,7 @@
+{
+  "status": "completed",
+  "run": "direct-events-parent-regression-20260928T194020Z",
+  "sha256": "fc4533a65b2ab0b6c52fe57fbca41e7ec2fc164c1358c914802053bf7ba3702e",
+  "correct": 6,
+  "total": 8
+}

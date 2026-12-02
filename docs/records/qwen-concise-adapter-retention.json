@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-concise-adapter-retention-20260928T125433Z",
+  "sha256": "5bc9fcd1376b03de5460b30f053a2ff2854e70a735e52d3db4e2b8cfd4b40575",
+  "correct": 0,
+  "total": 8,
+  "truncated": 0,
+  "seconds": 4.054777167038992,
+  "error": null
+}

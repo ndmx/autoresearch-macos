@@ -1,0 +1,7 @@
+{
+  "check": "Normalized full-record exact overlap of candidate validation with old training",
+  "overlap_ids": [],
+  "candidate_validation_records": 467,
+  "old_training_records": 32862,
+  "limitation": "Does not establish absence of contained questions, equivalent calculations, near duplicates or semantic exposure; not a new selection gate."
+}

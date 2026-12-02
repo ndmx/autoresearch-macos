@@ -1,0 +1,14 @@
+{
+  "name": "entity-tracker-seed42",
+  "seed": 42,
+  "model": {
+    "update_hidden": 32,
+    "readout_hidden": 16
+  },
+  "data": "data/carrier-orders-v1",
+  "teaching_data": "data/tracking-transitions-v1",
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "max_steps": 5000,
+  "training_seconds": 120
+}

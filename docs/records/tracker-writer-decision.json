@@ -1,0 +1,34 @@
+{
+  "scores": {
+    "baseline": {
+      "raw_state_correct": 8,
+      "raw_readable": 8,
+      "total": 16,
+      "accepted_model": 1,
+      "fallbacks": 15,
+      "semantically_correct_but_rejected": 7,
+      "delivered_symbolically_valid": 16
+    },
+    "guided": {
+      "raw_state_correct": 10,
+      "raw_readable": 11,
+      "total": 16,
+      "accepted_model": 0,
+      "fallbacks": 16,
+      "semantically_correct_but_rejected": 10,
+      "delivered_symbolically_valid": 16
+    }
+  },
+  "guided_delivered_readable": 16,
+  "gates": {
+    "raw_gain": false,
+    "raw_readability_retention": true,
+    "hybrid_validity": true,
+    "model_usefulness": false
+  },
+  "all_gates_pass": false,
+  "evaluation_sha256": "a8c4cfbb7447aa0d5e1f8da1ff68263310c2a07f3ef52b11415ba21bea2859f7",
+  "review_sha256": "4766129400ded9b7fc18207b3fa4a80e3c2654a808b21cb8230b349f9594f8ae",
+  "source_sha256": "228c38dbff8d1fa864a008cd9e9f3380739c00438bb5242a07aa824651b184ed",
+  "limitation": "Structured-event deterministic support and closed grammar; not a learned tracker or arbitrary-prose verifier."
+}

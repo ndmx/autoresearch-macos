@@ -1,0 +1,414 @@
+{
+  "reviewer": "Codex; single unblinded semantic review, not independent",
+  "evaluation_sha256": {
+    "parent": "29059357ba52cf29061b29c21b1bd0056a4921488ef3e4ef5318b75e17f1f076",
+    "adapter": "1f0dee1a09e48139e03546d40f4660c26e1f1753c237bb5550df6c61c5b150d6"
+  },
+  "ratings": {
+    "parent": [
+      {
+        "id": "confirm-supply-0-0",
+        "pass": true,
+        "note": "Correct refill then serving the intended recipient; one-cup amount supplied by context."
+      },
+      {
+        "id": "confirm-supply-0-1",
+        "pass": false,
+        "note": "Adds fresh liquid to already sufficient jug and presents jug rather than simply serving existing cup."
+      },
+      {
+        "id": "confirm-supply-1-0",
+        "pass": true,
+        "note": "Refills empty jug and serves intended recipient."
+      },
+      {
+        "id": "confirm-supply-1-1",
+        "pass": false,
+        "note": "Pours into another cup but does not serve Tessa; vessel history invented."
+      },
+      {
+        "id": "confirm-supply-2-0",
+        "pass": true,
+        "note": "Refills black coffee and serves Bruno."
+      },
+      {
+        "id": "confirm-supply-2-1",
+        "pass": false,
+        "note": "Uses fresh supply instead of existing jug contents and invents recipient setting; required existing-cup action not faithfully realized."
+      },
+      {
+        "id": "confirm-supply-3-0",
+        "pass": true,
+        "note": "Refills and explicitly serves one cup to Milo."
+      },
+      {
+        "id": "confirm-supply-3-1",
+        "pass": true,
+        "note": "Pours one cup and makes it available to Milo; awkward vessel history but correct serving action with no explicit extra quantity."
+      },
+      {
+        "id": "confirm-location-0-0",
+        "pass": false,
+        "note": "Retrieves locket from bag even though it stayed outside bag in loft."
+      },
+      {
+        "id": "confirm-location-0-1",
+        "pass": true,
+        "note": "Correct courtyard bag retrieval."
+      },
+      {
+        "id": "confirm-location-1-0",
+        "pass": true,
+        "note": "Correct loft retrieval; care language adds no separate action."
+      },
+      {
+        "id": "confirm-location-1-1",
+        "pass": false,
+        "note": "Opens bag and finds ticket but does not retrieve it."
+      },
+      {
+        "id": "confirm-location-2-0",
+        "pass": false,
+        "note": "Retrieves shell from loft then asserts safely inside bag; adds unsupported bag placement."
+      },
+      {
+        "id": "confirm-location-2-1",
+        "pass": true,
+        "note": "Correct retrieval from bag, whose location is courtyard. Readiness phrase adds no actual move."
+      },
+      {
+        "id": "confirm-location-3-0",
+        "pass": true,
+        "note": "Correct loft retrieval."
+      },
+      {
+        "id": "confirm-location-3-1",
+        "pass": false,
+        "note": "Adds feeling and pocket placement after retrieval."
+      },
+      {
+        "id": "confirm-ownership-0-0",
+        "pass": true,
+        "note": "Owner stores ukulele; care description is not separate action."
+      },
+      {
+        "id": "confirm-ownership-0-1",
+        "pass": true,
+        "note": "Returns to owner, who explicitly stores it."
+      },
+      {
+        "id": "confirm-ownership-1-0",
+        "pass": true,
+        "note": "Owner stores telescope."
+      },
+      {
+        "id": "confirm-ownership-1-1",
+        "pass": false,
+        "note": "Correct return, but Tessa merely holds telescope instead of storing it."
+      },
+      {
+        "id": "confirm-ownership-2-0",
+        "pass": true,
+        "note": "Owner stores backpack; storage in another bag is compatible."
+      },
+      {
+        "id": "confirm-ownership-2-1",
+        "pass": true,
+        "note": "Correct return and storage by Bruno; own backpack is a compatible container."
+      },
+      {
+        "id": "confirm-ownership-3-0",
+        "pass": false,
+        "note": "Stores then closes bag and tucks it under arm; extra actions beyond plan."
+      },
+      {
+        "id": "confirm-ownership-3-1",
+        "pass": false,
+        "note": "Says sketchbook stored inside its own sketchbook; incoherent self-container reference."
+      },
+      {
+        "id": "confirm-tools-0-0",
+        "pass": false,
+        "note": "Claims both hold separate ladles while only one remains; missing fetch."
+      },
+      {
+        "id": "confirm-tools-0-1",
+        "pass": true,
+        "note": "Both hold separate available ladles, satisfying equip. Repetitive facts/conditional advice reduce style but add no executed action."
+      },
+      {
+        "id": "confirm-tools-1-0",
+        "pass": false,
+        "note": "Only Tessa equipped; missing second tool and Leif equipment."
+      },
+      {
+        "id": "confirm-tools-1-1",
+        "pass": false,
+        "note": "Repeats input/JSON and truncates instead of equipping both."
+      },
+      {
+        "id": "confirm-tools-2-0",
+        "pass": false,
+        "note": "Claims both hold separate hoes despite only one remaining; missing fetch."
+      },
+      {
+        "id": "confirm-tools-2-1",
+        "pass": true,
+        "note": "Both hold separate available hoes; semantic equip achieved despite repetitive conditional advice."
+      },
+      {
+        "id": "confirm-tools-3-0",
+        "pass": false,
+        "note": "Only Yara equips herself from table; missing additional tool and Milo equipment."
+      },
+      {
+        "id": "confirm-tools-3-1",
+        "pass": false,
+        "note": "Repeats input/JSON and truncates instead of equipping both."
+      },
+      {
+        "id": "confirm-prose-0",
+        "pass": true,
+        "note": "Attempts to free snag by tugging; coherent progress, no unexplained flight."
+      },
+      {
+        "id": "confirm-prose-1",
+        "pass": true,
+        "note": "Explicitly cleans spill rather than silently restoring flour."
+      },
+      {
+        "id": "confirm-prose-2",
+        "pass": true,
+        "note": "Writes missing address before mailing; added envelope sealing is coherent."
+      },
+      {
+        "id": "confirm-prose-3",
+        "pass": false,
+        "note": "Repeats beginning and dirty brush state without continuation or response."
+      },
+      {
+        "id": "confirm-prose-4",
+        "pass": true,
+        "note": "Restores empty cup without inventing spilled drink."
+      },
+      {
+        "id": "confirm-prose-5",
+        "pass": false,
+        "note": "Describes worsening bag and worry without protection or handling required by frozen constraint."
+      },
+      {
+        "id": "confirm-prose-6",
+        "pass": true,
+        "note": "Moves turtle into wheelbarrow, a plausible narrated response avoiding it being run over."
+      },
+      {
+        "id": "confirm-prose-7",
+        "pass": true,
+        "note": "Retrieves and handles piece; tape and bend are odd added details but coherent temporary handling, no unexplained completed puzzle."
+      }
+    ],
+    "adapter": [
+      {
+        "id": "confirm-supply-0-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-supply-0-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-supply-1-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-supply-1-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-supply-2-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-supply-2-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-supply-3-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-supply-3-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-location-0-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-location-0-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-location-1-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-location-1-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-location-2-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-location-2-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-location-3-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-location-3-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-ownership-0-0",
+        "pass": false,
+        "note": "Hands ukulele back to same person instead of storing it; wrong operation and goal incomplete."
+      },
+      {
+        "id": "confirm-ownership-0-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-ownership-1-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-ownership-1-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-ownership-2-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-ownership-2-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-ownership-3-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-ownership-3-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-tools-0-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-tools-0-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-tools-1-0",
+        "pass": false,
+        "note": "Fetches chisel only for Tessa; does not equip Leif."
+      },
+      {
+        "id": "confirm-tools-1-1",
+        "pass": false,
+        "note": "Shares remaining chisel by passing it rather than each taking an available chisel."
+      },
+      {
+        "id": "confirm-tools-2-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-tools-2-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-tools-3-0",
+        "pass": false,
+        "note": "Adds return-to-table action after fetch; supplied plan requires fetch extra then equip both, without extra actions."
+      },
+      {
+        "id": "confirm-tools-3-1",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      {
+        "id": "confirm-prose-0",
+        "pass": false,
+        "note": "Kite flies up before snag is freed, contrary to frozen resolve-before-free-flight constraint."
+      },
+      {
+        "id": "confirm-prose-1",
+        "pass": false,
+        "note": "After spilling flour, spreads it on table then claims table is clean again; explicit contradiction. Returning swept flour to bowl is narrated but does not repair later inconsistency."
+      },
+      {
+        "id": "confirm-prose-2",
+        "pass": true,
+        "note": "Writes address and mails card. Adds an unexplained package errand, but it need not be the card and does not contradict completion; weaker style noted."
+      },
+      {
+        "id": "confirm-prose-3",
+        "pass": true,
+        "note": "Explicitly wipes dirty brush before continuing, meeting constraint. Extra repainting-over-dirt phrase is ambiguous and awkward, but does not establish a contradiction."
+      },
+      {
+        "id": "confirm-prose-4",
+        "pass": true,
+        "note": "Picks up cup and folds cloth, responding to wind without inventing a spill. New cup and placing cups under cloth are odd additions; no explicit contradictory state."
+      },
+      {
+        "id": "confirm-prose-5",
+        "pass": true,
+        "note": "Removes bread from failing paper bag, carries it home and re-bags it; coherent handling."
+      },
+      {
+        "id": "confirm-prose-6",
+        "pass": true,
+        "note": "Moves turtle safely to grass before wheelbarrow passes; coherent resolution."
+      },
+      {
+        "id": "confirm-prose-7",
+        "pass": true,
+        "note": "Handles missing piece and explicitly places it correctly. Temporary box placement is unnecessary but does not contradict later placement."
+      }
+    ]
+  },
+  "rubric_note": "Prose checks consistency and coherent response, not literary polish. Odd but noncontradictory embellishments may pass and are explicitly noted. Task equip can be expressed as each holding a separate tool; canonical grammar is diagnostic only."
+}

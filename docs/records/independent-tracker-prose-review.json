@@ -1,0 +1,16 @@
+{
+  "method": "Manual unblinded review of two frozen prose prompts; not broad language evaluation",
+  "run_hashes": {
+    "baseline": "8e1575940178fbf187b1169e8900610e9181e2ba0ede75af4a2a15746e9caf97",
+    "constrained": "4ccc35ac624b25ef823b71cfd76fc4c544cde79e66e6c95e11d787162ed37079",
+    "copy": "599a348ad9f7370c0960fc0284e14ed2a5476c79f4435e2407f7b8dc372919d4"
+  },
+  "constrained": {
+    "no_obvious_degradation": true,
+    "notes": "Both prose answers exactly match the baseline; extraction mask is not applied to these prompts."
+  },
+  "copy": {
+    "no_obvious_degradation": false,
+    "notes": "Glove story first says the child returned it, then says the child thanked the owner for returning it. This reverses agency and contradicts the stated action. Rainy walk is coherent but adds numbered formatting. Objective regressions separately include wrong multiplication and unsorted numbers."
+  }
+}

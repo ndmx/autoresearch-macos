@@ -1,0 +1,6 @@
+{
+  "default": "legacy",
+  "status": "comparison_completed",
+  "decision_sha256": "982d1413ad62a1ba56799dd8d6419114440dc59dd730ebd5576570d52b0be135",
+  "scope": "latest paired2400 tracked writer"
+}

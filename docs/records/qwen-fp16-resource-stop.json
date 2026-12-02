@@ -1,0 +1,13 @@
+{
+  "status": "resource_stopped",
+  "run": "runs/qwen-baseline-thinking-20260928T022101Z/run.json",
+  "error": "AssertionError('Swap cap')",
+  "completed_cases": 2,
+  "third_case": "development-planning-0002",
+  "last_logged_progress_tokens": 1280,
+  "peak_driver_gib": 4.3821868896484375,
+  "peak_rss_gib": 3.310272216796875,
+  "max_system_swap_growth_mib": 145.55999999999995,
+  "attribution": "System-wide swap measurement; cause not isolated to this process. Not a Metal out-of-memory exception.",
+  "decision": "No training. One separately declared MLX4-bit resource recovery; rerun both arms, never pool with FP16."
+}

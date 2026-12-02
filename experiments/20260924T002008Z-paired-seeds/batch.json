@@ -1,0 +1,122 @@
+{
+  "status": "completed",
+  "prior_seed_42": {
+    "baseline": "experiment-20260923T235844Z-8c98ca",
+    "candidate": "experiment-20260924T000355Z-e30d1f"
+  },
+  "decision_rule": "Promote 0.020 only if it improves BPB on both new seeds 43 and 44; report all three paired seeds, with seed 42 labeled exploratory.",
+  "trials": [
+    {
+      "name": "seed-43-candidate",
+      "seed": 43,
+      "variant": "candidate",
+      "configuration": "seed-43-candidate.json",
+      "status": "completed",
+      "run": "experiment-20260924T002008Z-625ba3",
+      "metrics": {
+        "schema_version": 1,
+        "val_bpb": 1.53401325474233,
+        "training_seconds": 300.1524965763092,
+        "total_seconds": 309.70171213150024,
+        "evaluation_tokens": 65536,
+        "total_tokens": 4694016,
+        "num_steps": 573,
+        "num_params": 19661000,
+        "total_tokens_M": 4.694016,
+        "num_params_M": 19.661,
+        "device": "mps",
+        "sampled_peak_tensor_bytes": 189106688,
+        "memory_at_end": {
+          "tensor_allocated_bytes": 189106688,
+          "driver_allocated_bytes": 5589286912
+        },
+        "seed": 43,
+        "resumed_from_step": 0
+      }
+    },
+    {
+      "name": "seed-43-baseline",
+      "seed": 43,
+      "variant": "baseline",
+      "configuration": "seed-43-baseline.json",
+      "status": "completed",
+      "run": "experiment-20260924T002519Z-e88628",
+      "metrics": {
+        "schema_version": 1,
+        "val_bpb": 1.4828486806122805,
+        "training_seconds": 300.04326915740967,
+        "total_seconds": 309.508749961853,
+        "evaluation_tokens": 65536,
+        "total_tokens": 4694016,
+        "num_steps": 573,
+        "num_params": 19661000,
+        "total_tokens_M": 4.694016,
+        "num_params_M": 19.661,
+        "device": "mps",
+        "sampled_peak_tensor_bytes": 189106688,
+        "memory_at_end": {
+          "tensor_allocated_bytes": 189106688,
+          "driver_allocated_bytes": 5689950208
+        },
+        "seed": 43,
+        "resumed_from_step": 0
+      }
+    },
+    {
+      "name": "seed-44-baseline",
+      "seed": 44,
+      "variant": "baseline",
+      "configuration": "seed-44-baseline.json",
+      "status": "completed",
+      "run": "experiment-20260924T003031Z-3eb991",
+      "metrics": {
+        "schema_version": 1,
+        "val_bpb": 1.4675210958980969,
+        "training_seconds": 300.34328746795654,
+        "total_seconds": 309.82620215415955,
+        "evaluation_tokens": 65536,
+        "total_tokens": 4710400,
+        "num_steps": 575,
+        "num_params": 19661000,
+        "total_tokens_M": 4.7104,
+        "num_params_M": 19.661,
+        "device": "mps",
+        "sampled_peak_tensor_bytes": 189106688,
+        "memory_at_end": {
+          "tensor_allocated_bytes": 189106688,
+          "driver_allocated_bytes": 5689950208
+        },
+        "seed": 44,
+        "resumed_from_step": 0
+      }
+    },
+    {
+      "name": "seed-44-candidate",
+      "seed": 44,
+      "variant": "candidate",
+      "configuration": "seed-44-candidate.json",
+      "status": "completed",
+      "run": "experiment-20260924T003543Z-20c28c",
+      "metrics": {
+        "schema_version": 1,
+        "val_bpb": 1.4606517918555029,
+        "training_seconds": 300.0777418613434,
+        "total_seconds": 309.57782888412476,
+        "evaluation_tokens": 65536,
+        "total_tokens": 4767744,
+        "num_steps": 582,
+        "num_params": 19661000,
+        "total_tokens_M": 4.767744,
+        "num_params_M": 19.661,
+        "device": "mps",
+        "sampled_peak_tensor_bytes": 189106688,
+        "memory_at_end": {
+          "tensor_allocated_bytes": 189106688,
+          "driver_allocated_bytes": 5589286912
+        },
+        "seed": 44,
+        "resumed_from_step": 0
+      }
+    }
+  ]
+}

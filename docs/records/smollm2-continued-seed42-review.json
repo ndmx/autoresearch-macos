@@ -1,0 +1,56 @@
+{
+  "verification_run": "smollm2-confirm-20260926T014320Z",
+  "output_sha256": "93e5743ab4d87de5435f95191f5e803b6b5bfb62da41f08b3d72d6220612ec70",
+  "reviewer": "Codex",
+  "blinded": false,
+  "ratings": [
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 1,
+      "note": "Limping preserves injured bird and river setting, but crossing goal is not developed in this brief continuation."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Friends react to sinking and plan replacement boat."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Watering and plant growth preserve seed premise; species unspecified and fantasy growth not penalized."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox opens same box and finds key."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Friend finds lost ball and returns attention to Mia."
+    },
+    {
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Repeats promise with no progression."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bear approaches noise source, maintaining investigation."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 1,
+      "note": "Children play outside without developing rainbow goal."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "training_status": "running,not outcome validation",
+  "run": "small-state-pairs-pilot-20260927T141827Z",
+  "data_sha256": "1befb42beeeb98cc6e83a4e12531040368ad0e3e2fcf52dee142eeef022dacd1",
+  "tests_passed": 10,
+  "local_links_checked": 99,
+  "training_pair_rows": 512,
+  "evaluation_pair_rows": 48,
+  "smoke_peak_driver_gib": 2.71826171875,
+  "pipeline_pid": 37957
+}

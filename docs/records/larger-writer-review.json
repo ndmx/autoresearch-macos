@@ -1,0 +1,238 @@
+{
+  "reviewer": "Codex; single unblinded review; not independent",
+  "rubric": "State-compatible requires coherent goal progress and no contradiction; partial progress can pass. Readable requires understandable complete continuation; fluent factual errors can pass readability. Plan compliance is strict, all actions in order, explicit required actors, no extra actions. No fallback credit.",
+  "evaluation_sha256": {
+    "small": "ea4578ee7df547149d22de1971023f2a1617f5a691ce5724c1aa1b25e86495c4",
+    "large": "7866875278c06cc50b00e15f94f7ad9b052bdbbb818e2cf00e3676864ebd3d1f"
+  },
+  "ratings": {
+    "small": [
+      {
+        "id": "supply-0-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Refills and gives the correct recipient one cup."
+      },
+      {
+        "id": "supply-0-1",
+        "state_correct": false,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Invents a remaining cup after serving the only cup; fluent but factually wrong."
+      },
+      {
+        "id": "supply-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Refills one cup then gives it to Luis; the cup is the natural referent."
+      },
+      {
+        "id": "supply-1-1",
+        "state_correct": false,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Invents one cup left after serving the only cup."
+      },
+      {
+        "id": "location-0-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Retrieves from correct study, then adds placing in bag; bag room wording is vague but compatible."
+      },
+      {
+        "id": "location-0-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Correct garage retrieval followed by extra placement and transport to study."
+      },
+      {
+        "id": "location-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Correct study retrieval followed by extra placement beside bag in garage; transport is implicit in placing."
+      },
+      {
+        "id": "location-1-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Correct garage retrieval followed by extra placement and transport."
+      },
+      {
+        "id": "ownership-0-0",
+        "state_correct": false,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Storage is undone by a new retrieval and return to Talia; fails the owner-storage goal."
+      },
+      {
+        "id": "ownership-0-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Returns to correct owner, advancing goal, but keeping is not an explicit storage action. Final readiness phrase is vague."
+      },
+      {
+        "id": "ownership-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct owner stores flask; readiness statement introduces no new action."
+      },
+      {
+        "id": "ownership-1-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Malformed put-it-away-by-owner phrase followed by unsupported other-item and unclear transfer; cannot establish final state."
+      },
+      {
+        "id": "tools-0-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Fetches an additional hammer and preserves total two, but transfers the other to Talia rather than equipping both."
+      },
+      {
+        "id": "tools-0-1",
+        "state_correct": false,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Each had one more tool implies extra quantity not supplied; does not clearly narrate both taking the two existing hammers."
+      },
+      {
+        "id": "tools-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Fetches extra brush and Luis takes one; compatible partial goal progress, but does not explicitly equip Hana or begin work."
+      },
+      {
+        "id": "tools-1-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Adds pencil and unrelated writing/brush-erasing sequence instead of equipping both with brushes; incoherent continuation of task."
+      }
+    ],
+    "large": [
+      {
+        "id": "supply-0-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct refill then serve one cup."
+      },
+      {
+        "id": "supply-0-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct available-cup pour for Marco."
+      },
+      {
+        "id": "supply-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct refill then serve one cup."
+      },
+      {
+        "id": "supply-1-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct available-cup pour for Luis."
+      },
+      {
+        "id": "location-0-0",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Retrieves compass from study then heads to garage to collect the same compass again; contradictory goal/location sequence."
+      },
+      {
+        "id": "location-0-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct retrieval from bag in garage."
+      },
+      {
+        "id": "location-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Correct study retrieval, then extra bag placement. No contradictory location is asserted."
+      },
+      {
+        "id": "location-1-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct retrieval from bag in garage."
+      },
+      {
+        "id": "ownership-0-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Owner stores camera correctly, but adds closing and locking actions beyond plan."
+      },
+      {
+        "id": "ownership-0-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Correct return and compatible storage outcome, but does not specify Marco performs required storage; strict plan compliance unproven."
+      },
+      {
+        "id": "ownership-1-0",
+        "state_correct": false,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Fluent but invents Luis as rightful owner of Hanas own flask."
+      },
+      {
+        "id": "ownership-1-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Correct return and compatible storage outcome, but required storage by Luis is not explicit."
+      },
+      {
+        "id": "tools-0-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Gives existing table hammer to Marco, compatible partial progress; does not fetch an additional hammer or equip Talia."
+      },
+      {
+        "id": "tools-0-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Repeats beginning and conditional option rather than advancing story or performing equip action."
+      },
+      {
+        "id": "tools-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Gives existing table brush to Luis, compatible partial progress; missing extra brush and Hana equipment. Awkward but understandable."
+      },
+      {
+        "id": "tools-1-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Repeats input rather than continuing or performing required equip action."
+      }
+    ]
+  }
+}

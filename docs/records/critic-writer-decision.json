@@ -1,0 +1,46 @@
+{
+  "status": "resource_stopped",
+  "draft_scores": {
+    "state_correct": 10,
+    "readable": 13,
+    "plan_compliant": 8
+  },
+  "critic_reviews_completed": 3,
+  "correct_approvals": 3,
+  "revisions_completed": 0,
+  "efficacy_conclusion": null,
+  "advance_pipeline": false,
+  "reason": "Critic exceeded6GiB driver cap after bounded cache recovery; no revision or efficacy comparison.",
+  "resources": {
+    "draft": {
+      "status": "failed",
+      "generated": 12,
+      "peak_driver_gib": 6.055206298828125,
+      "peak_rss_gib": 3.1151275634765625,
+      "max_swap_growth_mib": 0.0
+    },
+    "cache-draft": {
+      "status": "completed",
+      "generated": 16,
+      "peak_driver_gib": 5.672393798828125,
+      "peak_rss_gib": 3.5432281494140625,
+      "max_swap_growth_mib": 0.0
+    },
+    "cache-critic": {
+      "status": "failed",
+      "generated": 3,
+      "peak_driver_gib": 6.15093994140625,
+      "peak_rss_gib": 3.5430450439453125,
+      "max_swap_growth_mib": 0.0
+    }
+  },
+  "evaluation_sha256": {
+    "draft": "1577d22a6686584fe47ca09a0169a02e4d808639d2cf03dbb60dd7f4d5862210",
+    "cache-draft": "0bf24c60ae6f10b21bddcb4aecd92c9c021e79b294cd868c117f0be59a1cc3cf",
+    "cache-critic": "de5d53b85a36a33aff98413908393803d77f558f1e5a71600e84d5fe11872ae9"
+  },
+  "review_sha256": "b327371c4e66caf88d153d3cc56e087678adf100dfa104675ce1cfb7f31c1493",
+  "initial12_drafts_reproduced": true,
+  "completed_draft_weights_unchanged": true,
+  "failed_stages_post_weight_hash_available": false
+}

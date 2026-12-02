@@ -1,0 +1,177 @@
+{
+  "run": "prose-scale-20260925T193853Z-39624f",
+  "quality": {
+    "small-42": {
+      "fresh": {
+        "grammar": 1.875,
+        "coherence": 0.25,
+        "premise": 0.5,
+        "words": 59.8125,
+        "repeat": 0.08187924387153656,
+        "empty": 0,
+        "consistent": 0,
+        "consistent_count": 0
+      },
+      "old": {
+        "grammar": 2,
+        "coherence": 0.125,
+        "premise": 0.875,
+        "words": 66.875,
+        "repeat": 0.1260027160759969,
+        "empty": 0,
+        "consistent": 0,
+        "consistent_count": 0
+      },
+      "all": {
+        "grammar": 1.9166666666666667,
+        "coherence": 0.20833333333333334,
+        "premise": 0.625,
+        "words": 62.166666666666664,
+        "repeat": 0.09658706793968999,
+        "empty": 0,
+        "consistent": 0,
+        "consistent_count": 0
+      }
+    },
+    "large-42": {
+      "fresh": {
+        "grammar": 2,
+        "coherence": 0.375,
+        "premise": 0.5,
+        "words": 63,
+        "repeat": 0.10364796013228213,
+        "empty": 0,
+        "consistent": 0,
+        "consistent_count": 0
+      },
+      "old": {
+        "grammar": 2,
+        "coherence": 0.625,
+        "premise": 1.125,
+        "words": 65.625,
+        "repeat": 0.08753730107032381,
+        "empty": 0,
+        "consistent": 0.125,
+        "consistent_count": 1
+      },
+      "all": {
+        "grammar": 2,
+        "coherence": 0.4583333333333333,
+        "premise": 0.7083333333333334,
+        "words": 63.875,
+        "repeat": 0.09827774044496268,
+        "empty": 0,
+        "consistent": 0.041666666666666664,
+        "consistent_count": 1
+      }
+    },
+    "small-43": {
+      "fresh": {
+        "grammar": 1.875,
+        "coherence": 0.375,
+        "premise": 0.5625,
+        "words": 59.75,
+        "repeat": 0.04744603466796382,
+        "empty": 0,
+        "consistent": 0.0625,
+        "consistent_count": 1
+      },
+      "old": {
+        "grammar": 2,
+        "coherence": 0.25,
+        "premise": 1,
+        "words": 64.5,
+        "repeat": 0.03917029598523656,
+        "empty": 0,
+        "consistent": 0,
+        "consistent_count": 0
+      },
+      "all": {
+        "grammar": 1.9166666666666667,
+        "coherence": 0.3333333333333333,
+        "premise": 0.7083333333333334,
+        "words": 61.333333333333336,
+        "repeat": 0.044687455107054734,
+        "empty": 0,
+        "consistent": 0.041666666666666664,
+        "consistent_count": 1
+      }
+    },
+    "large-43": {
+      "fresh": {
+        "grammar": 2,
+        "coherence": 0.6875,
+        "premise": 0.875,
+        "words": 61.875,
+        "repeat": 0.08339114971797737,
+        "empty": 0,
+        "consistent": 0.0625,
+        "consistent_count": 1
+      },
+      "old": {
+        "grammar": 2,
+        "coherence": 0.875,
+        "premise": 1.25,
+        "words": 62.25,
+        "repeat": 0.1022494420775005,
+        "empty": 0,
+        "consistent": 0.125,
+        "consistent_count": 1
+      },
+      "all": {
+        "grammar": 2,
+        "coherence": 0.75,
+        "premise": 1,
+        "words": 62,
+        "repeat": 0.08967724717115175,
+        "empty": 0,
+        "consistent": 0.08333333333333333,
+        "consistent_count": 2
+      }
+    }
+  },
+  "gates": {
+    "42": {
+      "new_stories": false,
+      "pilot_stories": false,
+      "grammar": true,
+      "coherence": true,
+      "premise": true,
+      "repeat": true,
+      "nonempty": true,
+      "length": true,
+      "time": true,
+      "prefer_small": false
+    },
+    "43": {
+      "new_stories": false,
+      "pilot_stories": false,
+      "grammar": true,
+      "coherence": false,
+      "premise": false,
+      "repeat": true,
+      "nonempty": true,
+      "length": true,
+      "time": true,
+      "prefer_small": false
+    }
+  },
+  "prefer_small": false,
+  "useful_by_model": {
+    "small-42": false,
+    "large-42": false,
+    "small-43": false,
+    "large-43": false
+  },
+  "useful_by_size": {
+    "small": false,
+    "large": false
+  },
+  "script_sha256": "851ff43c0af5ea424975012042ece056af28b310ef6f51df3119507ded305122",
+  "records_sha256": {
+    "prose-scale-result.json": "954d9deee25438af760d3ada7f35d69b8f53e165d4ba1f75016b5342d59489ae",
+    "prose-scale-review.json": "05ed0e0650699808ffc8b0dc1eb592594a2afb84dd063ee4cec8774984a59880",
+    "prose-scale-blind.json": "ffd636e2c4b50e0bab01f4f5fbb1720c72481e3c2b34d4a03bcd24086a5603ca",
+    "prose-scale-key.json": "3a5366d50130943b8ee78c9684bd76491032e0503c9022c96673ba2d042a94b2"
+  }
+}

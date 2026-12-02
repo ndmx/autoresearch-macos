@@ -1,0 +1,97 @@
+{
+  "evaluation_kind": "training_fit_not_generalization",
+  "model": {
+    "overall": {
+      "stories": 480,
+      "pairs": 240,
+      "correct": 310,
+      "both_correct": 78,
+      "pair_accuracy": 0.325,
+      "changed_answer": 91,
+      "answer_counts": {
+        "kitchen": 160,
+        "garden": 160,
+        "hall": 160
+      },
+      "prediction_counts": {
+        "kitchen": 180,
+        "garden": 231,
+        "hall": 69
+      }
+    },
+    "carrier_move": {
+      "stories": 240,
+      "pairs": 120,
+      "correct": 121,
+      "both_correct": 8,
+      "pair_accuracy": 0.06666666666666667,
+      "changed_answer": 14,
+      "answer_counts": {
+        "kitchen": 80,
+        "garden": 80,
+        "hall": 80
+      },
+      "prediction_counts": {
+        "kitchen": 96,
+        "garden": 120,
+        "hall": 24
+      }
+    },
+    "drop_vs_carry": {
+      "stories": 240,
+      "pairs": 120,
+      "correct": 189,
+      "both_correct": 70,
+      "pair_accuracy": 0.5833333333333334,
+      "changed_answer": 77,
+      "answer_counts": {
+        "kitchen": 80,
+        "garden": 80,
+        "hall": 80
+      },
+      "prediction_counts": {
+        "kitchen": 84,
+        "garden": 111,
+        "hall": 45
+      }
+    }
+  },
+  "baselines": {},
+  "independent_uniform_room_guess_expected_pair_accuracy": 0.1111111111111111,
+  "uniform_distinct_room_pair_guess_expected_pair_accuracy": 0.16666666666666666,
+  "excluded_training_overlap_pairs": 0,
+  "memory": [
+    {
+      "label": "carrier_move",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 2426093568
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 194723840
+      }
+    },
+    {
+      "label": "drop_vs_carry",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 1360560128
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 236486656
+      }
+    }
+  ],
+  "final_test_read": false,
+  "max_prompt_tokens": 157,
+  "limitations": [
+    "Synthetic exploratory diagnostics, not untouched final test",
+    "Templates share names/events; pairs are correlated, not independent statistical trials",
+    "Above guessing does not exclude other shortcuts or establish general reasoning"
+  ],
+  "run": "mini-world-fit-20260925T095141Z-ad6aad",
+  "source_run": "mini-world-train-20260925T094450Z-518faa",
+  "hashes_verified": true
+}

@@ -1,0 +1,9 @@
+{"tool": "calculator", "arguments": {"expression": "(73+19)*4-8"}}
+{"tool": "scratchpad", "arguments": {"action": "put", "key": "goal", "value": {"object": "key", "destination": "hall"}}}
+{"tool": "scratchpad", "arguments": {"action": "get", "key": "goal"}}
+{"tool": "world_state", "arguments": {"action": "init", "people": ["Maya"], "rooms": ["garden", "hall"], "objects": ["key"]}}
+{"tool": "world_state", "arguments": {"action": "apply", "events": [{"action": "move", "subject": "Maya", "target": "garden"}, {"action": "place", "subject": "key", "target": "garden"}, {"action": "pick_up", "subject": "Maya", "target": "key"}, {"action": "drop", "subject": "Maya", "target": "key"}, {"action": "move", "subject": "Maya", "target": "hall"}]}}
+{"tool": "route", "arguments": {"mode": "check", "edges": [["A", "B"], ["B", "C"], ["A", "C"]], "start": "A", "goal": "C", "path": ["A", "B", "C"]}}
+{"tool": "route", "arguments": {"mode": "solve", "edges": [["A", "B"], ["B", "C"], ["A", "C"]], "start": "A", "goal": "C"}}
+{"tool": "document_search", "arguments": {"query": "resource limits", "limit": 2}}
+{"tool": "failure_collector", "arguments": {"prompt": "After Maya drops the key in the garden and moves to the hall, where is the key?", "attempt": "hall", "category": "object follows former holder"}}

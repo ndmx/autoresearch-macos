@@ -1,0 +1,111 @@
+{
+  "name": "tracking-transitions-v1",
+  "audit": {
+    "whole_story_overlap": 0,
+    "training_stories": 672,
+    "training_transitions": 3360,
+    "unique_training_transitions": 870,
+    "dev": {
+      "overall": {
+        "stories": 672,
+        "transitions": 3360,
+        "unique_transitions": 1038,
+        "seen_transition_instances": 1152,
+        "unseen_transition_instances": 2208,
+        "seen_by_step": [
+          144,
+          0,
+          336,
+          336,
+          336
+        ],
+        "shared_text_prefixes_by_step": [
+          168,
+          168,
+          0,
+          0,
+          0
+        ]
+      },
+      "heldout_both": {
+        "stories": 168,
+        "transitions": 840,
+        "unique_transitions": 336,
+        "seen_transition_instances": 0,
+        "unseen_transition_instances": 840,
+        "seen_by_step": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shared_text_prefixes_by_step": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "heldout_order": {
+        "stories": 336,
+        "transitions": 1680,
+        "unique_transitions": 654,
+        "seen_transition_instances": 1008,
+        "unseen_transition_instances": 672,
+        "seen_by_step": [
+          0,
+          0,
+          336,
+          336,
+          336
+        ],
+        "shared_text_prefixes_by_step": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "heldout_roles": {
+        "stories": 168,
+        "transitions": 840,
+        "unique_transitions": 336,
+        "seen_transition_instances": 144,
+        "unseen_transition_instances": 696,
+        "seen_by_step": [
+          144,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shared_text_prefixes_by_step": [
+          168,
+          168,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "policy": "Keep naturally shared local operations; no dev-derived training rows. Whole-story composition remains held out."
+  },
+  "final_test_read": false,
+  "files_sha256": {
+    "train.transitions.jsonl": "a2f992ac36e90b5384aebaaa88485ab31fcdd92d7cdb5f7140899e8414710120"
+  },
+  "source_sha256": {
+    "manifest.json": "00fc6f58672e7be876284e8fb9723bfddb52ecb475641ba789fe9e632e7e173f",
+    "train.jsonl": "3a273fa37e8f43d86825f5e4f715431e180d119afcf9a741b1679d8f47823d9c",
+    "dev.jsonl": "7228a0e4a3c1ab49fb458d16cdc6ff1107504218484afc73a647e88fc4b353c6"
+  },
+  "code_sha256": {
+    "tracking_transition.py": "2eaafcd8901ecba18f1235ff5e89aa771ff93f1974832ca5b382bbccd6f672aa",
+    "tracking_trace.py": "a252ffdb2d6c5b4ebfca71f6e927a9223350154abe70affa83f157e547565be5",
+    "scripts/build_tracking_transition_pack.py": "a3b5eb78528f5d5ad427edd5e3241ec237b6b6a77f86cdf33b29ef0588a68260",
+    "lessons/mini_world.py": "107b255c9a68a3d4132344c6f6e319ede37cd0c4cb511a3610e34331046ede87"
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "runs": [
+    {
+      "run": "curated-continuation-20260925T140435Z-5043ff",
+      "seed": 42,
+      "smoke": true,
+      "comparison": {
+        "batch_loss_matches": true,
+        "state_exact_matches": {
+          "schema": true,
+          "identity": true,
+          "steps": true,
+          "supervised_tokens": true,
+          "model_state_dict": true,
+          "optimizer_state_dict": false,
+          "batch_state": true,
+          "torch_rng": true,
+          "python_rng": true,
+          "mps_rng": true,
+          "device": true
+        },
+        "model_max_abs_difference": 0.0,
+        "optimizer_max_abs_difference": 9.094947017729282e-13,
+        "model_atol": 1e-06,
+        "optimizer_atol": 1e-07,
+        "rtol": 0,
+        "numerical_match": true
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140442Z-735e3f",
+      "seed": 43,
+      "smoke": true,
+      "comparison": {
+        "batch_loss_matches": true,
+        "state_exact_matches": {
+          "schema": true,
+          "identity": true,
+          "steps": true,
+          "supervised_tokens": true,
+          "model_state_dict": false,
+          "optimizer_state_dict": false,
+          "batch_state": true,
+          "torch_rng": true,
+          "python_rng": true,
+          "mps_rng": true,
+          "device": true
+        },
+        "model_max_abs_difference": 1.1920928955078125e-07,
+        "optimizer_max_abs_difference": 3.725290298461914e-09,
+        "model_atol": 1e-06,
+        "optimizer_atol": 1e-07,
+        "rtol": 0,
+        "numerical_match": true
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140541Z-8338e8",
+      "parent": "curated-tracking-20260925T134453Z-549172",
+      "seed": 42,
+      "smoke": false,
+      "steps": 5000,
+      "updates": 3000,
+      "training_seconds": 144.48782945796847,
+      "additional_target_tokens": 144360,
+      "scores": {
+        "overall": {
+          "count": 240,
+          "correct": 220,
+          "accuracy": 0.9166666666666666,
+          "pairs": 120,
+          "both_correct": 101,
+          "pair_accuracy": 0.8416666666666667
+        },
+        "both": {
+          "count": 48,
+          "correct": 41,
+          "accuracy": 0.8541666666666666,
+          "pairs": 24,
+          "both_correct": 17,
+          "pair_accuracy": 0.7083333333333334
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 45,
+          "accuracy": 0.9375,
+          "pairs": 24,
+          "both_correct": 21,
+          "pair_accuracy": 0.875
+        },
+        "long": {
+          "count": 48,
+          "correct": 44,
+          "accuracy": 0.9166666666666666,
+          "pairs": 24,
+          "both_correct": 20,
+          "pair_accuracy": 0.8333333333333334
+        },
+        "order": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "wording": {
+          "count": 48,
+          "correct": 42,
+          "accuracy": 0.875,
+          "pairs": 24,
+          "both_correct": 19,
+          "pair_accuracy": 0.7916666666666666
+        }
+      },
+      "training_scores": {
+        "overall": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        },
+        "curated": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        }
+      },
+      "before_scores": {
+        "overall": {
+          "count": 240,
+          "correct": 219,
+          "accuracy": 0.9125,
+          "pairs": 120,
+          "both_correct": 100,
+          "pair_accuracy": 0.8333333333333334
+        },
+        "both": {
+          "count": 48,
+          "correct": 43,
+          "accuracy": 0.8958333333333334,
+          "pairs": 24,
+          "both_correct": 19,
+          "pair_accuracy": 0.7916666666666666
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 44,
+          "accuracy": 0.9166666666666666,
+          "pairs": 24,
+          "both_correct": 20,
+          "pair_accuracy": 0.8333333333333334
+        },
+        "long": {
+          "count": 48,
+          "correct": 42,
+          "accuracy": 0.875,
+          "pairs": 24,
+          "both_correct": 18,
+          "pair_accuracy": 0.75
+        },
+        "order": {
+          "count": 48,
+          "correct": 48,
+          "accuracy": 1.0,
+          "pairs": 24,
+          "both_correct": 24,
+          "pair_accuracy": 1.0
+        },
+        "wording": {
+          "count": 48,
+          "correct": 42,
+          "accuracy": 0.875,
+          "pairs": 24,
+          "both_correct": 19,
+          "pair_accuracy": 0.7916666666666666
+        }
+      },
+      "before_training": {
+        "overall": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        },
+        "curated": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        }
+      },
+      "gates": {
+        "both": false,
+        "familiar": false,
+        "long": false,
+        "order": true,
+        "wording": false,
+        "training": true
+      },
+      "passed": false,
+      "driver_peak_sampled_bytes": 4182523904,
+      "end_memory": {
+        "tensor_bytes": 0,
+        "driver_bytes": 1702215680
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140825Z-c1c923",
+      "parent": "curated-tracking-20260925T135001Z-d08f32",
+      "seed": 43,
+      "smoke": false,
+      "steps": 5000,
+      "updates": 3000,
+      "training_seconds": 143.42821924993768,
+      "additional_target_tokens": 144359,
+      "scores": {
+        "overall": {
+          "count": 240,
+          "correct": 183,
+          "accuracy": 0.7625,
+          "pairs": 120,
+          "both_correct": 71,
+          "pair_accuracy": 0.5916666666666667
+        },
+        "both": {
+          "count": 48,
+          "correct": 32,
+          "accuracy": 0.6666666666666666,
+          "pairs": 24,
+          "both_correct": 10,
+          "pair_accuracy": 0.4166666666666667
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 40,
+          "accuracy": 0.8333333333333334,
+          "pairs": 24,
+          "both_correct": 16,
+          "pair_accuracy": 0.6666666666666666
+        },
+        "long": {
+          "count": 48,
+          "correct": 41,
+          "accuracy": 0.8541666666666666,
+          "pairs": 24,
+          "both_correct": 17,
+          "pair_accuracy": 0.7083333333333334
+        },
+        "order": {
+          "count": 48,
+          "correct": 42,
+          "accuracy": 0.875,
+          "pairs": 24,
+          "both_correct": 18,
+          "pair_accuracy": 0.75
+        },
+        "wording": {
+          "count": 48,
+          "correct": 28,
+          "accuracy": 0.5833333333333334,
+          "pairs": 24,
+          "both_correct": 10,
+          "pair_accuracy": 0.4166666666666667
+        }
+      },
+      "training_scores": {
+        "overall": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        },
+        "curated": {
+          "count": 672,
+          "correct": 672,
+          "accuracy": 1.0,
+          "pairs": 336,
+          "both_correct": 336,
+          "pair_accuracy": 1.0
+        }
+      },
+      "before_scores": {
+        "overall": {
+          "count": 240,
+          "correct": 132,
+          "accuracy": 0.55,
+          "pairs": 120,
+          "both_correct": 23,
+          "pair_accuracy": 0.19166666666666668
+        },
+        "both": {
+          "count": 48,
+          "correct": 23,
+          "accuracy": 0.4791666666666667,
+          "pairs": 24,
+          "both_correct": 4,
+          "pair_accuracy": 0.16666666666666666
+        },
+        "familiar": {
+          "count": 48,
+          "correct": 25,
+          "accuracy": 0.5208333333333334,
+          "pairs": 24,
+          "both_correct": 4,
+          "pair_accuracy": 0.16666666666666666
+        },
+        "long": {
+          "count": 48,
+          "correct": 27,
+          "accuracy": 0.5625,
+          "pairs": 24,
+          "both_correct": 3,
+          "pair_accuracy": 0.125
+        },
+        "order": {
+          "count": 48,
+          "correct": 34,
+          "accuracy": 0.7083333333333334,
+          "pairs": 24,
+          "both_correct": 10,
+          "pair_accuracy": 0.4166666666666667
+        },
+        "wording": {
+          "count": 48,
+          "correct": 23,
+          "accuracy": 0.4791666666666667,
+          "pairs": 24,
+          "both_correct": 2,
+          "pair_accuracy": 0.08333333333333333
+        }
+      },
+      "before_training": {
+        "overall": {
+          "count": 672,
+          "correct": 469,
+          "accuracy": 0.6979166666666666,
+          "pairs": 336,
+          "both_correct": 144,
+          "pair_accuracy": 0.42857142857142855
+        },
+        "curated": {
+          "count": 672,
+          "correct": 469,
+          "accuracy": 0.6979166666666666,
+          "pairs": 336,
+          "both_correct": 144,
+          "pair_accuracy": 0.42857142857142855
+        }
+      },
+      "gates": {
+        "both": false,
+        "familiar": false,
+        "long": false,
+        "order": false,
+        "wording": false,
+        "training": true
+      },
+      "passed": false,
+      "driver_peak_sampled_bytes": 3953573888,
+      "end_memory": {
+        "tensor_bytes": 0,
+        "driver_bytes": 1626357760
+      }
+    }
+  ],
+  "both_passed": false,
+  "both_reached_5000": true,
+  "final_test_read": false,
+  "verification": "Snapshot and parent hashes; identical inherited source/data; exact parent generations; full optimizer/batch continuation and token count; saved scores; numerical split equivalence.",
+  "limitation": "Post-GPU-update equivalence uses documented numerical tolerances, not bit identity. Worker reloads all final dev generations; reporter independently rescores saved outputs, not GPT inference."
+}

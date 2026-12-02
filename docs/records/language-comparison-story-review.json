@@ -1,0 +1,136 @@
+{
+  "run": "language-comparison-20260925T160315Z-103d8a",
+  "reviewer": "Codex",
+  "method": "Rated all16 arm-label-hidden completions before opening the key; fixed0/1/2 rubric. Truncated ending alone not penalized.",
+  "limitation": "Single subjective review of four greedy prompts per model; style reveals likely corpus despite hidden labels. Not a validated benchmark or strong blinded study.",
+  "ratings": [
+    {
+      "label": "1cfbae9a26",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 3,
+      "note": "Mostly grammatical, but fox disappears and box/actor roles become confused; repeated box opening."
+    },
+    {
+      "label": "2110330337",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 2,
+      "total": 4,
+      "note": "Readable sentences, but unrelated tracking sentence and identity dialogue derail the lost-ball prompt."
+    },
+    {
+      "label": "2338e32962",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "total": 0,
+      "note": "Unrelated numerical fragments repeat without a story."
+    },
+    {
+      "label": "3eae3cc747",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 3,
+      "note": "Grammatical sentences; bird thanks itself and no coherent crossing or injury resolution."
+    },
+    {
+      "label": "4e1c765980",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "total": 0,
+      "note": "Agreement errors and endlessly repeated student-number clause; no continuation."
+    },
+    {
+      "label": "4f8fc07a6d",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "total": 0,
+      "note": "Repeated noun phrase with no developed sentence or story."
+    },
+    {
+      "label": "7de912436e",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "total": 0,
+      "note": "Repeated year fragments with no narrative."
+    },
+    {
+      "label": "7f3c73b65f",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "total": 0,
+      "note": "Repeated unrelated noun phrase."
+    },
+    {
+      "label": "80a99638d2",
+      "grammar": 2,
+      "coherence": 1,
+      "nonrepetition": 2,
+      "total": 5,
+      "note": "Grammatical and initially about the ball, but unexplained recovery and flying dialogue weaken continuity."
+    },
+    {
+      "label": "952a2c8535",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 2,
+      "note": "Awkward wall/giving construction; no explained help or injury resolution, abrupt happy-to-sad switch."
+    },
+    {
+      "label": "a48c27dc2e",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 1,
+      "note": "Broken rainbow c and stopped and fun clauses; actors and causal sequence unclear."
+    },
+    {
+      "label": "a4c005b614",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "total": 1,
+      "note": "Recognizable repeated clause, but unfinished repetitive syntax and unrelated subject."
+    },
+    {
+      "label": "cde93526b0",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "total": 0,
+      "note": "Repeated unrelated noun fragments."
+    },
+    {
+      "label": "db7537bfe3",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 2,
+      "note": "Very opening is malformed; box becomes actor and repeats, with no coherent fox continuation."
+    },
+    {
+      "label": "ed0f856ae1",
+      "grammar": 1,
+      "coherence": 1,
+      "nonrepetition": 1,
+      "total": 3,
+      "note": "Some weather continuity, but malformed wind/rainbow clause and repeated friendship sentiment."
+    },
+    {
+      "label": "f01f17263e",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "total": 1,
+      "note": "Starts with grammatical clause then degenerates into repeated priest fragments; unrelated."
+    }
+  ]
+}

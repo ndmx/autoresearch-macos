@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-stopping-adapter-development-20260928T132940Z",
+  "sha256": "a28dd9e1bca1b4b4c9dad96262ce1d79b623094f2ee6cb5208aec6da65cc13fd",
+  "correct": 21,
+  "total": 24,
+  "truncated": 2,
+  "seconds": 504.349252874963,
+  "error": null
+}

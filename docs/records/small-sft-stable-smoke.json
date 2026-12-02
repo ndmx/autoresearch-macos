@@ -1,0 +1,91 @@
+{
+  "padding_length": 256,
+  "padding_mode": "causal-right-padding-loss-mask-only",
+  "retry_of": "small-sft-pilot-20260926T093004Z",
+  "status": "failed",
+  "run": "small-sft-stable-smoke-20260926T114453Z",
+  "phase": "smoke",
+  "seed": 42,
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "data_sha256": "2e801ae39c285b4ea84b462812bfeea108b0b89c273b4fdb4d87eecdc06f888c",
+  "source_sha256": "9054a562e770aae9930ed5c157f59a88e04d1a042f1341853c5b0df9c2979a17",
+  "protocol_sha256": "54f665a5631737134bfa021f5b23d5b5d520e1be1898cb04da531d28f3616118",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "peft": "0.14.0",
+    "accelerate": "1.4.0"
+  },
+  "swap_before": 2660635770.88,
+  "memory": [
+    {
+      "phase": "loaded",
+      "driver": 1124483072,
+      "rss": 1138081792,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 1343700992,
+      "rss": 1138081792,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 1368866816,
+      "rss": 1138081792,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "step",
+      "driver": 1377304576,
+      "rss": 1138081792,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 1385693184,
+      "rss": 1138081792,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "backward",
+      "driver": 1410859008,
+      "rss": 1138081792,
+      "swap": 2660635770.88
+    },
+    {
+      "phase": "step",
+      "driver": 1410859008,
+      "rss": 1138081792,
+      "swap": 2660635770.88
+    }
+  ],
+  "checkpoints": {},
+  "exposure": {
+    "story": {
+      "examples": 2,
+      "input_tokens": 300,
+      "target_tokens": 206,
+      "padded_tokens": 512
+    },
+    "tracking": {
+      "examples": 2,
+      "input_tokens": 194,
+      "target_tokens": 6,
+      "padded_tokens": 512
+    },
+    "instruction": {
+      "examples": 1,
+      "input_tokens": 37,
+      "target_tokens": 2,
+      "padded_tokens": 256
+    }
+  },
+  "trainable_parameters": 1638400,
+  "frozen_parameters": 361821120,
+  "base_before": "2ebc6825d44dabd422a5fcefba841b358ee46a2e0049c92ce5576ac008abdfbe",
+  "adapter_before": "288048e1a51bf1f1052f2c17e8e5f4d7d7bfb6124700abfa94f09def5fea4437",
+  "error": "AssertionError()",
+  "seconds": 3.886623959057033
+}

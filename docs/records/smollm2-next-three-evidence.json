@@ -1,0 +1,13 @@
+{
+  "smollm2-fit-diagnostic.json": "5f6115689fccf6ea41b10c16382757abc264146389d755f77100d9600bc33d6f",
+  "smollm2-fit-summary.json": "fe942f61c9c1ea9cc50ded5b4ddace15bbf609f4e7ae78aa203616dfa846025f",
+  "smollm2-fit-outputs.json": "f0d8e86e2e920432534c662b569dfc6c2c41ae5a0a3babe90cdd80f20ea4defa",
+  "smollm2-continuation-confirmation.json": "aaf70422bbef3c0fc405e70fce3a5af648cd4abe71699f7e3163fe74984e89dc",
+  "smollm2-lora-extend-seed42-pilot.json": "ae24d96cebb885365bef322f34651c18cd5df8853a1daf897b3329c44e4d2e15",
+  "smollm2-lora-extend-seed43-pilot.json": "1ff826cc906a9ff798b90dd4546ec2f70b70ff85ac59fa5cf0fe33f74121a928",
+  "smollm2-continuation-verification.json": "d0cd755cfdbda4523abd15bbfeec9edfa5edea7eea0b56e94331262e99c856e0",
+  "smollm2-continuation-decision.json": "ab3885f26e2ef94c5f3e87985f66dcbbf173f066cd03bb5d17e16c4f6bbd8e9f",
+  "smollm2-continuation-outputs.json": "a6e05b97539bc527fd633ef06e855bb76a9660ea3bfd1c09eaaff563e2b23a9d",
+  "smollm2-continued-seed42-review.json": "f69da0a183875e9cb7fb68403b425de5e009734c069986edab19484d49c85765",
+  "smollm2-continued-seed43-review.json": "a1dd533049af4c611b4cd09ef97c0fa2b81df69f2254356728e14a0d2542b59e"
+}

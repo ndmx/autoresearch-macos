@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-concise-parent-retention-20260928T124851Z",
+  "sha256": "5c052dfb1c487065bff216f85ae0178fa23e22e5cc2f54bbe89422eb7f016e36",
+  "correct": 0,
+  "total": 8,
+  "truncated": 0,
+  "seconds": 4.162172666983679,
+  "error": null
+}

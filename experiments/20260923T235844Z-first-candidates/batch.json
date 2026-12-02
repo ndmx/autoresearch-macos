@@ -1,0 +1,91 @@
+{
+  "status": "completed",
+  "original_baseline": "experiment-20260923T235002Z-3c63ae",
+  "trials": [
+    {
+      "name": "baseline-repeat",
+      "configuration": "baseline-repeat.json",
+      "change": {},
+      "status": "completed",
+      "run": "experiment-20260923T235844Z-8c98ca",
+      "metrics": {
+        "schema_version": 1,
+        "val_bpb": 1.4951976813396481,
+        "training_seconds": 300.1531226634979,
+        "total_seconds": 309.54449009895325,
+        "evaluation_tokens": 65536,
+        "total_tokens": 4702208,
+        "num_steps": 574,
+        "num_params": 19661000,
+        "total_tokens_M": 4.702208,
+        "num_params_M": 19.661,
+        "device": "mps",
+        "sampled_peak_tensor_bytes": 189106688,
+        "memory_at_end": {
+          "tensor_allocated_bytes": 189106688,
+          "driver_allocated_bytes": 5689950208
+        },
+        "seed": 42,
+        "resumed_from_step": 0
+      }
+    },
+    {
+      "name": "matrix-lr-0020",
+      "configuration": "matrix-lr-0020.json",
+      "change": {
+        "MATRIX_LR": 0.02
+      },
+      "status": "completed",
+      "run": "experiment-20260924T000355Z-e30d1f",
+      "metrics": {
+        "schema_version": 1,
+        "val_bpb": 1.473080867226204,
+        "training_seconds": 300.0272378921509,
+        "total_seconds": 309.442969083786,
+        "evaluation_tokens": 65536,
+        "total_tokens": 4685824,
+        "num_steps": 572,
+        "num_params": 19661000,
+        "total_tokens_M": 4.685824,
+        "num_params_M": 19.661,
+        "device": "mps",
+        "sampled_peak_tensor_bytes": 189106688,
+        "memory_at_end": {
+          "tensor_allocated_bytes": 189106688,
+          "driver_allocated_bytes": 5689950208
+        },
+        "seed": 42,
+        "resumed_from_step": 0
+      }
+    },
+    {
+      "name": "warmdown-065",
+      "configuration": "warmdown-065.json",
+      "change": {
+        "WARMDOWN_RATIO": 0.65
+      },
+      "status": "completed",
+      "run": "experiment-20260924T000907Z-0fb196",
+      "metrics": {
+        "schema_version": 1,
+        "val_bpb": 1.508531768527071,
+        "training_seconds": 300.1908178329468,
+        "total_seconds": 309.5574941635132,
+        "evaluation_tokens": 65536,
+        "total_tokens": 4702208,
+        "num_steps": 574,
+        "num_params": 19661000,
+        "total_tokens_M": 4.702208,
+        "num_params_M": 19.661,
+        "device": "mps",
+        "sampled_peak_tensor_bytes": 189106688,
+        "memory_at_end": {
+          "tensor_allocated_bytes": 189106688,
+          "driver_allocated_bytes": 5689950208
+        },
+        "seed": 42,
+        "resumed_from_step": 0
+      }
+    }
+  ]
+}

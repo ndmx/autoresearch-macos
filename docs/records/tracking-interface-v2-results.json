@@ -1,0 +1,30 @@
+{
+  "old_tracker_only": {
+    "correct": 3,
+    "total": 20,
+    "calls": 20,
+    "invalid_calls": 20,
+    "median_seconds": 0.8838937709806487,
+    "median_tokens": 47.0
+  },
+  "new_tracker_only": {
+    "correct": 3,
+    "total": 20,
+    "calls": 20,
+    "invalid_calls": 20,
+    "median_seconds": 2.16150700050639,
+    "median_tokens": 119.5
+  },
+  "fixes": 2,
+  "regressions": 2,
+  "run": "tracking-interface-20260928T175453Z",
+  "run_sha256": "4bd59e2de56b55bca668287ec4676525a4a1f6d590caa53f647a5a2ed918f786",
+  "seconds": 62.66303933307063,
+  "peak_memory": {
+    "active_peak_gib": 1.7654166966676712,
+    "live_plus_cache_gib": 1.1171823013573885,
+    "rss_gib": 1.32080078125,
+    "swap_growth_mib": 0.0
+  },
+  "decision": "Usability gate failed; no evidence of successful autonomous tracker use"
+}

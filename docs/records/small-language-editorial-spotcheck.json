@@ -1,0 +1,21 @@
+{
+  "reviewer": "Codex editorial spot check",
+  "selection": "every 25th validation story, starting at index 0",
+  "count": 6,
+  "ids": [
+    "f22ef3fed429e2e8c8cc373a9c3b3e653a7f0615be22c8c30bea789772e31057",
+    "2683cfe09c1c08cd33d3a78ca0fd78975645460762886a6e2a40d8614b7a87cc",
+    "39740ebc0bbceefd0e7811ec35ce087c48376105a31ac149a8ac2cce78d6d648",
+    "5f522b824765d05c3034a9a0c49807b7b76c784382eefad04f34eb9cc44539c2",
+    "2e1593607e32ff4f972c7dd50988c41e3579cbd6a388ce76dfff3449a13341da",
+    "c37dee70b7f387a529b3263b0fe1405292a3879d418a8ac59a23cd9b635cb87e"
+  ],
+  "findings": [
+    {
+      "source_index": 207,
+      "issue": "Incorrect indefinite articles and awkward rise-faster wording; narrative transition is abrupt."
+    }
+  ],
+  "interpretation": "At least one of six sampled stories has clear language-quality defects. Not a representative quality estimate; no full-corpus certification. Validation data not edited after inspection.",
+  "decision": "Retain versioned candidate. Before 20M training, define quality review/filter policy using a separate source-training sample, then apply frozen policy consistently; do not selectively clean evaluation examples."
+}

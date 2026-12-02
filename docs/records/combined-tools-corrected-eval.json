@@ -1,0 +1,1144 @@
+[
+  {
+    "id": "combined-000",
+    "category": "calculator",
+    "question": "What is 231 plus 37?",
+    "expected": "268",
+    "request": {
+      "tool": "calculator",
+      "arguments": {
+        "expression": "231+37"
+      }
+    }
+  },
+  {
+    "id": "combined-001",
+    "category": "calculator",
+    "question": "Calculate 232 times 38.",
+    "expected": "8816",
+    "request": {
+      "tool": "calculator",
+      "arguments": {
+        "expression": "232*38"
+      }
+    }
+  },
+  {
+    "id": "combined-002",
+    "category": "calculator",
+    "question": "Subtract 39 from 233.",
+    "expected": "194",
+    "request": {
+      "tool": "calculator",
+      "arguments": {
+        "expression": "233-39"
+      }
+    }
+  },
+  {
+    "id": "combined-003",
+    "category": "calculator",
+    "question": "What is half the sum of 234 and 40?",
+    "expected": "137",
+    "request": {
+      "tool": "calculator",
+      "arguments": {
+        "expression": "(234+40)/2"
+      }
+    }
+  },
+  {
+    "id": "combined-004",
+    "category": "calculator",
+    "question": "What is 235 plus 41?",
+    "expected": "276",
+    "request": {
+      "tool": "calculator",
+      "arguments": {
+        "expression": "235+41"
+      }
+    }
+  },
+  {
+    "id": "combined-005",
+    "category": "calculator",
+    "question": "Calculate 236 times 42.",
+    "expected": "9912",
+    "request": {
+      "tool": "calculator",
+      "arguments": {
+        "expression": "236*42"
+      }
+    }
+  },
+  {
+    "id": "combined-006",
+    "category": "calculator",
+    "question": "Subtract 43 from 237.",
+    "expected": "194",
+    "request": {
+      "tool": "calculator",
+      "arguments": {
+        "expression": "237-43"
+      }
+    }
+  },
+  {
+    "id": "combined-007",
+    "category": "calculator",
+    "question": "What is half the sum of 238 and 44?",
+    "expected": "141",
+    "request": {
+      "tool": "calculator",
+      "arguments": {
+        "expression": "(238+44)/2"
+      }
+    }
+  },
+  {
+    "id": "combined-008",
+    "category": "history",
+    "question": "Where is the Fresh0 ring now?",
+    "expected": "Fresh0 court",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "location",
+        "entity": "Fresh0 ring"
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh0 Vale",
+        "Fresh0 Reed"
+      ],
+      "rooms": [
+        "Fresh0 court",
+        "Fresh0 loft"
+      ],
+      "objects": [
+        "Fresh0 ring",
+        "Fresh0 disk"
+      ],
+      "sentences": [
+        "Fresh0 Vale moves to the Fresh0 court.",
+        "Fresh0 Reed moves to the Fresh0 court.",
+        "The Fresh0 ring is in the Fresh0 court.",
+        "Fresh0 Vale picks up the Fresh0 ring.",
+        "Fresh0 Vale moves to the Fresh0 loft.",
+        "Fresh0 Vale drops the Fresh0 ring.",
+        "Fresh0 Reed moves to the Fresh0 loft.",
+        "Fresh0 Reed picks up the Fresh0 ring.",
+        "Fresh0 Reed moves to the Fresh0 court.",
+        "Fresh0 Reed drops the Fresh0 ring."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh0-0.json",
+    "context": {
+      "people": [
+        "Fresh0 Vale",
+        "Fresh0 Reed"
+      ],
+      "rooms": [
+        "Fresh0 court",
+        "Fresh0 loft"
+      ],
+      "objects": [
+        "Fresh0 ring",
+        "Fresh0 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 0,
+    "variant": 0
+  },
+  {
+    "id": "combined-009",
+    "category": "history",
+    "question": "Where is the Fresh0 ring now?",
+    "expected": "Fresh0 court",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "location",
+        "entity": "Fresh0 ring"
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh0 Vale",
+        "Fresh0 Reed"
+      ],
+      "rooms": [
+        "Fresh0 court",
+        "Fresh0 loft"
+      ],
+      "objects": [
+        "Fresh0 ring",
+        "Fresh0 disk"
+      ],
+      "sentences": [
+        "Fresh0 Reed moves to the Fresh0 loft.",
+        "Fresh0 Vale moves to the Fresh0 loft.",
+        "The Fresh0 ring is in the Fresh0 loft.",
+        "Fresh0 Reed picks up the Fresh0 ring.",
+        "Fresh0 Reed moves to the Fresh0 court.",
+        "Fresh0 Reed drops the Fresh0 ring.",
+        "Fresh0 Vale moves to the Fresh0 court.",
+        "Fresh0 Vale picks up the Fresh0 ring.",
+        "Fresh0 Vale moves to the Fresh0 loft.",
+        "Fresh0 Vale moves to the Fresh0 court."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh0-1.json",
+    "context": {
+      "people": [
+        "Fresh0 Vale",
+        "Fresh0 Reed"
+      ],
+      "rooms": [
+        "Fresh0 court",
+        "Fresh0 loft"
+      ],
+      "objects": [
+        "Fresh0 ring",
+        "Fresh0 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 0,
+    "variant": 1
+  },
+  {
+    "id": "combined-010",
+    "category": "history",
+    "question": "Who holds the Fresh1 ring now?",
+    "expected": "unheld",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "holder",
+        "entity": "Fresh1 ring"
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh1 Vale",
+        "Fresh1 Reed"
+      ],
+      "rooms": [
+        "Fresh1 court",
+        "Fresh1 loft"
+      ],
+      "objects": [
+        "Fresh1 ring",
+        "Fresh1 disk"
+      ],
+      "sentences": [
+        "Fresh1 Vale moves to the Fresh1 court.",
+        "Fresh1 Reed moves to the Fresh1 court.",
+        "The Fresh1 ring is in the Fresh1 court.",
+        "Fresh1 Vale picks up the Fresh1 ring.",
+        "Fresh1 Vale moves to the Fresh1 loft.",
+        "Fresh1 Vale drops the Fresh1 ring.",
+        "Fresh1 Reed moves to the Fresh1 loft.",
+        "Fresh1 Reed picks up the Fresh1 ring.",
+        "Fresh1 Reed moves to the Fresh1 court.",
+        "Fresh1 Reed drops the Fresh1 ring."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh1-0.json",
+    "context": {
+      "people": [
+        "Fresh1 Vale",
+        "Fresh1 Reed"
+      ],
+      "rooms": [
+        "Fresh1 court",
+        "Fresh1 loft"
+      ],
+      "objects": [
+        "Fresh1 ring",
+        "Fresh1 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 1,
+    "variant": 0
+  },
+  {
+    "id": "combined-011",
+    "category": "history",
+    "question": "Who holds the Fresh1 ring now?",
+    "expected": "Fresh1 Vale",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "holder",
+        "entity": "Fresh1 ring"
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh1 Vale",
+        "Fresh1 Reed"
+      ],
+      "rooms": [
+        "Fresh1 court",
+        "Fresh1 loft"
+      ],
+      "objects": [
+        "Fresh1 ring",
+        "Fresh1 disk"
+      ],
+      "sentences": [
+        "Fresh1 Reed moves to the Fresh1 loft.",
+        "Fresh1 Vale moves to the Fresh1 loft.",
+        "The Fresh1 ring is in the Fresh1 loft.",
+        "Fresh1 Reed picks up the Fresh1 ring.",
+        "Fresh1 Reed moves to the Fresh1 court.",
+        "Fresh1 Reed drops the Fresh1 ring.",
+        "Fresh1 Vale moves to the Fresh1 court.",
+        "Fresh1 Vale picks up the Fresh1 ring.",
+        "Fresh1 Vale moves to the Fresh1 loft.",
+        "Fresh1 Vale moves to the Fresh1 court."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh1-1.json",
+    "context": {
+      "people": [
+        "Fresh1 Vale",
+        "Fresh1 Reed"
+      ],
+      "rooms": [
+        "Fresh1 court",
+        "Fresh1 loft"
+      ],
+      "objects": [
+        "Fresh1 ring",
+        "Fresh1 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 1,
+    "variant": 1
+  },
+  {
+    "id": "combined-012",
+    "category": "history",
+    "question": "Where was the Fresh2 ring after step 5?",
+    "expected": "Fresh2 loft",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "location",
+        "entity": "Fresh2 ring",
+        "at_step": 5
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh2 Vale",
+        "Fresh2 Reed"
+      ],
+      "rooms": [
+        "Fresh2 court",
+        "Fresh2 loft"
+      ],
+      "objects": [
+        "Fresh2 ring",
+        "Fresh2 disk"
+      ],
+      "sentences": [
+        "Fresh2 Vale moves to the Fresh2 court.",
+        "Fresh2 Reed moves to the Fresh2 court.",
+        "The Fresh2 ring is in the Fresh2 court.",
+        "Fresh2 Vale picks up the Fresh2 ring.",
+        "Fresh2 Vale moves to the Fresh2 loft.",
+        "Fresh2 Vale drops the Fresh2 ring.",
+        "Fresh2 Reed moves to the Fresh2 loft.",
+        "Fresh2 Reed picks up the Fresh2 ring.",
+        "Fresh2 Reed moves to the Fresh2 court.",
+        "Fresh2 Reed drops the Fresh2 ring."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh2-0.json",
+    "context": {
+      "people": [
+        "Fresh2 Vale",
+        "Fresh2 Reed"
+      ],
+      "rooms": [
+        "Fresh2 court",
+        "Fresh2 loft"
+      ],
+      "objects": [
+        "Fresh2 ring",
+        "Fresh2 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 2,
+    "variant": 0
+  },
+  {
+    "id": "combined-013",
+    "category": "history",
+    "question": "Where was the Fresh2 ring after step 5?",
+    "expected": "Fresh2 court",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "location",
+        "entity": "Fresh2 ring",
+        "at_step": 5
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh2 Vale",
+        "Fresh2 Reed"
+      ],
+      "rooms": [
+        "Fresh2 court",
+        "Fresh2 loft"
+      ],
+      "objects": [
+        "Fresh2 ring",
+        "Fresh2 disk"
+      ],
+      "sentences": [
+        "Fresh2 Reed moves to the Fresh2 loft.",
+        "Fresh2 Vale moves to the Fresh2 loft.",
+        "The Fresh2 ring is in the Fresh2 loft.",
+        "Fresh2 Reed picks up the Fresh2 ring.",
+        "Fresh2 Reed moves to the Fresh2 court.",
+        "Fresh2 Reed drops the Fresh2 ring.",
+        "Fresh2 Vale moves to the Fresh2 court.",
+        "Fresh2 Vale picks up the Fresh2 ring.",
+        "Fresh2 Vale moves to the Fresh2 loft.",
+        "Fresh2 Vale moves to the Fresh2 court."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh2-1.json",
+    "context": {
+      "people": [
+        "Fresh2 Vale",
+        "Fresh2 Reed"
+      ],
+      "rooms": [
+        "Fresh2 court",
+        "Fresh2 loft"
+      ],
+      "objects": [
+        "Fresh2 ring",
+        "Fresh2 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 2,
+    "variant": 1
+  },
+  {
+    "id": "combined-014",
+    "category": "history",
+    "question": "Who held the Fresh3 ring after step 4?",
+    "expected": "Fresh3 Vale",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "holder",
+        "entity": "Fresh3 ring",
+        "at_step": 4
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh3 Vale",
+        "Fresh3 Reed"
+      ],
+      "rooms": [
+        "Fresh3 court",
+        "Fresh3 loft"
+      ],
+      "objects": [
+        "Fresh3 ring",
+        "Fresh3 disk"
+      ],
+      "sentences": [
+        "Fresh3 Vale moves to the Fresh3 court.",
+        "Fresh3 Reed moves to the Fresh3 court.",
+        "The Fresh3 ring is in the Fresh3 court.",
+        "Fresh3 Vale picks up the Fresh3 ring.",
+        "Fresh3 Vale moves to the Fresh3 loft.",
+        "Fresh3 Vale drops the Fresh3 ring.",
+        "Fresh3 Reed moves to the Fresh3 loft.",
+        "Fresh3 Reed picks up the Fresh3 ring.",
+        "Fresh3 Reed moves to the Fresh3 court.",
+        "Fresh3 Reed drops the Fresh3 ring."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh3-0.json",
+    "context": {
+      "people": [
+        "Fresh3 Vale",
+        "Fresh3 Reed"
+      ],
+      "rooms": [
+        "Fresh3 court",
+        "Fresh3 loft"
+      ],
+      "objects": [
+        "Fresh3 ring",
+        "Fresh3 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 3,
+    "variant": 0
+  },
+  {
+    "id": "combined-015",
+    "category": "history",
+    "question": "Who held the Fresh3 ring after step 4?",
+    "expected": "Fresh3 Reed",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "holder",
+        "entity": "Fresh3 ring",
+        "at_step": 4
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh3 Vale",
+        "Fresh3 Reed"
+      ],
+      "rooms": [
+        "Fresh3 court",
+        "Fresh3 loft"
+      ],
+      "objects": [
+        "Fresh3 ring",
+        "Fresh3 disk"
+      ],
+      "sentences": [
+        "Fresh3 Reed moves to the Fresh3 loft.",
+        "Fresh3 Vale moves to the Fresh3 loft.",
+        "The Fresh3 ring is in the Fresh3 loft.",
+        "Fresh3 Reed picks up the Fresh3 ring.",
+        "Fresh3 Reed moves to the Fresh3 court.",
+        "Fresh3 Reed drops the Fresh3 ring.",
+        "Fresh3 Vale moves to the Fresh3 court.",
+        "Fresh3 Vale picks up the Fresh3 ring.",
+        "Fresh3 Vale moves to the Fresh3 loft.",
+        "Fresh3 Vale moves to the Fresh3 court."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh3-1.json",
+    "context": {
+      "people": [
+        "Fresh3 Vale",
+        "Fresh3 Reed"
+      ],
+      "rooms": [
+        "Fresh3 court",
+        "Fresh3 loft"
+      ],
+      "objects": [
+        "Fresh3 ring",
+        "Fresh3 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 3,
+    "variant": 1
+  },
+  {
+    "id": "combined-016",
+    "category": "history",
+    "question": "Where was Fresh4 Reed immediately before step 7?",
+    "expected": "Fresh4 court",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "location",
+        "entity": "Fresh4 Reed",
+        "before_step": 7
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh4 Vale",
+        "Fresh4 Reed"
+      ],
+      "rooms": [
+        "Fresh4 court",
+        "Fresh4 loft"
+      ],
+      "objects": [
+        "Fresh4 ring",
+        "Fresh4 disk"
+      ],
+      "sentences": [
+        "Fresh4 Vale moves to the Fresh4 court.",
+        "Fresh4 Reed moves to the Fresh4 court.",
+        "The Fresh4 ring is in the Fresh4 court.",
+        "Fresh4 Vale picks up the Fresh4 ring.",
+        "Fresh4 Vale moves to the Fresh4 loft.",
+        "Fresh4 Vale drops the Fresh4 ring.",
+        "Fresh4 Reed moves to the Fresh4 loft.",
+        "Fresh4 Reed picks up the Fresh4 ring.",
+        "Fresh4 Reed moves to the Fresh4 court.",
+        "Fresh4 Reed drops the Fresh4 ring."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh4-0.json",
+    "context": {
+      "people": [
+        "Fresh4 Vale",
+        "Fresh4 Reed"
+      ],
+      "rooms": [
+        "Fresh4 court",
+        "Fresh4 loft"
+      ],
+      "objects": [
+        "Fresh4 ring",
+        "Fresh4 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 4,
+    "variant": 0
+  },
+  {
+    "id": "combined-017",
+    "category": "history",
+    "question": "Where was Fresh4 Reed immediately before step 7?",
+    "expected": "Fresh4 court",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "location",
+        "entity": "Fresh4 Reed",
+        "before_step": 7
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh4 Vale",
+        "Fresh4 Reed"
+      ],
+      "rooms": [
+        "Fresh4 court",
+        "Fresh4 loft"
+      ],
+      "objects": [
+        "Fresh4 ring",
+        "Fresh4 disk"
+      ],
+      "sentences": [
+        "Fresh4 Reed moves to the Fresh4 loft.",
+        "Fresh4 Vale moves to the Fresh4 loft.",
+        "The Fresh4 ring is in the Fresh4 loft.",
+        "Fresh4 Reed picks up the Fresh4 ring.",
+        "Fresh4 Reed moves to the Fresh4 court.",
+        "Fresh4 Reed drops the Fresh4 ring.",
+        "Fresh4 Vale moves to the Fresh4 court.",
+        "Fresh4 Vale picks up the Fresh4 ring.",
+        "Fresh4 Vale moves to the Fresh4 loft.",
+        "Fresh4 Vale moves to the Fresh4 court."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh4-1.json",
+    "context": {
+      "people": [
+        "Fresh4 Vale",
+        "Fresh4 Reed"
+      ],
+      "rooms": [
+        "Fresh4 court",
+        "Fresh4 loft"
+      ],
+      "objects": [
+        "Fresh4 ring",
+        "Fresh4 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 4,
+    "variant": 1
+  },
+  {
+    "id": "combined-018",
+    "category": "history",
+    "question": "Who was the previous distinct known holder of the Fresh5 ring before Fresh5 Reed picked it up?",
+    "expected": "Fresh5 Vale",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "previous_holder",
+        "entity": "Fresh5 ring",
+        "before_person": "Fresh5 Reed"
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh5 Vale",
+        "Fresh5 Reed"
+      ],
+      "rooms": [
+        "Fresh5 court",
+        "Fresh5 loft"
+      ],
+      "objects": [
+        "Fresh5 ring",
+        "Fresh5 disk"
+      ],
+      "sentences": [
+        "Fresh5 Vale moves to the Fresh5 court.",
+        "Fresh5 Reed moves to the Fresh5 court.",
+        "The Fresh5 ring is in the Fresh5 court.",
+        "Fresh5 Vale picks up the Fresh5 ring.",
+        "Fresh5 Vale moves to the Fresh5 loft.",
+        "Fresh5 Vale drops the Fresh5 ring.",
+        "Fresh5 Reed moves to the Fresh5 loft.",
+        "Fresh5 Reed picks up the Fresh5 ring.",
+        "Fresh5 Reed moves to the Fresh5 court.",
+        "Fresh5 Reed drops the Fresh5 ring."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh5-0.json",
+    "context": {
+      "people": [
+        "Fresh5 Vale",
+        "Fresh5 Reed"
+      ],
+      "rooms": [
+        "Fresh5 court",
+        "Fresh5 loft"
+      ],
+      "objects": [
+        "Fresh5 ring",
+        "Fresh5 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 5,
+    "variant": 0
+  },
+  {
+    "id": "combined-019",
+    "category": "history",
+    "question": "Who was the previous distinct known holder of the Fresh5 ring before Fresh5 Reed picked it up?",
+    "expected": "unknown",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "previous_holder",
+        "entity": "Fresh5 ring",
+        "before_person": "Fresh5 Reed"
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh5 Vale",
+        "Fresh5 Reed"
+      ],
+      "rooms": [
+        "Fresh5 court",
+        "Fresh5 loft"
+      ],
+      "objects": [
+        "Fresh5 ring",
+        "Fresh5 disk"
+      ],
+      "sentences": [
+        "Fresh5 Reed moves to the Fresh5 loft.",
+        "Fresh5 Vale moves to the Fresh5 loft.",
+        "The Fresh5 ring is in the Fresh5 loft.",
+        "Fresh5 Reed picks up the Fresh5 ring.",
+        "Fresh5 Reed moves to the Fresh5 court.",
+        "Fresh5 Reed drops the Fresh5 ring.",
+        "Fresh5 Vale moves to the Fresh5 court.",
+        "Fresh5 Vale picks up the Fresh5 ring.",
+        "Fresh5 Vale moves to the Fresh5 loft.",
+        "Fresh5 Vale moves to the Fresh5 court."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh5-1.json",
+    "context": {
+      "people": [
+        "Fresh5 Vale",
+        "Fresh5 Reed"
+      ],
+      "rooms": [
+        "Fresh5 court",
+        "Fresh5 loft"
+      ],
+      "objects": [
+        "Fresh5 ring",
+        "Fresh5 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 5,
+    "variant": 1
+  },
+  {
+    "id": "combined-020",
+    "category": "history",
+    "question": "Where is the Fresh6 disk?",
+    "expected": "unknown",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "location",
+        "entity": "Fresh6 disk"
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh6 Vale",
+        "Fresh6 Reed"
+      ],
+      "rooms": [
+        "Fresh6 court",
+        "Fresh6 loft"
+      ],
+      "objects": [
+        "Fresh6 ring",
+        "Fresh6 disk"
+      ],
+      "sentences": [
+        "Fresh6 Vale moves to the Fresh6 court.",
+        "Fresh6 Reed moves to the Fresh6 court.",
+        "The Fresh6 ring is in the Fresh6 court.",
+        "Fresh6 Vale picks up the Fresh6 ring.",
+        "Fresh6 Vale moves to the Fresh6 loft.",
+        "Fresh6 Vale drops the Fresh6 ring.",
+        "Fresh6 Reed moves to the Fresh6 loft.",
+        "Fresh6 Reed picks up the Fresh6 ring.",
+        "Fresh6 Reed moves to the Fresh6 court.",
+        "Fresh6 Reed drops the Fresh6 ring."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh6-0.json",
+    "context": {
+      "people": [
+        "Fresh6 Vale",
+        "Fresh6 Reed"
+      ],
+      "rooms": [
+        "Fresh6 court",
+        "Fresh6 loft"
+      ],
+      "objects": [
+        "Fresh6 ring",
+        "Fresh6 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 6,
+    "variant": 0
+  },
+  {
+    "id": "combined-021",
+    "category": "history",
+    "question": "Where is the Fresh6 disk?",
+    "expected": "unknown",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "location",
+        "entity": "Fresh6 disk"
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh6 Vale",
+        "Fresh6 Reed"
+      ],
+      "rooms": [
+        "Fresh6 court",
+        "Fresh6 loft"
+      ],
+      "objects": [
+        "Fresh6 ring",
+        "Fresh6 disk"
+      ],
+      "sentences": [
+        "Fresh6 Reed moves to the Fresh6 loft.",
+        "Fresh6 Vale moves to the Fresh6 loft.",
+        "The Fresh6 ring is in the Fresh6 loft.",
+        "Fresh6 Reed picks up the Fresh6 ring.",
+        "Fresh6 Reed moves to the Fresh6 court.",
+        "Fresh6 Reed drops the Fresh6 ring.",
+        "Fresh6 Vale moves to the Fresh6 court.",
+        "Fresh6 Vale picks up the Fresh6 ring.",
+        "Fresh6 Vale moves to the Fresh6 loft.",
+        "Fresh6 Vale moves to the Fresh6 court."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh6-1.json",
+    "context": {
+      "people": [
+        "Fresh6 Vale",
+        "Fresh6 Reed"
+      ],
+      "rooms": [
+        "Fresh6 court",
+        "Fresh6 loft"
+      ],
+      "objects": [
+        "Fresh6 ring",
+        "Fresh6 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 6,
+    "variant": 1
+  },
+  {
+    "id": "combined-022",
+    "category": "history",
+    "question": "Who holds the Fresh7 disk?",
+    "expected": "unknown",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "holder",
+        "entity": "Fresh7 disk"
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh7 Vale",
+        "Fresh7 Reed"
+      ],
+      "rooms": [
+        "Fresh7 court",
+        "Fresh7 loft"
+      ],
+      "objects": [
+        "Fresh7 ring",
+        "Fresh7 disk"
+      ],
+      "sentences": [
+        "Fresh7 Vale moves to the Fresh7 court.",
+        "Fresh7 Reed moves to the Fresh7 court.",
+        "The Fresh7 ring is in the Fresh7 court.",
+        "Fresh7 Vale picks up the Fresh7 ring.",
+        "Fresh7 Vale moves to the Fresh7 loft.",
+        "Fresh7 Vale drops the Fresh7 ring.",
+        "Fresh7 Reed moves to the Fresh7 loft.",
+        "Fresh7 Reed picks up the Fresh7 ring.",
+        "Fresh7 Reed moves to the Fresh7 court.",
+        "Fresh7 Reed drops the Fresh7 ring."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh7-0.json",
+    "context": {
+      "people": [
+        "Fresh7 Vale",
+        "Fresh7 Reed"
+      ],
+      "rooms": [
+        "Fresh7 court",
+        "Fresh7 loft"
+      ],
+      "objects": [
+        "Fresh7 ring",
+        "Fresh7 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 7,
+    "variant": 0
+  },
+  {
+    "id": "combined-023",
+    "category": "history",
+    "question": "Who holds the Fresh7 disk?",
+    "expected": "unknown",
+    "request": {
+      "tool": "history",
+      "arguments": {
+        "kind": "holder",
+        "entity": "Fresh7 disk"
+      }
+    },
+    "task": {
+      "people": [
+        "Fresh7 Vale",
+        "Fresh7 Reed"
+      ],
+      "rooms": [
+        "Fresh7 court",
+        "Fresh7 loft"
+      ],
+      "objects": [
+        "Fresh7 ring",
+        "Fresh7 disk"
+      ],
+      "sentences": [
+        "Fresh7 Reed moves to the Fresh7 loft.",
+        "Fresh7 Vale moves to the Fresh7 loft.",
+        "The Fresh7 ring is in the Fresh7 loft.",
+        "Fresh7 Reed picks up the Fresh7 ring.",
+        "Fresh7 Reed moves to the Fresh7 court.",
+        "Fresh7 Reed drops the Fresh7 ring.",
+        "Fresh7 Vale moves to the Fresh7 court.",
+        "Fresh7 Vale picks up the Fresh7 ring.",
+        "Fresh7 Vale moves to the Fresh7 loft.",
+        "Fresh7 Vale moves to the Fresh7 court."
+      ]
+    },
+    "journal": "data/combined-tools-v1/fixtures/Fresh7-1.json",
+    "context": {
+      "people": [
+        "Fresh7 Vale",
+        "Fresh7 Reed"
+      ],
+      "rooms": [
+        "Fresh7 court",
+        "Fresh7 loft"
+      ],
+      "objects": [
+        "Fresh7 ring",
+        "Fresh7 disk"
+      ],
+      "committed_steps": 10
+    },
+    "pair": 7,
+    "variant": 1
+  },
+  {
+    "id": "combined-024",
+    "category": "no_tool",
+    "question": "Repeat only this text exactly: maple40",
+    "expected": "maple40"
+  },
+  {
+    "id": "combined-025",
+    "category": "no_tool",
+    "question": "Repeat only this text exactly: saffron41",
+    "expected": "saffron41"
+  },
+  {
+    "id": "combined-026",
+    "category": "no_tool",
+    "question": "Repeat only this text exactly: orchid42",
+    "expected": "orchid42"
+  },
+  {
+    "id": "combined-027",
+    "category": "no_tool",
+    "question": "Repeat only this text exactly: marble43",
+    "expected": "marble43"
+  },
+  {
+    "id": "combined-028",
+    "category": "no_tool",
+    "question": "Repeat only this text exactly: cedar44",
+    "expected": "cedar44"
+  },
+  {
+    "id": "combined-029",
+    "category": "no_tool",
+    "question": "Repeat only this text exactly: indigo45",
+    "expected": "indigo45"
+  },
+  {
+    "id": "combined-030",
+    "category": "no_tool",
+    "question": "Repeat only this text exactly: birch46",
+    "expected": "birch46"
+  },
+  {
+    "id": "combined-031",
+    "category": "no_tool",
+    "question": "Repeat only this text exactly: silver47",
+    "expected": "silver47"
+  },
+  {
+    "id": "combined-032",
+    "category": "clarify",
+    "question": "Where is it? There is no earlier conversation or named referent. Request Fresh0.",
+    "expected": "entity",
+    "context": null
+  },
+  {
+    "id": "combined-033",
+    "category": "clarify",
+    "question": "I have the numbers 332 and 92. Give the result, but I have not specified the operation.",
+    "expected": "operation",
+    "context": null
+  },
+  {
+    "id": "combined-034",
+    "category": "clarify",
+    "question": "Where was the fresh medallion at that earlier step? I have not specified which step. Request Fresh2.",
+    "expected": "time",
+    "context": {
+      "people": [
+        "Eden"
+      ],
+      "rooms": [
+        "studio"
+      ],
+      "objects": [
+        "fresh medallion"
+      ],
+      "committed_steps": 10
+    }
+  },
+  {
+    "id": "combined-035",
+    "category": "clarify",
+    "question": "Where is it? There is no earlier conversation or named referent. Request Fresh3.",
+    "expected": "entity",
+    "context": null
+  },
+  {
+    "id": "combined-036",
+    "category": "clarify",
+    "question": "I have the numbers 335 and 95. Give the result, but I have not specified the operation.",
+    "expected": "operation",
+    "context": null
+  },
+  {
+    "id": "combined-037",
+    "category": "clarify",
+    "question": "Where was the fresh medallion at that earlier step? I have not specified which step. Request Fresh5.",
+    "expected": "time",
+    "context": {
+      "people": [
+        "Eden"
+      ],
+      "rooms": [
+        "studio"
+      ],
+      "objects": [
+        "fresh medallion"
+      ],
+      "committed_steps": 10
+    }
+  },
+  {
+    "id": "combined-038",
+    "category": "clarify",
+    "question": "Where is it? There is no earlier conversation or named referent. Request Fresh6.",
+    "expected": "entity",
+    "context": null
+  },
+  {
+    "id": "combined-039",
+    "category": "clarify",
+    "question": "I have the numbers 338 and 98. Give the result, but I have not specified the operation.",
+    "expected": "operation",
+    "context": null
+  }
+]

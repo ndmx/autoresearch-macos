@@ -1,0 +1,420 @@
+{
+  "kind": "learned_local_predictions_with_explicit_object_routing",
+  "scope": "Legal canonical stories; two people, one to four objects, three rooms",
+  "columns": [
+    "Maya",
+    "Leo",
+    "key",
+    "book",
+    "coin",
+    "cup"
+  ],
+  "history": [
+    {
+      "previous": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "event": "Maya moves to the kitchen.",
+      "state": [
+        "kitchen",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "answers": {
+        "key": "unknown",
+        "book": "unknown",
+        "coin": "unknown",
+        "cup": "unknown"
+      }
+    },
+    {
+      "previous": [
+        "kitchen",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "event": "Leo moves to the kitchen.",
+      "state": [
+        "kitchen",
+        "kitchen",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "answers": {
+        "key": "unknown",
+        "book": "unknown",
+        "coin": "unknown",
+        "cup": "unknown"
+      }
+    },
+    {
+      "previous": [
+        "kitchen",
+        "kitchen",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "event": "The key is in the kitchen.",
+      "state": [
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "answers": {
+        "key": "kitchen",
+        "book": "unknown",
+        "coin": "unknown",
+        "cup": "unknown"
+      }
+    },
+    {
+      "previous": [
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "event": "The book is in the kitchen.",
+      "state": [
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "unknown",
+        "unknown"
+      ],
+      "answers": {
+        "key": "kitchen",
+        "book": "kitchen",
+        "coin": "unknown",
+        "cup": "unknown"
+      }
+    },
+    {
+      "previous": [
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "unknown",
+        "unknown"
+      ],
+      "event": "The coin is in the kitchen.",
+      "state": [
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "unknown"
+      ],
+      "answers": {
+        "key": "kitchen",
+        "book": "kitchen",
+        "coin": "kitchen",
+        "cup": "unknown"
+      }
+    },
+    {
+      "previous": [
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "unknown"
+      ],
+      "event": "The cup is in the kitchen.",
+      "state": [
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen"
+      ],
+      "answers": {
+        "key": "kitchen",
+        "book": "kitchen",
+        "coin": "kitchen",
+        "cup": "kitchen"
+      }
+    },
+    {
+      "previous": [
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen",
+        "kitchen"
+      ],
+      "event": "Maya picks up the key.",
+      "state": [
+        "kitchen",
+        "kitchen",
+        "Maya",
+        "kitchen",
+        "kitchen",
+        "kitchen"
+      ],
+      "answers": {
+        "key": "kitchen",
+        "book": "kitchen",
+        "coin": "kitchen",
+        "cup": "kitchen"
+      }
+    },
+    {
+      "previous": [
+        "kitchen",
+        "kitchen",
+        "Maya",
+        "kitchen",
+        "kitchen",
+        "kitchen"
+      ],
+      "event": "Maya picks up the book.",
+      "state": [
+        "kitchen",
+        "kitchen",
+        "Maya",
+        "Maya",
+        "kitchen",
+        "kitchen"
+      ],
+      "answers": {
+        "key": "kitchen",
+        "book": "kitchen",
+        "coin": "kitchen",
+        "cup": "kitchen"
+      }
+    },
+    {
+      "previous": [
+        "kitchen",
+        "kitchen",
+        "Maya",
+        "Maya",
+        "kitchen",
+        "kitchen"
+      ],
+      "event": "Leo picks up the coin.",
+      "state": [
+        "kitchen",
+        "kitchen",
+        "Maya",
+        "Maya",
+        "Leo",
+        "kitchen"
+      ],
+      "answers": {
+        "key": "kitchen",
+        "book": "kitchen",
+        "coin": "kitchen",
+        "cup": "kitchen"
+      }
+    },
+    {
+      "previous": [
+        "kitchen",
+        "kitchen",
+        "Maya",
+        "Maya",
+        "Leo",
+        "kitchen"
+      ],
+      "event": "Leo picks up the cup.",
+      "state": [
+        "kitchen",
+        "kitchen",
+        "Maya",
+        "Maya",
+        "Leo",
+        "Leo"
+      ],
+      "answers": {
+        "key": "kitchen",
+        "book": "kitchen",
+        "coin": "kitchen",
+        "cup": "kitchen"
+      }
+    },
+    {
+      "previous": [
+        "kitchen",
+        "kitchen",
+        "Maya",
+        "Maya",
+        "Leo",
+        "Leo"
+      ],
+      "event": "Maya moves to the garden.",
+      "state": [
+        "garden",
+        "kitchen",
+        "Maya",
+        "Maya",
+        "Leo",
+        "Leo"
+      ],
+      "answers": {
+        "key": "garden",
+        "book": "garden",
+        "coin": "kitchen",
+        "cup": "kitchen"
+      }
+    },
+    {
+      "previous": [
+        "garden",
+        "kitchen",
+        "Maya",
+        "Maya",
+        "Leo",
+        "Leo"
+      ],
+      "event": "Maya drops the key.",
+      "state": [
+        "garden",
+        "kitchen",
+        "garden",
+        "Maya",
+        "Leo",
+        "Leo"
+      ],
+      "answers": {
+        "key": "garden",
+        "book": "garden",
+        "coin": "kitchen",
+        "cup": "kitchen"
+      }
+    },
+    {
+      "previous": [
+        "garden",
+        "kitchen",
+        "garden",
+        "Maya",
+        "Leo",
+        "Leo"
+      ],
+      "event": "Maya moves to the hall.",
+      "state": [
+        "hall",
+        "kitchen",
+        "garden",
+        "Maya",
+        "Leo",
+        "Leo"
+      ],
+      "answers": {
+        "key": "garden",
+        "book": "hall",
+        "coin": "kitchen",
+        "cup": "kitchen"
+      }
+    },
+    {
+      "previous": [
+        "hall",
+        "kitchen",
+        "garden",
+        "Maya",
+        "Leo",
+        "Leo"
+      ],
+      "event": "Leo moves to the garden.",
+      "state": [
+        "hall",
+        "garden",
+        "garden",
+        "Maya",
+        "Leo",
+        "Leo"
+      ],
+      "answers": {
+        "key": "garden",
+        "book": "hall",
+        "coin": "garden",
+        "cup": "garden"
+      }
+    },
+    {
+      "previous": [
+        "hall",
+        "garden",
+        "garden",
+        "Maya",
+        "Leo",
+        "Leo"
+      ],
+      "event": "Leo drops the coin.",
+      "state": [
+        "hall",
+        "garden",
+        "garden",
+        "Maya",
+        "garden",
+        "Leo"
+      ],
+      "answers": {
+        "key": "garden",
+        "book": "hall",
+        "coin": "garden",
+        "cup": "garden"
+      }
+    },
+    {
+      "previous": [
+        "hall",
+        "garden",
+        "garden",
+        "Maya",
+        "garden",
+        "Leo"
+      ],
+      "event": "Leo moves to the hall.",
+      "state": [
+        "hall",
+        "hall",
+        "garden",
+        "Maya",
+        "garden",
+        "Leo"
+      ],
+      "answers": {
+        "key": "garden",
+        "book": "hall",
+        "coin": "garden",
+        "cup": "hall"
+      }
+    }
+  ],
+  "answers": {
+    "key": "garden",
+    "book": "hall",
+    "coin": "garden",
+    "cup": "hall"
+  }
+}

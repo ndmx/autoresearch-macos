@@ -1,0 +1,71 @@
+{
+  "batch": "experiments/20260923T235844Z-first-candidates",
+  "protocol": {
+    "seed": 42,
+    "training_seconds": 300,
+    "evaluation_tokens": 65536,
+    "runner_schema": 2
+  },
+  "prior_baseline_bpb": 1.4895322783332015,
+  "observed_baseline_difference": 0.00566540300644669,
+  "results": [
+    {
+      "name": "baseline-repeat",
+      "run": "experiment-20260923T235844Z-8c98ca",
+      "changes": {},
+      "val_bpb": 1.4951976813396481,
+      "steps": 574,
+      "training_tokens": 4702208,
+      "training_seconds": 300.1531226634979,
+      "checks": {
+        "provenance_matches": true,
+        "only_intended_settings_changed": true,
+        "checkpoint_checksum_matches": true,
+        "strict_reload": true,
+        "finite_forward_loss": 12.332659721374512
+      }
+    },
+    {
+      "name": "matrix-lr-0020",
+      "run": "experiment-20260924T000355Z-e30d1f",
+      "changes": {
+        "MATRIX_LR": 0.02
+      },
+      "val_bpb": 1.473080867226204,
+      "steps": 572,
+      "training_tokens": 4685824,
+      "training_seconds": 300.0272378921509,
+      "checks": {
+        "provenance_matches": true,
+        "only_intended_settings_changed": true,
+        "checkpoint_checksum_matches": true,
+        "strict_reload": true,
+        "finite_forward_loss": 12.19487190246582
+      }
+    },
+    {
+      "name": "warmdown-065",
+      "run": "experiment-20260924T000907Z-0fb196",
+      "changes": {
+        "WARMDOWN_RATIO": 0.65
+      },
+      "val_bpb": 1.508531768527071,
+      "steps": 574,
+      "training_tokens": 4702208,
+      "training_seconds": 300.1908178329468,
+      "checks": {
+        "provenance_matches": true,
+        "only_intended_settings_changed": true,
+        "checkpoint_checksum_matches": true,
+        "strict_reload": true,
+        "finite_forward_loss": 12.610092163085938
+      }
+    }
+  ],
+  "decision": "Confirm MATRIX_LR=0.020 across paired seeds; retain the default until confirmation. Do not promote WARMDOWN_RATIO=0.65.",
+  "candidate_improvement_vs_repeat_percent": 1.4791899686219616,
+  "limitations": [
+    "One seed per candidate; two baseline observations do not estimate a reliable noise distribution.",
+    "Time budgets allow differing step counts and cannot fully control thermal or background load."
+  ]
+}

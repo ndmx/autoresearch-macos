@@ -1,0 +1,31 @@
+{
+  "scores": {
+    "small": {
+      "state_correct": 10,
+      "readable": 14,
+      "plan_compliant": 3,
+      "guard_accepted": 0,
+      "peak_driver_gib": 1.56072998046875,
+      "peak_rss_gib": 1.3594512939453125,
+      "max_swap_growth_mib": 0.0
+    },
+    "large": {
+      "state_correct": 12,
+      "readable": 13,
+      "plan_compliant": 6,
+      "guard_accepted": 0,
+      "peak_driver_gib": 4.98614501953125,
+      "peak_rss_gib": 2.9032135009765625,
+      "max_swap_growth_mib": 0.0
+    }
+  },
+  "advance_larger_writer": false,
+  "evaluation_sha256": {
+    "small": "ea4578ee7df547149d22de1971023f2a1617f5a691ce5724c1aa1b25e86495c4",
+    "large": "7866875278c06cc50b00e15f94f7ad9b052bdbbb818e2cf00e3676864ebd3d1f"
+  },
+  "review_sha256": "1abaae534852221007075303236d0baca51be81304074b1d9f5d8c7fe8b522af",
+  "messages_identical": true,
+  "weights_unchanged": true,
+  "source_sha256": "d505a692d9301be770bc5e4a3956ae4d6b8126eaf8c8b0af0d288b3111b183cd"
+}

@@ -1,0 +1,590 @@
+{
+  "cases": [
+    {
+      "id": "supply-0-0",
+      "family": "supply",
+      "branch": 0,
+      "initial": {
+        "family": "supply",
+        "item": "mango juice",
+        "actor": "Mina",
+        "other": "Reed",
+        "amount": 1
+      },
+      "events": [
+        {
+          "op": "consume",
+          "amount": 1
+        }
+      ],
+      "story": "A jug contains one cup of mango juice. A visitor drinks that last cup. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "mango juice",
+        "actor": "Mina",
+        "other": "Reed",
+        "amount": 0
+      },
+      "verified_plan": [
+        {
+          "op": "refill",
+          "actor": "Mina"
+        },
+        {
+          "op": "serve",
+          "actor": "Mina",
+          "recipient": "Reed"
+        }
+      ]
+    },
+    {
+      "id": "supply-0-1",
+      "family": "supply",
+      "branch": 1,
+      "initial": {
+        "family": "supply",
+        "item": "mango juice",
+        "actor": "Mina",
+        "other": "Reed",
+        "amount": 1
+      },
+      "events": [],
+      "story": "A jug contains one cup of mango juice. Nobody drinks from it. Mina wants to serve one cup to Reed. More mango juice is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "mango juice",
+        "actor": "Mina",
+        "other": "Reed",
+        "amount": 1
+      },
+      "verified_plan": [
+        {
+          "op": "serve",
+          "actor": "Mina",
+          "recipient": "Reed"
+        }
+      ]
+    },
+    {
+      "id": "supply-1-0",
+      "family": "supply",
+      "branch": 0,
+      "initial": {
+        "family": "supply",
+        "item": "cider",
+        "actor": "Elsa",
+        "other": "Joel",
+        "amount": 1
+      },
+      "events": [
+        {
+          "op": "consume",
+          "amount": 1
+        }
+      ],
+      "story": "A jug contains one cup of cider. A visitor drinks that last cup. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "cider",
+        "actor": "Elsa",
+        "other": "Joel",
+        "amount": 0
+      },
+      "verified_plan": [
+        {
+          "op": "refill",
+          "actor": "Elsa"
+        },
+        {
+          "op": "serve",
+          "actor": "Elsa",
+          "recipient": "Joel"
+        }
+      ]
+    },
+    {
+      "id": "supply-1-1",
+      "family": "supply",
+      "branch": 1,
+      "initial": {
+        "family": "supply",
+        "item": "cider",
+        "actor": "Elsa",
+        "other": "Joel",
+        "amount": 1
+      },
+      "events": [],
+      "story": "A jug contains one cup of cider. Nobody drinks from it. Elsa wants to serve one cup to Joel. More cider is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "cider",
+        "actor": "Elsa",
+        "other": "Joel",
+        "amount": 1
+      },
+      "verified_plan": [
+        {
+          "op": "serve",
+          "actor": "Elsa",
+          "recipient": "Joel"
+        }
+      ]
+    },
+    {
+      "id": "location-0-0",
+      "family": "location",
+      "branch": 0,
+      "initial": {
+        "family": "location",
+        "item": "music box",
+        "actor": "Mina",
+        "other": "Reed",
+        "object_room": "attic",
+        "bag_room": "attic",
+        "inside_bag": false,
+        "rooms": [
+          "attic",
+          "porch"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "porch"
+        }
+      ],
+      "story": "Mina leaves a music box beside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+      "verified_state": {
+        "family": "location",
+        "item": "music box",
+        "actor": "Mina",
+        "other": "Reed",
+        "object_room": "attic",
+        "bag_room": "porch",
+        "inside_bag": false,
+        "rooms": [
+          "attic",
+          "porch"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Mina",
+          "room": "attic"
+        }
+      ]
+    },
+    {
+      "id": "location-0-1",
+      "family": "location",
+      "branch": 1,
+      "initial": {
+        "family": "location",
+        "item": "music box",
+        "actor": "Mina",
+        "other": "Reed",
+        "object_room": "attic",
+        "bag_room": "attic",
+        "inside_bag": true,
+        "rooms": [
+          "attic",
+          "porch"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "porch"
+        }
+      ],
+      "story": "Mina leaves a music box inside a bag in the attic. Reed carries the bag to the porch. Mina wants to collect the music box.",
+      "verified_state": {
+        "family": "location",
+        "item": "music box",
+        "actor": "Mina",
+        "other": "Reed",
+        "object_room": "porch",
+        "bag_room": "porch",
+        "inside_bag": true,
+        "rooms": [
+          "attic",
+          "porch"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Mina",
+          "room": "porch"
+        }
+      ]
+    },
+    {
+      "id": "location-1-0",
+      "family": "location",
+      "branch": 0,
+      "initial": {
+        "family": "location",
+        "item": "medal",
+        "actor": "Elsa",
+        "other": "Joel",
+        "object_room": "attic",
+        "bag_room": "attic",
+        "inside_bag": false,
+        "rooms": [
+          "attic",
+          "porch"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "porch"
+        }
+      ],
+      "story": "Elsa leaves a medal beside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+      "verified_state": {
+        "family": "location",
+        "item": "medal",
+        "actor": "Elsa",
+        "other": "Joel",
+        "object_room": "attic",
+        "bag_room": "porch",
+        "inside_bag": false,
+        "rooms": [
+          "attic",
+          "porch"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Elsa",
+          "room": "attic"
+        }
+      ]
+    },
+    {
+      "id": "location-1-1",
+      "family": "location",
+      "branch": 1,
+      "initial": {
+        "family": "location",
+        "item": "medal",
+        "actor": "Elsa",
+        "other": "Joel",
+        "object_room": "attic",
+        "bag_room": "attic",
+        "inside_bag": true,
+        "rooms": [
+          "attic",
+          "porch"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "porch"
+        }
+      ],
+      "story": "Elsa leaves a medal inside a bag in the attic. Joel carries the bag to the porch. Elsa wants to collect the medal.",
+      "verified_state": {
+        "family": "location",
+        "item": "medal",
+        "actor": "Elsa",
+        "other": "Joel",
+        "object_room": "porch",
+        "bag_room": "porch",
+        "inside_bag": true,
+        "rooms": [
+          "attic",
+          "porch"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Elsa",
+          "room": "porch"
+        }
+      ]
+    },
+    {
+      "id": "ownership-0-0",
+      "family": "ownership",
+      "branch": 0,
+      "initial": {
+        "family": "ownership",
+        "item": "violin",
+        "actor": "Mina",
+        "other": "Reed",
+        "owner": "Mina",
+        "holder": "Mina"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Mina"
+        }
+      ],
+      "story": "Mina is using a violin that belongs to Mina. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "violin",
+        "actor": "Mina",
+        "other": "Reed",
+        "owner": "Mina",
+        "holder": "Mina"
+      },
+      "verified_plan": [
+        {
+          "op": "store",
+          "actor": "Mina"
+        }
+      ]
+    },
+    {
+      "id": "ownership-0-1",
+      "family": "ownership",
+      "branch": 1,
+      "initial": {
+        "family": "ownership",
+        "item": "violin",
+        "actor": "Mina",
+        "other": "Reed",
+        "owner": "Reed",
+        "holder": "Mina"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Mina"
+        }
+      ],
+      "story": "Mina is using a violin that belongs to Reed. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "violin",
+        "actor": "Mina",
+        "other": "Reed",
+        "owner": "Reed",
+        "holder": "Mina"
+      },
+      "verified_plan": [
+        {
+          "op": "return",
+          "actor": "Mina",
+          "recipient": "Reed"
+        },
+        {
+          "op": "store",
+          "actor": "Reed"
+        }
+      ]
+    },
+    {
+      "id": "ownership-1-0",
+      "family": "ownership",
+      "branch": 0,
+      "initial": {
+        "family": "ownership",
+        "item": "thermos",
+        "actor": "Elsa",
+        "other": "Joel",
+        "owner": "Elsa",
+        "holder": "Elsa"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Elsa"
+        }
+      ],
+      "story": "Elsa is using a thermos that belongs to Elsa. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "thermos",
+        "actor": "Elsa",
+        "other": "Joel",
+        "owner": "Elsa",
+        "holder": "Elsa"
+      },
+      "verified_plan": [
+        {
+          "op": "store",
+          "actor": "Elsa"
+        }
+      ]
+    },
+    {
+      "id": "ownership-1-1",
+      "family": "ownership",
+      "branch": 1,
+      "initial": {
+        "family": "ownership",
+        "item": "thermos",
+        "actor": "Elsa",
+        "other": "Joel",
+        "owner": "Joel",
+        "holder": "Elsa"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Elsa"
+        }
+      ],
+      "story": "Elsa is using a thermos that belongs to Joel. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "thermos",
+        "actor": "Elsa",
+        "other": "Joel",
+        "owner": "Joel",
+        "holder": "Elsa"
+      },
+      "verified_plan": [
+        {
+          "op": "return",
+          "actor": "Elsa",
+          "recipient": "Joel"
+        },
+        {
+          "op": "store",
+          "actor": "Joel"
+        }
+      ]
+    },
+    {
+      "id": "tools-0-0",
+      "family": "tools",
+      "branch": 0,
+      "initial": {
+        "family": "tools",
+        "item": "chisel",
+        "actor": "Mina",
+        "other": "Reed",
+        "tools": 2
+      },
+      "events": [
+        {
+          "op": "remove_tool",
+          "amount": 1
+        }
+      ],
+      "story": "There are two tools of the same kind on a table. Someone takes one away. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "chisel",
+        "actor": "Mina",
+        "other": "Reed",
+        "tools": 1
+      },
+      "verified_plan": [
+        {
+          "op": "fetch_tool",
+          "actor": "Mina"
+        },
+        {
+          "op": "equip",
+          "actor": "Mina",
+          "recipient": "Reed"
+        }
+      ]
+    },
+    {
+      "id": "tools-0-1",
+      "family": "tools",
+      "branch": 1,
+      "initial": {
+        "family": "tools",
+        "item": "chisel",
+        "actor": "Mina",
+        "other": "Reed",
+        "tools": 2
+      },
+      "events": [],
+      "story": "There are two tools of the same kind on a table. Both remain on the table. Mina and Reed each need a chisel to begin work together. These tools are chisels. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "chisel",
+        "actor": "Mina",
+        "other": "Reed",
+        "tools": 2
+      },
+      "verified_plan": [
+        {
+          "op": "equip",
+          "actor": "Mina",
+          "recipient": "Reed"
+        }
+      ]
+    },
+    {
+      "id": "tools-1-0",
+      "family": "tools",
+      "branch": 0,
+      "initial": {
+        "family": "tools",
+        "item": "whisk",
+        "actor": "Elsa",
+        "other": "Joel",
+        "tools": 2
+      },
+      "events": [
+        {
+          "op": "remove_tool",
+          "amount": 1
+        }
+      ],
+      "story": "There are two tools of the same kind on a table. Someone takes one away. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "whisk",
+        "actor": "Elsa",
+        "other": "Joel",
+        "tools": 1
+      },
+      "verified_plan": [
+        {
+          "op": "fetch_tool",
+          "actor": "Elsa"
+        },
+        {
+          "op": "equip",
+          "actor": "Elsa",
+          "recipient": "Joel"
+        }
+      ]
+    },
+    {
+      "id": "tools-1-1",
+      "family": "tools",
+      "branch": 1,
+      "initial": {
+        "family": "tools",
+        "item": "whisk",
+        "actor": "Elsa",
+        "other": "Joel",
+        "tools": 2
+      },
+      "events": [],
+      "story": "There are two tools of the same kind on a table. Both remain on the table. Elsa and Joel each need a whisk to begin work together. These tools are whisks. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "whisk",
+        "actor": "Elsa",
+        "other": "Joel",
+        "tools": 2
+      },
+      "verified_plan": [
+        {
+          "op": "equip",
+          "actor": "Elsa",
+          "recipient": "Joel"
+        }
+      ]
+    }
+  ]
+}

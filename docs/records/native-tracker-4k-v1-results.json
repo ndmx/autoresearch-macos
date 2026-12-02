@@ -1,0 +1,230 @@
+{
+  "run": "native-tracker-4k-20260928T184753Z",
+  "run_sha256": "c277f736eb3a6d74a2f90fbed1c1e1e682817f0b62857effcad31669d6234137",
+  "report_source_sha256": "9e96863f0e38eb848151bada3ef1b29da66ab9e45905244e6838371435211e2c",
+  "groups": {
+    "guided_think": {
+      "correct": 18,
+      "total": 20,
+      "all_events_correct": 12,
+      "event_correct": 154,
+      "events_processed": 163,
+      "events_expected": 165,
+      "by_action": {
+        "move": {
+          "expected": 85,
+          "processed": 84,
+          "correct": 80
+        },
+        "place": {
+          "expected": 40,
+          "processed": 40,
+          "correct": 35
+        },
+        "pick_up": {
+          "expected": 30,
+          "processed": 29,
+          "correct": 29
+        },
+        "drop": {
+          "expected": 10,
+          "processed": 10,
+          "correct": 10
+        }
+      },
+      "statuses": {
+        "completed": 19,
+        "no_matching_event": 1
+      },
+      "median_tokens": 6665.0,
+      "median_seconds": 58.8262845420395,
+      "total_tokens": 132600
+    }
+  },
+  "gate_passed": false,
+  "seconds": 1173.0871932919836,
+  "peak_memory": {
+    "active_peak_gib": 1.5912054814398289,
+    "live_plus_cache_gib": 1.3807693123817444,
+    "rss_gib": 1.32012939453125,
+    "swap_growth_mib": 0.0
+  },
+  "mismatch_fields": {
+    "subject": 3,
+    "target": 7,
+    "action": 1
+  },
+  "mismatches": [
+    {
+      "id": "native-tracker-4k-00",
+      "step": 7,
+      "expected": {
+        "action": "move",
+        "subject": "Niko",
+        "target": "garage"
+      },
+      "selected": {
+        "action": "move",
+        "subject": "Bruno",
+        "target": "garage"
+      },
+      "fields": [
+        "subject"
+      ],
+      "final_correct": true
+    },
+    {
+      "id": "native-tracker-4k-01",
+      "step": 3,
+      "expected": {
+        "action": "place",
+        "subject": "mug",
+        "target": "cellar"
+      },
+      "selected": {
+        "action": "place",
+        "subject": "mug",
+        "target": "studio"
+      },
+      "fields": [
+        "target"
+      ],
+      "final_correct": true
+    },
+    {
+      "id": "native-tracker-4k-02",
+      "step": 3,
+      "expected": {
+        "action": "place",
+        "subject": "scarf",
+        "target": "studio"
+      },
+      "selected": {
+        "action": "place",
+        "subject": "scarf",
+        "target": "attic"
+      },
+      "fields": [
+        "target"
+      ],
+      "final_correct": true
+    },
+    {
+      "id": "native-tracker-4k-03",
+      "step": 3,
+      "expected": {
+        "action": "place",
+        "subject": "token",
+        "target": "garage"
+      },
+      "selected": {
+        "action": "place",
+        "subject": "token",
+        "target": "studio"
+      },
+      "fields": [
+        "target"
+      ],
+      "final_correct": false
+    },
+    {
+      "id": "native-tracker-4k-03",
+      "step": 5,
+      "expected": {
+        "action": "move",
+        "subject": "Bruno",
+        "target": "lounge"
+      },
+      "selected": {
+        "action": "move",
+        "subject": "Bruno",
+        "target": "garage"
+      },
+      "fields": [
+        "target"
+      ],
+      "final_correct": false
+    },
+    {
+      "id": "native-tracker-4k-05",
+      "step": 3,
+      "expected": {
+        "action": "place",
+        "subject": "wallet",
+        "target": "garage"
+      },
+      "selected": {
+        "action": "place",
+        "subject": "wallet",
+        "target": "cellar"
+      },
+      "fields": [
+        "target"
+      ],
+      "final_correct": true
+    },
+    {
+      "id": "native-tracker-4k-09",
+      "step": 6,
+      "expected": {
+        "action": "move",
+        "subject": "Bruno",
+        "target": "attic"
+      },
+      "selected": {
+        "action": "move",
+        "subject": "Milo",
+        "target": "attic"
+      },
+      "fields": [
+        "subject"
+      ],
+      "final_correct": false
+    },
+    {
+      "id": "native-tracker-4k-16",
+      "step": 3,
+      "expected": {
+        "action": "place",
+        "subject": "token",
+        "target": "studio"
+      },
+      "selected": {
+        "action": "move",
+        "subject": "Esme",
+        "target": "attic"
+      },
+      "fields": [
+        "action",
+        "subject",
+        "target"
+      ],
+      "final_correct": true
+    },
+    {
+      "id": "native-tracker-4k-17",
+      "step": 1,
+      "expected": {
+        "action": "move",
+        "subject": "Zara",
+        "target": "garage"
+      },
+      "selected": {
+        "action": "move",
+        "subject": "Zara",
+        "target": "studio"
+      },
+      "fields": [
+        "target"
+      ],
+      "final_correct": true
+    }
+  ],
+  "abstentions": [
+    {
+      "id": "native-tracker-4k-03",
+      "step": 6,
+      "intended_event_available": false
+    }
+  ]
+}

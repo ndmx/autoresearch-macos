@@ -1,0 +1,35 @@
+{
+  "generic_tracker_only": {
+    "correct": 4,
+    "total": 20,
+    "statuses": {
+      "completed": 20
+    },
+    "median_seconds": 2.225918875017669,
+    "median_tokens": 119.5
+  },
+  "guided": {
+    "correct": 0,
+    "total": 20,
+    "statuses": {
+      "invalid_choice": 20
+    },
+    "median_seconds": 0.778291062975768,
+    "median_tokens": 14.0,
+    "initialized": 20,
+    "event_correct": 9,
+    "events_selected": 25,
+    "events_total": 165,
+    "all_events_correct": 0
+  },
+  "run": "guided-tracker-20260928T180011Z",
+  "sha256": "4490cf11fefeda685613c7ba9a1139595e513ca3a82c96e865c916ad565643d1",
+  "seconds": 62.40547495801002,
+  "peak_memory": {
+    "active_peak_gib": 1.772161029279232,
+    "live_plus_cache_gib": 1.1171823423355818,
+    "rss_gib": 1.3192596435546875,
+    "swap_growth_mib": 0.0
+  },
+  "decision": "Failed usability gate. Host setup works; model interpretation unreliable."
+}

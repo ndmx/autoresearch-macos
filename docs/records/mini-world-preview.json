@@ -1,0 +1,305 @@
+[
+  {
+    "id": "cb98f51e5a060de97f8f3f970372bf4086dfc76969ff00fa380bdeb81eceec3a",
+    "story_id": "ecf75dd4028f5caf34fb777a032e603e4ca21edd1209bbf41d7f7b89a3cdd6ff",
+    "split": "dev",
+    "category": "familiar",
+    "events": [
+      {
+        "action": "move",
+        "subject": "Sam",
+        "target": "garden"
+      },
+      {
+        "action": "place",
+        "subject": "cup",
+        "target": "garden"
+      },
+      {
+        "action": "pick_up",
+        "subject": "Sam",
+        "target": "cup"
+      },
+      {
+        "action": "place",
+        "subject": "book",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Sam",
+        "target": "hall"
+      },
+      {
+        "action": "move",
+        "subject": "Nora",
+        "target": "kitchen"
+      },
+      {
+        "action": "drop",
+        "subject": "Sam",
+        "target": "cup"
+      },
+      {
+        "action": "place",
+        "subject": "key",
+        "target": "kitchen"
+      }
+    ],
+    "story": "Sam moves to the garden.\nThe cup is in the garden.\nSam picks up the cup.\nThe book is in the garden.\nSam moves to the hall.\nNora moves to the kitchen.\nSam drops the cup.\nThe key is in the kitchen.",
+    "question": "Where is the cup?",
+    "answer": "hall",
+    "query_object": "cup"
+  },
+  {
+    "id": "c39077475195a028407346d6bffc6b0153b240a458cd71343e098113ac4e6466",
+    "story_id": "09a2002d5f5caddfd9b05e7f4670fe06a2a6f979ee9924eb6d6f2d7a0624ed69",
+    "split": "dev",
+    "category": "reserved_pair",
+    "events": [
+      {
+        "action": "move",
+        "subject": "Leo",
+        "target": "hall"
+      },
+      {
+        "action": "place",
+        "subject": "key",
+        "target": "hall"
+      },
+      {
+        "action": "pick_up",
+        "subject": "Leo",
+        "target": "key"
+      },
+      {
+        "action": "place",
+        "subject": "coin",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Leo",
+        "target": "kitchen"
+      },
+      {
+        "action": "place",
+        "subject": "book",
+        "target": "kitchen"
+      }
+    ],
+    "story": "Leo moves to the hall.\nThe key is in the hall.\nLeo picks up the key.\nThe coin is in the garden.\nLeo moves to the kitchen.\nThe book is in the kitchen.",
+    "question": "Where is the key?",
+    "answer": "kitchen",
+    "query_object": "key"
+  },
+  {
+    "id": "263b2c1ef11237f2011146cc33334e75cdf9446871259997fd90651ee68972d4",
+    "story_id": "ab406d68fb130b59fb9b39ff1dcdc41ef475ac1a8e672b65ff74ea1385779e73",
+    "split": "dev",
+    "category": "long",
+    "events": [
+      {
+        "action": "move",
+        "subject": "Nora",
+        "target": "hall"
+      },
+      {
+        "action": "place",
+        "subject": "book",
+        "target": "hall"
+      },
+      {
+        "action": "pick_up",
+        "subject": "Nora",
+        "target": "book"
+      },
+      {
+        "action": "place",
+        "subject": "key",
+        "target": "kitchen"
+      },
+      {
+        "action": "move",
+        "subject": "Nora",
+        "target": "kitchen"
+      },
+      {
+        "action": "move",
+        "subject": "Leo",
+        "target": "kitchen"
+      },
+      {
+        "action": "move",
+        "subject": "Maya",
+        "target": "kitchen"
+      },
+      {
+        "action": "place",
+        "subject": "cup",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Sam",
+        "target": "garden"
+      },
+      {
+        "action": "pick_up",
+        "subject": "Sam",
+        "target": "cup"
+      },
+      {
+        "action": "place",
+        "subject": "coin",
+        "target": "kitchen"
+      },
+      {
+        "action": "pick_up",
+        "subject": "Maya",
+        "target": "coin"
+      },
+      {
+        "action": "move",
+        "subject": "Sam",
+        "target": "kitchen"
+      },
+      {
+        "action": "pick_up",
+        "subject": "Nora",
+        "target": "key"
+      },
+      {
+        "action": "move",
+        "subject": "Maya",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Nora",
+        "target": "hall"
+      },
+      {
+        "action": "move",
+        "subject": "Maya",
+        "target": "hall"
+      },
+      {
+        "action": "move",
+        "subject": "Leo",
+        "target": "garden"
+      },
+      {
+        "action": "drop",
+        "subject": "Nora",
+        "target": "book"
+      },
+      {
+        "action": "drop",
+        "subject": "Sam",
+        "target": "cup"
+      },
+      {
+        "action": "drop",
+        "subject": "Nora",
+        "target": "key"
+      },
+      {
+        "action": "pick_up",
+        "subject": "Maya",
+        "target": "key"
+      },
+      {
+        "action": "move",
+        "subject": "Leo",
+        "target": "kitchen"
+      },
+      {
+        "action": "move",
+        "subject": "Leo",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Maya",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Sam",
+        "target": "hall"
+      },
+      {
+        "action": "move",
+        "subject": "Nora",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Maya",
+        "target": "hall"
+      }
+    ],
+    "story": "Nora moves to the hall.\nThe book is in the hall.\nNora picks up the book.\nThe key is in the kitchen.\nNora moves to the kitchen.\nLeo moves to the kitchen.\nMaya moves to the kitchen.\nThe cup is in the garden.\nSam moves to the garden.\nSam picks up the cup.\nThe coin is in the kitchen.\nMaya picks up the coin.\nSam moves to the kitchen.\nNora picks up the key.\nMaya moves to the garden.\nNora moves to the hall.\nMaya moves to the hall.\nLeo moves to the garden.\nNora drops the book.\nSam drops the cup.\nNora drops the key.\nMaya picks up the key.\nLeo moves to the kitchen.\nLeo moves to the garden.\nMaya moves to the garden.\nSam moves to the hall.\nNora moves to the garden.\nMaya moves to the hall.",
+    "question": "Where is the book?",
+    "answer": "hall",
+    "query_object": "book"
+  },
+  {
+    "id": "3ca67fe2d3fdb1573688ed15c5e6104f0e571235f1515d5205b2b3213fc4517c",
+    "story_id": "7b0b01f80710e4eb12758e429e8310a7c07aeda18ca67aabf47b680be82057aa",
+    "split": "dev",
+    "category": "unknown",
+    "events": [
+      {
+        "action": "move",
+        "subject": "Sam",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Leo",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Nora",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Maya",
+        "target": "hall"
+      },
+      {
+        "action": "place",
+        "subject": "cup",
+        "target": "garden"
+      },
+      {
+        "action": "pick_up",
+        "subject": "Leo",
+        "target": "cup"
+      },
+      {
+        "action": "move",
+        "subject": "Maya",
+        "target": "garden"
+      },
+      {
+        "action": "move",
+        "subject": "Leo",
+        "target": "kitchen"
+      },
+      {
+        "action": "move",
+        "subject": "Sam",
+        "target": "kitchen"
+      }
+    ],
+    "story": "Sam moves to the garden.\nLeo moves to the garden.\nNora moves to the garden.\nMaya moves to the hall.\nThe cup is in the garden.\nLeo picks up the cup.\nMaya moves to the garden.\nLeo moves to the kitchen.\nSam moves to the kitchen.",
+    "question": "Where is the key?",
+    "answer": "unknown",
+    "query_object": "key"
+  }
+]

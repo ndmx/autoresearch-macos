@@ -1,0 +1,53 @@
+{
+  "date": "2026-09-25",
+  "objective": "Generalization to unfamiliar natural-language wording",
+  "training_status": "paused_by_user_agreement",
+  "next_task": "Written falsifiable experiment case and evaluation specification; no training",
+  "baselines": [
+    {
+      "seed": 42,
+      "run": "structured-extraction-20260925T144330Z-9c663d",
+      "checkpoint_sha256": "028f9aede2095f940386737300b8f7c35115c9a4803eb3a184a451685004015c",
+      "run_record_sha256": "90045a4f6dd3e509e9a04c761e436d6101aceb6091daf7479a4276f8353d8507"
+    },
+    {
+      "seed": 43,
+      "run": "structured-extraction-20260925T144513Z-824b5b",
+      "checkpoint_sha256": "c6a93f7f765cc9f83b33bff6b0d438587ee8942a88f722e8f6a7011dcc41750c",
+      "run_record_sha256": "2c20852f5cd75b61b0ec70b88445c0cada24623fe67ee0300c3246704cb8418a"
+    }
+  ],
+  "rejected_replacements": [
+    {
+      "seed": 42,
+      "run": "balanced-extraction-20260925T150127Z-cf052e",
+      "checkpoint_sha256": "d09c807d518904917364e11ab3c425db0930326eb8d113237f48000630dde3be"
+    },
+    {
+      "seed": 43,
+      "run": "balanced-extraction-20260925T150327Z-c56b12",
+      "checkpoint_sha256": "138172392a952c13db8d55a5ad7ca17baccf30757e81e07d304530ea813e5f2e"
+    }
+  ],
+  "evidence_sha256": {
+    "structured-extraction-result.json": "caeba25dca9fa8c27ab7b461ed2a2ba76a89a1f77758c022909607b87be44094",
+    "balanced-extraction-result.json": "8fcbb3912482b3a3413c37c8d1272416e03b8e593584119305629e240b63e2a0",
+    "entity-swaps-result.json": "430df7a442bf951d8af22ba023105505a3061e956aba0e55cc719c6f6d478ffe"
+  },
+  "verification": {
+    "completed_snapshots": 5,
+    "recorded_files_verified": 393,
+    "new_training_updates": 0,
+    "new_inference": false,
+    "final_test_read": false
+  },
+  "proposed_milestone": {
+    "per_unseen_stratum_both_seeds": true,
+    "answer_accuracy": 0.95,
+    "pair_accuracy": 0.9,
+    "whole_state_accuracy": 0.95,
+    "no_critical_development_regression": true,
+    "status": "must_be_locked_in_concrete_protocol_before_execution"
+  },
+  "stop_rule": "Reject candidate and stop experiment line if either seed fails an acceptance gate; no adaptive extra trials. Reassess evidence before any distinct proposal."
+}

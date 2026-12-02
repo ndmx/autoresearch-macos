@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-stopping-parent-teacher-20260928T131911Z",
+  "sha256": "563458e7ea97b172df1814cd933530b856c9f3cd8a4b4d001c4578b8b2298f81",
+  "correct": 22,
+  "total": 24,
+  "truncated": 0,
+  "seconds": 370.057523583062,
+  "error": null
+}

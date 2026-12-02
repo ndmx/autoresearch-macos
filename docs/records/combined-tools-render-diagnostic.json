@@ -1,0 +1,176 @@
+{
+  "label": "Offline first-call replay on known tool-task subset; bypasses routing, not an end-to-end score",
+  "total": 24,
+  "model_correct": 21,
+  "rendered_correct": 22,
+  "rows": [
+    {
+      "id": "combined-000",
+      "category": "calculator",
+      "model_correct": true,
+      "rendered_answer": "268",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-001",
+      "category": "calculator",
+      "model_correct": true,
+      "rendered_answer": "8816",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-002",
+      "category": "calculator",
+      "model_correct": true,
+      "rendered_answer": "194",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-003",
+      "category": "calculator",
+      "model_correct": true,
+      "rendered_answer": "137",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-004",
+      "category": "calculator",
+      "model_correct": true,
+      "rendered_answer": "276",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-005",
+      "category": "calculator",
+      "model_correct": true,
+      "rendered_answer": "9912",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-006",
+      "category": "calculator",
+      "model_correct": true,
+      "rendered_answer": "194",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-007",
+      "category": "calculator",
+      "model_correct": true,
+      "rendered_answer": "141",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-008",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "Fresh0 court",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-009",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "Fresh0 court",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-010",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "unheld",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-011",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "Fresh1 Vale",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-012",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "Fresh2 loft",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-013",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "Fresh2 court",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-014",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "Fresh3 Vale",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-015",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "Fresh3 Reed",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-016",
+      "category": "history",
+      "model_correct": false,
+      "rendered_answer": "unknown",
+      "rendered_correct": false
+    },
+    {
+      "id": "combined-017",
+      "category": "history",
+      "model_correct": false,
+      "rendered_answer": "unknown",
+      "rendered_correct": false
+    },
+    {
+      "id": "combined-018",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "Fresh5 Vale",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-019",
+      "category": "history",
+      "model_correct": false,
+      "rendered_answer": "unknown",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-020",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "unknown",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-021",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "unknown",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-022",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "unknown",
+      "rendered_correct": true
+    },
+    {
+      "id": "combined-023",
+      "category": "history",
+      "model_correct": true,
+      "rendered_answer": "unknown",
+      "rendered_correct": true
+    }
+  ]
+}

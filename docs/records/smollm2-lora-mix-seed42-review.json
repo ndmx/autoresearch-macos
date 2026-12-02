@@ -1,0 +1,56 @@
+{
+  "run": "smollm2-lora-mix-seed42-pilot-20260926T011538Z-54cbf7",
+  "outputs_sha256": "0f5dac3f3571d68e410a3af5b7baad1d54c7f08a9166092419e7b03940b13bc2",
+  "reviewer": "Codex",
+  "blinded": false,
+  "ratings": [
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Injured bird cannot fly and seeks help to cross; obstacle preserved."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Friends react to sinking and plan stronger boat."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Watering and growth continue planting premise."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox opens same box and finds key; no conflict with supplied facts."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Friend helps search for missing ball."
+    },
+    {
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Pure promise repetition; no new progression."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bear follows rumbling noise, retaining investigation."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 1,
+      "note": "Outdoor play continues but rainbow goal underdeveloped."
+    }
+  ]
+}

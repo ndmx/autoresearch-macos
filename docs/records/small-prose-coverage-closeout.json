@@ -1,0 +1,14 @@
+{
+  "status": "completed_not_promoted",
+  "reviewed_stories": 48,
+  "verified_outputs": 432,
+  "verified_checkpoints": 4,
+  "base_unchanged": true,
+  "adapter_changed": true,
+  "full_pool_coverage": true,
+  "decision_sha256": "67139a3700b4199b25c949168e5a305d0bbf18f8809812f7d6c1c4c804a41b88",
+  "review_sha256": "2bf1d031da13b187da8b63a1e7bbba54ee9af9f03693ce0c29467064339d0e0c",
+  "next_training_authorized_condition": "Only if prose and retention gates pass",
+  "next_training_started": false,
+  "reason": "Prose+4/24 misses required+6;10/24 misses minimum12"
+}

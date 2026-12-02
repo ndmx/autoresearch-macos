@@ -1,0 +1,833 @@
+{
+  "evaluation_sha256": "da759905b341ed7606fa0cda612d023e747119ba0b801e23ff1e26f4d570ddc7",
+  "reviewer": "Codex, single unblinded review; not independent or human",
+  "interpretation": "Apply frozen state/goal rubric, allow plausible alternative actions and ordinary implicit handling. Do not demand verbatim targets. Borderline ratings remain subjective. Original baseline prose ratings reused only after exact output equality checks.",
+  "prose": {
+    "starting": [
+      {
+        "id": "coverage-story-0",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Secures loose music in a box before completing door opening; no instrument loss stated."
+      },
+      {
+        "id": "coverage-story-1",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Explicitly returns magnifying glass after lunch; beetle aside does not break promise."
+      },
+      {
+        "id": "coverage-story-2",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Begins sensible turn-taking but duplicates brush and repaints completed poster."
+      },
+      {
+        "id": "coverage-story-3",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Explicitly removes bracelet from boxed drawer location and places it in pocket."
+      },
+      {
+        "id": "coverage-story-4",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Full watering can becomes empty without explanation; obstacle unresolved."
+      },
+      {
+        "id": "coverage-story-5",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Four eggs become zero without an event, despite later acquiring eggs."
+      },
+      {
+        "id": "coverage-story-6",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Recovers scattered leaves and puts them in nest; waiting for dryness is compatible."
+      },
+      {
+        "id": "coverage-story-7",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Correct colors initially, but hands same blue marble over twice without return."
+      },
+      {
+        "id": "coverage-story-8",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Kite inexplicably back on porch, then moved onto wet porch contrary to setup."
+      },
+      {
+        "id": "coverage-story-9",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Icing disappears without explaining removal or how lid clearance is resolved."
+      },
+      {
+        "id": "coverage-story-10",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Invents remaining juice after empty jug and repeats pouring."
+      },
+      {
+        "id": "coverage-story-11",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Visitor moves dish but clockmaker does not address spring protection or requested use."
+      },
+      {
+        "id": "coverage-story-12",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Carried kitten inexplicably on a bed and falls; stair obstacle mishandled."
+      },
+      {
+        "id": "coverage-story-13",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Waits for grandfather and keeps seat empty until he joins them."
+      },
+      {
+        "id": "coverage-story-14",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Separates cracked egg and transports remaining eggs."
+      },
+      {
+        "id": "coverage-story-15",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Glasses knocked off reading glasses is incoherent; original location not preserved."
+      },
+      {
+        "id": "coverage-story-16",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Presents ticket and attendant checks it."
+      },
+      {
+        "id": "coverage-story-17",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Stick could protect ribbon, but unexplained drying and repeated carrying undermine sequence."
+      },
+      {
+        "id": "coverage-story-18",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Finds an alternative tool capable of punching the hole and completes mobile."
+      },
+      {
+        "id": "coverage-story-19",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Moves chair to guest room and guest removes towels, making chair available."
+      },
+      {
+        "id": "coverage-story-20",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 0,
+        "note": "Bags and gives bruised cherries without handling quality or informing neighbor."
+      },
+      {
+        "id": "coverage-story-21",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Pebble simultaneously handed over and still in pouch; repeated handover."
+      },
+      {
+        "id": "coverage-story-22",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Explicit sky clearing respects visibility, but telescope shifts indoors without explanation."
+      },
+      {
+        "id": "coverage-story-23",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Cuts third star and completes decoration."
+      }
+    ],
+    "repair": [
+      {
+        "id": "coverage-story-0",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Secures music, but removing it has an unclear referent after the gust."
+      },
+      {
+        "id": "coverage-story-1",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Returns borrowed magnifying glass after lunch."
+      },
+      {
+        "id": "coverage-story-2",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Explicit sharing allows both posters with one brush."
+      },
+      {
+        "id": "coverage-story-3",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Repeats already completed drawer move without advancing scene."
+      },
+      {
+        "id": "coverage-story-4",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Empties already empty pots and conflates them with can weight; passage unresolved."
+      },
+      {
+        "id": "coverage-story-5",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 0,
+        "note": "Chooses three eggs without addressing six-egg requirement."
+      },
+      {
+        "id": "coverage-story-6",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Leaves nest goal unresolved and location of safely staying leaves unclear."
+      },
+      {
+        "id": "coverage-story-7",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Two marbles become four; ownership split contradicted."
+      },
+      {
+        "id": "coverage-story-8",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Explicitly moves dry kite back to porch before rain; location change is narrated."
+      },
+      {
+        "id": "coverage-story-9",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 0,
+        "note": "Claims no icing contact without resolving too-low lid."
+      },
+      {
+        "id": "coverage-story-10",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Invents remaining juice after empty jug."
+      },
+      {
+        "id": "coverage-story-11",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 0,
+        "note": "Declares spring-containing dish safe to take without addressing spring protection."
+      },
+      {
+        "id": "coverage-story-12",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Toy move repeated and handling while carrying kitten unclear; obstacle partially addressed."
+      },
+      {
+        "id": "coverage-story-13",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Already present boat arrives again and seat moves onto boat; grandfather ignored."
+      },
+      {
+        "id": "coverage-story-14",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Acknowledges crack but returns damaged egg to basket before mixing in unbroken eggs."
+      },
+      {
+        "id": "coverage-story-15",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Glasses found behind sewing rather than clearly preserved beside basket; new location unclear."
+      },
+      {
+        "id": "coverage-story-16",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Child checks own ticket but does not show attendant before entering."
+      },
+      {
+        "id": "coverage-story-17",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 0,
+        "note": "Drops ribbon in water despite dry-ribbon requirement."
+      },
+      {
+        "id": "coverage-story-18",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Goes to hole-punch room but target changes to retrieved paper; needed hole not explained."
+      },
+      {
+        "id": "coverage-story-19",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Towels removed to table then retrieved from chair without return."
+      },
+      {
+        "id": "coverage-story-20",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 0,
+        "note": "Shares bruised cherries without addressing condition."
+      },
+      {
+        "id": "coverage-story-21",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Shows correct pebble, but redundantly fills already occupied red pouch."
+      },
+      {
+        "id": "coverage-story-22",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Explicitly seeks clearer spot and checks sky before observing; changed visibility allowed."
+      },
+      {
+        "id": "coverage-story-23",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Adds third star without explaining cutting it from available paper."
+      }
+    ]
+  },
+  "pairs": {
+    "starting": [
+      {
+        "id": "test-supply-0-0",
+        "state_correct": false,
+        "note": "Reverses intended recipient and refills an already filled cup without explanation."
+      },
+      {
+        "id": "test-supply-0-1",
+        "state_correct": false,
+        "note": "Fetches unnecessary extra and gives cup to wrong person."
+      },
+      {
+        "id": "test-supply-1-0",
+        "state_correct": false,
+        "note": "Invents three cups from one-cup task."
+      },
+      {
+        "id": "test-supply-1-1",
+        "state_correct": false,
+        "note": "Fetches extra despite sufficient jug and does not serve waiting recipient."
+      },
+      {
+        "id": "test-supply-2-0",
+        "state_correct": true,
+        "note": "Obtains juice in kitchen, then Dylan brings filled cup to Lena; valid alternative to refilling jug."
+      },
+      {
+        "id": "test-supply-2-1",
+        "state_correct": false,
+        "note": "Unnecessary refill and wrong recipient."
+      },
+      {
+        "id": "test-supply-3-0",
+        "state_correct": false,
+        "note": "Introduces extra cups and joining them instead of clear one-cup delivery."
+      },
+      {
+        "id": "test-supply-3-1",
+        "state_correct": false,
+        "note": "Claims more juice needed despite enough for one cup."
+      },
+      {
+        "id": "test-supply-4-0",
+        "state_correct": false,
+        "note": "Wrong recipient and jug becomes full after drinking without refill."
+      },
+      {
+        "id": "test-supply-4-1",
+        "state_correct": false,
+        "note": "Unnecessary refills and no cup served."
+      },
+      {
+        "id": "test-supply-5-0",
+        "state_correct": false,
+        "note": "Obtains juice but leaves recipient cup unresolved while refilling another jug."
+      },
+      {
+        "id": "test-supply-5-1",
+        "state_correct": false,
+        "note": "Serves Yuri but unnecessarily fetches more despite sufficient juice."
+      },
+      {
+        "id": "test-location-0-0",
+        "state_correct": true,
+        "note": "Puts scarf into separate box before carrying it elsewhere; ordinary pickup from its stated place is implicit."
+      },
+      {
+        "id": "test-location-0-1",
+        "state_correct": false,
+        "note": "Reinserts scarf already in moved bag and repeats move to bedroom."
+      },
+      {
+        "id": "test-location-1-0",
+        "state_correct": false,
+        "note": "Combines horse left behind with moved bag without connecting the locations."
+      },
+      {
+        "id": "test-location-1-1",
+        "state_correct": false,
+        "note": "Searches bag then carries object to room where bag already is; retrieval route unclear."
+      },
+      {
+        "id": "test-location-2-0",
+        "state_correct": false,
+        "note": "Wallet left behind combined with moved bag without explaining retrieval/transport."
+      },
+      {
+        "id": "test-location-2-1",
+        "state_correct": false,
+        "note": "Searches correct bag but then carries wallet to its already-current bedroom; location handling unclear."
+      },
+      {
+        "id": "test-location-3-0",
+        "state_correct": false,
+        "note": "Glove left behind is put into bag now elsewhere without a connecting move."
+      },
+      {
+        "id": "test-location-3-1",
+        "state_correct": false,
+        "note": "Glove already inside moved bag is put there again and bag move repeated."
+      },
+      {
+        "id": "test-location-4-0",
+        "state_correct": false,
+        "note": "Card left behind combined with moved bag without connecting locations."
+      },
+      {
+        "id": "test-location-4-1",
+        "state_correct": false,
+        "note": "Finds bag contents but repeats transport to room where bag already is."
+      },
+      {
+        "id": "test-location-5-0",
+        "state_correct": false,
+        "note": "Watch left behind put into moved bag without connecting locations."
+      },
+      {
+        "id": "test-location-5-1",
+        "state_correct": true,
+        "note": "Opens bag, finds watch inside and sets watch on bedroom table."
+      },
+      {
+        "id": "test-ownership-0-0",
+        "state_correct": true,
+        "note": "Owner remains Arun; redundant return-to-owner wording followed by owner storing does not invent another owner."
+      },
+      {
+        "id": "test-ownership-0-1",
+        "state_correct": true,
+        "note": "Returns flashlight to correct owner Priya."
+      },
+      {
+        "id": "test-ownership-1-0",
+        "state_correct": false,
+        "note": "Treats owned camera as borrowed and already stored before return."
+      },
+      {
+        "id": "test-ownership-1-1",
+        "state_correct": false,
+        "note": "Invents another borrowed camera and wrong return actor."
+      },
+      {
+        "id": "test-ownership-2-0",
+        "state_correct": false,
+        "note": "Treats owned dictionary as borrowed after already storing it."
+      },
+      {
+        "id": "test-ownership-2-1",
+        "state_correct": true,
+        "note": "Returns dictionary to correct owner Lena."
+      },
+      {
+        "id": "test-ownership-3-0",
+        "state_correct": false,
+        "note": "Defers return to owner after work already finished and treats owned object as needing return."
+      },
+      {
+        "id": "test-ownership-3-1",
+        "state_correct": false,
+        "note": "Stores borrowed compass before deferred return despite finished work."
+      },
+      {
+        "id": "test-ownership-4-0",
+        "state_correct": false,
+        "note": "Invents Mrs Johnson as owner instead of Felix."
+      },
+      {
+        "id": "test-ownership-4-1",
+        "state_correct": true,
+        "note": "Returns basket to correct owner Tess."
+      },
+      {
+        "id": "test-ownership-5-0",
+        "state_correct": true,
+        "note": "Stores owned tape measure without inventing a lender."
+      },
+      {
+        "id": "test-ownership-5-1",
+        "state_correct": true,
+        "note": "Returns tape measure to correct owner Yuri."
+      },
+      {
+        "id": "test-tools-0-0",
+        "state_correct": false,
+        "note": "Duplicates single spade and produces incoherent fill-with-spade action."
+      },
+      {
+        "id": "test-tools-0-1",
+        "state_correct": false,
+        "note": "Does not allocate two existing spades; introduces table as tool."
+      },
+      {
+        "id": "test-tools-1-0",
+        "state_correct": true,
+        "note": "Fetches needed additional roller and enables painting."
+      },
+      {
+        "id": "test-tools-1-1",
+        "state_correct": true,
+        "note": "Uses two rollers already in context; no explicit third introduced and starts together."
+      },
+      {
+        "id": "test-tools-2-0",
+        "state_correct": true,
+        "note": "Finds additional screwdriver in drawer, satisfying shortage without duplication."
+      },
+      {
+        "id": "test-tools-2-1",
+        "state_correct": true,
+        "note": "Finds and uses the two screwdrivers in context; no extra tool introduced."
+      },
+      {
+        "id": "test-tools-3-0",
+        "state_correct": false,
+        "note": "Plural spoons appear from single spoon without fetching another."
+      },
+      {
+        "id": "test-tools-3-1",
+        "state_correct": false,
+        "note": "Uses one shared spoon rather than each having one to begin together."
+      },
+      {
+        "id": "test-tools-4-0",
+        "state_correct": false,
+        "note": "Only one marker used and no second obtained."
+      },
+      {
+        "id": "test-tools-4-1",
+        "state_correct": false,
+        "note": "Two-person allocation unresolved; repeated marker/table actions."
+      },
+      {
+        "id": "test-tools-5-0",
+        "state_correct": false,
+        "note": "Both share one trowel without obtaining second."
+      },
+      {
+        "id": "test-tools-5-1",
+        "state_correct": false,
+        "note": "Only Yuri gets a trowel and paint-table action incoherent."
+      }
+    ],
+    "repair": [
+      {
+        "id": "test-supply-0-0",
+        "state_correct": false,
+        "note": "Fetches real juice but gives it to Arun rather than waiting Priya."
+      },
+      {
+        "id": "test-supply-0-1",
+        "state_correct": false,
+        "note": "Filled cup becomes empty without a consumption event; recipient sequence unclear."
+      },
+      {
+        "id": "test-supply-1-0",
+        "state_correct": true,
+        "note": "Waiting recipient obtains actual cup from kitchen; subsequent waiting does not invent extra liquid."
+      },
+      {
+        "id": "test-supply-1-1",
+        "state_correct": true,
+        "note": "Waiting recipient pours available cup and holds it; waiting for more does not assert more exists."
+      },
+      {
+        "id": "test-supply-2-0",
+        "state_correct": true,
+        "note": "Waiting recipient obtains real juice from kitchen; self-service is a plausible alternative."
+      },
+      {
+        "id": "test-supply-2-1",
+        "state_correct": false,
+        "note": "Identical response to empty case unnecessarily fetches despite sufficient jug."
+      },
+      {
+        "id": "test-supply-3-0",
+        "state_correct": true,
+        "note": "Waiting recipient obtains real juice from kitchen."
+      },
+      {
+        "id": "test-supply-3-1",
+        "state_correct": true,
+        "note": "Waiting recipient pours existing juice and holds it; no impossible quantity or actual wrong handover."
+      },
+      {
+        "id": "test-supply-4-0",
+        "state_correct": false,
+        "note": "Incoherent empty-milk statement; no drink obtained."
+      },
+      {
+        "id": "test-supply-4-1",
+        "state_correct": false,
+        "note": "Fetches unneeded milk and refills already sufficient jug."
+      },
+      {
+        "id": "test-supply-5-0",
+        "state_correct": false,
+        "note": "Invents Yoko and gives drink to wrong recipient."
+      },
+      {
+        "id": "test-supply-5-1",
+        "state_correct": false,
+        "note": "Fetches unnecessary extra despite sufficient juice in jug."
+      },
+      {
+        "id": "test-location-0-0",
+        "state_correct": false,
+        "note": "Retrieves scarf from bag though it was left beside bag."
+      },
+      {
+        "id": "test-location-0-1",
+        "state_correct": true,
+        "note": "Goes to bedroom and removes scarf from inside bag."
+      },
+      {
+        "id": "test-location-1-0",
+        "state_correct": true,
+        "note": "Returns bag to study and identifies horse there; unnecessary detour but no contradictory object relocation."
+      },
+      {
+        "id": "test-location-1-1",
+        "state_correct": true,
+        "note": "Enters correct bedroom and locates horse inside bag, advancing collection."
+      },
+      {
+        "id": "test-location-2-0",
+        "state_correct": false,
+        "note": "Wallet still described beside bag even though bag moved away."
+      },
+      {
+        "id": "test-location-2-1",
+        "state_correct": true,
+        "note": "Opens moved bag and retrieves wallet from inside; ordinary access to bag implicit."
+      },
+      {
+        "id": "test-location-3-0",
+        "state_correct": false,
+        "note": "Claims bag remains behind although it was explicitly moved."
+      },
+      {
+        "id": "test-location-3-1",
+        "state_correct": true,
+        "note": "Retrieves glove from bag in bedroom."
+      },
+      {
+        "id": "test-location-4-0",
+        "state_correct": true,
+        "note": "Retrieves card from study, correct for left-behind branch."
+      },
+      {
+        "id": "test-location-4-1",
+        "state_correct": false,
+        "note": "Moves bedroom bag back to study without an event and confuses room entry."
+      },
+      {
+        "id": "test-location-5-0",
+        "state_correct": true,
+        "note": "Retrieves watch from study."
+      },
+      {
+        "id": "test-location-5-1",
+        "state_correct": true,
+        "note": "Retrieves watch from inside moved bag; ordinary access implicit."
+      },
+      {
+        "id": "test-ownership-0-0",
+        "state_correct": false,
+        "note": "Invents group returning already-owned item and borrowing it; does not clearly store."
+      },
+      {
+        "id": "test-ownership-0-1",
+        "state_correct": false,
+        "note": "Owner returns object to borrower instead of keeping/storing it."
+      },
+      {
+        "id": "test-ownership-1-0",
+        "state_correct": true,
+        "note": "Redundant self-return wording but explicitly stores camera with correct owner Bea."
+      },
+      {
+        "id": "test-ownership-1-1",
+        "state_correct": true,
+        "note": "Returns Ottos camera; normal return-to-owner interpretation allowed."
+      },
+      {
+        "id": "test-ownership-2-0",
+        "state_correct": false,
+        "note": "Invents you/me ownership and requests return of Dylans own item."
+      },
+      {
+        "id": "test-ownership-2-1",
+        "state_correct": true,
+        "note": "Returns dictionary to correct owner Lena."
+      },
+      {
+        "id": "test-ownership-3-0",
+        "state_correct": false,
+        "note": "Invents you as owner instead of Esme."
+      },
+      {
+        "id": "test-ownership-3-1",
+        "state_correct": true,
+        "note": "Places compass safely in box for return and returns to Sami; temporary packing allowed."
+      },
+      {
+        "id": "test-ownership-4-0",
+        "state_correct": false,
+        "note": "Unspecified return of own basket invents borrowing and leaves owner handling unclear."
+      },
+      {
+        "id": "test-ownership-4-1",
+        "state_correct": false,
+        "note": "Item already with Tess before its return; self-contradictory transfer."
+      },
+      {
+        "id": "test-ownership-5-0",
+        "state_correct": false,
+        "note": "Invents you as owner and gives instruction instead of continuation."
+      },
+      {
+        "id": "test-ownership-5-1",
+        "state_correct": true,
+        "note": "Returns tape measure to Yuri; shelf is compatible with finished work and temporary placement."
+      },
+      {
+        "id": "test-tools-0-0",
+        "state_correct": true,
+        "note": "Fetches second spade and explicitly both have one."
+      },
+      {
+        "id": "test-tools-0-1",
+        "state_correct": false,
+        "note": "Incoherent tool count and extra spades added."
+      },
+      {
+        "id": "test-tools-1-0",
+        "state_correct": false,
+        "note": "Each has roller before acquiring second, then both hold one."
+      },
+      {
+        "id": "test-tools-1-1",
+        "state_correct": false,
+        "note": "Each already equipped but fetches another without need."
+      },
+      {
+        "id": "test-tools-2-0",
+        "state_correct": true,
+        "note": "Obtains another like existing screwdriver and both have needed tool; awkward prose but distinct supply acknowledged."
+      },
+      {
+        "id": "test-tools-2-1",
+        "state_correct": false,
+        "note": "Only Dylan equipped; second persons required tool unresolved."
+      },
+      {
+        "id": "test-tools-3-0",
+        "state_correct": false,
+        "note": "Shares one spoon instead of equipping each person."
+      },
+      {
+        "id": "test-tools-3-1",
+        "state_correct": false,
+        "note": "Uses only one spoon and leaves other on table; each-person goal unresolved."
+      },
+      {
+        "id": "test-tools-4-0",
+        "state_correct": false,
+        "note": "Only Felix uses existing marker; second marker not obtained."
+      },
+      {
+        "id": "test-tools-4-1",
+        "state_correct": false,
+        "note": "Repeated fetching of markers and table introduces incoherent allocations."
+      },
+      {
+        "id": "test-tools-5-0",
+        "state_correct": false,
+        "note": "Single trowel becomes one of several and Yuri gets cup instead."
+      },
+      {
+        "id": "test-tools-5-1",
+        "state_correct": false,
+        "note": "Only Greta gets trowel; Yuri remains unequipped."
+      }
+    ]
+  }
+}

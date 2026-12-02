@@ -1,0 +1,80 @@
+{
+  "run": "story-continuation-20260925T175635Z-8fc214",
+  "decision": "Require both seeds to pass; keep checkpoints as experimental evidence and do not automatically replace either parent.",
+  "next_proposal": "Design a checked short-continuation curriculum for preserving actors, objects and goals, with held-out structure and language-retention gates before any further training.",
+  "summaries": {
+    "42": {
+      "parent": {
+        "words": 66.5,
+        "repeat": 0.07060741954184495,
+        "grammar": 2,
+        "coherence": 0.625,
+        "premise": 0.4375,
+        "empty": 0,
+        "joint_full": 1
+      },
+      "final": {
+        "words": 64.8125,
+        "repeat": 0.07095419684304237,
+        "grammar": 1.9375,
+        "coherence": 0.25,
+        "premise": 0.375,
+        "empty": 0,
+        "joint_full": 0
+      }
+    },
+    "43": {
+      "parent": {
+        "words": 64.3125,
+        "repeat": 0.09994361173990521,
+        "grammar": 1.875,
+        "coherence": 0.3125,
+        "premise": 0.3125,
+        "empty": 0,
+        "joint_full": 0
+      },
+      "final": {
+        "words": 64.25,
+        "repeat": 0.05879757231209337,
+        "grammar": 1.875,
+        "coherence": 0.625,
+        "premise": 0.4375,
+        "empty": 0,
+        "joint_full": 1
+      }
+    }
+  },
+  "gates": {
+    "42": {
+      "loss": true,
+      "coherence": false,
+      "grammar": false,
+      "premise": false,
+      "repetition": true,
+      "nonempty": true,
+      "length": true,
+      "useful_improvement": false,
+      "reliability": false
+    },
+    "43": {
+      "loss": true,
+      "coherence": true,
+      "grammar": true,
+      "premise": true,
+      "repetition": true,
+      "nonempty": true,
+      "length": true,
+      "useful_improvement": true,
+      "reliability": false
+    }
+  },
+  "useful_story_improvement": false,
+  "reliability": false,
+  "records_sha256": {
+    "story-continuation-result.json": "5d6b73dc675eedeabefa2b33db9f4e961b95650497e27d9da29f21603be85372",
+    "story-continuation-story-review.json": "990aa4a3ed236cff2b2aaf8733900a07c311874ed91007aa980304f597f50cd7",
+    "story-continuation-blind-stories.json": "cbbed5636b80637af1f515344ab0a1bb1031daa5b374c866fc200cd20e58b201",
+    "story-continuation-story-key.json": "334b4dc75d708dc7b8844ab9533ad2bd787ccc0e36f40ea51ed49ab62f87675a"
+  },
+  "script_sha256": "fecdce40d3464de42b8194d558b070d9196092e8cc42753f6b55df87cdca94ba"
+}

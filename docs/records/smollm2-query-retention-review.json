@@ -1,0 +1,308 @@
+{
+  "evaluation_sha256": "50ceffe33978a7d7ef9598c9c6d60e183e73b7019b22216db531a1eed6160cfb",
+  "reviewer": "Codex",
+  "blinded": false,
+  "method": "Single unblinded reviewer; exact prompt/completion matches reuse prior continued-checkpoint ratings. All distinct new continuations read. No penalty for fantasy or token truncation alone; restatement without progression reduces coherence. Identical strings receive identical scores.",
+  "ratings": {
+    "seed42-starting": [
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 1,
+        "note": "Limping preserves injured bird and river setting, but crossing goal is not developed in this brief continuation."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friends react to sinking and plan larger boat."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Watering and plant growth preserve seed premise; species unspecified and fantasy growth not penalized."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Fox opens same box and finds key."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friend finds lost ball and returns attention to Mia."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Pure promise repetition without progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Bear approaches noise source, maintaining investigation."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 1,
+        "note": "Children play outside without developing rainbow goal."
+      }
+    ],
+    "seed42-first": [
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Flight despite the injured-wing obstacle weakens continuity; crossing goal not developed."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Sinking boat leads to a new-building plan."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Watering and growth follow planting."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Fox opens same box and finds key."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friend finds lost ball and returns attention to Mia."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Pure promise repetition without progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Bear investigates animals, joins them and reacts to their behavior."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Children look up and discover the rainbow."
+      }
+    ],
+    "seed42-balanced": [
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Restates the injured-wing obstacle without progressing toward crossing."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friends react to sinking and plan larger boat."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Planted seed grows into a plant."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Fox opens same box and finds key."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friend searches the garden and finds the lost item."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Pure promise repetition without progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Investigation reveals nearby animals; maintains bear and setting."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Children continue looking for the rainbow."
+      }
+    ],
+    "seed43-starting": [
+      {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Flies to help without addressing injured-wing constraint or crossing goal; same weak handling as earlier injured-bird reference."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friends react to sinking and plan larger boat."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Seed is watered and grows; location-linked flower name preserves planting premise."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Fox opens same box and finds key."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friend finds ball; Mia retrieves it and thanks friend."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Pure promise repetition without progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Bear investigates and finds rummaging raccoons, a plausible noise source."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 1,
+        "note": "Outdoor play without developing rainbow goal."
+      }
+    ],
+    "seed43-first": [
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 1,
+        "note": "Limping preserves injured bird and river setting, but crossing goal is not developed in this brief continuation."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friends react to sinking and plan larger boat."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Seed is watered and grows; location-linked flower name preserves planting premise."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Fox opens same box and finds key."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Repeats the offer of help without advancing the search."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Pure promise repetition without progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Bear follows the noise outside and cautiously approaches a group."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 1,
+        "note": "Children play outside without developing rainbow goal."
+      }
+    ],
+    "seed43-balanced": [
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Preserves injury and crossing goal but mostly restates the need for another way."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Failed boat prompts a stronger second attempt."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Watering and growth follow planting."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Fox opens the found box and finds a pearl."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friend searches and locates the lost ball in the garden."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Pure promise repetition without progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Bear continues investigating the source of the noise."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Children continue looking for the rainbow."
+      }
+    ]
+  }
+}

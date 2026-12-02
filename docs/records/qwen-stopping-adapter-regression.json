@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-stopping-adapter-regression-20260928T133806Z",
+  "sha256": "42db32ca7f8dba14de18ce92b3e0823cd6b23dcfda57beb80591580d1ea9ad89",
+  "correct": 22,
+  "total": 24,
+  "truncated": 1,
+  "seconds": 425.2647344589932,
+  "error": null
+}

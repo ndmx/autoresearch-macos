@@ -1,0 +1,55 @@
+{
+  "split": "dev",
+  "majority_answer": "hall",
+  "majority_baseline": {
+    "overall": {
+      "count": 400,
+      "correct": 102,
+      "accuracy": 0.255,
+      "answer_counts": {
+        "hall": 102,
+        "garden": 96,
+        "kitchen": 102,
+        "unknown": 100
+      }
+    },
+    "familiar": {
+      "count": 100,
+      "correct": 39,
+      "accuracy": 0.39,
+      "answer_counts": {
+        "hall": 39,
+        "garden": 32,
+        "kitchen": 29
+      }
+    },
+    "long": {
+      "count": 100,
+      "correct": 30,
+      "accuracy": 0.3,
+      "answer_counts": {
+        "hall": 30,
+        "kitchen": 37,
+        "garden": 33
+      }
+    },
+    "reserved_pair": {
+      "count": 100,
+      "correct": 33,
+      "accuracy": 0.33,
+      "answer_counts": {
+        "kitchen": 36,
+        "hall": 33,
+        "garden": 31
+      }
+    },
+    "unknown": {
+      "count": 100,
+      "correct": 0,
+      "accuracy": 0.0,
+      "answer_counts": {
+        "unknown": 100
+      }
+    }
+  }
+}

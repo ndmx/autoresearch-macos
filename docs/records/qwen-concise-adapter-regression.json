@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-concise-adapter-regression-20260928T125411Z",
+  "sha256": "be199e53126943a1f7f76e26e1a02756b5c83485989a243a33141baba8204db2",
+  "correct": 20,
+  "total": 24,
+  "truncated": 0,
+  "seconds": 20.571425915928558,
+  "error": null
+}

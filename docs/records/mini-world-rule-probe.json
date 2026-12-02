@@ -1,0 +1,623 @@
+{
+  "model": {
+    "overall": {
+      "stories": 1008,
+      "pairs": 504,
+      "correct": 492,
+      "both_correct": 95,
+      "pair_accuracy": 0.1884920634920635,
+      "changed_answer": 217,
+      "answer_counts": {
+        "kitchen": 336,
+        "garden": 336,
+        "hall": 336
+      },
+      "prediction_counts": {
+        "kitchen": 379,
+        "hall": 399,
+        "garden": 230
+      }
+    },
+    "carrier_move": {
+      "stories": 504,
+      "pairs": 252,
+      "correct": 183,
+      "both_correct": 5,
+      "pair_accuracy": 0.01984126984126984,
+      "changed_answer": 58,
+      "answer_counts": {
+        "kitchen": 168,
+        "garden": 168,
+        "hall": 168
+      },
+      "prediction_counts": {
+        "kitchen": 226,
+        "hall": 152,
+        "garden": 126
+      }
+    },
+    "drop_vs_carry": {
+      "stories": 504,
+      "pairs": 252,
+      "correct": 309,
+      "both_correct": 90,
+      "pair_accuracy": 0.35714285714285715,
+      "changed_answer": 159,
+      "answer_counts": {
+        "kitchen": 168,
+        "garden": 168,
+        "hall": 168
+      },
+      "prediction_counts": {
+        "hall": 247,
+        "kitchen": 153,
+        "garden": 104
+      }
+    }
+  },
+  "baselines": {
+    "always_hall": {
+      "overall": {
+        "stories": 1008,
+        "pairs": 504,
+        "correct": 336,
+        "both_correct": 0,
+        "pair_accuracy": 0.0,
+        "changed_answer": 0,
+        "answer_counts": {
+          "kitchen": 336,
+          "garden": 336,
+          "hall": 336
+        },
+        "prediction_counts": {
+          "hall": 1008
+        }
+      },
+      "carrier_move": {
+        "stories": 504,
+        "pairs": 252,
+        "correct": 168,
+        "both_correct": 0,
+        "pair_accuracy": 0.0,
+        "changed_answer": 0,
+        "answer_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        },
+        "prediction_counts": {
+          "hall": 504
+        }
+      },
+      "drop_vs_carry": {
+        "stories": 504,
+        "pairs": 252,
+        "correct": 168,
+        "both_correct": 0,
+        "pair_accuracy": 0.0,
+        "changed_answer": 0,
+        "answer_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        },
+        "prediction_counts": {
+          "hall": 504
+        }
+      }
+    },
+    "first_room": {
+      "overall": {
+        "stories": 1008,
+        "pairs": 504,
+        "correct": 504,
+        "both_correct": 0,
+        "pair_accuracy": 0.0,
+        "changed_answer": 0,
+        "answer_counts": {
+          "kitchen": 336,
+          "garden": 336,
+          "hall": 336
+        },
+        "prediction_counts": {
+          "kitchen": 336,
+          "garden": 336,
+          "hall": 336
+        }
+      },
+      "carrier_move": {
+        "stories": 504,
+        "pairs": 252,
+        "correct": 252,
+        "both_correct": 0,
+        "pair_accuracy": 0.0,
+        "changed_answer": 0,
+        "answer_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        },
+        "prediction_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        }
+      },
+      "drop_vs_carry": {
+        "stories": 504,
+        "pairs": 252,
+        "correct": 252,
+        "both_correct": 0,
+        "pair_accuracy": 0.0,
+        "changed_answer": 0,
+        "answer_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        },
+        "prediction_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        }
+      }
+    },
+    "last_room": {
+      "overall": {
+        "stories": 1008,
+        "pairs": 504,
+        "correct": 0,
+        "both_correct": 0,
+        "pair_accuracy": 0.0,
+        "changed_answer": 0,
+        "answer_counts": {
+          "kitchen": 336,
+          "garden": 336,
+          "hall": 336
+        },
+        "prediction_counts": {
+          "hall": 336,
+          "garden": 336,
+          "kitchen": 336
+        }
+      },
+      "carrier_move": {
+        "stories": 504,
+        "pairs": 252,
+        "correct": 0,
+        "both_correct": 0,
+        "pair_accuracy": 0.0,
+        "changed_answer": 0,
+        "answer_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        },
+        "prediction_counts": {
+          "hall": 168,
+          "garden": 168,
+          "kitchen": 168
+        }
+      },
+      "drop_vs_carry": {
+        "stories": 504,
+        "pairs": 252,
+        "correct": 0,
+        "both_correct": 0,
+        "pair_accuracy": 0.0,
+        "changed_answer": 0,
+        "answer_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        },
+        "prediction_counts": {
+          "hall": 168,
+          "garden": 168,
+          "kitchen": 168
+        }
+      }
+    },
+    "carrier_final_room_ignoring_drop": {
+      "overall": {
+        "stories": 1008,
+        "pairs": 504,
+        "correct": 756,
+        "both_correct": 252,
+        "pair_accuracy": 0.5,
+        "changed_answer": 252,
+        "answer_counts": {
+          "kitchen": 336,
+          "garden": 336,
+          "hall": 336
+        },
+        "prediction_counts": {
+          "kitchen": 336,
+          "garden": 336,
+          "hall": 336
+        }
+      },
+      "carrier_move": {
+        "stories": 504,
+        "pairs": 252,
+        "correct": 504,
+        "both_correct": 252,
+        "pair_accuracy": 1.0,
+        "changed_answer": 252,
+        "answer_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        },
+        "prediction_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        }
+      },
+      "drop_vs_carry": {
+        "stories": 504,
+        "pairs": 252,
+        "correct": 252,
+        "both_correct": 0,
+        "pair_accuracy": 0.0,
+        "changed_answer": 0,
+        "answer_counts": {
+          "kitchen": 168,
+          "garden": 168,
+          "hall": 168
+        },
+        "prediction_counts": {
+          "garden": 168,
+          "hall": 168,
+          "kitchen": 168
+        }
+      }
+    }
+  },
+  "independent_uniform_room_guess_expected_pair_accuracy": 0.1111111111111111,
+  "uniform_distinct_room_pair_guess_expected_pair_accuracy": 0.16666666666666666,
+  "excluded_training_overlap_pairs": 0,
+  "memory": [
+    {
+      "label": "carrier_move",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 1191723008
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 76038144
+      }
+    },
+    {
+      "label": "drop_vs_carry",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 1206353920
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 99057664
+      }
+    }
+  ],
+  "final_test_read": false,
+  "max_prompt_tokens": 101,
+  "limitations": [
+    "Synthetic exploratory diagnostics, not untouched final test",
+    "Templates share names/events; pairs are correlated, not independent statistical trials",
+    "Above guessing does not exclude other shortcuts or establish general reasoning"
+  ],
+  "run": "mini-world-rules-20260925T093518Z-c7ed6d",
+  "source_run": "mini-world-train-20260925T091214Z-698bc1",
+  "hashes_verified": true,
+  "tests_passed": 58,
+  "worked_examples": [
+    {
+      "selection": "first pair in generation order without both correct",
+      "pair": [
+        {
+          "id": "b5c953f6919aaa2c9f93c93af6edb68f8335505517239933ad5998491214492c:0",
+          "pair_id": "b5c953f6919aaa2c9f93c93af6edb68f8335505517239933ad5998491214492c",
+          "variant": 0,
+          "category": "carrier_move",
+          "story": "Maya moves to the kitchen.\nThe key is in the kitchen.\nMaya picks up the key.\nLeo moves to the kitchen.\nLeo moves to the garden.\nLeo moves to the hall.",
+          "question": "Where is the key?",
+          "answer": "kitchen",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "hall"
+            }
+          ],
+          "initial_room": "kitchen",
+          "last_room": "hall",
+          "carrier_final_room": "kitchen",
+          "predicted": "kitchen"
+        },
+        {
+          "id": "b5c953f6919aaa2c9f93c93af6edb68f8335505517239933ad5998491214492c:1",
+          "pair_id": "b5c953f6919aaa2c9f93c93af6edb68f8335505517239933ad5998491214492c",
+          "variant": 1,
+          "category": "carrier_move",
+          "story": "Maya moves to the kitchen.\nThe key is in the kitchen.\nMaya picks up the key.\nLeo moves to the kitchen.\nMaya moves to the garden.\nLeo moves to the hall.",
+          "question": "Where is the key?",
+          "answer": "garden",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "hall"
+            }
+          ],
+          "initial_room": "kitchen",
+          "last_room": "hall",
+          "carrier_final_room": "garden",
+          "predicted": "hall"
+        }
+      ]
+    },
+    {
+      "selection": "first pair in generation order with both correct",
+      "pair": [
+        {
+          "id": "6f7d6485a126e9db112dcd69c0c4e6eb4e4b931048f85a5fa94daf051e8e3f7b:0",
+          "pair_id": "6f7d6485a126e9db112dcd69c0c4e6eb4e4b931048f85a5fa94daf051e8e3f7b",
+          "variant": 0,
+          "category": "drop_vs_carry",
+          "story": "Maya moves to the kitchen.\nThe key is in the kitchen.\nMaya picks up the key.\nLeo moves to the kitchen.\nMaya drops the key.\nMaya moves to the hall.\nLeo moves to the garden.",
+          "question": "Where is the key?",
+          "answer": "kitchen",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "drop",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            }
+          ],
+          "initial_room": "kitchen",
+          "last_room": "garden",
+          "carrier_final_room": "hall",
+          "predicted": "kitchen"
+        },
+        {
+          "id": "6f7d6485a126e9db112dcd69c0c4e6eb4e4b931048f85a5fa94daf051e8e3f7b:1",
+          "pair_id": "6f7d6485a126e9db112dcd69c0c4e6eb4e4b931048f85a5fa94daf051e8e3f7b",
+          "variant": 1,
+          "category": "drop_vs_carry",
+          "story": "Maya moves to the kitchen.\nThe key is in the kitchen.\nMaya picks up the key.\nLeo moves to the kitchen.\nLeo moves to the hall.\nMaya moves to the hall.\nLeo moves to the garden.",
+          "question": "Where is the key?",
+          "answer": "hall",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            }
+          ],
+          "initial_room": "kitchen",
+          "last_room": "garden",
+          "carrier_final_room": "hall",
+          "predicted": "hall"
+        }
+      ]
+    },
+    {
+      "selection": "first pair in generation order without both correct",
+      "pair": [
+        {
+          "id": "dda32b34ce570bc266c65b33b058e949241df81dbc0ff83b74141c40f218b7b8:0",
+          "pair_id": "dda32b34ce570bc266c65b33b058e949241df81dbc0ff83b74141c40f218b7b8",
+          "variant": 0,
+          "category": "drop_vs_carry",
+          "story": "Maya moves to the kitchen.\nThe key is in the kitchen.\nMaya picks up the key.\nLeo moves to the kitchen.\nMaya drops the key.\nMaya moves to the garden.\nLeo moves to the hall.",
+          "question": "Where is the key?",
+          "answer": "kitchen",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "drop",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "hall"
+            }
+          ],
+          "initial_room": "kitchen",
+          "last_room": "hall",
+          "carrier_final_room": "garden",
+          "predicted": "hall"
+        },
+        {
+          "id": "dda32b34ce570bc266c65b33b058e949241df81dbc0ff83b74141c40f218b7b8:1",
+          "pair_id": "dda32b34ce570bc266c65b33b058e949241df81dbc0ff83b74141c40f218b7b8",
+          "variant": 1,
+          "category": "drop_vs_carry",
+          "story": "Maya moves to the kitchen.\nThe key is in the kitchen.\nMaya picks up the key.\nLeo moves to the kitchen.\nLeo moves to the garden.\nMaya moves to the garden.\nLeo moves to the hall.",
+          "question": "Where is the key?",
+          "answer": "garden",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "hall"
+            }
+          ],
+          "initial_room": "kitchen",
+          "last_room": "hall",
+          "carrier_final_room": "garden",
+          "predicted": "hall"
+        }
+      ]
+    }
+  ]
+}

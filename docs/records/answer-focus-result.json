@@ -1,0 +1,544 @@
+{
+  "run": "answer-focus-20260925T163114Z-bc593a",
+  "hashes_verified": 96,
+  "verification_script_sha256": "21e921a94e3fa0a53a1c094bd5ca7f2b42761007f4a4140013f29d4ccf091e99",
+  "replayed": [
+    "full-42",
+    "focus-42",
+    "full-43",
+    "focus-43"
+  ],
+  "results": {
+    "full-42": {
+      "arm": "full",
+      "seed": 42,
+      "steps": 128,
+      "tokens": 1048576,
+      "parameters": 19661000,
+      "parent_steps": 256,
+      "total_steps": 384,
+      "total_tokens": 3145728,
+      "input_stream_sha256": "c24f2b3db16330cf7f9bfe71f264231744ad07867873bf1e260f8e19d4ea64d3",
+      "mask_stream_sha256": "dacfbf37d5dca7968bdab7217f5f52469f300180f31ea87a16bf588eb64c48ab",
+      "counts": {
+        "targets": [
+          629127,
+          209692,
+          209757
+        ],
+        "eligible": [
+          629127,
+          44934,
+          7178
+        ],
+        "supervised": [
+          629127,
+          209692,
+          209757
+        ]
+      },
+      "initial_hash": "5e110f8aa4a59a4acb38e4f187e4407443c213d28abaa39c3b128482dfdae18a",
+      "final_hash": "f35b3323e02e6ed69bdd761c59d6a1025176499ceadddd489ce375f7b1d19e9e",
+      "training_seconds": 61.81687133398373,
+      "emitted_tokens_including_buffer": {
+        "arithmetic": 209692,
+        "stories": 629325,
+        "tracking": 209757
+      },
+      "losses": {
+        "old/code": 12.247552871704102,
+        "old/math": 10.246150970458984,
+        "old/conversation": 8.717226266860962,
+        "old/bible": 8.324276447296143,
+        "curated/stories": 2.8314988017082214,
+        "curated/arithmetic": 0.8008521646261215,
+        "curated/tracking": 1.6021257936954498
+      },
+      "scores": {
+        "arithmetic_exposed": {
+          "correct": 18,
+          "total": 60,
+          "accuracy": 0.3
+        },
+        "arithmetic_primary": {
+          "correct": 4,
+          "total": 38,
+          "accuracy": 0.10526315789473684
+        },
+        "tracking_familiar": {
+          "correct": 42,
+          "total": 48,
+          "accuracy": 0.875
+        },
+        "tracking_all": {
+          "correct": 204,
+          "total": 240,
+          "accuracy": 0.85
+        },
+        "tracking_wording": {
+          "correct": 34,
+          "total": 48,
+          "accuracy": 0.7083333333333334
+        },
+        "tracking_order": {
+          "correct": 46,
+          "total": 48,
+          "accuracy": 0.9583333333333334
+        },
+        "tracking_both": {
+          "correct": 38,
+          "total": 48,
+          "accuracy": 0.7916666666666666
+        },
+        "tracking_long": {
+          "correct": 44,
+          "total": 48,
+          "accuracy": 0.9166666666666666
+        },
+        "tracking_pairs": {
+          "correct": 87,
+          "total": 120
+        }
+      },
+      "checkpoint_sha256": "32803b08db39761d1c4634b1d03c95513eb08fcda542753bf8cfd0c9d9935c38",
+      "candidate_nll": 2.179494872689247,
+      "old_nll": 10.176059186458588,
+      "memory_summary": {
+        "max_sampled_tensors": 188975104,
+        "max_sampled_driver": 5287297024,
+        "after_release": {
+          "phase": "model_released",
+          "tensors": 0,
+          "driver": 548995072
+        }
+      }
+    },
+    "focus-42": {
+      "arm": "focus",
+      "seed": 42,
+      "steps": 128,
+      "tokens": 1048576,
+      "parameters": 19661000,
+      "parent_steps": 256,
+      "total_steps": 384,
+      "total_tokens": 3145728,
+      "input_stream_sha256": "c24f2b3db16330cf7f9bfe71f264231744ad07867873bf1e260f8e19d4ea64d3",
+      "mask_stream_sha256": "dacfbf37d5dca7968bdab7217f5f52469f300180f31ea87a16bf588eb64c48ab",
+      "counts": {
+        "targets": [
+          629127,
+          209692,
+          209757
+        ],
+        "eligible": [
+          629127,
+          44934,
+          7178
+        ],
+        "supervised": [
+          629127,
+          44934,
+          7178
+        ]
+      },
+      "initial_hash": "5e110f8aa4a59a4acb38e4f187e4407443c213d28abaa39c3b128482dfdae18a",
+      "final_hash": "674aa4a14f955bd524109a72a5f403c85e9586d5753762a281cf2fa6c1dad3a2",
+      "training_seconds": 71.67236312502064,
+      "emitted_tokens_including_buffer": {
+        "arithmetic": 209692,
+        "stories": 629325,
+        "tracking": 209757
+      },
+      "losses": {
+        "old/code": 12.248271465301514,
+        "old/math": 10.252603530883789,
+        "old/conversation": 8.730823278427124,
+        "old/bible": 8.319899320602417,
+        "curated/stories": 2.8172042965888977,
+        "curated/arithmetic": 1.1500684916973114,
+        "curated/tracking": 1.5391099750995636
+      },
+      "scores": {
+        "arithmetic_exposed": {
+          "correct": 24,
+          "total": 60,
+          "accuracy": 0.4
+        },
+        "arithmetic_primary": {
+          "correct": 3,
+          "total": 38,
+          "accuracy": 0.07894736842105263
+        },
+        "tracking_familiar": {
+          "correct": 46,
+          "total": 48,
+          "accuracy": 0.9583333333333334
+        },
+        "tracking_all": {
+          "correct": 222,
+          "total": 240,
+          "accuracy": 0.925
+        },
+        "tracking_wording": {
+          "correct": 41,
+          "total": 48,
+          "accuracy": 0.8541666666666666
+        },
+        "tracking_order": {
+          "correct": 46,
+          "total": 48,
+          "accuracy": 0.9583333333333334
+        },
+        "tracking_both": {
+          "correct": 43,
+          "total": 48,
+          "accuracy": 0.8958333333333334
+        },
+        "tracking_long": {
+          "correct": 46,
+          "total": 48,
+          "accuracy": 0.9583333333333334
+        },
+        "tracking_pairs": {
+          "correct": 102,
+          "total": 120
+        }
+      },
+      "checkpoint_sha256": "71bf34bdda91abcb3248297503ae5cc796de061bcc88178f7e9ef81338f51dec",
+      "candidate_nll": 2.2281582713127137,
+      "old_nll": 10.180953216552734,
+      "memory_summary": {
+        "max_sampled_tensors": 188885760,
+        "max_sampled_driver": 5287477248,
+        "after_release": {
+          "phase": "model_released",
+          "tensors": 0,
+          "driver": 544227328
+        }
+      }
+    },
+    "full-43": {
+      "arm": "full",
+      "seed": 43,
+      "steps": 128,
+      "tokens": 1048576,
+      "parameters": 19661000,
+      "parent_steps": 256,
+      "total_steps": 384,
+      "total_tokens": 3145728,
+      "input_stream_sha256": "2901b1f0eb27b9f27710fb1784408b4b6be3ad6344b8a02bbc7a63f5e81f79ea",
+      "mask_stream_sha256": "576ba28c38315784539892a6a1e18459c3558010bf4d9aeb27d52610d6ea0a26",
+      "counts": {
+        "targets": [
+          629134,
+          209714,
+          209728
+        ],
+        "eligible": [
+          629134,
+          44937,
+          7178
+        ],
+        "supervised": [
+          629134,
+          209714,
+          209728
+        ]
+      },
+      "initial_hash": "2f61b838038a5e69f4134c14540b342b0c089eb4f914ff9a43a61746ef9dc05b",
+      "final_hash": "52fa1c7cf72b96d38883cb550b1a0aa468a8a8f5b6a52048dba6b2c04ea1da34",
+      "training_seconds": 62.12155675003305,
+      "emitted_tokens_including_buffer": {
+        "arithmetic": 209720,
+        "stories": 629134,
+        "tracking": 209728
+      },
+      "losses": {
+        "old/code": 12.61729121208191,
+        "old/math": 10.521799325942993,
+        "old/conversation": 8.757994413375854,
+        "old/bible": 8.421193838119507,
+        "curated/stories": 2.8453046083450317,
+        "curated/arithmetic": 0.8478839546442032,
+        "curated/tracking": 1.5053070485591888
+      },
+      "scores": {
+        "arithmetic_exposed": {
+          "correct": 5,
+          "total": 60,
+          "accuracy": 0.08333333333333333
+        },
+        "arithmetic_primary": {
+          "correct": 5,
+          "total": 38,
+          "accuracy": 0.13157894736842105
+        },
+        "tracking_familiar": {
+          "correct": 44,
+          "total": 48,
+          "accuracy": 0.9166666666666666
+        },
+        "tracking_all": {
+          "correct": 221,
+          "total": 240,
+          "accuracy": 0.9208333333333333
+        },
+        "tracking_wording": {
+          "correct": 44,
+          "total": 48,
+          "accuracy": 0.9166666666666666
+        },
+        "tracking_order": {
+          "correct": 46,
+          "total": 48,
+          "accuracy": 0.9583333333333334
+        },
+        "tracking_both": {
+          "correct": 44,
+          "total": 48,
+          "accuracy": 0.9166666666666666
+        },
+        "tracking_long": {
+          "correct": 43,
+          "total": 48,
+          "accuracy": 0.8958333333333334
+        },
+        "tracking_pairs": {
+          "correct": 102,
+          "total": 120
+        }
+      },
+      "checkpoint_sha256": "1238d1deaec8710e5dadab54648a452b0bc859741e02d49c3c54edf56ce226da",
+      "candidate_nll": 2.1778209656476974,
+      "old_nll": 10.39440484046936,
+      "memory_summary": {
+        "max_sampled_tensors": 188975104,
+        "max_sampled_driver": 5287297024,
+        "after_release": {
+          "phase": "model_released",
+          "tensors": 0,
+          "driver": 539590656
+        }
+      }
+    },
+    "focus-43": {
+      "arm": "focus",
+      "seed": 43,
+      "steps": 128,
+      "tokens": 1048576,
+      "parameters": 19661000,
+      "parent_steps": 256,
+      "total_steps": 384,
+      "total_tokens": 3145728,
+      "input_stream_sha256": "2901b1f0eb27b9f27710fb1784408b4b6be3ad6344b8a02bbc7a63f5e81f79ea",
+      "mask_stream_sha256": "576ba28c38315784539892a6a1e18459c3558010bf4d9aeb27d52610d6ea0a26",
+      "counts": {
+        "targets": [
+          629134,
+          209714,
+          209728
+        ],
+        "eligible": [
+          629134,
+          44937,
+          7178
+        ],
+        "supervised": [
+          629134,
+          44937,
+          7178
+        ]
+      },
+      "initial_hash": "2f61b838038a5e69f4134c14540b342b0c089eb4f914ff9a43a61746ef9dc05b",
+      "final_hash": "d97e7d1b903033de5c0891614c8cedd127af1231bfbc7d0639486884120f06ee",
+      "training_seconds": 67.18512612499762,
+      "emitted_tokens_including_buffer": {
+        "arithmetic": 209720,
+        "stories": 629134,
+        "tracking": 209728
+      },
+      "losses": {
+        "old/code": 12.591399669647217,
+        "old/math": 10.516978740692139,
+        "old/conversation": 8.755795001983643,
+        "old/bible": 8.417326927185059,
+        "curated/stories": 2.833698093891144,
+        "curated/arithmetic": 1.1642829477787018,
+        "curated/tracking": 1.5067106783390045
+      },
+      "scores": {
+        "arithmetic_exposed": {
+          "correct": 5,
+          "total": 60,
+          "accuracy": 0.08333333333333333
+        },
+        "arithmetic_primary": {
+          "correct": 3,
+          "total": 38,
+          "accuracy": 0.07894736842105263
+        },
+        "tracking_familiar": {
+          "correct": 45,
+          "total": 48,
+          "accuracy": 0.9375
+        },
+        "tracking_all": {
+          "correct": 223,
+          "total": 240,
+          "accuracy": 0.9291666666666667
+        },
+        "tracking_wording": {
+          "correct": 44,
+          "total": 48,
+          "accuracy": 0.9166666666666666
+        },
+        "tracking_order": {
+          "correct": 46,
+          "total": 48,
+          "accuracy": 0.9583333333333334
+        },
+        "tracking_both": {
+          "correct": 45,
+          "total": 48,
+          "accuracy": 0.9375
+        },
+        "tracking_long": {
+          "correct": 43,
+          "total": 48,
+          "accuracy": 0.8958333333333334
+        },
+        "tracking_pairs": {
+          "correct": 103,
+          "total": 120
+        }
+      },
+      "checkpoint_sha256": "48cf8fd013b3d8eca8da21dc4e34a44671d2b9d412a3a67e762aaedbbffa334f",
+      "candidate_nll": 2.2344175815582275,
+      "old_nll": 10.384061312675476,
+      "memory_summary": {
+        "max_sampled_tensors": 188886016,
+        "max_sampled_driver": 5287477248,
+        "after_release": {
+          "phase": "model_released",
+          "tensors": 0,
+          "driver": 544227328
+        }
+      }
+    }
+  },
+  "paired": {
+    "42": {
+      "parent_scores": {
+        "arithmetic_exposed": {
+          "correct": 13,
+          "total": 60,
+          "accuracy": 0.21666666666666667
+        },
+        "arithmetic_primary": {
+          "correct": 5,
+          "total": 38,
+          "accuracy": 0.13157894736842105
+        },
+        "tracking_familiar": {
+          "correct": 35,
+          "total": 48,
+          "accuracy": 0.7291666666666666
+        },
+        "tracking_all": {
+          "correct": 163,
+          "total": 240,
+          "accuracy": 0.6791666666666667
+        },
+        "tracking_wording": {
+          "correct": 30,
+          "total": 48,
+          "accuracy": 0.625
+        },
+        "tracking_order": {
+          "correct": 34,
+          "total": 48,
+          "accuracy": 0.7083333333333334
+        },
+        "tracking_both": {
+          "correct": 32,
+          "total": 48,
+          "accuracy": 0.6666666666666666
+        },
+        "tracking_long": {
+          "correct": 32,
+          "total": 48,
+          "accuracy": 0.6666666666666666
+        },
+        "tracking_pairs": {
+          "correct": 45,
+          "total": 120
+        }
+      },
+      "parent_story_nll": 2.6189448833465576,
+      "arithmetic_gate": false,
+      "tracking_gate": true,
+      "story_gate": false,
+      "story_nll_change_vs_parent": 0.07570201820704181,
+      "story_nll_change_vs_full": -0.005048388193101161,
+      "prefer_focus": false,
+      "reliable": false
+    },
+    "43": {
+      "parent_scores": {
+        "arithmetic_exposed": {
+          "correct": 6,
+          "total": 60,
+          "accuracy": 0.1
+        },
+        "arithmetic_primary": {
+          "correct": 10,
+          "total": 38,
+          "accuracy": 0.2631578947368421
+        },
+        "tracking_familiar": {
+          "correct": 45,
+          "total": 48,
+          "accuracy": 0.9375
+        },
+        "tracking_all": {
+          "correct": 221,
+          "total": 240,
+          "accuracy": 0.9208333333333333
+        },
+        "tracking_wording": {
+          "correct": 43,
+          "total": 48,
+          "accuracy": 0.8958333333333334
+        },
+        "tracking_order": {
+          "correct": 46,
+          "total": 48,
+          "accuracy": 0.9583333333333334
+        },
+        "tracking_both": {
+          "correct": 44,
+          "total": 48,
+          "accuracy": 0.9166666666666666
+        },
+        "tracking_long": {
+          "correct": 43,
+          "total": 48,
+          "accuracy": 0.8958333333333334
+        },
+        "tracking_pairs": {
+          "correct": 101,
+          "total": 120
+        }
+      },
+      "parent_story_nll": 2.643893241882324,
+      "arithmetic_gate": false,
+      "tracking_gate": true,
+      "story_gate": false,
+      "story_nll_change_vs_parent": 0.07178990777770133,
+      "story_nll_change_vs_full": -0.0040791816875588305,
+      "prefer_focus": false,
+      "reliable": false
+    }
+  },
+  "story_review": "Ratings and final gates belong to the separate answer-focus-story-review.json and answer-focus-decision.json records; this verifier does not assign subjective ratings."
+}

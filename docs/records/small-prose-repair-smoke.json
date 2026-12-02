@@ -1,0 +1,160 @@
+{
+  "base_precision": "float32",
+  "padding_length": 256,
+  "padding_mode": "causal-right-padding-loss-mask-only",
+  "status": "completed",
+  "run": "small-prose-repair-smoke-20260927T024631Z",
+  "phase": "smoke",
+  "seed": 42,
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "data_sha256": "23b9d187b2d4fc228a24ddc9bca62331a229638941a0bdb0ec8328d83b41fe4e",
+  "source_sha256": "3df5b95f7c9da6a87e197955b1d2b666075f4f776ea610c703e8b6e0cf29b5d3",
+  "protocol_sha256": "a6609a53b2da311275b512603555b4c8aa6e36b1d206b57a1cbcfa407fd4c7f7",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "peft": "0.14.0",
+    "accelerate": "1.15.0"
+  },
+  "swap_before": 2358645882.88,
+  "memory": [
+    {
+      "phase": "loaded",
+      "driver": 1485176832,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2826387456,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2859941888,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "step",
+      "driver": 2868379648,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2876768256,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1240416256,
+      "swap": 2358645882.88
+    }
+  ],
+  "checkpoints": {},
+  "exposure": {
+    "story": {
+      "examples": 4,
+      "input_tokens": 580,
+      "target_tokens": 104,
+      "padded_tokens": 1024
+    },
+    "tracking": {
+      "examples": 2,
+      "input_tokens": 280,
+      "target_tokens": 6,
+      "padded_tokens": 512
+    },
+    "instruction": {
+      "examples": 2,
+      "input_tokens": 132,
+      "target_tokens": 30,
+      "padded_tokens": 512
+    }
+  },
+  "starting_run": "small-sft-fp32-pilot-20260926T114704Z",
+  "starting_adapter_sha256": "b18359ee2575fc1deb66c579db46a83621f9194ac6a8a39347f7ca430f9d13af",
+  "optimizer_restarted": true,
+  "trainable_parameters": 1638400,
+  "frozen_parameters": 361821120,
+  "base_before": "d1f2674614e630422f199203fce4604a674acea4d382da98706ca9e96ef016c2",
+  "adapter_before": "787ce53ceb3652c25fd5165df0bfff3db146a53fefc0432621f1c29384292efb",
+  "base_after": "d1f2674614e630422f199203fce4604a674acea4d382da98706ca9e96ef016c2",
+  "adapter_after": "383eb0cc4616dd81693f25ae406c18dfb8697af704bcda4083acc2491c5c0a51",
+  "steps": 4,
+  "losses": [
+    {
+      "step": 1,
+      "loss": 0.07995042577385902,
+      "lr": 2.5e-06,
+      "grad_norm": 1.364815592765808
+    },
+    {
+      "step": 2,
+      "loss": 0.2531827688217163,
+      "lr": 5e-06,
+      "grad_norm": 4.148056983947754
+    },
+    {
+      "step": 3,
+      "loss": 0.09660355001688004,
+      "lr": 7.5e-06,
+      "grad_norm": 1.5045487880706787
+    },
+    {
+      "step": 4,
+      "loss": 0.07539943978190422,
+      "lr": 1e-05,
+      "grad_norm": 1.2948697805404663
+    }
+  ],
+  "stream_sha256": "dbd23a600d4cf31ca366138787484cb722cfccc564ed8946eed0f3207274ee32",
+  "seconds": 7.476967666996643,
+  "swap_after": 2358645882.88
+}

@@ -1,0 +1,81 @@
+{
+  "run": "story-scale-20260925T165227Z-84d6fa",
+  "means_out_of_two": {
+    "small-42": {
+      "grammar": 0.125,
+      "coherence": 0.0,
+      "nonrepetition": 1.375
+    },
+    "large-42": {
+      "grammar": 2.0,
+      "coherence": 0.625,
+      "nonrepetition": 0.875
+    },
+    "small-43": {
+      "grammar": 0.5,
+      "coherence": 0.0,
+      "nonrepetition": 1.25
+    },
+    "large-43": {
+      "grammar": 1.75,
+      "coherence": 0.375,
+      "nonrepetition": 0.5
+    }
+  },
+  "full_score_counts_out_of_eight": {
+    "small-42": {
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 4
+    },
+    "large-42": {
+      "grammar": 8,
+      "coherence": 1,
+      "nonrepetition": 1
+    },
+    "small-43": {
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 2
+    },
+    "large-43": {
+      "grammar": 6,
+      "coherence": 0,
+      "nonrepetition": 1
+    }
+  },
+  "gates": {
+    "42": {
+      "loss": true,
+      "coherence_gain": true,
+      "grammar_retention": true,
+      "nonrepetition_retention": false,
+      "promising_language_improvement": false,
+      "coherence_milestone": false
+    },
+    "43": {
+      "loss": true,
+      "coherence_gain": false,
+      "grammar_retention": true,
+      "nonrepetition_retention": false,
+      "promising_language_improvement": false,
+      "coherence_milestone": false
+    }
+  },
+  "promising_language_improvement": false,
+  "coherence_milestone": false,
+  "decision": "Do not declare a promising language improvement under the fixed gates; retain results for diagnosis.",
+  "limits": [
+    "Corpus size, source coverage and repetition filtering change together.",
+    "Eight greedy prompts per model and a single subjective reviewer; not a strong blinded benchmark.",
+    "Story-only fresh training, not a retained-task or general-assistant comparison.",
+    "Common new-story loss scores 65536 targets, not the entire 2000-story validation pool."
+  ],
+  "records_sha256": {
+    "story-scale-result.json": "a256480faa38f9f727271b9151f3177302bb582a6a414bb7d481b368979befe8",
+    "story-scale-story-review.json": "accd2d82daa56cccffd17c49efe988f93d3d15037927619222fdde3353fbf38a",
+    "story-scale-story-key.json": "8458e507475137af48ce70285d3cc94b4ac22074e69220b94647a79c92889cf6",
+    "story-scale-blind-stories.json": "dd861990555688995b5c99964a7c180278635448f74354d674e377761d558438"
+  },
+  "decision_script_sha256": "98b5603e89ad6eb88fc135a7f098d5797200adc691495a3b4760e0176e2e7e6b"
+}

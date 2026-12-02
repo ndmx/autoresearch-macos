@@ -1,0 +1,7132 @@
+{
+  "run": "smollm2-reference-20260926T001417Z-0116e7",
+  "status": "completed",
+  "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "inputs": {
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/config.json": "994f50b16abb4ae00880baefe03c10260b5bd608d2bf586f7056ca05a534feea",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/README.md": "b00c0570dbc43674a0028d088fc72f40d83eea90f47cd987706ca2f95ed114c0",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/eval_results.json": "fb82804b504f34c680f766dcb2b22da23cc7f93cd37f23186900559c8ee33109",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/model.safetensors": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8"
+  },
+  "source_sha256": "4b518682b76501770b5f37e75428892ff2242853ee3e5868c1e1bdf0f8fb916b",
+  "protocol_sha256": "0f0aefd16f5dab7c93e883e907b395ffd73582fe7aceda6b3aec6c7ec13f4af1",
+  "baseline_sha256": "ffd636e2c4b50e0bab01f4f5fbb1720c72481e3c2b34d4a03bcd24086a5603ca",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "accelerate": "1.4.0",
+    "tokenizers": "0.21.4",
+    "safetensors": "0.8.0"
+  },
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.10.20 (main, Jun 23 2026, 15:45:03) [Clang 22.1.3 ]",
+  "device": "mps",
+  "dtype": "float16",
+  "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+  "swap_before": "vm.swapusage: total = 4096.00M  used = 2402.31M  free = 1693.69M  (encrypted)",
+  "parameters": 1711376384,
+  "model_config": {
+    "vocab_size": 49152,
+    "max_position_embeddings": 8192,
+    "hidden_size": 2048,
+    "intermediate_size": 8192,
+    "num_hidden_layers": 24,
+    "num_attention_heads": 32,
+    "num_key_value_heads": 32,
+    "hidden_act": "silu",
+    "initializer_range": 0.02,
+    "rms_norm_eps": 1e-05,
+    "pretraining_tp": 1,
+    "use_cache": true,
+    "rope_theta": 130000,
+    "rope_scaling": null,
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "mlp_bias": false,
+    "head_dim": 64,
+    "return_dict": true,
+    "output_hidden_states": false,
+    "output_attentions": false,
+    "torchscript": false,
+    "torch_dtype": "float16",
+    "use_bfloat16": false,
+    "tf_legacy_loss": false,
+    "pruned_heads": {},
+    "tie_word_embeddings": true,
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "is_decoder": false,
+    "cross_attention_hidden_size": null,
+    "add_cross_attention": false,
+    "tie_encoder_decoder": false,
+    "max_length": 20,
+    "min_length": 0,
+    "do_sample": false,
+    "early_stopping": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "diversity_penalty": 0.0,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "typical_p": 1.0,
+    "repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "encoder_no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "num_return_sequences": 1,
+    "output_scores": false,
+    "return_dict_in_generate": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "architectures": [
+      "LlamaForCausalLM"
+    ],
+    "finetuning_task": null,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "tokenizer_class": null,
+    "prefix": null,
+    "bos_token_id": 1,
+    "pad_token_id": 2,
+    "eos_token_id": 2,
+    "sep_token_id": null,
+    "decoder_start_token_id": null,
+    "task_specific_params": null,
+    "problem_type": null,
+    "_name_or_path": "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1",
+    "_attn_implementation_autoset": true,
+    "transformers_version": "4.49.0",
+    "model_type": "llama",
+    "transformers.js_config": {
+      "dtype": "q4",
+      "kv_cache_dtype": {
+        "q4f16": "float16",
+        "fp16": "float16"
+      },
+      "use_external_data_format": {
+        "model.onnx": true,
+        "model_fp16.onnx": true
+      }
+    }
+  },
+  "weights_before": "7c6fdf96c2489792315a773d9f8c5fc279ddf4fd5b4088734c4abf9237e53183",
+  "parameter_breakdown": {
+    "token_embeddings": 100663296,
+    "blocks": 1610711040,
+    "final_norm": 2048
+  },
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "weights_after": "7c6fdf96c2489792315a773d9f8c5fc279ddf4fd5b4088734c4abf9237e53183",
+  "seconds": 118.75796229194384,
+  "replayed_stories": 24,
+  "no_cache_argmax_mismatches": 3,
+  "outputs_sha256": "f39f0dcd428c2fa8c3e0283467037bbe7d91c4794bf910fc2dec0e963ef00a2c",
+  "memory": [
+    {
+      "phase": "loaded",
+      "tensors": 3422753024,
+      "driver": 4303765504,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "fingerprinted",
+      "tensors": 3422753024,
+      "driver": 4303749120,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "smoke",
+      "tensors": 3422753024,
+      "driver": 4365385728,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4365385728,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422764032,
+      "driver": 4468064256,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433614336,
+      "driver": 4501651456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434032384,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434188032,
+      "driver": 4501651456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434409216,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434564864,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434777856,
+      "driver": 4501651456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434929408,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435142400,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435289856,
+      "driver": 4501651456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435494656,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435691264,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435846912,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436043520,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436252416,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436449024,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436653824,
+      "driver": 4501651456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436854528,
+      "driver": 4501651456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437055232,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437243648,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437432064,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437567232,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437743360,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437911296,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438079232,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438238976,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438390528,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438537984,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438681344,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438816512,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438984448,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439189248,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439389952,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439590656,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439791360,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439992064,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440196864,
+      "driver": 4501651456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440393472,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440561408,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440766208,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440966912,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441167616,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441368320,
+      "driver": 4501651456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441573120,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441749248,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442621696,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444145408,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3445648640,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3447123200,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448753408,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451260160,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453328640,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3454967040,
+      "driver": 4501635072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4343627776,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4343627776,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422766848,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432703744,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432945664,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433138176,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433334784,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433527296,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433723904,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433916416,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434125312,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434309632,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434514432,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434711040,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434903552,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435100160,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435296768,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435493376,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435698176,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435882496,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436087296,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436283904,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436476416,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436673024,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436869632,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437066240,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437271040,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437455360,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437660160,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437856768,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438049280,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438249984,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438442496,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438639104,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438839808,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439028224,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439233024,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439429632,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439622144,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439818752,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440015360,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440211968,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440416768,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440601088,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440805888,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440998400,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441186816,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441387520,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441580032,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441780736,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441981440,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442169856,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442366464,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442554880,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442743296,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442944000,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443132416,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443337216,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443533824,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443730432,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443927040,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444119552,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444316160,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3445594112,
+      "driver": 4822122496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453704192,
+      "driver": 4822106112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4345593856,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4345593856,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422767360,
+      "driver": 5219991552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433097472,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433339392,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433531904,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433728512,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433921024,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434117632,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434310144,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434519040,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434703360,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434908160,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435104768,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435297280,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435493888,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435690496,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435887104,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436091904,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436276224,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436481024,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436677632,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436870144,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437066752,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437263360,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437459968,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437664768,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437849088,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438053888,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438250496,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438443008,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438643712,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438836224,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439032832,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439233536,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439421952,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439626752,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439823360,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440015872,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440212480,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440409088,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440605696,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440810496,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440994816,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441199616,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441392128,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441580544,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441781248,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441973760,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442174464,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442375168,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442563584,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442768384,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442973184,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443153408,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443337728,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443526144,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443730944,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443927552,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444120064,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444320768,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444513280,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444709888,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444914688,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3445103104,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3445307904,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3445492224,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3445697024,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3445885440,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3446090240,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3446286848,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3446479360,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3446680064,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3446872576,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3447069184,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3447273984,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3447462400,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3447667200,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3447851520,
+      "driver": 5253578752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448056320,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448244736,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448449536,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448646144,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448838656,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449039360,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449231872,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449428480,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449633280,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449821696,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450026496,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450210816,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450415616,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450604032,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450808832,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451005440,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451197952,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451394560,
+      "driver": 5253562368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452074496,
+      "driver": 5220007936,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3457915392,
+      "driver": 5220007936,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4354637824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4354637824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422766848,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432703744,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432945664,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433138176,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433334784,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433527296,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433723904,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433916416,
+      "driver": 4614701056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434125312,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434309632,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434514432,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434711040,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434903552,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435100160,
+      "driver": 4614701056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435296768,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435493376,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435698176,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435882496,
+      "driver": 4614701056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436087296,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436283904,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436476416,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436673024,
+      "driver": 4614701056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436869632,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437066240,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437271040,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437455360,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437660160,
+      "driver": 4614701056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437856768,
+      "driver": 4614701056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438049280,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438249984,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438442496,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438639104,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438839808,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439028224,
+      "driver": 4614701056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439233024,
+      "driver": 4614701056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439429632,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439622144,
+      "driver": 4614701056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442669568,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452012544,
+      "driver": 4614684672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4355670016,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4355670016,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422754560,
+      "driver": 4435361792,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433084672,
+      "driver": 4435361792,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433326592,
+      "driver": 4435361792,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433519104,
+      "driver": 4435361792,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433715712,
+      "driver": 4435361792,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433908224,
+      "driver": 4435361792,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434104832,
+      "driver": 4435378176,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434297344,
+      "driver": 4435361792,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434506240,
+      "driver": 4435361792,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438024704,
+      "driver": 4435361792,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450152960,
+      "driver": 4435378176,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4352016384,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4352016384,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422754560,
+      "driver": 4436246528,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432494848,
+      "driver": 4436262912,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432736768,
+      "driver": 4436262912,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432929280,
+      "driver": 4436262912,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433125888,
+      "driver": 4436262912,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433318400,
+      "driver": 4436279296,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433515008,
+      "driver": 4436279296,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433707520,
+      "driver": 4436279296,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433916416,
+      "driver": 4436279296,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434100736,
+      "driver": 4436279296,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437959168,
+      "driver": 4436279296,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449264128,
+      "driver": 4436279296,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4352884736,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4352884736,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422765824,
+      "driver": 4873338880,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431912192,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432145920,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432338432,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432539136,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432739840,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432936448,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433133056,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433337856,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433522176,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433726976,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433915392,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434120192,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434316800,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434509312,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434705920,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434910720,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435095040,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435299840,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435488256,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435693056,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435889664,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436082176,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436278784,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436483584,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436667904,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436872704,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437061120,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437265920,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437462528,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437655040,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437851648,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438056448,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438240768,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438445568,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438633984,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438838784,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439035392,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439227904,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439424512,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439629312,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439813632,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440018432,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440202752,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440403456,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440608256,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440792576,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440968704,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441169408,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441357824,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441566720,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441763328,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441959936,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442144256,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442349056,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442553856,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442742272,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442947072,
+      "driver": 4873371648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443131392,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443336192,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443524608,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443729408,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443926016,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444118528,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444319232,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444511744,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444708352,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3446060032,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452253184,
+      "driver": 4873355264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4354965504,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4354965504,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422754560,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432494848,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432736768,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432929280,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433125888,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433318400,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433515008,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433707520,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433916416,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434100736,
+      "driver": 4464033792,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434305536,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434502144,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434694656,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434891264,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438069760,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449047040,
+      "driver": 4464017408,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4355522560,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4355522560,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422766336,
+      "driver": 4758470656,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432310016,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432551936,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432744448,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432941056,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433133568,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433330176,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433522688,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433731584,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433915904,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434120704,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434317312,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434509824,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434706432,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434903040,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435099648,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435304448,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435488768,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435693568,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435890176,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436082688,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436279296,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436475904,
+      "driver": 4758503424,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436672512,
+      "driver": 4758503424,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436877312,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437061632,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437266432,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437463040,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437655552,
+      "driver": 4758503424,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437856256,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438048768,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438245376,
+      "driver": 4758503424,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438446080,
+      "driver": 4758503424,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438634496,
+      "driver": 4758503424,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438839296,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439035904,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439228416,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439425024,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439621632,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439818240,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440023040,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440207360,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440412160,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440604672,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440793088,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440993792,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441186304,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441387008,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441579520,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441755648,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441964544,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442161152,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442349568,
+      "driver": 4758503424,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442550272,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442738688,
+      "driver": 4758503424,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444385280,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452495360,
+      "driver": 4758487040,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4357259264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4357259264,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422754560,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432691456,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432933376,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433125888,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433322496,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433515008,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433711616,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433904128,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434113024,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434297344,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434502144,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434698752,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434891264,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438725120,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450034176,
+      "driver": 4466311168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4357275648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4357275648,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422767360,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433097472,
+      "driver": 4567007232,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433339392,
+      "driver": 4567007232,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433531904,
+      "driver": 4567007232,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433728512,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433921024,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434117632,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434310144,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434519040,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434703360,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434908160,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435104768,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435297280,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435493888,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435690496,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435887104,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436091904,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436276224,
+      "driver": 4567007232,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436481024,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436677632,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436870144,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437066752,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437263360,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437459968,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437664768,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437849088,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438053888,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438250496,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438443008,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441920512,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452406272,
+      "driver": 4566990848,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4358176768,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4358176768,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422767360,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433097472,
+      "driver": 4525965312,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433339392,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433531904,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433728512,
+      "driver": 4525965312,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433921024,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434117632,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434310144,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434519040,
+      "driver": 4525965312,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434703360,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434908160,
+      "driver": 4525965312,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435104768,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435297280,
+      "driver": 4525965312,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435493888,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435690496,
+      "driver": 4525965312,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435887104,
+      "driver": 4525965312,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436091904,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436276224,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436481024,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436677632,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436870144,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437066752,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437263360,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440933376,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451914752,
+      "driver": 4525948928,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4358963200,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4358963200,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422759680,
+      "driver": 4493443072,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431512832,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431750656,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431951360,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432143872,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432328192,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432528896,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432733696,
+      "driver": 4493475840,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432938496,
+      "driver": 4493475840,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433122816,
+      "driver": 4493475840,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433327616,
+      "driver": 4493475840,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433524224,
+      "driver": 4493475840,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433716736,
+      "driver": 4493475840,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433917440,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434109952,
+      "driver": 4493475840,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434306560,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434511360,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434695680,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434900480,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435088896,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438210048,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3447467008,
+      "driver": 4493459456,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4359831552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4359831552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422766336,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432310016,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432551936,
+      "driver": 4527620096,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432744448,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432941056,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433133568,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433330176,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433522688,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433731584,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433915904,
+      "driver": 4527620096,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434120704,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434317312,
+      "driver": 4527620096,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434509824,
+      "driver": 4527620096,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434706432,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434903040,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435099648,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435304448,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435488768,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435693568,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435890176,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436082688,
+      "driver": 4527620096,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436279296,
+      "driver": 4527620096,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436475904,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436672512,
+      "driver": 4527620096,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436877312,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439658496,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449492992,
+      "driver": 4527603712,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4360568832,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4360568832,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422760192,
+      "driver": 4704796672,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432103168,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432332800,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432541696,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432738304,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432930816,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433127424,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433324032,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433528832,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433713152,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433917952,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434114560,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434307072,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434507776,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434700288,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434896896,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435101696,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435286016,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435490816,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435687424,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435879936,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436080640,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436273152,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436469760,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436674560,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436858880,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437063680,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437260288,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437452800,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437653504,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437846016,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438042624,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438247424,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438431744,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438636544,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438833152,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439025664,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439226368,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439418880,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439615488,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439820288,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440004608,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440209408,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440401920,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440590336,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440799232,
+      "driver": 4704829440,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440991744,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441176064,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441360384,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442294272,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451055616,
+      "driver": 4704813056,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4362125312,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4362125312,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422754560,
+      "driver": 4463017984,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431114496,
+      "driver": 4463050752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431352320,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431553024,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431753728,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431954432,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432142848,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432323072,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432531968,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432724480,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432929280,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433125888,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433318400,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433519104,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433711616,
+      "driver": 4463050752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436824576,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3446003712,
+      "driver": 4463034368,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4362846208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4362846208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422760448,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432697344,
+      "driver": 4471914496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432939264,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433131776,
+      "driver": 4471914496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433328384,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433520896,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433717504,
+      "driver": 4471914496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433910016,
+      "driver": 4471914496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434118912,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434303232,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434508032,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434704640,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434897152,
+      "driver": 4471914496,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435093760,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438341888,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449564928,
+      "driver": 4471898112,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4362846208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4362846208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422765824,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431912192,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432145920,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432338432,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432539136,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432739840,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432936448,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433133056,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433337856,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433522176,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433726976,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433915392,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434120192,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434316800,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434509312,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434705920,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434910720,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435095040,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435299840,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435488256,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435693056,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435889664,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436082176,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436278784,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436483584,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436667904,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436872704,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437061120,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437265920,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437462528,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437655040,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437851648,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438056448,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438240768,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438445568,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438633984,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438838784,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439035392,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439227904,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439424512,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439629312,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439813632,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440018432,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440202752,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440403456,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440608256,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440792576,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440968704,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441169408,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441357824,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441566720,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441763328,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441959936,
+      "driver": 4799070208,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442144256,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442349056,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442553856,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442742272,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442947072,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443131392,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444614144,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451499520,
+      "driver": 4799053824,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4364320768,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4364320768,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422766848,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432703744,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432945664,
+      "driver": 4557275136,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433138176,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433334784,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433527296,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433723904,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433916416,
+      "driver": 4557275136,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434125312,
+      "driver": 4557275136,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434309632,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434514432,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434711040,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434903552,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435100160,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435296768,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435493376,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435698176,
+      "driver": 4557275136,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435882496,
+      "driver": 4557275136,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436087296,
+      "driver": 4557275136,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436283904,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436476416,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436673024,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436869632,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437066240,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437271040,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437455360,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437660160,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441035264,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451193344,
+      "driver": 4557258752,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4365139968,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4365139968,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422761216,
+      "driver": 4558471168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433681152,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433923072,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434115584,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434312192,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434504704,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434701312,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434893824,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435102720,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435287040,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435491840,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435688448,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435880960,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436077568,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436274176,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436470784,
+      "driver": 4558503936,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436675584,
+      "driver": 4558503936,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436859904,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437064704,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437261312,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437453824,
+      "driver": 4558503936,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437650432,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437847040,
+      "driver": 4558503936,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438043648,
+      "driver": 4558503936,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438248448,
+      "driver": 4558503936,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441517056,
+      "driver": 4558503936,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453071872,
+      "driver": 4558487552,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4366417920,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4366417920,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422760960,
+      "driver": 4828168192,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433484288,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433726208,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433918720,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434115328,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434307840,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434504448,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434696960,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434905856,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435090176,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435294976,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435491584,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435684096,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435880704,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436077312,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436273920,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436478720,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436663040,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436867840,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437064448,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437256960,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437453568,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437650176,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437846784,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438051584,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438235904,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438440704,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438637312,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438829824,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439030528,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439223040,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439419648,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439620352,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439808768,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440013568,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440210176,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440402688,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440599296,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440795904,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440992512,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441197312,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441381632,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441586432,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441778944,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441967360,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442168064,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442360576,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442561280,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442761984,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442950400,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443155200,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443360000,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443548416,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443749120,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3443929344,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444117760,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444314368,
+      "driver": 4828200960,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444506880,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3446391040,
+      "driver": 4828184576,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3455856896,
+      "driver": 4836573184,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4368482304,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4368482304,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422765824,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3431912192,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432145920,
+      "driver": 4787929088,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432338432,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432539136,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432739840,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432936448,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433133056,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433337856,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433522176,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433726976,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433915392,
+      "driver": 4787929088,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434120192,
+      "driver": 4787929088,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434316800,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434509312,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434705920,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434910720,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435095040,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435299840,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435488256,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435693056,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435889664,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436082176,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436278784,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436483584,
+      "driver": 4787929088,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436667904,
+      "driver": 4787929088,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436872704,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437061120,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437265920,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437462528,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437655040,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437851648,
+      "driver": 4787929088,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438056448,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438240768,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438445568,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438633984,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438838784,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439035392,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439227904,
+      "driver": 4787929088,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439424512,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439629312,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3439813632,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440018432,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440202752,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440403456,
+      "driver": 4787929088,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440608256,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440792576,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3440968704,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441169408,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441357824,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441566720,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441763328,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441959936,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442144256,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442349056,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442553856,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3442742272,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3444257792,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451311104,
+      "driver": 4787912704,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4368498688,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4368498688,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422766848,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432703744,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432945664,
+      "driver": 4569841664,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433138176,
+      "driver": 4569841664,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433334784,
+      "driver": 4569841664,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433527296,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433723904,
+      "driver": 4569841664,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433916416,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434125312,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434309632,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434514432,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434711040,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434903552,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435100160,
+      "driver": 4569841664,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435296768,
+      "driver": 4569841664,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435493376,
+      "driver": 4569841664,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435698176,
+      "driver": 4569841664,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3435882496,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436087296,
+      "driver": 4569841664,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436283904,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436476416,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436673024,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3436869632,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437066240,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437271040,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437455360,
+      "driver": 4569841664,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437660160,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3437856768,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438049280,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3441362944,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451357184,
+      "driver": 4569825280,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4369334272,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422754048,
+      "driver": 4369334272,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422754560,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432097536,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432327168,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432536064,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432732672,
+      "driver": 4486791168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3432925184,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433121792,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433318400,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433523200,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433707520,
+      "driver": 4486791168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3433912320,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434108928,
+      "driver": 4486791168,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434301440,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434502144,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434694656,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3434891264,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3438389248,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448195072,
+      "driver": 4486774784,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4369350656,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "final_fingerprint",
+      "tensors": 3422753024,
+      "driver": 4369350656,
+      "peak_rss": 3800367104
+    },
+    {
+      "phase": "released",
+      "tensors": 0,
+      "driver": 65994752,
+      "peak_rss": 3800367104
+    }
+  ],
+  "median_tokens_per_second": 17.004764001964794,
+  "swap_after": "vm.swapusage: total = 4096.00M  used = 2402.31M  free = 1693.69M  (encrypted)",
+  "stories": [
+    {
+      "prompt": "A little fox wanted to paint a picture for his grandfather, but his brush had gone missing.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA little fox wanted to paint a picture for his grandfather, but his brush had gone missing.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 50,
+      "completion": "The fox searched high and low for his missing brush, but it was nowhere to be found. He asked his friends, but they had no idea where it could be. The fox was determined to find his brush and paint a beautiful picture for his grandfather.",
+      "prefix60": "The fox searched high and low for his missing brush, but it was nowhere to be found. He asked his friends, but they had no idea where it could be. The fox was determined to find his brush and paint a beautiful picture for his grandfather.",
+      "token_ids": [
+        504,
+        16438,
+        22788,
+        904,
+        284,
+        1642,
+        327,
+        650,
+        6782,
+        8237,
+        28,
+        564,
+        357,
+        436,
+        19885,
+        288,
+        325,
+        983,
+        30,
+        909,
+        3413,
+        650,
+        2428,
+        28,
+        564,
+        502,
+        761,
+        787,
+        2359,
+        837,
+        357,
+        856,
+        325,
+        30,
+        378,
+        16438,
+        436,
+        5250,
+        288,
+        1042,
+        650,
+        8237,
+        284,
+        7670,
+        253,
+        3953,
+        4177,
+        327,
+        650,
+        19756,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 5.397102333954535,
+      "tokens_per_second": 9.63479970962471,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "A young bird practiced singing every morning. Today she wanted to sing in front of her friends.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA young bird practiced singing every morning. Today she wanted to sing in front of her friends.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 50,
+      "completion": "The young bird, feeling confident, hopped onto a nearby branch and began to sing. Her friends, a group of other birds, gathered around, listening intently. The young bird sang her heart out, her voice clear and strong. Her friends cheered and clapped, encouraging her to keep going.",
+      "prefix60": "The young bird, feeling confident, hopped onto a nearby branch and began to sing. Her friends, a group of other birds, gathered around, listening intently. The young bird sang her heart out, her voice clear and strong. Her friends cheered and clapped, encouraging her to keep going.",
+      "token_ids": [
+        504,
+        1805,
+        5615,
+        28,
+        4330,
+        6580,
+        28,
+        4432,
+        4479,
+        4581,
+        253,
+        6154,
+        7607,
+        284,
+        2585,
+        288,
+        1900,
+        30,
+        3488,
+        2428,
+        28,
+        253,
+        1528,
+        282,
+        550,
+        4255,
+        28,
+        8892,
+        1130,
+        28,
+        6858,
+        30779,
+        30,
+        378,
+        1805,
+        5615,
+        28729,
+        874,
+        1911,
+        578,
+        28,
+        874,
+        5274,
+        2437,
+        284,
+        1837,
+        30,
+        3488,
+        2428,
+        1089,
+        1283,
+        284,
+        539,
+        9441,
+        28,
+        8037,
+        874,
+        288,
+        1446,
+        2045,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 3.6950814579613507,
+      "tokens_per_second": 16.77906176233707,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "A duck found a mitten beside the pond. She wanted to find the person who had lost it.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA duck found a mitten beside the pond. She wanted to find the person who had lost it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 52,
+      "completion": "The duck flew around the pond, looking for any sign of the person who had lost the mitten. She saw a pair of footprints leading to a nearby bush, and she followed them. She found a small hole in the bush and pecked at it, and a glove came out. The duck realized it was a glove, not a mitten, but she still wanted to help. She flew back to the pond and called out, \"Hello, I found your glove!",
+      "prefix60": "The duck flew around the pond, looking for any sign of the person who had lost the mitten. She saw a pair of footprints leading to a nearby bush, and she followed them. She found a small hole in the bush and pecked at it, and a glove came out. The duck realized it was a glove, not a mitten,",
+      "token_ids": [
+        504,
+        21881,
+        18927,
+        1130,
+        260,
+        8755,
+        28,
+        3012,
+        327,
+        750,
+        914,
+        282,
+        260,
+        1055,
+        617,
+        761,
+        3590,
+        260,
+        5379,
+        813,
+        30,
+        2306,
+        3680,
+        253,
+        6455,
+        282,
+        25879,
+        2899,
+        288,
+        253,
+        6154,
+        16415,
+        28,
+        284,
+        1041,
+        3922,
+        601,
+        30,
+        2306,
+        983,
+        253,
+        1165,
+        7490,
+        281,
+        260,
+        16415,
+        284,
+        610,
+        18825,
+        418,
+        357,
+        28,
+        284,
+        253,
+        37917,
+        2422,
+        578,
+        30,
+        378,
+        21881,
+        6638,
+        357,
+        436,
+        253,
+        37917,
+        28,
+        441,
+        253,
+        5379,
+        813,
+        28,
+        564,
+        1041,
+        1361,
+        4146,
+        288,
+        724,
+        30,
+        2306,
+        18927,
+        1056,
+        288,
+        260,
+        8755,
+        284,
+        1217,
+        578,
+        28,
+        476,
+        19556,
+        28,
+        339,
+        983,
+        469,
+        37917,
+        17
+      ],
+      "ended_eos": false,
+      "generation_seconds": 6.211025458062068,
+      "tokens_per_second": 15.4563848833351,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Grace was taking a bowl of soup to her father. A chair blocked the kitchen doorway.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nGrace was taking a bowl of soup to her father. A chair blocked the kitchen doorway.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 50,
+      "completion": "Grace carefully placed the bowl on the floor, making sure not to spill any soup. She then gently pushed the chair away from the doorway, allowing her father to enter the kitchen.",
+      "prefix60": "Grace carefully placed the bowl on the floor, making sure not to spill any soup. She then gently pushed the chair away from the doorway, allowing her father to enter the kitchen.",
+      "token_ids": [
+        55,
+        11617,
+        5054,
+        4294,
+        260,
+        12505,
+        335,
+        260,
+        6289,
+        28,
+        1625,
+        2090,
+        441,
+        288,
+        16927,
+        750,
+        14562,
+        30,
+        2306,
+        965,
+        9014,
+        12227,
+        260,
+        9192,
+        2025,
+        429,
+        260,
+        41644,
+        28,
+        3910,
+        874,
+        4083,
+        288,
+        4137,
+        260,
+        9902,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 2.143090375000611,
+      "tokens_per_second": 17.73140341782794,
+      "no_cache_argmax_mismatches": [
+        6
+      ]
+    },
+    {
+      "prompt": "A small bear promised to save a slice of cake for his friend. Then he began to feel hungry.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA small bear promised to save a slice of cake for his friend. Then he began to feel hungry.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 52,
+      "completion": "The small bear ate the slice of cake.",
+      "prefix60": "The small bear ate the slice of cake.",
+      "token_ids": [
+        504,
+        1165,
+        7012,
+        15563,
+        260,
+        17061,
+        282,
+        16253,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.5793290829751641,
+      "tokens_per_second": 17.26134643309233,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Molly planted two seeds in separate pots. She watered one pot but forgot the other.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nMolly planted two seeds in separate pots. She watered one pot but forgot the other.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 49,
+      "completion": "Molly watered one pot but forgot the other.",
+      "prefix60": "Molly watered one pot but forgot the other.",
+      "token_ids": [
+        61,
+        13360,
+        34521,
+        582,
+        1267,
+        564,
+        28349,
+        260,
+        550,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.7582841659896076,
+      "tokens_per_second": 14.506435045553564,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+      "category": "old",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA little bird wanted to cross the river, but its wing was hurt.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 46,
+      "completion": "The bird flew to the wise old owl, who lived on the other side of the river. The owl listened to the bird's problem and said, \"I can help you, but you must promise to be careful and not fall into the water.\" The bird agreed, and the owl taught it how to fly safely across the river.",
+      "prefix60": "The bird flew to the wise old owl, who lived on the other side of the river. The owl listened to the bird's problem and said, \"I can help you, but you must promise to be careful and not fall into the water.\" The bird agreed, and the owl taught it how to fly safely across the river.",
+      "token_ids": [
+        504,
+        5615,
+        18927,
+        288,
+        260,
+        9357,
+        1573,
+        23142,
+        28,
+        617,
+        4161,
+        335,
+        260,
+        550,
+        2103,
+        282,
+        260,
+        4626,
+        30,
+        378,
+        23142,
+        17443,
+        288,
+        260,
+        5615,
+        506,
+        1732,
+        284,
+        1137,
+        28,
+        476,
+        57,
+        416,
+        724,
+        346,
+        28,
+        564,
+        346,
+        1251,
+        8135,
+        288,
+        325,
+        5649,
+        284,
+        441,
+        2332,
+        618,
+        260,
+        913,
+        1270,
+        378,
+        5615,
+        6454,
+        28,
+        284,
+        260,
+        23142,
+        5309,
+        357,
+        638,
+        288,
+        6917,
+        8342,
+        1699,
+        260,
+        4626,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 3.977814416983165,
+      "tokens_per_second": 17.094814607156117,
+      "no_cache_argmax_mismatches": [
+        61
+      ]
+    },
+    {
+      "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+      "category": "old",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nTwo friends built a small boat, but it sank when they put it in the pond.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 49,
+      "completion": "The friends were sad and decided to build a bigger boat next time.",
+      "prefix60": "The friends were sad and decided to build a bigger boat next time.",
+      "token_ids": [
+        504,
+        2428,
+        592,
+        8177,
+        284,
+        4041,
+        288,
+        1235,
+        253,
+        7882,
+        9741,
+        1867,
+        655,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.8545421659946442,
+      "tokens_per_second": 17.55325903964113,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+      "category": "old",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nNina found a seed in her pocket and decided to plant it beside the door.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 48,
+      "completion": "As the days passed, the seed grew into a beautiful flower. Nina watered it every day and made sure it had enough sunlight. The flower bloomed into a vibrant red and smelled sweet. Nina loved it so much that she decided to plant more seeds around the house.",
+      "prefix60": "As the days passed, the seed grew into a beautiful flower. Nina watered it every day and made sure it had enough sunlight. The flower bloomed into a vibrant red and smelled sweet. Nina loved it so much that she decided to plant more seeds around the house.",
+      "token_ids": [
+        1653,
+        260,
+        2009,
+        4180,
+        28,
+        260,
+        5047,
+        6679,
+        618,
+        253,
+        3953,
+        8525,
+        30,
+        43673,
+        34521,
+        357,
+        897,
+        1194,
+        284,
+        1135,
+        2090,
+        357,
+        761,
+        2001,
+        8118,
+        30,
+        378,
+        8525,
+        15612,
+        277,
+        618,
+        253,
+        8685,
+        2382,
+        284,
+        865,
+        6259,
+        6243,
+        30,
+        43673,
+        5732,
+        357,
+        588,
+        1083,
+        338,
+        1041,
+        4041,
+        288,
+        1783,
+        540,
+        5035,
+        1130,
+        260,
+        2291,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 3.364737916039303,
+      "tokens_per_second": 16.64319819176843,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Lucy wanted to read her book outside, but the sky was growing dark with rain clouds.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nLucy wanted to read her book outside, but the sky was growing dark with rain clouds.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 50,
+      "completion": "She decided to wait until the rain stopped before continuing her reading.",
+      "prefix60": "She decided to wait until the rain stopped before continuing her reading.",
+      "token_ids": [
+        8113,
+        4041,
+        288,
+        5847,
+        1793,
+        260,
+        5249,
+        8976,
+        1092,
+        9421,
+        874,
+        2539,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.8081301249330863,
+      "tokens_per_second": 17.323942726623645,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "A dog buried his favorite toy beside a tree. Later, he wanted to show it to his friend.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA dog buried his favorite toy beside a tree. Later, he wanted to show it to his friend.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 52,
+      "completion": "The dog dug up his toy and ran towards the tree. He wagged his tail excitedly and held out the toy for his friend to see.",
+      "prefix60": "The dog dug up his toy and ran towards the tree. He wagged his tail excitedly and held out the toy for his friend to see.",
+      "token_ids": [
+        504,
+        2767,
+        20276,
+        614,
+        650,
+        10976,
+        284,
+        7674,
+        2258,
+        260,
+        3187,
+        30,
+        909,
+        28073,
+        2984,
+        650,
+        5193,
+        29531,
+        284,
+        3408,
+        578,
+        260,
+        10976,
+        327,
+        650,
+        3289,
+        288,
+        963,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.7853918329346925,
+      "tokens_per_second": 16.803034183643746,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "A rabbit and a mouse each brought a carrot to the picnic. A third friend arrived without any food.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA rabbit and a mouse each brought a carrot to the picnic. A third friend arrived without any food.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 52,
+      "completion": "The rabbit and the mouse were excited to share their picnic with their friend. They each gave their friend a carrot.",
+      "prefix60": "The rabbit and the mouse were excited to share their picnic with their friend. They each gave their friend a carrot.",
+      "token_ids": [
+        504,
+        16024,
+        284,
+        260,
+        9444,
+        592,
+        8916,
+        288,
+        2419,
+        480,
+        31920,
+        351,
+        480,
+        3289,
+        30,
+        1069,
+        971,
+        4502,
+        480,
+        3289,
+        253,
+        30605,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.41888304206077,
+      "tokens_per_second": 16.914713396773468,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Once upon a time, a small fox found a blue box.",
+      "category": "old",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nOnce upon a time, a small fox found a blue box.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 44,
+      "completion": "The small fox curiously opened the blue box, and inside, he found a beautiful, shiny pearl.",
+      "prefix60": "The small fox curiously opened the blue box, and inside, he found a beautiful, shiny pearl.",
+      "token_ids": [
+        504,
+        1165,
+        16438,
+        42348,
+        6572,
+        260,
+        4461,
+        3985,
+        28,
+        284,
+        2972,
+        28,
+        384,
+        983,
+        253,
+        3953,
+        28,
+        20581,
+        34372,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.2915384160587564,
+      "tokens_per_second": 16.25967895254975,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Noah built a tower of wooden blocks. His younger sister accidentally knocked it over.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nNoah built a tower of wooden blocks. His younger sister accidentally knocked it over.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 48,
+      "completion": "Noah was very upset. He had spent a lot of time building the tower. He decided to make a new one.",
+      "prefix60": "Noah was very upset. He had spent a lot of time building the tower. He decided to make a new one.",
+      "token_ids": [
+        5230,
+        1287,
+        436,
+        1035,
+        12930,
+        30,
+        909,
+        761,
+        4957,
+        253,
+        2341,
+        282,
+        655,
+        2194,
+        260,
+        11637,
+        30,
+        909,
+        4041,
+        288,
+        919,
+        253,
+        725,
+        582,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.5944329999620095,
+      "tokens_per_second": 16.306737254321444,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+      "category": "old",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nMia lost her red ball in the garden. Her friend offered to help.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 47,
+      "completion": "Mia and her friend, Max, went to the garden to find the red ball. They searched high and low, but it was nowhere to be found. Max suggested they ask the garden's caretaker, Mrs. Green, for help.",
+      "prefix60": "Mia and her friend, Max, went to the garden to find the red ball. They searched high and low, but it was nowhere to be found. Max suggested they ask the garden's caretaker, Mrs. Green, for help.",
+      "token_ids": [
+        61,
+        542,
+        284,
+        874,
+        3289,
+        28,
+        7625,
+        28,
+        3514,
+        288,
+        260,
+        4480,
+        288,
+        1042,
+        260,
+        2382,
+        4405,
+        30,
+        1069,
+        22788,
+        904,
+        284,
+        1642,
+        28,
+        564,
+        357,
+        436,
+        19885,
+        288,
+        325,
+        983,
+        30,
+        7625,
+        5613,
+        502,
+        1998,
+        260,
+        4480,
+        506,
+        36247,
+        5251,
+        28,
+        10721,
+        30,
+        4910,
+        28,
+        327,
+        724,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 2.9140104160178453,
+      "tokens_per_second": 17.158483622830605,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+      "category": "old",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA rabbit promised to return a borrowed umbrella before sunset.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 42,
+      "completion": "The sun was setting, and the rabbit was still out in the garden.",
+      "prefix60": "The sun was setting, and the rabbit was still out in the garden.",
+      "token_ids": [
+        504,
+        2388,
+        436,
+        4054,
+        28,
+        284,
+        260,
+        16024,
+        436,
+        1361,
+        578,
+        281,
+        260,
+        4480,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.0140438750386238,
+      "tokens_per_second": 15.778409981905938,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "A kitten climbed onto a high shelf to reach a ribbon. Now it could not get down.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA kitten climbed onto a high shelf to reach a ribbon. Now it could not get down.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 50,
+      "completion": "The kitten was stuck on the high shelf, unable to get down.",
+      "prefix60": "The kitten was stuck on the high shelf, unable to get down.",
+      "token_ids": [
+        504,
+        42262,
+        436,
+        12210,
+        335,
+        260,
+        904,
+        15714,
+        28,
+        7168,
+        288,
+        820,
+        1187,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.8384829999413341,
+      "tokens_per_second": 17.88945035385273,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+      "category": "old",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA young bear heard a strange noise outside its cave and went to investigate.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 46,
+      "completion": "The young bear cautiously stepped out of its cave, its eyes fixed on the mysterious sound. It was a low, rumbling noise, like thunder, but it seemed to be coming from the ground. The bear's curiosity was piqued, and it began to follow the sound deeper into the forest.",
+      "prefix60": "The young bear cautiously stepped out of its cave, its eyes fixed on the mysterious sound. It was a low, rumbling noise, like thunder, but it seemed to be coming from the ground. The bear's curiosity was piqued, and it began to follow the sound deeper into the forest.",
+      "token_ids": [
+        504,
+        1805,
+        7012,
+        34424,
+        19529,
+        578,
+        282,
+        624,
+        11840,
+        28,
+        624,
+        3497,
+        6450,
+        335,
+        260,
+        11965,
+        2139,
+        30,
+        657,
+        436,
+        253,
+        1642,
+        28,
+        412,
+        20987,
+        6264,
+        28,
+        702,
+        18148,
+        28,
+        564,
+        357,
+        6745,
+        288,
+        325,
+        4167,
+        429,
+        260,
+        2118,
+        30,
+        378,
+        7012,
+        506,
+        7093,
+        436,
+        34725,
+        28,
+        284,
+        357,
+        2585,
+        288,
+        1066,
+        260,
+        2139,
+        4296,
+        618,
+        260,
+        3150,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 3.3871423749951646,
+      "tokens_per_second": 17.714047228406116,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "A little deer was afraid of the noisy bridge. Her mother waited patiently on the other side.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nA little deer was afraid of the noisy bridge. Her mother waited patiently on the other side.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 50,
+      "completion": "The little deer took a deep breath and stepped onto the bridge. She was scared, but she knew her mother was waiting for her.",
+      "prefix60": "The little deer took a deep breath and stepped onto the bridge. She was scared, but she knew her mother was waiting for her.",
+      "token_ids": [
+        504,
+        1838,
+        10752,
+        2637,
+        253,
+        2276,
+        6943,
+        284,
+        19529,
+        4581,
+        260,
+        7395,
+        30,
+        2306,
+        436,
+        18439,
+        28,
+        564,
+        1041,
+        5341,
+        874,
+        3379,
+        436,
+        7003,
+        327,
+        874,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.6326072920346633,
+      "tokens_per_second": 17.150480790211677,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Ella put a sandwich in her bag for the walk. At lunchtime, she noticed a hungry puppy beside the path.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nElla put a sandwich in her bag for the walk. At lunchtime, she noticed a hungry puppy beside the path.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 55,
+      "completion": "Ella carefully opened her bag and gave the puppy a sandwich. The puppy happily ate it, and Ella continued her walk.",
+      "prefix60": "Ella carefully opened her bag and gave the puppy a sandwich. The puppy happily ate it, and Ella continued her walk.",
+      "token_ids": [
+        53,
+        20309,
+        5054,
+        6572,
+        874,
+        8727,
+        284,
+        4502,
+        260,
+        24115,
+        253,
+        25940,
+        30,
+        378,
+        24115,
+        22698,
+        15563,
+        357,
+        28,
+        284,
+        43291,
+        3675,
+        874,
+        4549,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.5481786670861766,
+      "tokens_per_second": 16.793927311331927,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Owen left his boots by the back door. When it was time to go outside, one boot was missing.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nOwen left his boots by the back door. When it was time to go outside, one boot was missing.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 54,
+      "completion": "Owen searched for his missing boot but couldn't find it. He asked his friends if they had seen it, but no one had. Owen decided to ask his parents, but they didn't know anything about the missing boot. Owen was very worried and didn't know what to do.",
+      "prefix60": "Owen searched for his missing boot but couldn't find it. He asked his friends if they had seen it, but no one had. Owen decided to ask his parents, but they didn't know anything about the missing boot. Owen was very worried and didn't know what to do.",
+      "token_ids": [
+        63,
+        30219,
+        22788,
+        327,
+        650,
+        6782,
+        17355,
+        564,
+        6789,
+        982,
+        1042,
+        357,
+        30,
+        909,
+        3413,
+        650,
+        2428,
+        585,
+        502,
+        761,
+        2269,
+        357,
+        28,
+        564,
+        787,
+        582,
+        761,
+        30,
+        29140,
+        4041,
+        288,
+        1998,
+        650,
+        2652,
+        28,
+        564,
+        502,
+        3683,
+        982,
+        699,
+        3534,
+        563,
+        260,
+        6782,
+        17355,
+        30,
+        29140,
+        436,
+        1035,
+        12108,
+        284,
+        3683,
+        982,
+        699,
+        732,
+        288,
+        536,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 3.442393457982689,
+      "tokens_per_second": 17.13923777747799,
+      "no_cache_argmax_mismatches": [
+        12
+      ]
+    },
+    {
+      "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+      "category": "old",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nThe rain stopped, and two children went outside to look for a rainbow.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 46,
+      "completion": "As they walked, they noticed a small, shiny object on the ground. It was a tiny, colorful bird, its feathers glistening in the sunlight. The children carefully picked it up, and the bird chirped softly. They decided to take it home and care for it.",
+      "prefix60": "As they walked, they noticed a small, shiny object on the ground. It was a tiny, colorful bird, its feathers glistening in the sunlight. The children carefully picked it up, and the bird chirped softly. They decided to take it home and care for it.",
+      "token_ids": [
+        1653,
+        502,
+        13197,
+        28,
+        502,
+        7062,
+        253,
+        1165,
+        28,
+        20581,
+        1569,
+        335,
+        260,
+        2118,
+        30,
+        657,
+        436,
+        253,
+        5383,
+        28,
+        10574,
+        5615,
+        28,
+        624,
+        15974,
+        1074,
+        363,
+        1994,
+        281,
+        260,
+        8118,
+        30,
+        378,
+        1122,
+        5054,
+        11973,
+        357,
+        614,
+        28,
+        284,
+        260,
+        5615,
+        36536,
+        4479,
+        28099,
+        30,
+        1069,
+        4041,
+        288,
+        1188,
+        357,
+        1478,
+        284,
+        1176,
+        327,
+        357,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 3.2604501249734312,
+      "tokens_per_second": 17.788954830423187,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Two sisters wanted to make a paper crown. They had paper and crayons, but no glue.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nTwo sisters wanted to make a paper crown. They had paper and crayons, but no glue.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 50,
+      "completion": "\"I know, let's use tape!\" said the older sister. \"We can cut it into small pieces and stick them on the paper.\"",
+      "prefix60": "\"I know, let's use tape!\" said the older sister. \"We can cut it into small pieces and stick them on the paper.\"",
+      "token_ids": [
+        18,
+        57,
+        699,
+        28,
+        1303,
+        506,
+        722,
+        10362,
+        6653,
+        1137,
+        260,
+        3943,
+        10243,
+        30,
+        476,
+        1882,
+        416,
+        2304,
+        357,
+        618,
+        1165,
+        4443,
+        284,
+        6420,
+        601,
+        335,
+        260,
+        1941,
+        1270,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.7329092919826508,
+      "tokens_per_second": 17.311927484488525,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "The children were carrying paper boats to the stream when the wind began to blow.",
+      "category": "fresh",
+      "rendered_prompt": "<|im_start|>system\nContinue the story in simple English. Return only the continuation, without repeating the beginning.<|im_end|>\n<|im_start|>user\nThe children were carrying paper boats to the stream when the wind began to blow.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 47,
+      "completion": "The children were carrying paper boats to the stream when the wind began to blow.",
+      "prefix60": "The children were carrying paper boats to the stream when the wind began to blow.",
+      "token_ids": [
+        504,
+        1122,
+        592,
+        7980,
+        1941,
+        13768,
+        288,
+        260,
+        5390,
+        645,
+        260,
+        2251,
+        2585,
+        288,
+        8036,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.032592665986158,
+      "tokens_per_second": 16.463413463976597,
+      "no_cache_argmax_mismatches": []
+    }
+  ]
+}

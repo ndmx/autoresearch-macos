@@ -1,0 +1,75 @@
+{
+  "audit": {
+    "train": {
+      "stories": 672,
+      "events": 5712,
+      "categories": {
+        "curated": 672
+      },
+      "answers": {
+        "garden": 224,
+        "kitchen": 229,
+        "hall": 219
+      },
+      "orders": {
+        "0": 224,
+        "1": 224,
+        "2": 224
+      }
+    },
+    "dev": {
+      "stories": 240,
+      "events": 2640,
+      "categories": {
+        "familiar": 48,
+        "wording": 48,
+        "order": 48,
+        "both": 48,
+        "long": 48
+      },
+      "answers": {
+        "kitchen": 79,
+        "garden": 77,
+        "hall": 84
+      },
+      "orders": {
+        "0": 48,
+        "1": 48,
+        "2": 48,
+        "3": 32,
+        "4": 32,
+        "5": 32
+      }
+    },
+    "dev_extraction": {
+      "both": {
+        "events": 480,
+        "training_seen": 0
+      },
+      "familiar": {
+        "events": 480,
+        "training_seen": 476
+      },
+      "long": {
+        "events": 720,
+        "training_seen": 714
+      },
+      "order": {
+        "events": 480,
+        "training_seen": 478
+      },
+      "wording": {
+        "events": 480,
+        "training_seen": 0
+      }
+    }
+  },
+  "source_train_sha256": "3a273fa37e8f43d86825f5e4f715431e180d119afcf9a741b1679d8f47823d9c",
+  "generator_sha256": "1891b9519c71fef38c6071bba6094ca670da2909c34226b38e519a49f767a99a",
+  "files_sha256": {
+    "train.jsonl": "718d7eb86d50cbc4d59baf53820088d2867a96c22e174dc9cca087c94c99a10c",
+    "original.jsonl": "2d82b8f25573598fdc1086a5c3fc5ed7ed042f3b9fb5af5ee51013c60e09900a",
+    "dev.jsonl": "f3c455de93d83c147ef99b0104be1e42e8dd2a2fc8872efc5ef5ed228624c8f1"
+  },
+  "final_test_read": false
+}

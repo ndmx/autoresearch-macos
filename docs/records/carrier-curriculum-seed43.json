@@ -1,0 +1,5712 @@
+{
+  "protocol": "Fixed fresh 5000-update seed42/43 comparison; same data, source, tokenizer and all non-seed settings; no final test",
+  "user_prediction": "Most pairs become reliable",
+  "verified": {
+    "all_snapshot_inputs": true,
+    "checkpoint_and_result_hashes": true,
+    "fit_predictions_rescored": true,
+    "dev_predictions_rescored": true,
+    "nonseed_settings_and_source_identical": true,
+    "reload_first_16_each": true,
+    "tests_passed": 61,
+    "final_test_read": false
+  },
+  "limitations": [
+    "Two seeds only; seed changes initialization and shuffle jointly; MPS need not be bitwise reproducible",
+    "Correlated templates; development checks are not a final test",
+    "Timing includes differing machine conditions; no throughput claim"
+  ],
+  "runs": [
+    {
+      "training_run": "mini-world-train-20260925T101041Z-fcea9b",
+      "fit_run": "mini-world-fit-20260925T101413Z-f48f62",
+      "config": {
+        "schema": 1,
+        "name": "carrier-curriculum-5000",
+        "seed": 42,
+        "data": "data/carrier-curriculum-v1",
+        "tokenizer": "data/reconstructed-v1/cache/tokenizer",
+        "tokenizer_sha256": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5",
+        "model": {
+          "sequence_len": 512,
+          "vocab_size": 8192,
+          "n_layer": 2,
+          "n_head": 2,
+          "n_kv_head": 2,
+          "n_embd": 128,
+          "window_pattern": "L"
+        },
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "max_new_tokens": 8,
+        "training_seconds": 300,
+        "max_steps": 5000,
+        "smoke_seconds": 60,
+        "smoke_steps": 200,
+        "smoke_examples_per_answer": 2,
+        "smoke_accuracy": 0.875,
+        "smoke_loss_ratio": 0.5,
+        "success": {
+          "heldout_roles": 0.95,
+          "heldout_order": 0.95,
+          "heldout_both": 0.95
+        }
+      },
+      "steps": 5000,
+      "training_seconds": 184.80092879093718,
+      "parameters": 3539012,
+      "supervised_tokens": 239998,
+      "final_probe_loss": 9.425461757928133e-05,
+      "dev_individual": {
+        "overall": {
+          "count": 672,
+          "correct": 602,
+          "accuracy": 0.8958333333333334,
+          "answer_counts": {
+            "kitchen": 224,
+            "garden": 224,
+            "hall": 224
+          }
+        },
+        "heldout_both": {
+          "count": 168,
+          "correct": 153,
+          "accuracy": 0.9107142857142857,
+          "answer_counts": {
+            "kitchen": 56,
+            "garden": 56,
+            "hall": 56
+          }
+        },
+        "heldout_order": {
+          "count": 336,
+          "correct": 301,
+          "accuracy": 0.8958333333333334,
+          "answer_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          }
+        },
+        "heldout_roles": {
+          "count": 168,
+          "correct": 148,
+          "accuracy": 0.8809523809523809,
+          "answer_counts": {
+            "kitchen": 56,
+            "garden": 56,
+            "hall": 56
+          }
+        }
+      },
+      "dev_pairs": {
+        "overall": {
+          "stories": 672,
+          "pairs": 336,
+          "correct": 602,
+          "both_correct": 270,
+          "pair_accuracy": 0.8035714285714286,
+          "changed_answer": 283,
+          "answer_counts": {
+            "kitchen": 224,
+            "garden": 224,
+            "hall": 224
+          },
+          "prediction_counts": {
+            "kitchen": 212,
+            "garden": 239,
+            "hall": 221
+          }
+        },
+        "heldout_both": {
+          "stories": 168,
+          "pairs": 84,
+          "correct": 153,
+          "both_correct": 69,
+          "pair_accuracy": 0.8214285714285714,
+          "changed_answer": 72,
+          "answer_counts": {
+            "kitchen": 56,
+            "garden": 56,
+            "hall": 56
+          },
+          "prediction_counts": {
+            "kitchen": 52,
+            "garden": 63,
+            "hall": 53
+          }
+        },
+        "heldout_order": {
+          "stories": 336,
+          "pairs": 168,
+          "correct": 301,
+          "both_correct": 137,
+          "pair_accuracy": 0.8154761904761905,
+          "changed_answer": 147,
+          "answer_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          },
+          "prediction_counts": {
+            "kitchen": 108,
+            "garden": 116,
+            "hall": 112
+          }
+        },
+        "heldout_roles": {
+          "stories": 168,
+          "pairs": 84,
+          "correct": 148,
+          "both_correct": 64,
+          "pair_accuracy": 0.7619047619047619,
+          "changed_answer": 64,
+          "answer_counts": {
+            "kitchen": 56,
+            "garden": 56,
+            "hall": 56
+          },
+          "prediction_counts": {
+            "kitchen": 52,
+            "garden": 60,
+            "hall": 56
+          }
+        }
+      },
+      "training_fit": {
+        "overall": {
+          "stories": 336,
+          "pairs": 168,
+          "correct": 336,
+          "both_correct": 168,
+          "pair_accuracy": 1.0,
+          "changed_answer": 168,
+          "answer_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          },
+          "prediction_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          }
+        },
+        "carrier_move": {
+          "stories": 336,
+          "pairs": 168,
+          "correct": 336,
+          "both_correct": 168,
+          "pair_accuracy": 1.0,
+          "changed_answer": 168,
+          "answer_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          },
+          "prediction_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          }
+        }
+      },
+      "gates": {
+        "training_pairs": true,
+        "heldout_roles": false,
+        "heldout_order": false,
+        "heldout_both": false
+      },
+      "stage_passed": false,
+      "changes_from_seed42": {
+        "heldout_roles": {
+          "fixed": 0,
+          "regressed": 0
+        },
+        "heldout_order": {
+          "fixed": 0,
+          "regressed": 0
+        },
+        "heldout_both": {
+          "fixed": 0,
+          "regressed": 0
+        }
+      },
+      "role_scores": {
+        "heldout_roles:Maya/Leo": {
+          "correct": 36,
+          "count": 36
+        },
+        "heldout_both:Maya/Leo": {
+          "correct": 33,
+          "count": 36
+        },
+        "heldout_order:Maya/Nora": {
+          "correct": 24,
+          "count": 36
+        },
+        "heldout_order:Maya/Sam": {
+          "correct": 33,
+          "count": 36
+        },
+        "heldout_order:Leo/Maya": {
+          "correct": 36,
+          "count": 36
+        },
+        "heldout_roles:Leo/Nora": {
+          "correct": 36,
+          "count": 36
+        },
+        "heldout_both:Leo/Nora": {
+          "correct": 36,
+          "count": 36
+        },
+        "heldout_order:Leo/Sam": {
+          "correct": 36,
+          "count": 36
+        },
+        "heldout_order:Nora/Maya": {
+          "correct": 36,
+          "count": 48
+        },
+        "heldout_order:Nora/Leo": {
+          "correct": 44,
+          "count": 48
+        },
+        "heldout_roles:Nora/Sam": {
+          "correct": 36,
+          "count": 48
+        },
+        "heldout_both:Nora/Sam": {
+          "correct": 44,
+          "count": 48
+        },
+        "heldout_roles:Sam/Maya": {
+          "correct": 40,
+          "count": 48
+        },
+        "heldout_both:Sam/Maya": {
+          "correct": 40,
+          "count": 48
+        },
+        "heldout_order:Sam/Leo": {
+          "correct": 44,
+          "count": 48
+        },
+        "heldout_order:Sam/Nora": {
+          "correct": 48,
+          "count": 48
+        }
+      },
+      "dev_errors": [
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "2e091ca1cbd9323726e10eda7e88cc2b43ec5a92748dbeca1d45f9dc2142b663",
+          "other": "Leo",
+          "pair_id": "a84b2a06da8a6a551f974476517cde6b2f97b6f58d713cd7680d19a7c956b40d",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nMaya moves to the kitchen.\nLeo moves to the kitchen.\nMaya picks up the key.\nMaya moves to the hall.",
+          "story_id": "3798edf68bd384d965ad82fe8de6bb7c1e6cc211049726c5a8848f5d0fbe6b12",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "bcda755102de20841f1c49f777101ae8048cdccdb674f306d12b5506d2934baf",
+          "other": "Leo",
+          "pair_id": "694726cb5155829c4bf7162ed37703acceaab83f83d0ad931fca3adf0c75f1ca",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nMaya moves to the kitchen.\nLeo moves to the kitchen.\nMaya picks up the coin.\nMaya moves to the hall.",
+          "story_id": "7445315aa2bfab9da3d1a35b3f7991a8dd63f653fbad004c9bb895414749685e",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "e5545f98511eb3b7b47b185f41ec33c539483ec90caed7f6751d84c8d24b45dc",
+          "other": "Leo",
+          "pair_id": "4f3f6a42c9497f24504a6d11da1914cda42c0b12d19248b266aab198c809c81d",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nMaya moves to the kitchen.\nLeo moves to the kitchen.\nMaya picks up the cup.\nMaya moves to the hall.",
+          "story_id": "7b3ef6068364983c86ac141d40819df83c75b86ce626234e78770535af3c2c0c",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "9ae8ab4be026c4ca1909b8ef2c76bbcb0d1359b1c52338c70c61b0ceb764b4ba",
+          "other": "Nora",
+          "pair_id": "bde29f5670d06b0b70ad72f18a64174b32d9e0992e3e6339adebc6314946c17c",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nMaya moves to the kitchen.\nNora moves to the kitchen.\nMaya picks up the key.\nMaya moves to the hall.",
+          "story_id": "d84d33f92d4104d508ad10374688e701ac03ef6cc572d3ef678b57b2b8e793fd",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "620c84dcdab65a932553a9929f493c1404da899ec02a41b46ae76d5d254ac3af",
+          "other": "Nora",
+          "pair_id": "c1b69901f59da47c33ee2c9b8933b0338d9043ba566778d286319360491d533d",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the garden.\nMaya moves to the garden.\nNora moves to the garden.\nMaya picks up the key.\nNora moves to the kitchen.",
+          "story_id": "3c222f711ba5890670c0ec910c35a2aae2d3fc254ae3b3a43789e18b922a0a10",
+          "variant": 0,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "332f8781f5b71b2ae9c311e7e18e66b32fae9b4f2b616b1d4781d10c765858f0",
+          "other": "Nora",
+          "pair_id": "d82f0fc620342ed6d2719460c67ffd421fc7e875bcfe53d1ae6505215fdac4de",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the garden.\nMaya moves to the garden.\nNora moves to the garden.\nMaya picks up the key.\nNora moves to the hall.",
+          "story_id": "d73fdb2f2ab619806b6c01db9fce4d06e93735906497d8c4330e23dd60fc18ea",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "6740647c090f9d48214f09e8cabd1cdcfe38b8f5e1dfffb690c224b0cf9f4a39",
+          "other": "Nora",
+          "pair_id": "92c8d6a30164bb99fef707a21475a6bf05788d7b928ab7b9c9073c8b8b580df5",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the hall.\nMaya moves to the hall.\nNora moves to the hall.\nMaya picks up the key.\nMaya moves to the kitchen.",
+          "story_id": "56394ef05416fd5f11e324fa6d36f837b490cb23c716993f026eb53498ee24fd",
+          "variant": 1,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "bee8be11d4e78963fd2ee941d93612d3f84d697e0c083468a18fb926b5300211",
+          "other": "Nora",
+          "pair_id": "6e846bc2106f6ae4af7f720a5a8fe8273b402ad80a5554e65d0550eb7c62438a",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nMaya moves to the kitchen.\nNora moves to the kitchen.\nMaya picks up the coin.\nMaya moves to the hall.",
+          "story_id": "f1e69bfd1b5588bf7fe2b97de92a04a6f5fabf69c3cbc8c30913b9112e1ba2f2",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "c98a8f2ff7a38e6c0ddeef63c2377abd05eca406e61197ee352be01719112704",
+          "other": "Nora",
+          "pair_id": "a29a79d820c2c3373c7961efe33150bf2c5a0f0c0f221674f4f5bfdc55df0183",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the garden.\nMaya moves to the garden.\nNora moves to the garden.\nMaya picks up the coin.\nNora moves to the kitchen.",
+          "story_id": "4c2a4a2e23c060955dc0b4eb412afd5fefe3fffb521ac8525587c2bdfe6088af",
+          "variant": 0,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "040fd261d09752ab60a092b6dde932a00629bb2da497a28363fe164e4b5a3994",
+          "other": "Nora",
+          "pair_id": "b008d5dd5ec8dd1bc5403aa5fecb9a0aa542c2ce6d2a551b639bd8d69edc8f06",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the garden.\nMaya moves to the garden.\nNora moves to the garden.\nMaya picks up the coin.\nNora moves to the hall.",
+          "story_id": "f7b754c9580f7199e437fbe827463d36133b42907e17bff17c6f367b02aabecb",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "3e4bdcf196661c513baf8d16b2285c3ea194d9db1920bcbdaf058fb0d23ef315",
+          "other": "Nora",
+          "pair_id": "b0d4a56149f23a6a7bb80eb6588b52c7dac6cc673dbded3e2d1e6ce76efacd11",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the hall.\nMaya moves to the hall.\nNora moves to the hall.\nMaya picks up the coin.\nMaya moves to the kitchen.",
+          "story_id": "cd6c33f88abc238db4fbc0287b6f7f302c1dd3ac9e8914770c545f69c4eaa19b",
+          "variant": 1,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "1dfd265cc211909bfda2de184eb5aa90a4258b8646239590ae9c57dd19ed774f",
+          "other": "Nora",
+          "pair_id": "fe3684c703fc8e5a37a463e35df9e4f6d2b68e89302981c35443507f4cf4fa2c",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nMaya moves to the kitchen.\nNora moves to the kitchen.\nMaya picks up the cup.\nMaya moves to the hall.",
+          "story_id": "1aa2303bdb16d0c1001fd896285e0f4c62d32cb557bd355fde64c22aeae07dde",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "9f1e14671fbc2b93d56a5b1a06136a5c598d5d6c88664136db7b734a28655430",
+          "other": "Nora",
+          "pair_id": "2a1b7faf8155e71c62c937c681c9883ea89a9824a146b80af9253a2d510d2bba",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the garden.\nMaya moves to the garden.\nNora moves to the garden.\nMaya picks up the cup.\nNora moves to the kitchen.",
+          "story_id": "6a8c5fccc8be29df24e98ded7cd2cd78d89f632e0426201e0e40443f2e04a5f2",
+          "variant": 0,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "f23eb94b120c8c6aa51e792be5dca0903f7633e2d671010a2ef90299d4103ed3",
+          "other": "Nora",
+          "pair_id": "18481f89f2444261fa4360bf917afdc6a552eaf5d07a745a34b1c22358b23f44",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the garden.\nMaya moves to the garden.\nNora moves to the garden.\nMaya picks up the cup.\nNora moves to the hall.",
+          "story_id": "78c8c618141944661c7e724b75b3968c0ecc0b160d883e73aa51cb712a8a2bd6",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "9e6e65fc5e8c222afe9a5009ae39cec660bdd006342a67c5da77ad586f58cd3c",
+          "other": "Nora",
+          "pair_id": "610a4ad071df6c3a67b195a549b330fa5d1922222c3887c71b2e13918cbd1689",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the hall.\nMaya moves to the hall.\nNora moves to the hall.\nMaya picks up the cup.\nMaya moves to the kitchen.",
+          "story_id": "83f17fc79b404c848c53e057cddb7807136c91de7eef5ca5e8990c8ed54de307",
+          "variant": 1,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "2a29b9c0b7185906c492485a4c7ab314b3b659e69dbfaf0bbf2f84ca97997999",
+          "other": "Sam",
+          "pair_id": "97ba4b56968fd6d9ea9a22cfba51fce6efb95e0146cb86bf5b2b6e91ef235170",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nMaya moves to the kitchen.\nSam moves to the kitchen.\nMaya picks up the key.\nMaya moves to the hall.",
+          "story_id": "e8ffe7502a8da74d46fe82993f3c8c074cc73207d4c78a985ca4daaac6c3deb5",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "6cb484168454a9c02a8b8273f512a9a923543988a12818e026fd45a0fdfd49c3",
+          "other": "Sam",
+          "pair_id": "1d6ae268bdb608ec2a015a744e3ffa3fadeac38dcfd2ad73aa772d4f1f80180d",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nMaya moves to the kitchen.\nSam moves to the kitchen.\nMaya picks up the coin.\nMaya moves to the hall.",
+          "story_id": "fd6ceed355980c2aacd14b18a736a001b13ee0663131542997deb013df41750c",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "2ee5c3b2b3e24958694885b7355dbba93d51f97322aa5a7f3e9ec41984f14dfe",
+          "other": "Sam",
+          "pair_id": "c5843614f0e8eeaf593f4e061549495d94c64acf262d2fee4477807dc560019f",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nMaya moves to the kitchen.\nSam moves to the kitchen.\nMaya picks up the cup.\nMaya moves to the hall.",
+          "story_id": "821fdfaf761ae8c40727bae7179a6a6333faac5be37fdefe2c011b711ccf495c",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            }
+          ],
+          "id": "9f5924054f64030fc33342fcb212b365b4c066d415260cc353de0f8a2f95df51",
+          "other": "Maya",
+          "pair_id": "6bc17735bb97f177f6767c649579ad83875ebc9713bb18b215ddfb8e2fa33e17",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the key.\nNora moves to the garden.",
+          "story_id": "5f05b5ed734a155ca098f805cc8ff14c1b05ed36fcb6ebda2c3b3fe3453d16e1",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "07c3d1338d85cd6b2d0e6d2cb761ec6b7ce7878fe4b1bfce7e1477aa238642f2",
+          "other": "Maya",
+          "pair_id": "55f189477c2eff15d9f63560bc95f8d9da8047f0b298ddcd3bde581f1d17048f",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the garden.\nNora moves to the garden.\nMaya moves to the garden.\nNora picks up the key.\nMaya moves to the kitchen.",
+          "story_id": "618d82e27ea86d230445b2fe5a84550e0819c1dcff4ebe5483ec1b90e73068b4",
+          "variant": 0,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "b1389fb820564fd288e5a6503aba6354b30dceb2d748976912c6e8ea588e7217",
+          "other": "Maya",
+          "pair_id": "55f189477c2eff15d9f63560bc95f8d9da8047f0b298ddcd3bde581f1d17048f",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the garden.\nNora moves to the garden.\nMaya moves to the garden.\nNora picks up the key.\nNora moves to the kitchen.",
+          "story_id": "68600984af27c1af200609f22c4bdefa41b1beb22405bb7c1d719e889789a01a",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            }
+          ],
+          "id": "8ed7bc377ff4847e425d86603c95703288c0cf9e5c8720d8e4c65b6c60d97439",
+          "other": "Maya",
+          "pair_id": "66d56cd382b5b8647ac07b316215c2780a47591d7fe00e4e18a24d2b99a5516e",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the book.\nNora moves to the garden.",
+          "story_id": "9826d50e5eadf9f00265e86d960d48c6e95e6891160c159c61d161b9b65d763c",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "d53160d02ffc1951968908af6728275ba85561498a23e307bd6959f2c6eae1ea",
+          "other": "Maya",
+          "pair_id": "625b210cbce336bc9c678c13d40517827381f1bcfc80fd1dd517c77d26bbc490",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the garden.\nNora moves to the garden.\nMaya moves to the garden.\nNora picks up the book.\nMaya moves to the kitchen.",
+          "story_id": "8fbe57b8652aaf5a30f1a35b363d253e485818a6c9392150e05098e30e080987",
+          "variant": 0,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "df48960c6b966f8633668bdbb4549ab8ff9fa435612404ba483460fdbdafca4b",
+          "other": "Maya",
+          "pair_id": "625b210cbce336bc9c678c13d40517827381f1bcfc80fd1dd517c77d26bbc490",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the garden.\nNora moves to the garden.\nMaya moves to the garden.\nNora picks up the book.\nNora moves to the kitchen.",
+          "story_id": "beaa7e3ee6848f2fde7f96071f687f8d272a37f15daa656d59e868d801e4a100",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            }
+          ],
+          "id": "fd6c78cfbce87c017aec93f2ef36a471dbf323848e7b5d01fba410737d5927b3",
+          "other": "Maya",
+          "pair_id": "83dd5a7368e70c5c2fb9719a1c386aebfee195178fae910159bbfdc764f3533d",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the coin.\nNora moves to the garden.",
+          "story_id": "6646193ce5a0504587b6853a7f42ed30303bc0a17fe67df268d1db794e3ae5c7",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "512c4b0bd3c9eba7cf57e1270be12e2932a520459f997fc1bbb63e8100313e24",
+          "other": "Maya",
+          "pair_id": "a6a1706d7a3d6952d106070cdbc29b6cf0aae88d7c26a015e004cdb094f900d1",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the garden.\nNora moves to the garden.\nMaya moves to the garden.\nNora picks up the coin.\nMaya moves to the kitchen.",
+          "story_id": "319a20dda94f05ce14b69d8d8aefad48a10eb09f8f5cee6fb7f61bdaf8f33921",
+          "variant": 0,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "5f749ec7593720e44d35997d0560bc7256eab4e784e472f92ad888dda6389bbc",
+          "other": "Maya",
+          "pair_id": "a6a1706d7a3d6952d106070cdbc29b6cf0aae88d7c26a015e004cdb094f900d1",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the garden.\nNora moves to the garden.\nMaya moves to the garden.\nNora picks up the coin.\nNora moves to the kitchen.",
+          "story_id": "e3ba7eab44f62a3c936dd2473c266d32896cb0416715b6744232e752a7d3b341",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            }
+          ],
+          "id": "84602ecc71b51ba94595431f2e0a9823fd9c064b1cde8e2a99b6ea267c56a795",
+          "other": "Maya",
+          "pair_id": "2726c894a54d92a50df14be3de9265a30601cdb43286650a2d3b58101fd42aa6",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the cup.\nNora moves to the garden.",
+          "story_id": "4f54ff1275a20eee4da4443a23a29caa513089db9407f7af270eadc30c85ee89",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "ab079785d68f7fbc36df26c0550eb26cf454eb03b91d82e65b04485ea45a3e61",
+          "other": "Maya",
+          "pair_id": "8f8b64e9e64dca9e462e3d4240eb3e602ff78a23d5a6aa166eec685f742c3e2b",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the garden.\nNora moves to the garden.\nMaya moves to the garden.\nNora picks up the cup.\nMaya moves to the kitchen.",
+          "story_id": "8dd1ffd0b4a6c5cc8e1d01405d354eb6fcdac360019ac2182659112a91f7a260",
+          "variant": 0,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "81dd47a7e445c57d1e5cdd3c073e79680eca7c0afc1ff3c2d31e13de6037d941",
+          "other": "Maya",
+          "pair_id": "8f8b64e9e64dca9e462e3d4240eb3e602ff78a23d5a6aa166eec685f742c3e2b",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the garden.\nNora moves to the garden.\nMaya moves to the garden.\nNora picks up the cup.\nNora moves to the kitchen.",
+          "story_id": "6cab50cb759e53b1b62f35b6bbec9efd3a9e02409a3194cee7c5e4b47ac4154c",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "af0e07c857b927c72915b8f08bbda8c5929549a07051f1772a6881c9268c0411",
+          "other": "Leo",
+          "pair_id": "5d8b49b2ba4873597b622ad94a02b0fde301ed306153d9c44e64281a7d88b5dc",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the garden.\nNora moves to the garden.\nLeo moves to the garden.\nNora picks up the key.\nNora moves to the kitchen.",
+          "story_id": "c282a9c066e25b414bd59aafb3d7d5c9e795c1e4c17ac91723f05889b7e481c0",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "cdfe819e4009040e6adc3a6252f3e2e83e177b777c55cb3d1424f91473964f3b",
+          "other": "Leo",
+          "pair_id": "370c9886cb3498b2817fcbc9cfc9a96343d7eae543f6f429fd619197ccf287b7",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the garden.\nNora moves to the garden.\nLeo moves to the garden.\nNora picks up the book.\nNora moves to the kitchen.",
+          "story_id": "e8ea8a2767570be277f8a2e3058b1a8678090c0d9d276d25f31149cdee181ddf",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "f7f7510d255cd2410b87a5d7aea245da5795c66b50f8f99047a941ac7de2b1ff",
+          "other": "Leo",
+          "pair_id": "f742add930befb919b327bd1415665a0a541e30b8836c5b452be84eb5d45edcb",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the garden.\nNora moves to the garden.\nLeo moves to the garden.\nNora picks up the coin.\nNora moves to the kitchen.",
+          "story_id": "b93d14f6ed236a48443d6ec22df06bd680fe8d88e458c3a51b9d2da294680970",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "7d0460257b01756958c0be8aa5bd3e3b95b8f5db65c441ee3e9de087a9a626c8",
+          "other": "Leo",
+          "pair_id": "892b958b03f50c1dbdb1a3a3581b0c48274f6f4db24192beb9f26313e7e1e933",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the garden.\nNora moves to the garden.\nLeo moves to the garden.\nNora picks up the cup.\nNora moves to the kitchen.",
+          "story_id": "8e3660bbe6e86c6156affcfa1c72ba3d72c000577f7c6d4e307602c130c6400c",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "0a6e35675f4a6a800e84ca98bb186ba14f74a5d15cfe79ac5c87daa56ea1c58c",
+          "other": "Sam",
+          "pair_id": "fdb007877a230582d582034d532b2911ed9fa01f9d2d270ccc9b66b0a420f3b8",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the kitchen.\nThe key is in the kitchen.\nSam moves to the kitchen.\nNora picks up the key.\nSam moves to the garden.",
+          "story_id": "1bb99c02b3caff0878edf6a3db24c733c659d4a597a42dcb4107ef6e67e9d19a",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "9224b5791362dcf2ac7cad2a518496c3b1f26e4a9b2fdb27d8f6ccffb0ea219e",
+          "other": "Sam",
+          "pair_id": "23209fdbc04b2854b5cd8f6c531d648f3c9363871733739b85a2b806cc2ddb74",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the garden.\nNora moves to the garden.\nSam moves to the garden.\nNora picks up the key.\nNora moves to the kitchen.",
+          "story_id": "72e6b5ed0369a15a5d9372e25edb623a4a023c639e6e52de3de493e6b179df09",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "hall"
+            }
+          ],
+          "id": "485f5bf166643ae20de75eb2051750ff92a1d2f515f8ed62db5a0a8e29399773",
+          "other": "Sam",
+          "pair_id": "2900d83f38db14d57227712cecd007bd2c0d1b5c897c6f0508c9572faf281809",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the garden.\nThe key is in the garden.\nSam moves to the garden.\nNora picks up the key.\nSam moves to the hall.",
+          "story_id": "496d96408bc95a7c68c4cc2a5afb5f3904b49a01e12a5e829ba1e5ed9afe5ebe",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "hall"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "5500fd34b04c49c2bf2c6c6e55fd8f3bc2904d7093c3136835f9559d05ca05e8",
+          "other": "Sam",
+          "pair_id": "8e69954de790f8bcc33b0572e2e6f62fcac182aa8d04131096e83c0a5b117e40",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the hall.\nThe key is in the hall.\nSam moves to the hall.\nNora picks up the key.\nSam moves to the garden.",
+          "story_id": "7fe5fc6c9191a2441494215fcb1f6ede73642c1b9ff2b12539eb1e61e104ece6",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "12cc12a5f28c27dbf7cb893ab369b606e6cd302d0f1177cf067d663315a5ae41",
+          "other": "Sam",
+          "pair_id": "6a16ab544f29733460925a68a10c6779e0601683ca34bbb2f3a0d0ace451df53",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the kitchen.\nThe book is in the kitchen.\nSam moves to the kitchen.\nNora picks up the book.\nSam moves to the garden.",
+          "story_id": "adc6b9fe6bded4aef87fa8ca68c2fb560cb37f561dc8612b57d287f18b896e6d",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "7e30f5ddb3e6ffe4f3bbd62d95216d9dff52d8935aede3cd4cf437dba18bd77b",
+          "other": "Sam",
+          "pair_id": "0d556e7b6445970e60feb4cf53729caa353306cba3dff7a3106f3ad56fd648b7",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the garden.\nNora moves to the garden.\nSam moves to the garden.\nNora picks up the book.\nNora moves to the kitchen.",
+          "story_id": "fca3564a4dee1263d212eeb7ff84a21119ac85df60e7d87194288ae78e5a21e6",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "hall"
+            }
+          ],
+          "id": "6f25264ad14941b9dac3cfecb1101592b2eefe8da17c7c7d11e9d51cc8814905",
+          "other": "Sam",
+          "pair_id": "8055924973aa4789857fc2dbc97253832a692cf84c21323d4952a1d90cc517bc",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the garden.\nThe book is in the garden.\nSam moves to the garden.\nNora picks up the book.\nSam moves to the hall.",
+          "story_id": "11834b4d9887fbad890f6e4521bb814ff8c8d1ce56a347cd01d19dea7e751463",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            },
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "hall"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "903d8e8a99a5deb406130daa15e6d542a66461bb52ecd59d6da1b7b2c77b7b93",
+          "other": "Sam",
+          "pair_id": "69f1ecdca1bb36e296404c9d9792e1380069b26b2349b101091fa98605fad8f8",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the hall.\nThe book is in the hall.\nSam moves to the hall.\nNora picks up the book.\nSam moves to the garden.",
+          "story_id": "909fb29020c8421f46fed13912f9ddf3be6dee57167af8309983f272bd38cf2a",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "0f3aae59fb33b5d47667358eed15807a15abdd67cf59a1ce77c87d1c3750b196",
+          "other": "Sam",
+          "pair_id": "8a7b793be627a2fc90517c0e3742c3a35d051623626b153d72f17c1ca11cf254",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the kitchen.\nThe coin is in the kitchen.\nSam moves to the kitchen.\nNora picks up the coin.\nSam moves to the garden.",
+          "story_id": "e10f89762f964eb7801532bef04ac5be9c07e69166424793e246fd52d2cb53d5",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "826942134a2e3aab0075dc9d7e49b2c8b136d64aff24e41435a1eb19f7bc5c54",
+          "other": "Sam",
+          "pair_id": "8d70a9267219fd5a9a10599d33ea175c78116b107b8e0b437adf99529eeb5973",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the garden.\nNora moves to the garden.\nSam moves to the garden.\nNora picks up the coin.\nNora moves to the kitchen.",
+          "story_id": "242e53ed2c6f81aeacaf60706a1333359234aebdafde2276938199fc05d346f5",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "hall"
+            }
+          ],
+          "id": "6f8fc2805bb3790231b5ac70f6ca84c6eaecdd729beb17f82e3b0f347882a755",
+          "other": "Sam",
+          "pair_id": "59758072f3020164b70fb33800dce2f3325baf9430b104c039bf2763debb8fae",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the garden.\nThe coin is in the garden.\nSam moves to the garden.\nNora picks up the coin.\nSam moves to the hall.",
+          "story_id": "b6b6546d7f8966b991a82690ad8dc48cfd5d6528ba5a65e95965c2cb3551629c",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            },
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "hall"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "8da6843239b45e46bba28b80a442e940c2ffcb53cd929c0a762b05faa5105ce5",
+          "other": "Sam",
+          "pair_id": "50b2e90f726d36d3bb6a7e13f98bc480801ee6b30bb12c968945bb7238f4b1f8",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the hall.\nThe coin is in the hall.\nSam moves to the hall.\nNora picks up the coin.\nSam moves to the garden.",
+          "story_id": "1a1bc19824848b8ec4b688a4f8a8a8719bb8b63a94047010cd427c41aa85bd36",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "ef82ca9387037f275be9b4b6d8aad354dda52346beb0c942cd7c6400622bb518",
+          "other": "Sam",
+          "pair_id": "f49cb2f6c0ff7728816be0e23f8ac4ee17e4bf1eeda042ecd948c54c4858300b",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the kitchen.\nThe cup is in the kitchen.\nSam moves to the kitchen.\nNora picks up the cup.\nSam moves to the garden.",
+          "story_id": "f3e2b934f2aecb09bbf6261c840fb96ea21b3111a8636919b288a03286f13019",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Nora",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "918c1190e0b75e9f4bf539939008d4e8e3b8cea65aab66dff329c4127e3044c0",
+          "other": "Sam",
+          "pair_id": "5bf3234301db6599c33acd6fbf50ee84e60bcc84604eaa793b8d8456efea20b2",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the garden.\nNora moves to the garden.\nSam moves to the garden.\nNora picks up the cup.\nNora moves to the kitchen.",
+          "story_id": "7616dc3be07f60547b015df2a7ed34b9c4396b6af9b80c4c576a52e86af1b68e",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "hall"
+            }
+          ],
+          "id": "f90c059a90338064aca75786c057a04d6df54743fbb2eb96c3ee219bfd105b80",
+          "other": "Sam",
+          "pair_id": "1fb7b3e83b090a6529a0aec736d04c52cf1b1f7c53f4e71f5d5c6bd885b41622",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the garden.\nThe cup is in the garden.\nSam moves to the garden.\nNora picks up the cup.\nSam moves to the hall.",
+          "story_id": "5a63953c683c2b3d2924b8c796add948c837340ff2219f5d72d0d21532e26212",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            },
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "hall"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "hall"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "5ee69181605d6e4a3a28a34e1bc80b1b50f40fd6637724ade0259af07b14f2b4",
+          "other": "Sam",
+          "pair_id": "0ab6c0e0bf131c9413bff819dfc73fe57c1d477b87bda4f721cbfd9dc5aa68a2",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Nora moves to the hall.\nThe cup is in the hall.\nSam moves to the hall.\nNora picks up the cup.\nSam moves to the garden.",
+          "story_id": "e1ef0eabc84f1999cde42fb1ddb8b5e971e3264a8dedbf38a9da58aa5758391f",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Sam",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "efefa528e6c5bd76b36c22c0225857adaf8d9fac7e1a8f90010cb014922e33af",
+          "other": "Maya",
+          "pair_id": "70642c61546408e6edf3953c0f48e963412f6119308ab63f5d061083657c17e7",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Sam moves to the kitchen.\nThe key is in the kitchen.\nMaya moves to the kitchen.\nSam picks up the key.\nSam moves to the garden.",
+          "story_id": "f198878257c029923181ab0a526558a3eae5b768c08ebd7f306996a2c8b7b734",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Sam",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "d559096e74143cb0d3012bd2ee891f4f19318e46236184e042b6f79e7a2536e8",
+          "other": "Maya",
+          "pair_id": "652cc3468f158a6864e99137ed42617ff695d33770572db685fafcc8b23a8400",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nSam moves to the kitchen.\nMaya moves to the kitchen.\nSam picks up the key.\nSam moves to the garden.",
+          "story_id": "e527e76ec9def8678dfd36bbc3cb50ac2af559986eb7b1909d45e1312c753a11",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "84b8ed53807e52c47c9435e3da91b236907ece0dce040c07f6185cd8fb9fdd16",
+          "other": "Maya",
+          "pair_id": "86ab2852c988636561bbc2a8431bf44db6744fce779f40496e60ad341c2b8e6b",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Sam moves to the garden.\nThe key is in the garden.\nMaya moves to the garden.\nSam picks up the key.\nSam moves to the kitchen.",
+          "story_id": "8427676287deddb5b0a88c39f26c0a64c3fcbc967eb8cabb0179dbbb860ee89d",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "33be8e6adcce5234451aed404bd41bf904b90725dc0017546073878dd07b112a",
+          "other": "Maya",
+          "pair_id": "fc38fcd7df49d81f27d5955159cb2c5b615b336f59b96c51038e0d1c1eabcedd",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the garden.\nSam moves to the garden.\nMaya moves to the garden.\nSam picks up the key.\nSam moves to the kitchen.",
+          "story_id": "55234cc23b96cc3b6d884d1a96c84ac7d0cdd26752cf015defc02f6bc4e9d0bc",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Sam",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "ae494974373795d43b21e035fcaa75199775d4c6018b667ad9e4d45178083ebd",
+          "other": "Maya",
+          "pair_id": "bc26cc27d43b41435469867a3809f8b6a8d7f9da4a4b2096e5fc06bc4900d6eb",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Sam moves to the kitchen.\nThe book is in the kitchen.\nMaya moves to the kitchen.\nSam picks up the book.\nSam moves to the garden.",
+          "story_id": "c3d4d54b29419e78e02287674e3da0c4620cc8411769760aa1c89e3694e5ac6c",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Sam",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "cba923e4ffdfe6d64ba5b89c1d5c4d0693f3bf8a1ad8b974dac272cb89fece9c",
+          "other": "Maya",
+          "pair_id": "fcdf0f2f5386ecc8d1975ad59c9d81850e529d2aad9347f2f32080713b72e0db",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the kitchen.\nSam moves to the kitchen.\nMaya moves to the kitchen.\nSam picks up the book.\nSam moves to the garden.",
+          "story_id": "032046e3203359058ac259780df9fd5ceaf99dfacbe33cc7dc909e5174be505f",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "c6409abb4d548084b06e77ed47b494cb309c00766f56c653b5cbdcf12a4cee06",
+          "other": "Maya",
+          "pair_id": "12c74ecf5cf09c2fec0120125c61a4f112478ff116c27c21a9757f955e1d4a96",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Sam moves to the garden.\nThe book is in the garden.\nMaya moves to the garden.\nSam picks up the book.\nSam moves to the kitchen.",
+          "story_id": "f347bc730cffe7b44cb984487a33d0fa632075217463492ec466890459d5c87c",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "63fa33a67daa74cde511938e539bd10b4aaaa623ba204fcf65ee12361d7b2ac3",
+          "other": "Maya",
+          "pair_id": "3ded587a447cefe209ac4864635703a5326c9e533d54dc2cc0e61cf4cf3718d7",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the garden.\nSam moves to the garden.\nMaya moves to the garden.\nSam picks up the book.\nSam moves to the kitchen.",
+          "story_id": "b95a284176a08055a5746160f2940061cc3088fcc6d46577c5ddbfe664777284",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Sam",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "58bd0e548358e6e61658fc17a75abec3cd74a6ba221ce322917b30ab837cbf8c",
+          "other": "Maya",
+          "pair_id": "fb1b2cc05f3833d4709bb1753604966c7029b6e86c7d2c5c2733d2c65a01b5f2",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Sam moves to the kitchen.\nThe coin is in the kitchen.\nMaya moves to the kitchen.\nSam picks up the coin.\nSam moves to the garden.",
+          "story_id": "4aea023e4cf82547e8244b5d378664d104d794aa1fb273ad8963a1f055fcede3",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Sam",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "fa37a8d19bbe109c48767301420c256afd77227e97d5e2de99748a2be5b93250",
+          "other": "Maya",
+          "pair_id": "338f70dff0cedfd7f11cacea87de2e2b7ca9b3c519efde2c6dc0cc87dab134fd",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nSam moves to the kitchen.\nMaya moves to the kitchen.\nSam picks up the coin.\nSam moves to the garden.",
+          "story_id": "d851993cf5d02324553fb967aceb828ecff878221779923f32d9b4f95e514731",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "1038d86b43f734493de30a4052367e8943a67057e5c1b34e85885d182484dc1b",
+          "other": "Maya",
+          "pair_id": "97b65c5915b88519c731237a17a515663adbe56eb9b2cc91adb8b3306ead7ec3",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Sam moves to the garden.\nThe coin is in the garden.\nMaya moves to the garden.\nSam picks up the coin.\nSam moves to the kitchen.",
+          "story_id": "dbfa19e304231d1360a6c6c7a336daec6357df7758595c074c41679f3ca6e1e3",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "92c99e8793b9d529882764a14789aba8f584847263252891d7f37db7be819f4b",
+          "other": "Maya",
+          "pair_id": "11b5f9447c901c771be535c13276454cd128ae928425d3541d5f13a1c14e4c97",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the garden.\nSam moves to the garden.\nMaya moves to the garden.\nSam picks up the coin.\nSam moves to the kitchen.",
+          "story_id": "4425548c9fe21c2f6bd9dcc82bce039fd0fbbc4175f53cc6359c7af97bab3688",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Sam",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "ccf21ccbaf96a7aff293fb91fb50b06b7fb5c234678b2268c6510615a1f0d01f",
+          "other": "Maya",
+          "pair_id": "af8ee142551f80924a9eb80d17daa14500565ea2cb9dd09feb94c28e4d340b81",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Sam moves to the kitchen.\nThe cup is in the kitchen.\nMaya moves to the kitchen.\nSam picks up the cup.\nSam moves to the garden.",
+          "story_id": "c97e9cd2d181b9f3d567628bf7fba9c1b633d6d4eb9cae8ce6b31a0f7dedd262",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Sam",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            }
+          ],
+          "id": "30e3465a00b0e0ee0ac1c51b63a9f1a04bcb085c349932faa8dc3bb0291cb21b",
+          "other": "Maya",
+          "pair_id": "6d76e97ecb7e7d85f3f5f5c71411ee73a25ba3c7f4fee6d990426e5663cc42bc",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nSam moves to the kitchen.\nMaya moves to the kitchen.\nSam picks up the cup.\nSam moves to the garden.",
+          "story_id": "b082999bb15986883643ca27b4b67eb8ee60e67d5e27aa9284a98c44f591d557",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "21b96461c4e04a545ca0692d333a0b75477da7043c567c57a5bf6d9f21181043",
+          "other": "Maya",
+          "pair_id": "2773f85b05e6c0a471e739e6aeb16ab3d0b8fc2ceb75471110406faafc611938",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Sam moves to the garden.\nThe cup is in the garden.\nMaya moves to the garden.\nSam picks up the cup.\nSam moves to the kitchen.",
+          "story_id": "7fe04419d172d8f382983463403ecce469292ce6a2738b220038a1038406f805",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "94e9dc79104d5b8a85ed1afaa4b7378c927dc4a7d48dab5e9541d30bfca5fc03",
+          "other": "Maya",
+          "pair_id": "c6e9cc28d58bcb8d12491fe6a5daa6b04c017b9845ad994e89479cce10b994ae",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the garden.\nSam moves to the garden.\nMaya moves to the garden.\nSam picks up the cup.\nSam moves to the kitchen.",
+          "story_id": "58a45edb81c3077e0ae81d57bb596a4a797700747ff0082810f49019f4e460a2",
+          "variant": 1,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            }
+          ],
+          "id": "11a37489052d2d09a32e81c2e794832df0e2e76661fb5195ea7c1dc611f06acc",
+          "other": "Leo",
+          "pair_id": "4e8ebdb1874b4836306e02c5038833394684f7c307294fdc2e2f38126430f25b",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the key.\nLeo moves to the garden.",
+          "story_id": "433be9979cba65bc7fd2ac251d1a1b399ce2e5532e1b12641e32bcc10e8054a8",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            }
+          ],
+          "id": "38f32b50986c743ec2988c0b79942ea60dd540dd6598306e23ff084c76db1f7a",
+          "other": "Leo",
+          "pair_id": "49f096b0e2b552cdebc9a9bf4e09d5aed29edce22138f3bc0704b00d5cf8ecb2",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the book.\nLeo moves to the garden.",
+          "story_id": "8eb9d8c345c9cfc066b78205763ff598cd1f86f0da1435671c04d2bf7e4f0722",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            }
+          ],
+          "id": "4fdf2458bd5159105e8e42753167f912d42438534d9f92dc8b1b3783e2e7a57d",
+          "other": "Leo",
+          "pair_id": "c23544b6c1b9b8bd942daab74a3cd5972ec6ed4c8d8670ef8c85fbeb9bde7949",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the coin.\nLeo moves to the garden.",
+          "story_id": "86532c09c0b20127339c04785e01829d958d4615e8fa1f71782e0e1df450d8a6",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            }
+          ],
+          "id": "03fccb4f96451840a255c3022497cc3a3d596bf5c996e8ac1bb4326475632cee",
+          "other": "Leo",
+          "pair_id": "6a205f0a9b8214629841e28db108ad5803d4594c3e17b8ecbc1fea37e1bfdff3",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the cup.\nLeo moves to the garden.",
+          "story_id": "ca5a9b95ed68269db1aa6b58b53cdc5ddbad3b37e4f683e9c03e7fd7c3c5cb94",
+          "variant": 0,
+          "predicted": "garden"
+        }
+      ],
+      "memory": {
+        "mps_allocated_bytes": 0,
+        "mps_driver_bytes": 365264896
+      },
+      "checkpoint_sha256": "22da9366ce8700f8eb54ca5a05712e14d1e3fb8e13f60c352b139bf403174110",
+      "result_sha256": "c77562d5478e73a73ffabcf5d84f41bae1dc4e0dc5a89c75619018e8127a27a9",
+      "fit_result_sha256": "9f3b2df74f1df89a46e3b2d53e4e3fb2c2786f076f6d8765e1e91225d85ed9b3"
+    },
+    {
+      "training_run": "mini-world-train-20260925T103202Z-e246a0",
+      "fit_run": "mini-world-fit-20260925T103518Z-d8d445",
+      "config": {
+        "schema": 1,
+        "name": "carrier-curriculum-5000-seed43",
+        "seed": 43,
+        "data": "data/carrier-curriculum-v1",
+        "tokenizer": "data/reconstructed-v1/cache/tokenizer",
+        "tokenizer_sha256": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5",
+        "model": {
+          "sequence_len": 512,
+          "vocab_size": 8192,
+          "n_layer": 2,
+          "n_head": 2,
+          "n_kv_head": 2,
+          "n_embd": 128,
+          "window_pattern": "L"
+        },
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "max_new_tokens": 8,
+        "training_seconds": 300,
+        "max_steps": 5000,
+        "smoke_seconds": 60,
+        "smoke_steps": 200,
+        "smoke_examples_per_answer": 2,
+        "smoke_accuracy": 0.875,
+        "smoke_loss_ratio": 0.5,
+        "success": {
+          "heldout_roles": 0.95,
+          "heldout_order": 0.95,
+          "heldout_both": 0.95
+        }
+      },
+      "steps": 5000,
+      "training_seconds": 182.29691616701894,
+      "parameters": 3539012,
+      "supervised_tokens": 240002,
+      "final_probe_loss": 9.153020073426887e-05,
+      "dev_individual": {
+        "overall": {
+          "count": 672,
+          "correct": 626,
+          "accuracy": 0.9315476190476191,
+          "answer_counts": {
+            "kitchen": 224,
+            "garden": 224,
+            "hall": 224
+          }
+        },
+        "heldout_both": {
+          "count": 168,
+          "correct": 157,
+          "accuracy": 0.9345238095238095,
+          "answer_counts": {
+            "kitchen": 56,
+            "garden": 56,
+            "hall": 56
+          }
+        },
+        "heldout_order": {
+          "count": 336,
+          "correct": 304,
+          "accuracy": 0.9047619047619048,
+          "answer_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          }
+        },
+        "heldout_roles": {
+          "count": 168,
+          "correct": 165,
+          "accuracy": 0.9821428571428571,
+          "answer_counts": {
+            "kitchen": 56,
+            "garden": 56,
+            "hall": 56
+          }
+        }
+      },
+      "dev_pairs": {
+        "overall": {
+          "stories": 672,
+          "pairs": 336,
+          "correct": 626,
+          "both_correct": 290,
+          "pair_accuracy": 0.8630952380952381,
+          "changed_answer": 300,
+          "answer_counts": {
+            "kitchen": 224,
+            "garden": 224,
+            "hall": 224
+          },
+          "prediction_counts": {
+            "kitchen": 237,
+            "garden": 218,
+            "hall": 217
+          }
+        },
+        "heldout_both": {
+          "stories": 168,
+          "pairs": 84,
+          "correct": 157,
+          "both_correct": 73,
+          "pair_accuracy": 0.8690476190476191,
+          "changed_answer": 77,
+          "answer_counts": {
+            "kitchen": 56,
+            "garden": 56,
+            "hall": 56
+          },
+          "prediction_counts": {
+            "kitchen": 59,
+            "garden": 56,
+            "hall": 53
+          }
+        },
+        "heldout_order": {
+          "stories": 336,
+          "pairs": 168,
+          "correct": 304,
+          "both_correct": 136,
+          "pair_accuracy": 0.8095238095238095,
+          "changed_answer": 139,
+          "answer_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          },
+          "prediction_counts": {
+            "kitchen": 125,
+            "garden": 106,
+            "hall": 105
+          }
+        },
+        "heldout_roles": {
+          "stories": 168,
+          "pairs": 84,
+          "correct": 165,
+          "both_correct": 81,
+          "pair_accuracy": 0.9642857142857143,
+          "changed_answer": 84,
+          "answer_counts": {
+            "kitchen": 56,
+            "garden": 56,
+            "hall": 56
+          },
+          "prediction_counts": {
+            "kitchen": 53,
+            "garden": 56,
+            "hall": 59
+          }
+        }
+      },
+      "training_fit": {
+        "overall": {
+          "stories": 336,
+          "pairs": 168,
+          "correct": 336,
+          "both_correct": 168,
+          "pair_accuracy": 1.0,
+          "changed_answer": 168,
+          "answer_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          },
+          "prediction_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          }
+        },
+        "carrier_move": {
+          "stories": 336,
+          "pairs": 168,
+          "correct": 336,
+          "both_correct": 168,
+          "pair_accuracy": 1.0,
+          "changed_answer": 168,
+          "answer_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          },
+          "prediction_counts": {
+            "kitchen": 112,
+            "garden": 112,
+            "hall": 112
+          }
+        }
+      },
+      "gates": {
+        "training_pairs": true,
+        "heldout_roles": true,
+        "heldout_order": false,
+        "heldout_both": false
+      },
+      "stage_passed": false,
+      "changes_from_seed42": {
+        "heldout_roles": {
+          "fixed": 20,
+          "regressed": 3
+        },
+        "heldout_order": {
+          "fixed": 18,
+          "regressed": 15
+        },
+        "heldout_both": {
+          "fixed": 12,
+          "regressed": 8
+        }
+      },
+      "role_scores": {
+        "heldout_roles:Maya/Leo": {
+          "correct": 33,
+          "count": 36
+        },
+        "heldout_both:Maya/Leo": {
+          "correct": 30,
+          "count": 36
+        },
+        "heldout_order:Maya/Nora": {
+          "correct": 30,
+          "count": 36
+        },
+        "heldout_order:Maya/Sam": {
+          "correct": 30,
+          "count": 36
+        },
+        "heldout_order:Leo/Maya": {
+          "correct": 36,
+          "count": 36
+        },
+        "heldout_roles:Leo/Nora": {
+          "correct": 36,
+          "count": 36
+        },
+        "heldout_both:Leo/Nora": {
+          "correct": 36,
+          "count": 36
+        },
+        "heldout_order:Leo/Sam": {
+          "correct": 36,
+          "count": 36
+        },
+        "heldout_order:Nora/Maya": {
+          "correct": 40,
+          "count": 48
+        },
+        "heldout_order:Nora/Leo": {
+          "correct": 44,
+          "count": 48
+        },
+        "heldout_roles:Nora/Sam": {
+          "correct": 48,
+          "count": 48
+        },
+        "heldout_both:Nora/Sam": {
+          "correct": 44,
+          "count": 48
+        },
+        "heldout_roles:Sam/Maya": {
+          "correct": 48,
+          "count": 48
+        },
+        "heldout_both:Sam/Maya": {
+          "correct": 47,
+          "count": 48
+        },
+        "heldout_order:Sam/Leo": {
+          "correct": 40,
+          "count": 48
+        },
+        "heldout_order:Sam/Nora": {
+          "correct": 48,
+          "count": 48
+        }
+      },
+      "dev_errors": [
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "2e091ca1cbd9323726e10eda7e88cc2b43ec5a92748dbeca1d45f9dc2142b663",
+          "other": "Leo",
+          "pair_id": "a84b2a06da8a6a551f974476517cde6b2f97b6f58d713cd7680d19a7c956b40d",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nMaya moves to the kitchen.\nLeo moves to the kitchen.\nMaya picks up the key.\nMaya moves to the hall.",
+          "story_id": "3798edf68bd384d965ad82fe8de6bb7c1e6cc211049726c5a8848f5d0fbe6b12",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Maya",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "deee1c4d3fb8f316b64f200d309309a328f67497e31087a5d50398312f78169d",
+          "other": "Leo",
+          "pair_id": "f7d182f75054850ed3b5c0421b8dc095a76b6c71d04a08b8f94756927a0e0202",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Maya moves to the garden.\nThe key is in the garden.\nLeo moves to the garden.\nMaya picks up the key.\nMaya moves to the kitchen.",
+          "story_id": "edc319d4f7a8b710c5979cc84fc2beb5478c85434217151ab9a46f44b9e89253",
+          "variant": 1,
+          "predicted": "hall"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Maya",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "2965abc25b49b1139378e65cf0f6f66ed20f46404e0881f876574014d7097fad",
+          "other": "Leo",
+          "pair_id": "8f366e02de26796f051ee8a42a28e6676d93a0b7cdc0ed0ab529c6b2b8aa1433",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the garden.\nMaya moves to the garden.\nLeo moves to the garden.\nMaya picks up the key.\nMaya moves to the kitchen.",
+          "story_id": "612e84e95bfe7f65ce00d1beb7ca034ae7909d4a5b4dafb7a307114e3e9a9d67",
+          "variant": 1,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "bcda755102de20841f1c49f777101ae8048cdccdb674f306d12b5506d2934baf",
+          "other": "Leo",
+          "pair_id": "694726cb5155829c4bf7162ed37703acceaab83f83d0ad931fca3adf0c75f1ca",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nMaya moves to the kitchen.\nLeo moves to the kitchen.\nMaya picks up the coin.\nMaya moves to the hall.",
+          "story_id": "7445315aa2bfab9da3d1a35b3f7991a8dd63f653fbad004c9bb895414749685e",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Maya",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "2152643c03f39128246e1f78dd2bd4977bf2e8a13f9415c7b8c1986484b9c572",
+          "other": "Leo",
+          "pair_id": "adeedf8e8ee12a9f78a78d85bdcb68e888b15aae9ce27dca35ae560fb26c0f88",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Maya moves to the garden.\nThe coin is in the garden.\nLeo moves to the garden.\nMaya picks up the coin.\nMaya moves to the kitchen.",
+          "story_id": "1d0ef487f328c2904d1dfca07e589683935cb382a0baa6623e1e331aaf4f1ac1",
+          "variant": 1,
+          "predicted": "hall"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Maya",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "860971debeedd5f13bb9745cdabe572a17ad4fc94597ff1d41f703b6bb565839",
+          "other": "Leo",
+          "pair_id": "7daf2c484fd22f99f386913c23e7a49ddc89f8f7775db21e18a66a0c76dff860",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the garden.\nMaya moves to the garden.\nLeo moves to the garden.\nMaya picks up the coin.\nMaya moves to the kitchen.",
+          "story_id": "8817ffa77de808a94887f03774c2d25a21afc3f8de0a12942896eb83b96a0396",
+          "variant": 1,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "e5545f98511eb3b7b47b185f41ec33c539483ec90caed7f6751d84c8d24b45dc",
+          "other": "Leo",
+          "pair_id": "4f3f6a42c9497f24504a6d11da1914cda42c0b12d19248b266aab198c809c81d",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nMaya moves to the kitchen.\nLeo moves to the kitchen.\nMaya picks up the cup.\nMaya moves to the hall.",
+          "story_id": "7b3ef6068364983c86ac141d40819df83c75b86ce626234e78770535af3c2c0c",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Maya",
+          "category": "heldout_roles",
+          "events": [
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "199fc89da44f74e1ccc65132e91fb83ed4ed880d9154b2e818fca86206d3dde4",
+          "other": "Leo",
+          "pair_id": "4c0baa289504314e9c96c4a910fdd57c0c21367b729de751d3d5fcc0effe2575",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "move_first",
+          "split": "dev",
+          "story": "Maya moves to the garden.\nThe cup is in the garden.\nLeo moves to the garden.\nMaya picks up the cup.\nMaya moves to the kitchen.",
+          "story_id": "bcc9abc245e8d44453c91f08158d138323bb8fa44af4e80d9e0f39c7577e3723",
+          "variant": 1,
+          "predicted": "hall"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Maya",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            }
+          ],
+          "id": "da95a1f5ff314371ebb62121adef999898405007b1803240da6a55ac98e693da",
+          "other": "Leo",
+          "pair_id": "53d60538c5775e15f2a9165f2c97866612380abd173ea67ba4a2fe0b0181a912",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the garden.\nMaya moves to the garden.\nLeo moves to the garden.\nMaya picks up the cup.\nMaya moves to the kitchen.",
+          "story_id": "7bdc310f0cc0d08d27373640f7deaa3a083dd1ef43f6333e64279aae6a16aa00",
+          "variant": 1,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "9ae8ab4be026c4ca1909b8ef2c76bbcb0d1359b1c52338c70c61b0ceb764b4ba",
+          "other": "Nora",
+          "pair_id": "bde29f5670d06b0b70ad72f18a64174b32d9e0992e3e6339adebc6314946c17c",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nMaya moves to the kitchen.\nNora moves to the kitchen.\nMaya picks up the key.\nMaya moves to the hall.",
+          "story_id": "d84d33f92d4104d508ad10374688e701ac03ef6cc572d3ef678b57b2b8e793fd",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "620c84dcdab65a932553a9929f493c1404da899ec02a41b46ae76d5d254ac3af",
+          "other": "Nora",
+          "pair_id": "c1b69901f59da47c33ee2c9b8933b0338d9043ba566778d286319360491d533d",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the garden.\nMaya moves to the garden.\nNora moves to the garden.\nMaya picks up the key.\nNora moves to the kitchen.",
+          "story_id": "3c222f711ba5890670c0ec910c35a2aae2d3fc254ae3b3a43789e18b922a0a10",
+          "variant": 0,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "bee8be11d4e78963fd2ee941d93612d3f84d697e0c083468a18fb926b5300211",
+          "other": "Nora",
+          "pair_id": "6e846bc2106f6ae4af7f720a5a8fe8273b402ad80a5554e65d0550eb7c62438a",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nMaya moves to the kitchen.\nNora moves to the kitchen.\nMaya picks up the coin.\nMaya moves to the hall.",
+          "story_id": "f1e69bfd1b5588bf7fe2b97de92a04a6f5fabf69c3cbc8c30913b9112e1ba2f2",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "c98a8f2ff7a38e6c0ddeef63c2377abd05eca406e61197ee352be01719112704",
+          "other": "Nora",
+          "pair_id": "a29a79d820c2c3373c7961efe33150bf2c5a0f0c0f221674f4f5bfdc55df0183",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the garden.\nMaya moves to the garden.\nNora moves to the garden.\nMaya picks up the coin.\nNora moves to the kitchen.",
+          "story_id": "4c2a4a2e23c060955dc0b4eb412afd5fefe3fffb521ac8525587c2bdfe6088af",
+          "variant": 0,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "1dfd265cc211909bfda2de184eb5aa90a4258b8646239590ae9c57dd19ed774f",
+          "other": "Nora",
+          "pair_id": "fe3684c703fc8e5a37a463e35df9e4f6d2b68e89302981c35443507f4cf4fa2c",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nMaya moves to the kitchen.\nNora moves to the kitchen.\nMaya picks up the cup.\nMaya moves to the hall.",
+          "story_id": "1aa2303bdb16d0c1001fd896285e0f4c62d32cb557bd355fde64c22aeae07dde",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            }
+          ],
+          "id": "9f1e14671fbc2b93d56a5b1a06136a5c598d5d6c88664136db7b734a28655430",
+          "other": "Nora",
+          "pair_id": "2a1b7faf8155e71c62c937c681c9883ea89a9824a146b80af9253a2d510d2bba",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the garden.\nMaya moves to the garden.\nNora moves to the garden.\nMaya picks up the cup.\nNora moves to the kitchen.",
+          "story_id": "6a8c5fccc8be29df24e98ded7cd2cd78d89f632e0426201e0e40443f2e04a5f2",
+          "variant": 0,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "2a29b9c0b7185906c492485a4c7ab314b3b659e69dbfaf0bbf2f84ca97997999",
+          "other": "Sam",
+          "pair_id": "97ba4b56968fd6d9ea9a22cfba51fce6efb95e0146cb86bf5b2b6e91ef235170",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nMaya moves to the kitchen.\nSam moves to the kitchen.\nMaya picks up the key.\nMaya moves to the hall.",
+          "story_id": "e8ffe7502a8da74d46fe82993f3c8c074cc73207d4c78a985ca4daaac6c3deb5",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "2f5463214a144c29ff417c92dfe2c5e0fca66817cb8f478d75515f7801982611",
+          "other": "Sam",
+          "pair_id": "bd1e4c5489e9670f71721f246bdbc7b3c28e41744db333426fb2cdcf25c066a9",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the garden.\nMaya moves to the garden.\nSam moves to the garden.\nMaya picks up the key.\nSam moves to the kitchen.",
+          "story_id": "f3e8187710dba5a32e5493cffff2589c02209285a7402e1f9c7a171b8a1cce46",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "6cb484168454a9c02a8b8273f512a9a923543988a12818e026fd45a0fdfd49c3",
+          "other": "Sam",
+          "pair_id": "1d6ae268bdb608ec2a015a744e3ffa3fadeac38dcfd2ad73aa772d4f1f80180d",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nMaya moves to the kitchen.\nSam moves to the kitchen.\nMaya picks up the coin.\nMaya moves to the hall.",
+          "story_id": "fd6ceed355980c2aacd14b18a736a001b13ee0663131542997deb013df41750c",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "a1261f783cc10e981be1b8e24acbce384c25404d71803dfb010ff327625236dc",
+          "other": "Sam",
+          "pair_id": "611e61223a5a803bc5207b563e4bf3f39dd62cf0db80bfcce3d8b302453c3ecd",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the garden.\nMaya moves to the garden.\nSam moves to the garden.\nMaya picks up the coin.\nSam moves to the kitchen.",
+          "story_id": "9929ca85625a596152efe56ff9447e769853be0945bd1abeb13683653d9b79e5",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "hall"
+            }
+          ],
+          "id": "2ee5c3b2b3e24958694885b7355dbba93d51f97322aa5a7f3e9ec41984f14dfe",
+          "other": "Sam",
+          "pair_id": "c5843614f0e8eeaf593f4e061549495d94c64acf262d2fee4477807dc560019f",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nMaya moves to the kitchen.\nSam moves to the kitchen.\nMaya picks up the cup.\nMaya moves to the hall.",
+          "story_id": "821fdfaf761ae8c40727bae7179a6a6333faac5be37fdefe2c011b711ccf495c",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Maya",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "garden"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Maya",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            }
+          ],
+          "id": "4006486cfb2a2983e2ec63bf063006dffb130c8b990090ecd32b3fe442873912",
+          "other": "Sam",
+          "pair_id": "c316103024c9df8b93d9bd7d94ed0b57815b33777a7388b6772080cf1d5b67b0",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the garden.\nMaya moves to the garden.\nSam moves to the garden.\nMaya picks up the cup.\nSam moves to the kitchen.",
+          "story_id": "35ed5f5a847da88c90f981706a7c70060f04413616e3dedbd62a9fdccac67bee",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            }
+          ],
+          "id": "9f5924054f64030fc33342fcb212b365b4c066d415260cc353de0f8a2f95df51",
+          "other": "Maya",
+          "pair_id": "6bc17735bb97f177f6767c649579ad83875ebc9713bb18b215ddfb8e2fa33e17",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the key.\nNora moves to the garden.",
+          "story_id": "5f05b5ed734a155ca098f805cc8ff14c1b05ed36fcb6ebda2c3b3fe3453d16e1",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "3756dcf51ecacc25b2473564f237fbb8089733619c54d91d85fbae4d1aef2a40",
+          "other": "Maya",
+          "pair_id": "d9d4f69e502cd8686a0a6b02893754bad989708a18aa5319dc92425bc8d5b513",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the key.\nNora moves to the hall.",
+          "story_id": "04a12a309ae0637c85e3cdf31c5aa3ab0a17312783de956324bba834f51653cf",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            }
+          ],
+          "id": "8ed7bc377ff4847e425d86603c95703288c0cf9e5c8720d8e4c65b6c60d97439",
+          "other": "Maya",
+          "pair_id": "66d56cd382b5b8647ac07b316215c2780a47591d7fe00e4e18a24d2b99a5516e",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the book.\nNora moves to the garden.",
+          "story_id": "9826d50e5eadf9f00265e86d960d48c6e95e6891160c159c61d161b9b65d763c",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "dda5c46208478eb91a8baf08153bfc8ead1ea28277d4dfa004052865ed14143c",
+          "other": "Maya",
+          "pair_id": "87a496718b9242a8b41d63214f837a85de0f6345c15ba4dcb0389fec5fd19582",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the book.\nNora moves to the hall.",
+          "story_id": "7c8cf13c813fbabaa4db696471933e39d56097d8dc9e6fa1fad922eb5b02437d",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            }
+          ],
+          "id": "fd6c78cfbce87c017aec93f2ef36a471dbf323848e7b5d01fba410737d5927b3",
+          "other": "Maya",
+          "pair_id": "83dd5a7368e70c5c2fb9719a1c386aebfee195178fae910159bbfdc764f3533d",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the coin.\nNora moves to the garden.",
+          "story_id": "6646193ce5a0504587b6853a7f42ed30303bc0a17fe67df268d1db794e3ae5c7",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "771dffea4ae3ab8e56d4c7cdc8c17f2474a54add1fa639c89c37d95aea58224d",
+          "other": "Maya",
+          "pair_id": "02f8347b66b1e37a789a64588bc654c5deaec715cdc6731fe82eb30d5f91bed3",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the coin.\nNora moves to the hall.",
+          "story_id": "4759709067e7a75e12f1c2eccfacf6fc206beca5a1138f2876ad0976cefbac50",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "garden",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "garden"
+            }
+          ],
+          "id": "84602ecc71b51ba94595431f2e0a9823fd9c064b1cde8e2a99b6ea267c56a795",
+          "other": "Maya",
+          "pair_id": "2726c894a54d92a50df14be3de9265a30601cdb43286650a2d3b58101fd42aa6",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the cup.\nNora moves to the garden.",
+          "story_id": "4f54ff1275a20eee4da4443a23a29caa513089db9407f7af270eadc30c85ee89",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "b0f16719ce0626e8a040379130521aeae0203ae1d4714b77468973fede4577ed",
+          "other": "Maya",
+          "pair_id": "dd585cd6c7be81cfe4c5154f00082053ed078832b504d7a952a115cc4f490c75",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nNora moves to the kitchen.\nMaya moves to the kitchen.\nNora picks up the cup.\nNora moves to the hall.",
+          "story_id": "33bbea6686adf4daf323a2d51e8d297fa29b9ad1a6964391e187286c2e14cb9a",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "888f627bc239886906dd8316232dbf97159feb3ee43e0082a50e1889dc08da06",
+          "other": "Leo",
+          "pair_id": "d9b4cbf2fe63811578c42ff5dad340910d3cb7623a57f6434fad94dae522cee9",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nNora moves to the kitchen.\nLeo moves to the kitchen.\nNora picks up the key.\nNora moves to the hall.",
+          "story_id": "4777d4d7f66d99a1735df9eade02819743d4f85cfecd0ccbf507ae8d42cfb923",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "50708280dac27e1055fd32e4ea50378a18f3004ef6cfe680b0f4318fdc1a8db5",
+          "other": "Leo",
+          "pair_id": "0a635450c6e028a5a1f92259633e8fd7748f201c0424e0a5c08187f0c310d132",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the kitchen.\nNora moves to the kitchen.\nLeo moves to the kitchen.\nNora picks up the book.\nNora moves to the hall.",
+          "story_id": "f8a6ae3b29c075d34a5d43edbc048389b63f2a3918eb79e6015fac615d17ac3d",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "a381351bfe94b472467f392e02e655f24fdb0239c9e2ad55ceb208fc46a58b9e",
+          "other": "Leo",
+          "pair_id": "d557faa21dccfded6a045485d317f8c3f2b386a43d6a9fbd088d62f660ecc12c",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nNora moves to the kitchen.\nLeo moves to the kitchen.\nNora picks up the coin.\nNora moves to the hall.",
+          "story_id": "ba38ee89c83bc796f96f813be685c9b04ba0ebcd3e6fee416a84c47dde97508a",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "6ed249c0b291682f45877fbea3a89ec8acd177b26a314e0325dd2918a377ab57",
+          "other": "Leo",
+          "pair_id": "d8eec92f54d8685db447895d1018d89f459e6602cb19d7590095aad99ce7a335",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nNora moves to the kitchen.\nLeo moves to the kitchen.\nNora picks up the cup.\nNora moves to the hall.",
+          "story_id": "4dbd8ddf836cfbd0a8837375fc89550c54a0b3a6ae84e393fa7cae923e1d3b04",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "9a707e83ca0654db2054e6cd45144dc5c12907af3aa3c35ec69f5291dbe5a84e",
+          "other": "Sam",
+          "pair_id": "10d35b700178c492fbb461c72f97ad55433846b6422bb658ea0fc98f88c57cf2",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nNora moves to the kitchen.\nSam moves to the kitchen.\nNora picks up the key.\nNora moves to the hall.",
+          "story_id": "9e4e04898af55c142b95fdfc3b377344abeffd0f11887ff59ece6c8459905771",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "36e8b91d30d457afe2debb43a1ec0b9abaf6c382561cb8ee09117de30f097d79",
+          "other": "Sam",
+          "pair_id": "f71742b941b0a1694fcc98dd214b3366f5cd068c25d292e5f644e2c620163870",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the kitchen.\nNora moves to the kitchen.\nSam moves to the kitchen.\nNora picks up the book.\nNora moves to the hall.",
+          "story_id": "ab6dd54bfc5bd49fa1ed6b38f0aa987d8e8b9034061aef329b65505d92b89270",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "df32c99d75fa0488f926f948cfee6c3990127c9443ba6744ebfc1cb79d87d229",
+          "other": "Sam",
+          "pair_id": "997a42f81b11787da19b140c87b5398aeef1b5e2bc79b190fae8eae0ae05b606",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nNora moves to the kitchen.\nSam moves to the kitchen.\nNora picks up the coin.\nNora moves to the hall.",
+          "story_id": "b97561017d9d5423b52efee70b209901825504902f1c82c15f0f7d6046bce0fa",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "hall",
+          "carrier": "Nora",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Nora",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Nora",
+              "target": "hall"
+            }
+          ],
+          "id": "771b6bfad2bb35030af972e7a9caca96ddc14536a9d59cee68e1daafeca555de",
+          "other": "Sam",
+          "pair_id": "f7a867660eb67695e9f160d100a6c0c75c9a1aad966a62ae8a4cec980c6dd89c",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nNora moves to the kitchen.\nSam moves to the kitchen.\nNora picks up the cup.\nNora moves to the hall.",
+          "story_id": "5efb9293a2b4b75f08dfdd2ba1f6b55336e4f52a48a15e44b8636571bef3acdf",
+          "variant": 1,
+          "predicted": "kitchen"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_both",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Maya",
+              "target": "garden"
+            }
+          ],
+          "id": "0d8371a923c226c7d0523d189dd80fa39411c2884beb8229804c77fdd13f7d13",
+          "other": "Maya",
+          "pair_id": "fcdf0f2f5386ecc8d1975ad59c9d81850e529d2aad9347f2f32080713b72e0db",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the kitchen.\nSam moves to the kitchen.\nMaya moves to the kitchen.\nSam picks up the book.\nMaya moves to the garden.",
+          "story_id": "dabd120084d3240b015f912f88055c7fe38b83bf1489b1a49575e851c681e3c6",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            }
+          ],
+          "id": "11a37489052d2d09a32e81c2e794832df0e2e76661fb5195ea7c1dc611f06acc",
+          "other": "Leo",
+          "pair_id": "4e8ebdb1874b4836306e02c5038833394684f7c307294fdc2e2f38126430f25b",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the key.\nLeo moves to the garden.",
+          "story_id": "433be9979cba65bc7fd2ac251d1a1b399ce2e5532e1b12641e32bcc10e8054a8",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "key",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "key"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "hall"
+            }
+          ],
+          "id": "fb8167c40ea97f484444bb38576396b213080a149ce8a1537269e4db992db04c",
+          "other": "Leo",
+          "pair_id": "3e266360e74f24d8a4215339fd5939b0fae138033365e78b433167783c6b0470",
+          "query_object": "key",
+          "question": "Where is the key?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The key is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the key.\nLeo moves to the hall.",
+          "story_id": "7cc11d7649c5afd678e70ee212f9540e01095141c1d42bfc30a1e9884e6a262b",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            }
+          ],
+          "id": "38f32b50986c743ec2988c0b79942ea60dd540dd6598306e23ff084c76db1f7a",
+          "other": "Leo",
+          "pair_id": "49f096b0e2b552cdebc9a9bf4e09d5aed29edce22138f3bc0704b00d5cf8ecb2",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the book.\nLeo moves to the garden.",
+          "story_id": "8eb9d8c345c9cfc066b78205763ff598cd1f86f0da1435671c04d2bf7e4f0722",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "book",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "book"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "hall"
+            }
+          ],
+          "id": "f4f39e33e2f042468a8f60ff33b3290ac2a4c1eeb616e8a579b8a18e15113c38",
+          "other": "Leo",
+          "pair_id": "c2ff7d65592bfa8a6c35a1b2a960226e4f620935589ce1a2844eba7cb72532a8",
+          "query_object": "book",
+          "question": "Where is the book?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The book is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the book.\nLeo moves to the hall.",
+          "story_id": "f7c0d36e985d7cb818c803d3081df86f0d5b8783cef8b9924970723e7340711b",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            }
+          ],
+          "id": "4fdf2458bd5159105e8e42753167f912d42438534d9f92dc8b1b3783e2e7a57d",
+          "other": "Leo",
+          "pair_id": "c23544b6c1b9b8bd942daab74a3cd5972ec6ed4c8d8670ef8c85fbeb9bde7949",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the coin.\nLeo moves to the garden.",
+          "story_id": "86532c09c0b20127339c04785e01829d958d4615e8fa1f71782e0e1df450d8a6",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "coin",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "coin"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "hall"
+            }
+          ],
+          "id": "4021ea203136bfc218af594ae50c0e33ddf17c171c772805c929aed54379dfa3",
+          "other": "Leo",
+          "pair_id": "25f46ee4b39a54357c50cfa234c30c9500b2fc1a04643bc6b9d12f6ce9ac0dbd",
+          "query_object": "coin",
+          "question": "Where is the coin?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The coin is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the coin.\nLeo moves to the hall.",
+          "story_id": "ac666b4c704deb04dd22016e61d87bae9190ad0675c0ba4ce89f9ab9261ce50c",
+          "variant": 0,
+          "predicted": "hall"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "garden"
+            }
+          ],
+          "id": "03fccb4f96451840a255c3022497cc3a3d596bf5c996e8ac1bb4326475632cee",
+          "other": "Leo",
+          "pair_id": "6a205f0a9b8214629841e28db108ad5803d4594c3e17b8ecbc1fea37e1bfdff3",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the cup.\nLeo moves to the garden.",
+          "story_id": "ca5a9b95ed68269db1aa6b58b53cdc5ddbad3b37e4f683e9c03e7fd7c3c5cb94",
+          "variant": 0,
+          "predicted": "garden"
+        },
+        {
+          "answer": "kitchen",
+          "carrier": "Sam",
+          "category": "heldout_order",
+          "events": [
+            {
+              "action": "place",
+              "subject": "cup",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Sam",
+              "target": "kitchen"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "kitchen"
+            },
+            {
+              "action": "pick_up",
+              "subject": "Sam",
+              "target": "cup"
+            },
+            {
+              "action": "move",
+              "subject": "Leo",
+              "target": "hall"
+            }
+          ],
+          "id": "00824adfa619efaab5413142a7bb92740124ca59d2819b620f3ca372e16af8b0",
+          "other": "Leo",
+          "pair_id": "d6d06bfd9fed09730f97e6f533617bc18757731856a7758676ca7ec0fbf83604",
+          "query_object": "cup",
+          "question": "Where is the cup?",
+          "setup_order": "place_first",
+          "split": "dev",
+          "story": "The cup is in the kitchen.\nSam moves to the kitchen.\nLeo moves to the kitchen.\nSam picks up the cup.\nLeo moves to the hall.",
+          "story_id": "7c8a88335b1dfce94cc593245029bb57d3e37049968f82dff772695d522a4b8c",
+          "variant": 0,
+          "predicted": "hall"
+        }
+      ],
+      "memory": {
+        "mps_allocated_bytes": 0,
+        "mps_driver_bytes": 365264896
+      },
+      "checkpoint_sha256": "10b1ea645a23917b9fe878ccabedb90c868d4401c741eb68151abdf363c29e45",
+      "result_sha256": "bcdd7a2dbd73a57755af3eaeef50415758cb6213cedfe314ed7f1d7dd2c02550",
+      "fit_result_sha256": "9f3b2df74f1df89a46e3b2d53e4e3fb2c2786f076f6d8765e1e91225d85ed9b3"
+    }
+  ],
+  "error_overlap": {
+    "heldout_roles": {
+      "shared_error_ids": [],
+      "seed42_only_error_ids": [
+        "0a6e35675f4a6a800e84ca98bb186ba14f74a5d15cfe79ac5c87daa56ea1c58c",
+        "0f3aae59fb33b5d47667358eed15807a15abdd67cf59a1ce77c87d1c3750b196",
+        "1038d86b43f734493de30a4052367e8943a67057e5c1b34e85885d182484dc1b",
+        "12cc12a5f28c27dbf7cb893ab369b606e6cd302d0f1177cf067d663315a5ae41",
+        "21b96461c4e04a545ca0692d333a0b75477da7043c567c57a5bf6d9f21181043",
+        "485f5bf166643ae20de75eb2051750ff92a1d2f515f8ed62db5a0a8e29399773",
+        "5500fd34b04c49c2bf2c6c6e55fd8f3bc2904d7093c3136835f9559d05ca05e8",
+        "58bd0e548358e6e61658fc17a75abec3cd74a6ba221ce322917b30ab837cbf8c",
+        "5ee69181605d6e4a3a28a34e1bc80b1b50f40fd6637724ade0259af07b14f2b4",
+        "6f25264ad14941b9dac3cfecb1101592b2eefe8da17c7c7d11e9d51cc8814905",
+        "6f8fc2805bb3790231b5ac70f6ca84c6eaecdd729beb17f82e3b0f347882a755",
+        "84b8ed53807e52c47c9435e3da91b236907ece0dce040c07f6185cd8fb9fdd16",
+        "8da6843239b45e46bba28b80a442e940c2ffcb53cd929c0a762b05faa5105ce5",
+        "903d8e8a99a5deb406130daa15e6d542a66461bb52ecd59d6da1b7b2c77b7b93",
+        "ae494974373795d43b21e035fcaa75199775d4c6018b667ad9e4d45178083ebd",
+        "c6409abb4d548084b06e77ed47b494cb309c00766f56c653b5cbdcf12a4cee06",
+        "ccf21ccbaf96a7aff293fb91fb50b06b7fb5c234678b2268c6510615a1f0d01f",
+        "ef82ca9387037f275be9b4b6d8aad354dda52346beb0c942cd7c6400622bb518",
+        "efefa528e6c5bd76b36c22c0225857adaf8d9fac7e1a8f90010cb014922e33af",
+        "f90c059a90338064aca75786c057a04d6df54743fbb2eb96c3ee219bfd105b80"
+      ],
+      "seed43_only_error_ids": [
+        "199fc89da44f74e1ccc65132e91fb83ed4ed880d9154b2e818fca86206d3dde4",
+        "2152643c03f39128246e1f78dd2bd4977bf2e8a13f9415c7b8c1986484b9c572",
+        "deee1c4d3fb8f316b64f200d309309a328f67497e31087a5d50398312f78169d"
+      ]
+    },
+    "heldout_order": {
+      "shared_error_ids": [
+        "03fccb4f96451840a255c3022497cc3a3d596bf5c996e8ac1bb4326475632cee",
+        "11a37489052d2d09a32e81c2e794832df0e2e76661fb5195ea7c1dc611f06acc",
+        "1dfd265cc211909bfda2de184eb5aa90a4258b8646239590ae9c57dd19ed774f",
+        "2a29b9c0b7185906c492485a4c7ab314b3b659e69dbfaf0bbf2f84ca97997999",
+        "2ee5c3b2b3e24958694885b7355dbba93d51f97322aa5a7f3e9ec41984f14dfe",
+        "38f32b50986c743ec2988c0b79942ea60dd540dd6598306e23ff084c76db1f7a",
+        "4fdf2458bd5159105e8e42753167f912d42438534d9f92dc8b1b3783e2e7a57d",
+        "620c84dcdab65a932553a9929f493c1404da899ec02a41b46ae76d5d254ac3af",
+        "6cb484168454a9c02a8b8273f512a9a923543988a12818e026fd45a0fdfd49c3",
+        "84602ecc71b51ba94595431f2e0a9823fd9c064b1cde8e2a99b6ea267c56a795",
+        "8ed7bc377ff4847e425d86603c95703288c0cf9e5c8720d8e4c65b6c60d97439",
+        "9ae8ab4be026c4ca1909b8ef2c76bbcb0d1359b1c52338c70c61b0ceb764b4ba",
+        "9f1e14671fbc2b93d56a5b1a06136a5c598d5d6c88664136db7b734a28655430",
+        "9f5924054f64030fc33342fcb212b365b4c066d415260cc353de0f8a2f95df51",
+        "bee8be11d4e78963fd2ee941d93612d3f84d697e0c083468a18fb926b5300211",
+        "c98a8f2ff7a38e6c0ddeef63c2377abd05eca406e61197ee352be01719112704",
+        "fd6c78cfbce87c017aec93f2ef36a471dbf323848e7b5d01fba410737d5927b3"
+      ],
+      "seed42_only_error_ids": [
+        "040fd261d09752ab60a092b6dde932a00629bb2da497a28363fe164e4b5a3994",
+        "07c3d1338d85cd6b2d0e6d2cb761ec6b7ce7878fe4b1bfce7e1477aa238642f2",
+        "332f8781f5b71b2ae9c311e7e18e66b32fae9b4f2b616b1d4781d10c765858f0",
+        "3e4bdcf196661c513baf8d16b2285c3ea194d9db1920bcbdaf058fb0d23ef315",
+        "512c4b0bd3c9eba7cf57e1270be12e2932a520459f997fc1bbb63e8100313e24",
+        "5f749ec7593720e44d35997d0560bc7256eab4e784e472f92ad888dda6389bbc",
+        "6740647c090f9d48214f09e8cabd1cdcfe38b8f5e1dfffb690c224b0cf9f4a39",
+        "7d0460257b01756958c0be8aa5bd3e3b95b8f5db65c441ee3e9de087a9a626c8",
+        "81dd47a7e445c57d1e5cdd3c073e79680eca7c0afc1ff3c2d31e13de6037d941",
+        "9e6e65fc5e8c222afe9a5009ae39cec660bdd006342a67c5da77ad586f58cd3c",
+        "ab079785d68f7fbc36df26c0550eb26cf454eb03b91d82e65b04485ea45a3e61",
+        "af0e07c857b927c72915b8f08bbda8c5929549a07051f1772a6881c9268c0411",
+        "b1389fb820564fd288e5a6503aba6354b30dceb2d748976912c6e8ea588e7217",
+        "cdfe819e4009040e6adc3a6252f3e2e83e177b777c55cb3d1424f91473964f3b",
+        "d53160d02ffc1951968908af6728275ba85561498a23e307bd6959f2c6eae1ea",
+        "df48960c6b966f8633668bdbb4549ab8ff9fa435612404ba483460fdbdafca4b",
+        "f23eb94b120c8c6aa51e792be5dca0903f7633e2d671010a2ef90299d4103ed3",
+        "f7f7510d255cd2410b87a5d7aea245da5795c66b50f8f99047a941ac7de2b1ff"
+      ],
+      "seed43_only_error_ids": [
+        "00824adfa619efaab5413142a7bb92740124ca59d2819b620f3ca372e16af8b0",
+        "2f5463214a144c29ff417c92dfe2c5e0fca66817cb8f478d75515f7801982611",
+        "3756dcf51ecacc25b2473564f237fbb8089733619c54d91d85fbae4d1aef2a40",
+        "4006486cfb2a2983e2ec63bf063006dffb130c8b990090ecd32b3fe442873912",
+        "4021ea203136bfc218af594ae50c0e33ddf17c171c772805c929aed54379dfa3",
+        "50708280dac27e1055fd32e4ea50378a18f3004ef6cfe680b0f4318fdc1a8db5",
+        "6ed249c0b291682f45877fbea3a89ec8acd177b26a314e0325dd2918a377ab57",
+        "771dffea4ae3ab8e56d4c7cdc8c17f2474a54add1fa639c89c37d95aea58224d",
+        "888f627bc239886906dd8316232dbf97159feb3ee43e0082a50e1889dc08da06",
+        "a1261f783cc10e981be1b8e24acbce384c25404d71803dfb010ff327625236dc",
+        "a381351bfe94b472467f392e02e655f24fdb0239c9e2ad55ceb208fc46a58b9e",
+        "b0f16719ce0626e8a040379130521aeae0203ae1d4714b77468973fede4577ed",
+        "dda5c46208478eb91a8baf08153bfc8ead1ea28277d4dfa004052865ed14143c",
+        "f4f39e33e2f042468a8f60ff33b3290ac2a4c1eeb616e8a579b8a18e15113c38",
+        "fb8167c40ea97f484444bb38576396b213080a149ce8a1537269e4db992db04c"
+      ]
+    },
+    "heldout_both": {
+      "shared_error_ids": [
+        "2e091ca1cbd9323726e10eda7e88cc2b43ec5a92748dbeca1d45f9dc2142b663",
+        "bcda755102de20841f1c49f777101ae8048cdccdb674f306d12b5506d2934baf",
+        "e5545f98511eb3b7b47b185f41ec33c539483ec90caed7f6751d84c8d24b45dc"
+      ],
+      "seed42_only_error_ids": [
+        "30e3465a00b0e0ee0ac1c51b63a9f1a04bcb085c349932faa8dc3bb0291cb21b",
+        "33be8e6adcce5234451aed404bd41bf904b90725dc0017546073878dd07b112a",
+        "63fa33a67daa74cde511938e539bd10b4aaaa623ba204fcf65ee12361d7b2ac3",
+        "7e30f5ddb3e6ffe4f3bbd62d95216d9dff52d8935aede3cd4cf437dba18bd77b",
+        "826942134a2e3aab0075dc9d7e49b2c8b136d64aff24e41435a1eb19f7bc5c54",
+        "918c1190e0b75e9f4bf539939008d4e8e3b8cea65aab66dff329c4127e3044c0",
+        "9224b5791362dcf2ac7cad2a518496c3b1f26e4a9b2fdb27d8f6ccffb0ea219e",
+        "92c99e8793b9d529882764a14789aba8f584847263252891d7f37db7be819f4b",
+        "94e9dc79104d5b8a85ed1afaa4b7378c927dc4a7d48dab5e9541d30bfca5fc03",
+        "cba923e4ffdfe6d64ba5b89c1d5c4d0693f3bf8a1ad8b974dac272cb89fece9c",
+        "d559096e74143cb0d3012bd2ee891f4f19318e46236184e042b6f79e7a2536e8",
+        "fa37a8d19bbe109c48767301420c256afd77227e97d5e2de99748a2be5b93250"
+      ],
+      "seed43_only_error_ids": [
+        "0d8371a923c226c7d0523d189dd80fa39411c2884beb8229804c77fdd13f7d13",
+        "2965abc25b49b1139378e65cf0f6f66ed20f46404e0881f876574014d7097fad",
+        "36e8b91d30d457afe2debb43a1ec0b9abaf6c382561cb8ee09117de30f097d79",
+        "771b6bfad2bb35030af972e7a9caca96ddc14536a9d59cee68e1daafeca555de",
+        "860971debeedd5f13bb9745cdabe572a17ad4fc94597ff1d41f703b6bb565839",
+        "9a707e83ca0654db2054e6cd45144dc5c12907af3aa3c35ec69f5291dbe5a84e",
+        "da95a1f5ff314371ebb62121adef999898405007b1803240da6a55ac98e693da",
+        "df32c99d75fa0488f926f948cfee6c3990127c9443ba6744ebfc1cb79d87d229"
+      ]
+    }
+  }
+}

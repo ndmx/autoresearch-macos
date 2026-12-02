@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "arm": "fp32-42",
+      "audit_matches": true,
+      "first_update_hash_match": false,
+      "replay_hash": "710d1282c9cf5fc82204853f469b515c94a6009f47265bbafff38539e391d81d",
+      "saved_hash": "43e372fc59cd8820ce767dc58f098fbf09b717fed8f21071383ca73ccdf738fd",
+      "variant": "unchanged reporter, fresh process"
+    },
+    {
+      "arm": "fp32-42",
+      "audit_matches": true,
+      "first_update_hash_match": false,
+      "replay_hash": "87106d0c40ebfdd25b219be40bb9bffc233dca2b219724275af5998a9be4175d",
+      "saved_hash": "43e372fc59cd8820ce767dc58f098fbf09b717fed8f21071383ca73ccdf738fd",
+      "variant": "extra pre-update embedding clones, fresh process"
+    }
+  ],
+  "limitation": "Aggregate audits match, but hashes differ. Original first-update tensors were not saved, so magnitude and tensor location of differences are not established."
+}

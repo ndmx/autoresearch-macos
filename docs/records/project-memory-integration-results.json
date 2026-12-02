@@ -1,0 +1,64 @@
+{
+  "status": "incomplete_resource_stop",
+  "run": "project-memory-20260930T122343744008Z",
+  "planned_cases_per_arm": 24,
+  "completed_outputs": 3,
+  "interrupted_attempts": 1,
+  "unattempted_generations": 44,
+  "partial_summary": {
+    "raw": {
+      "total": 1,
+      "correct": 0,
+      "answer_correct": 0,
+      "citations_correct": 0,
+      "unsupported_cases": 1,
+      "exact_queries": 0,
+      "categories": {
+        "corrected_past": {
+          "correct": 0,
+          "total": 1
+        }
+      }
+    },
+    "memory": {
+      "total": 2,
+      "correct": 1,
+      "answer_correct": 1,
+      "citations_correct": 1,
+      "unsupported_cases": 1,
+      "exact_queries": 1,
+      "categories": {
+        "corrected_past": {
+          "correct": 1,
+          "total": 2
+        }
+      }
+    },
+    "fixes": 1,
+    "regressions": 0,
+    "gates": {
+      "complete": false,
+      "primary": false,
+      "gain": false,
+      "no_regressions": true,
+      "conflicts": false,
+      "clarification": false,
+      "unsupported": false
+    }
+  },
+  "verdict": "No comparative reliability claim; opt-in integration implemented",
+  "tests": {
+    "integration": 14,
+    "notebook": 12,
+    "memory_instrumentation": 1,
+    "history": 10,
+    "total": 37
+  },
+  "memory_peaks": {
+    "active_gib": 1.9858920760452747,
+    "live_plus_cache_gib": 1.0704338047653437,
+    "rss_gib": 1.212646484375,
+    "swap_growth_mib": 156.1199999999999
+  },
+  "seconds": 9.120755750103854
+}

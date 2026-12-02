@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "snapshot_files": [
+    "runs/small-prose-repair-pilot-20260927T024652Z/source.py",
+    "runs/small-prose-repair-pilot-20260927T024652Z/data.json",
+    "runs/small-prose-repair-pilot-20260927T024652Z/protocol.md",
+    "runs/small-prose-repair-eval-20260927T025420Z/source.py",
+    "runs/small-prose-repair-eval-20260927T025420Z/data.json",
+    "runs/small-prose-repair-eval-20260927T025420Z/protocol.md"
+  ],
+  "checkpoints_verified": 2,
+  "evaluation_outputs": 432,
+  "base_unchanged": true,
+  "adapter_changed": true,
+  "evaluation_weights_unchanged": true,
+  "local_links_checked": 97,
+  "scoring_tests_passed": 10
+}

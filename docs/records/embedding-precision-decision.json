@@ -1,0 +1,79 @@
+{
+  "run": "embedding-precision-20260925T183552Z-89c863",
+  "summaries": {
+    "bf16-42": {
+      "words": 66.375,
+      "repeat": 0.09612126464241191,
+      "grammar": 2,
+      "coherence": 0.5,
+      "premise": 0.25,
+      "empty": 0,
+      "joint_full": 0
+    },
+    "fp32-42": {
+      "words": 66.875,
+      "repeat": 0.08789859792952202,
+      "grammar": 2,
+      "coherence": 0.5625,
+      "premise": 0.3125,
+      "empty": 0,
+      "joint_full": 0
+    },
+    "bf16-43": {
+      "words": 66.3125,
+      "repeat": 0.07208732561449763,
+      "grammar": 1.9375,
+      "coherence": 0.625,
+      "premise": 0.5625,
+      "empty": 0,
+      "joint_full": 3
+    },
+    "fp32-43": {
+      "words": 65.75,
+      "repeat": 0.07146989430881792,
+      "grammar": 2,
+      "coherence": 0.5,
+      "premise": 0.5,
+      "empty": 0,
+      "joint_full": 1
+    }
+  },
+  "gates": {
+    "42": {
+      "numerical_diagnosis": true,
+      "new_loss_retention": true,
+      "pilot_loss_retention": true,
+      "grammar": true,
+      "coherence": true,
+      "premise": true,
+      "repetition": true,
+      "nonempty": true,
+      "length": true,
+      "adopt_fp32": true,
+      "useful_story_improvement": false
+    },
+    "43": {
+      "numerical_diagnosis": true,
+      "new_loss_retention": true,
+      "pilot_loss_retention": true,
+      "grammar": true,
+      "coherence": false,
+      "premise": false,
+      "repetition": true,
+      "nonempty": true,
+      "length": true,
+      "adopt_fp32": false,
+      "useful_story_improvement": false
+    }
+  },
+  "numerical_diagnosis": true,
+  "adopt_fp32": false,
+  "useful_story_improvement": false,
+  "records_sha256": {
+    "embedding-precision-result.json": "929d4cf2e80320cb76e57ae408a462572a433848ff0a90684ebcad0ec7bdeb5a",
+    "embedding-precision-review.json": "ea985e691a5886e80a93fcd036a5b745d6603c0c95373517d980ba3b467f91e6",
+    "embedding-precision-blind.json": "d61982bec4db39da364a8bc564fd87abda3ca65d30bca7684f384c45610d0737",
+    "embedding-precision-key.json": "36932ebc266f2cdfdaee3bcc3326a128579f61a4fea2285a3c64484ad231080e"
+  },
+  "script_sha256": "b54a5d8dfc0491cbcb94c933fcb1cac20f3ace308a984e34a2ea5a96cfc5916a"
+}

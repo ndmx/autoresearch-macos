@@ -1,0 +1,71 @@
+{
+  "scores": {
+    "starting": {
+      "tracking": {
+        "correct": 69,
+        "total": 128,
+        "worlds_complete": 1,
+        "worlds": 32
+      },
+      "instruction": {
+        "correct": 25,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 0
+      },
+      "composition": {
+        "correct": 15,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 8
+      }
+    },
+    "repair": {
+      "tracking": {
+        "correct": 115,
+        "total": 128,
+        "worlds_complete": 22,
+        "worlds": 32
+      },
+      "instruction": {
+        "correct": 27,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 0
+      },
+      "composition": {
+        "correct": 21,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 8
+      }
+    }
+  },
+  "quality": {
+    "starting": {
+      "grammar": 1.9583333333333333,
+      "coherence": 1.0,
+      "premise": 0.8333333333333334,
+      "full": 6
+    },
+    "repair": {
+      "grammar": 2.0,
+      "coherence": 1.0833333333333333,
+      "premise": 1.0833333333333333,
+      "full": 10
+    }
+  },
+  "gates": {
+    "prose_gain": false,
+    "minimum_prose": false,
+    "prose_means_retained": true,
+    "tracking_retention": true,
+    "instruction_retention": true
+  },
+  "relative_gates_pass": false,
+  "absolute_story_gate": false,
+  "evaluation_sha256": "215e8a445102cc699d73309616700ea3e2614a8cfbd99161f8009cc6ac8fe0f2",
+  "scorer_sha256": "4e88ab1f4a42ff2e82f5b80a89116c093f3f1ce0bd015950314b5260f9bb624c",
+  "source_sha256": "107f433475068c04e52065f4e991abef814848816593e05e88634c404fd0a170",
+  "review_status": "completed"
+}

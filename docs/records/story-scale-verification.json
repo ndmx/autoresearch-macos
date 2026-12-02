@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "manifest_sha256": "9800ce68feec689b7fc81372e493411501f6bac523d4d26a03c50cedaca14126",
+  "files_verified": 136,
+  "raw_bytes": 67108864,
+  "train_records": 50000,
+  "validation_records": 2000,
+  "checks": [
+    "all raw ranges and file hashes",
+    "source selection regenerated",
+    "exact prefix-Jaccard dedup replay",
+    "old pilot protection",
+    "split membership reproduced",
+    "all52000 token records reproduced"
+  ],
+  "limitations": [
+    "Lexical near dedup is not semantic independence.",
+    "Byte windows not uniform story sampling.",
+    "Source prose quality only spot checked."
+  ]
+}

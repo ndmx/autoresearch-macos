@@ -1,0 +1,14 @@
+{
+  "parent": "tracking-state-20260925T112315Z-8008b9",
+  "child": "tracking-state-20260925T112357Z-ac82d3",
+  "adam_steps": [
+    2,
+    4
+  ],
+  "weights_changed": true,
+  "all_dev_resume_predictions_match": true,
+  "next_batch_match": true,
+  "cpu_exact_continuation_test": true,
+  "test_count": 72,
+  "learning_evidence": false
+}

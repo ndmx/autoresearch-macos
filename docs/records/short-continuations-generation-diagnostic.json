@@ -1,0 +1,36 @@
+{
+  "run": "short-continuations-20260925T190214Z-9459f2",
+  "method": "Post-hoc exact match to checked canonical reference on the eight predeclared generated prompts per model; not a new adoption gate and not a general semantic evaluator.",
+  "counts": {
+    "parent-42": {
+      "canonical": 0,
+      "rearranged": 0,
+      "per_group": 4
+    },
+    "control-42": {
+      "canonical": 0,
+      "rearranged": 0,
+      "per_group": 4
+    },
+    "targeted-42": {
+      "canonical": 4,
+      "rearranged": 0,
+      "per_group": 4
+    },
+    "parent-43": {
+      "canonical": 0,
+      "rearranged": 0,
+      "per_group": 4
+    },
+    "control-43": {
+      "canonical": 0,
+      "rearranged": 0,
+      "per_group": 4
+    },
+    "targeted-43": {
+      "canonical": 4,
+      "rearranged": 1,
+      "per_group": 4
+    }
+  }
+}

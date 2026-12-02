@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "story",
+    "unpadded_nll": 1.563432216644287,
+    "padded_nll": 1.5634320974349976,
+    "max_valid_logit_difference": 4.38690185546875e-05
+  },
+  {
+    "kind": "tracking",
+    "unpadded_nll": 2.0824010372161865,
+    "padded_nll": 2.082399606704712,
+    "max_valid_logit_difference": 0.00011444091796875
+  },
+  {
+    "kind": "instruction",
+    "unpadded_nll": 0.2869628965854645,
+    "padded_nll": 0.28696197271347046,
+    "max_valid_logit_difference": 0.0001697540283203125
+  }
+]

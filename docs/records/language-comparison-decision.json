@@ -1,0 +1,39 @@
+{
+  "run": "language-comparison-20260925T160315Z-103d8a",
+  "story_rubric_means_out_of_six": {
+    "curated-43": 3.25,
+    "old-43": 0.5,
+    "old-42": 0.0,
+    "curated-42": 2.5
+  },
+  "gates": {
+    "42": {
+      "language": true,
+      "task_improvement": true,
+      "reliable": false,
+      "general_replacement": false
+    },
+    "43": {
+      "language": true,
+      "task_improvement": true,
+      "reliable": false,
+      "general_replacement": false
+    }
+  },
+  "decision": "Retain curated checkpoints as promising narrow experimental baselines; do not replace broader models or claim reliable reasoning. No extra training queued.",
+  "next_proposal": "Bounded matched-token comparison of answer-focused fine-tuning against full-text continuation from each curated checkpoint, using training labels only and the same held-out task checks plus a story-loss regression gate. Not yet run.",
+  "limits": [
+    "Both old baselines have zero exact task answers; beating them alone is a weak standard.",
+    "Tracking constant hall benchmark is84/240 (35%); constant answers cannot solve pairs with different target rooms.",
+    "Arithmetic primary subset38 only; old-corpus semantic exposure not proven absent.",
+    "All16 story continuations remain weak in coherence; no model received2/2 coherence on these four prompts.",
+    "Fresh2.1M-token pilot, not comparison against the longer-trained historical checkpoint.",
+    "Driver/tensor readings are sampled; final model_released sample still has live tensor references before process exit, not a zero-memory cleanup claim."
+  ],
+  "records_sha256": {
+    "language-comparison-result.json": "fccd5be46ca3ebfbb1ce74dd80dc78aef8b48ec77d8cd3de0cf8f497bfcfc946",
+    "language-comparison-story-review.json": "5b0aace7b16be7449ed681cecb6286ebef751bbb25d0192e971251ea3e37e0b5",
+    "language-comparison-story-key.json": "8e3534ee8866c35d762224518171d845bdaa6c659a57b4b4e547840030fb0926",
+    "language-comparison-blind-stories.json": "115e1e88ae6614b67420d2d4a8354b1173f59a61f424fae6eb0d835646cdb937"
+  }
+}

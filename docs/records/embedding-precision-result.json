@@ -1,0 +1,283 @@
+{
+  "run": "embedding-precision-20260925T183552Z-89c863",
+  "hashes_verified": 229,
+  "results": {
+    "bf16-42": {
+      "first_update_hash_match": true,
+      "first_update_replay_hash": "7dc66b64c576c3e11e4f736c68342787b56a3ea617933d6ff056f8f73e9b54d6",
+      "first_update_saved_hash": "7dc66b64c576c3e11e4f736c68342787b56a3ea617933d6ff056f8f73e9b54d6",
+      "initial": {
+        "new_stories": 1.414442040026188,
+        "pilot_stories": 1.3466816544532776
+      },
+      "final": {
+        "new_stories": 1.4089934974908829,
+        "pilot_stories": 1.3409160524606705
+      },
+      "rounding": {
+        "elements": 9437184,
+        "active_gradient": 1030905,
+        "fp32_shadow_changed": 3145753,
+        "actual_changed": 365685,
+        "unchanged_despite_fp32_change": 2780068,
+        "erased_by_storage_cast_alone": 2781369,
+        "unchanged_fraction_of_shadow_changes": 0.883752793051457
+      },
+      "rounding_by_tensor": {
+        "transformer.wte.weight": {
+          "elements": 3145728,
+          "active_gradient": 343624,
+          "fp32_shadow_changed": 1050785,
+          "actual_changed": 137199,
+          "unchanged_despite_fp32_change": 913586,
+          "erased_by_storage_cast_alone": 914081,
+          "max_actual_shadow_difference": 0.06515884399414062
+        },
+        "value_embeds.1.weight": {
+          "elements": 3145728,
+          "active_gradient": 343643,
+          "fp32_shadow_changed": 1048501,
+          "actual_changed": 118239,
+          "unchanged_despite_fp32_change": 930262,
+          "erased_by_storage_cast_alone": 930668,
+          "max_actual_shadow_difference": 0.06712722778320312
+        },
+        "value_embeds.3.weight": {
+          "elements": 3145728,
+          "active_gradient": 343638,
+          "fp32_shadow_changed": 1046467,
+          "actual_changed": 110247,
+          "unchanged_despite_fp32_change": 936220,
+          "erased_by_storage_cast_alone": 936620,
+          "max_actual_shadow_difference": 0.0753021240234375
+        }
+      },
+      "training_seconds": 61.846735164523125,
+      "numerical_start": "22571bd052baabfacf59aa97c0da56bb5a38350f04c58457207ba261f430aa90",
+      "input_stream_sha256": "25815ecbdfb06a91d8af7089b37fe98e7255c68f775835ce6596988de1654731",
+      "memory": {
+        "max_sampled_driver": 5371248640,
+        "max_sampled_tensors": 185756416,
+        "restored": {
+          "phase": "restored",
+          "tensors": 175270656,
+          "driver": 1107869696
+        },
+        "released": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 566198272
+        }
+      }
+    },
+    "fp32-42": {
+      "first_update_hash_match": false,
+      "first_update_replay_hash": "2fa0df60b3ac16098abb5b395a02ebd4071faa020161a7e175a86b2869989aa0",
+      "first_update_saved_hash": "43e372fc59cd8820ce767dc58f098fbf09b717fed8f21071383ca73ccdf738fd",
+      "initial": {
+        "new_stories": 1.414246130734682,
+        "pilot_stories": 1.3467280119657516
+      },
+      "final": {
+        "new_stories": 1.4086991511285305,
+        "pilot_stories": 1.3404990434646606
+      },
+      "rounding": {
+        "elements": 9437184,
+        "active_gradient": 1031040,
+        "fp32_shadow_changed": 3145777,
+        "actual_changed": 3145777,
+        "unchanged_despite_fp32_change": 0,
+        "erased_by_storage_cast_alone": 0,
+        "unchanged_fraction_of_shadow_changes": 0.0
+      },
+      "rounding_by_tensor": {
+        "transformer.wte.weight": {
+          "elements": 3145728,
+          "active_gradient": 343680,
+          "fp32_shadow_changed": 1050788,
+          "actual_changed": 1050788,
+          "unchanged_despite_fp32_change": 0,
+          "erased_by_storage_cast_alone": 0,
+          "max_actual_shadow_difference": 0.0
+        },
+        "value_embeds.1.weight": {
+          "elements": 3145728,
+          "active_gradient": 343680,
+          "fp32_shadow_changed": 1048503,
+          "actual_changed": 1048503,
+          "unchanged_despite_fp32_change": 0,
+          "erased_by_storage_cast_alone": 0,
+          "max_actual_shadow_difference": 0.0
+        },
+        "value_embeds.3.weight": {
+          "elements": 3145728,
+          "active_gradient": 343680,
+          "fp32_shadow_changed": 1046486,
+          "actual_changed": 1046486,
+          "unchanged_despite_fp32_change": 0,
+          "erased_by_storage_cast_alone": 0,
+          "max_actual_shadow_difference": 0.0
+        }
+      },
+      "training_seconds": 55.20314712484833,
+      "numerical_start": "22571bd052baabfacf59aa97c0da56bb5a38350f04c58457207ba261f430aa90",
+      "input_stream_sha256": "25815ecbdfb06a91d8af7089b37fe98e7255c68f775835ce6596988de1654731",
+      "memory": {
+        "max_sampled_driver": 5404803072,
+        "max_sampled_tensors": 225602304,
+        "restored": {
+          "phase": "restored",
+          "tensors": 213019392,
+          "driver": 1107869696
+        },
+        "released": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 652509184
+        }
+      }
+    },
+    "bf16-43": {
+      "first_update_hash_match": true,
+      "first_update_replay_hash": "440ed98be4eb1eb8f9b54fd9ec9a49a5d41474863fc795b769725df368859d7f",
+      "first_update_saved_hash": "440ed98be4eb1eb8f9b54fd9ec9a49a5d41474863fc795b769725df368859d7f",
+      "initial": {
+        "new_stories": 1.4271430298686028,
+        "pilot_stories": 1.3466210067272186
+      },
+      "final": {
+        "new_stories": 1.4217714928090572,
+        "pilot_stories": 1.340264156460762
+      },
+      "rounding": {
+        "elements": 9437184,
+        "active_gradient": 1051612,
+        "fp32_shadow_changed": 3106762,
+        "actual_changed": 392951,
+        "unchanged_despite_fp32_change": 2713811,
+        "erased_by_storage_cast_alone": 2715323,
+        "unchanged_fraction_of_shadow_changes": 0.8735175079391341
+      },
+      "rounding_by_tensor": {
+        "transformer.wte.weight": {
+          "elements": 3145728,
+          "active_gradient": 350536,
+          "fp32_shadow_changed": 1037641,
+          "actual_changed": 142028,
+          "unchanged_despite_fp32_change": 895613,
+          "erased_by_storage_cast_alone": 896143,
+          "max_actual_shadow_difference": 0.06732177734375
+        },
+        "value_embeds.1.weight": {
+          "elements": 3145728,
+          "active_gradient": 350528,
+          "fp32_shadow_changed": 1035749,
+          "actual_changed": 129781,
+          "unchanged_despite_fp32_change": 905968,
+          "erased_by_storage_cast_alone": 906497,
+          "max_actual_shadow_difference": 0.0675506591796875
+        },
+        "value_embeds.3.weight": {
+          "elements": 3145728,
+          "active_gradient": 350548,
+          "fp32_shadow_changed": 1033372,
+          "actual_changed": 121142,
+          "unchanged_despite_fp32_change": 912230,
+          "erased_by_storage_cast_alone": 912683,
+          "max_actual_shadow_difference": 0.07012557983398438
+        }
+      },
+      "training_seconds": 68.92612975253724,
+      "numerical_start": "d395a699436746d16fb85cf3ebe3b433d57291a7261e40f3c2b68182d42f1305",
+      "input_stream_sha256": "41e33296bbdc0cb2208e954558f8234d2b0b21f659151bb7d27cb46d0be8ce18",
+      "memory": {
+        "max_sampled_driver": 5371248640,
+        "max_sampled_tensors": 185756416,
+        "restored": {
+          "phase": "restored",
+          "tensors": 175270656,
+          "driver": 1107853312
+        },
+        "released": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 566198272
+        }
+      }
+    },
+    "fp32-43": {
+      "first_update_hash_match": false,
+      "first_update_replay_hash": "a32c7070ca322d108c868568f784cb3928f433fb33cf95685d5497e7aea375a8",
+      "first_update_saved_hash": "bc8a8fac2ddf9475659f1590b97e47542b72a64d9ff75d317d8b11e3ba8d6c09",
+      "initial": {
+        "new_stories": 1.427122201770544,
+        "pilot_stories": 1.3466365337371826
+      },
+      "final": {
+        "new_stories": 1.4215634651482105,
+        "pilot_stories": 1.340146154165268
+      },
+      "rounding": {
+        "elements": 9437184,
+        "active_gradient": 1051776,
+        "fp32_shadow_changed": 3106769,
+        "actual_changed": 3106769,
+        "unchanged_despite_fp32_change": 0,
+        "erased_by_storage_cast_alone": 0,
+        "unchanged_fraction_of_shadow_changes": 0.0
+      },
+      "rounding_by_tensor": {
+        "transformer.wte.weight": {
+          "elements": 3145728,
+          "active_gradient": 350592,
+          "fp32_shadow_changed": 1037646,
+          "actual_changed": 1037646,
+          "unchanged_despite_fp32_change": 0,
+          "erased_by_storage_cast_alone": 0,
+          "max_actual_shadow_difference": 0.0
+        },
+        "value_embeds.1.weight": {
+          "elements": 3145728,
+          "active_gradient": 350592,
+          "fp32_shadow_changed": 1035753,
+          "actual_changed": 1035753,
+          "unchanged_despite_fp32_change": 0,
+          "erased_by_storage_cast_alone": 0,
+          "max_actual_shadow_difference": 0.0
+        },
+        "value_embeds.3.weight": {
+          "elements": 3145728,
+          "active_gradient": 350592,
+          "fp32_shadow_changed": 1033370,
+          "actual_changed": 1033370,
+          "unchanged_despite_fp32_change": 0,
+          "erased_by_storage_cast_alone": 0,
+          "max_actual_shadow_difference": 0.0
+        }
+      },
+      "training_seconds": 54.25650250422768,
+      "numerical_start": "d395a699436746d16fb85cf3ebe3b433d57291a7261e40f3c2b68182d42f1305",
+      "input_stream_sha256": "41e33296bbdc0cb2208e954558f8234d2b0b21f659151bb7d27cb46d0be8ce18",
+      "memory": {
+        "max_sampled_driver": 5404803072,
+        "max_sampled_tensors": 225602304,
+        "restored": {
+          "phase": "restored",
+          "tensors": 213019392,
+          "driver": 1107853312
+        },
+        "released": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 652509184
+        }
+      }
+    }
+  },
+  "replayed_first_update_audits": 4,
+  "exact_first_update_hash_matches": 2,
+  "replayed_final_stories": 64,
+  "replayed_loss_values": 16,
+  "script_sha256": "911a313b7061738897e5be0ce30fe7e0f5c7e4e0b1b8da7b40d27d680a89abd9"
+}

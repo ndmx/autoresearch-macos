@@ -1,0 +1,2375 @@
+{
+  "architecture": "Shared entity/value scorer and learned relational readout, with fixed-template parser",
+  "both_seeds_pass": true,
+  "verified": {
+    "tests_passed": 93,
+    "all_hashes": true,
+    "training_export_and_overlap": true,
+    "all_scores_recomputed": true,
+    "all_dev_reload_and_controls_rerun": true,
+    "optimizer_steps_and_batches": 5000,
+    "both_heads_changed": true,
+    "baseline_data_unchanged": true,
+    "final_test_read": false
+  },
+  "limitations": [
+    "All held-out local update feature patterns occur in training after symmetry normalization",
+    "Structured parser, typed slots, locality, equality features and shared readout adjacency are built in",
+    "Not compute/parameter matched or a general language model; two-person one-object legal move/place/pickup domain only",
+    "Development templates are not the final test; no drops or larger/longer worlds evaluated"
+  ],
+  "runs": [
+    {
+      "steps": 5000,
+      "parameters": 562,
+      "training_seconds": 1.9640905410051346,
+      "categorical_targets": 320000,
+      "scores": {
+        "train": {
+          "final_answer": {
+            "overall": {
+              "count": 672,
+              "correct": 672,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "carrier_move": {
+              "count": 672,
+              "correct": 672,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            }
+          },
+          "pairs": {
+            "overall": {
+              "stories": 672,
+              "pairs": 336,
+              "correct": 672,
+              "both_correct": 336,
+              "pair_accuracy": 1.0,
+              "changed_answer": 336,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              },
+              "prediction_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "carrier_move": {
+              "stories": 672,
+              "pairs": 336,
+              "correct": 672,
+              "both_correct": 336,
+              "pair_accuracy": 1.0,
+              "changed_answer": 336,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              },
+              "prediction_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            }
+          },
+          "state": {
+            "overall": {
+              "count": 672,
+              "completed": 672,
+              "all_states_correct": 672,
+              "all_states_and_final_answer_correct": 672,
+              "all_updates_and_answers_correct": 672,
+              "step_correct": [
+                672,
+                672,
+                672,
+                672,
+                672
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "carrier_move": {
+              "count": 672,
+              "completed": 672,
+              "all_states_correct": 672,
+              "all_states_and_final_answer_correct": 672,
+              "all_updates_and_answers_correct": 672,
+              "step_correct": [
+                672,
+                672,
+                672,
+                672,
+                672
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            }
+          }
+        },
+        "dev": {
+          "final_answer": {
+            "overall": {
+              "count": 672,
+              "correct": 672,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "correct": 168,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "correct": 336,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "correct": 168,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            }
+          },
+          "pairs": {
+            "overall": {
+              "stories": 672,
+              "pairs": 336,
+              "correct": 672,
+              "both_correct": 336,
+              "pair_accuracy": 1.0,
+              "changed_answer": 336,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              },
+              "prediction_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "heldout_both": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 168,
+              "both_correct": 84,
+              "pair_accuracy": 1.0,
+              "changed_answer": 84,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            },
+            "heldout_order": {
+              "stories": 336,
+              "pairs": 168,
+              "correct": 336,
+              "both_correct": 168,
+              "pair_accuracy": 1.0,
+              "changed_answer": 168,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              },
+              "prediction_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              }
+            },
+            "heldout_roles": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 168,
+              "both_correct": 84,
+              "pair_accuracy": 1.0,
+              "changed_answer": 84,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            }
+          },
+          "state": {
+            "overall": {
+              "count": 672,
+              "completed": 672,
+              "all_states_correct": 672,
+              "all_states_and_final_answer_correct": 672,
+              "all_updates_and_answers_correct": 672,
+              "step_correct": [
+                672,
+                672,
+                672,
+                672,
+                672
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 168,
+              "all_states_and_final_answer_correct": 168,
+              "all_updates_and_answers_correct": 168,
+              "step_correct": [
+                168,
+                168,
+                168,
+                168,
+                168
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "completed": 336,
+              "all_states_correct": 336,
+              "all_states_and_final_answer_correct": 336,
+              "all_updates_and_answers_correct": 336,
+              "step_correct": [
+                336,
+                336,
+                336,
+                336,
+                336
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 168,
+              "all_states_and_final_answer_correct": 168,
+              "all_updates_and_answers_correct": 168,
+              "step_correct": [
+                168,
+                168,
+                168,
+                168,
+                168
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            }
+          }
+        }
+      },
+      "gold_state_diagnostic": {
+        "overall": {
+          "count": 3360,
+          "valid": 3360,
+          "state_correct": 3360,
+          "answer_correct": 3360,
+          "both_correct": 3360
+        },
+        "heldout_roles": {
+          "count": 840,
+          "valid": 840,
+          "state_correct": 840,
+          "answer_correct": 840,
+          "both_correct": 840
+        },
+        "step_1": {
+          "count": 672,
+          "valid": 672,
+          "state_correct": 672,
+          "answer_correct": 672,
+          "both_correct": 672
+        },
+        "unseen_input": {
+          "count": 2208,
+          "valid": 2208,
+          "state_correct": 2208,
+          "answer_correct": 2208,
+          "both_correct": 2208
+        },
+        "step_2": {
+          "count": 672,
+          "valid": 672,
+          "state_correct": 672,
+          "answer_correct": 672,
+          "both_correct": 672
+        },
+        "step_3": {
+          "count": 672,
+          "valid": 672,
+          "state_correct": 672,
+          "answer_correct": 672,
+          "both_correct": 672
+        },
+        "step_4": {
+          "count": 672,
+          "valid": 672,
+          "state_correct": 672,
+          "answer_correct": 672,
+          "both_correct": 672
+        },
+        "step_5": {
+          "count": 672,
+          "valid": 672,
+          "state_correct": 672,
+          "answer_correct": 672,
+          "both_correct": 672
+        },
+        "heldout_both": {
+          "count": 840,
+          "valid": 840,
+          "state_correct": 840,
+          "answer_correct": 840,
+          "both_correct": 840
+        },
+        "seen_input": {
+          "count": 1152,
+          "valid": 1152,
+          "state_correct": 1152,
+          "answer_correct": 1152,
+          "both_correct": 1152
+        },
+        "heldout_order": {
+          "count": 1680,
+          "valid": 1680,
+          "state_correct": 1680,
+          "answer_correct": 1680,
+          "both_correct": 1680
+        }
+      },
+      "feature_audit": {
+        "unique_training_feature_inputs": 8,
+        "unique_training_entity_inputs": 15,
+        "dev": {
+          "overall": {
+            "transitions": 3360,
+            "seen_feature_inputs": 2352,
+            "entity_inputs": 10080,
+            "seen_entity_inputs": 10080
+          },
+          "heldout_both": {
+            "transitions": 840,
+            "seen_feature_inputs": 504,
+            "entity_inputs": 2520,
+            "seen_entity_inputs": 2520
+          },
+          "heldout_order": {
+            "transitions": 1680,
+            "seen_feature_inputs": 1008,
+            "entity_inputs": 5040,
+            "seen_entity_inputs": 5040
+          },
+          "heldout_roles": {
+            "transitions": 840,
+            "seen_feature_inputs": 840,
+            "entity_inputs": 2520,
+            "seen_entity_inputs": 2520
+          }
+        }
+      },
+      "controls": {
+        "untrained": {
+          "final_answer": {
+            "overall": {
+              "count": 672,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            }
+          },
+          "pairs": {
+            "overall": {
+              "stories": 672,
+              "pairs": 336,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              },
+              "prediction_counts": {
+                "unknown": 672
+              }
+            },
+            "heldout_both": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "unknown": 168
+              }
+            },
+            "heldout_order": {
+              "stories": 336,
+              "pairs": 168,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              },
+              "prediction_counts": {
+                "unknown": 336
+              }
+            },
+            "heldout_roles": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "unknown": 168
+              }
+            }
+          },
+          "state": {
+            "overall": {
+              "count": 672,
+              "completed": 672,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 672,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 168,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "completed": 336,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 336,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 168,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            }
+          }
+        },
+        "zero_weights": {
+          "final_answer": {
+            "overall": {
+              "count": 672,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            }
+          },
+          "pairs": {
+            "overall": {
+              "stories": 672,
+              "pairs": 336,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              },
+              "prediction_counts": {
+                "unknown": 672
+              }
+            },
+            "heldout_both": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "unknown": 168
+              }
+            },
+            "heldout_order": {
+              "stories": 336,
+              "pairs": 168,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              },
+              "prediction_counts": {
+                "unknown": 336
+              }
+            },
+            "heldout_roles": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "unknown": 168
+              }
+            }
+          },
+          "state": {
+            "overall": {
+              "count": 672,
+              "completed": 672,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 672,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 168,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "completed": 336,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 336,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 168,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            }
+          }
+        }
+      },
+      "gates": {
+        "training_pairs": true,
+        "heldout_roles": true,
+        "heldout_order": true,
+        "heldout_both": true
+      },
+      "trace_gates": {
+        "heldout_roles": true,
+        "heldout_order": true,
+        "heldout_both": true
+      },
+      "passed": true,
+      "changed_heads": {
+        "update_net": true,
+        "readout_net": true
+      },
+      "seed": 42,
+      "run": "entity-tracker-20260925T125828Z-7c657a",
+      "baseline_one_event_gpt": {
+        "final_answer": {
+          "overall": {
+            "count": 672,
+            "correct": 479,
+            "accuracy": 0.7127976190476191,
+            "answer_counts": {
+              "kitchen": 224,
+              "garden": 224,
+              "hall": 224
+            }
+          },
+          "heldout_both": {
+            "count": 168,
+            "correct": 101,
+            "accuracy": 0.6011904761904762,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            }
+          },
+          "heldout_order": {
+            "count": 336,
+            "correct": 240,
+            "accuracy": 0.7142857142857143,
+            "answer_counts": {
+              "kitchen": 112,
+              "garden": 112,
+              "hall": 112
+            }
+          },
+          "heldout_roles": {
+            "count": 168,
+            "correct": 138,
+            "accuracy": 0.8214285714285714,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            }
+          }
+        },
+        "pairs": {
+          "overall": {
+            "stories": 672,
+            "pairs": 336,
+            "correct": 479,
+            "both_correct": 213,
+            "pair_accuracy": 0.6339285714285714,
+            "changed_answer": 213,
+            "answer_counts": {
+              "kitchen": 224,
+              "garden": 224,
+              "hall": 224
+            },
+            "prediction_counts": {
+              "garden": 176,
+              "hall": 195,
+              "kitchen": 161,
+              "": 140
+            }
+          },
+          "heldout_both": {
+            "stories": 168,
+            "pairs": 84,
+            "correct": 101,
+            "both_correct": 39,
+            "pair_accuracy": 0.4642857142857143,
+            "changed_answer": 39,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            },
+            "prediction_counts": {
+              "garden": 36,
+              "hall": 47,
+              "kitchen": 41,
+              "": 44
+            }
+          },
+          "heldout_order": {
+            "stories": 336,
+            "pairs": 168,
+            "correct": 240,
+            "both_correct": 120,
+            "pair_accuracy": 0.7142857142857143,
+            "changed_answer": 120,
+            "answer_counts": {
+              "kitchen": 112,
+              "garden": 112,
+              "hall": 112
+            },
+            "prediction_counts": {
+              "": 96,
+              "garden": 88,
+              "kitchen": 64,
+              "hall": 88
+            }
+          },
+          "heldout_roles": {
+            "stories": 168,
+            "pairs": 84,
+            "correct": 138,
+            "both_correct": 54,
+            "pair_accuracy": 0.6428571428571429,
+            "changed_answer": 54,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            },
+            "prediction_counts": {
+              "garden": 52,
+              "hall": 60,
+              "kitchen": 56
+            }
+          }
+        },
+        "state": {
+          "overall": {
+            "count": 672,
+            "completed": 532,
+            "all_states_correct": 102,
+            "all_states_and_final_answer_correct": 80,
+            "all_updates_and_answers_correct": 80,
+            "step_correct": [
+              168,
+              232,
+              348,
+              532,
+              416
+            ],
+            "first_error_step": {
+              "1": 504,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 66
+            }
+          },
+          "heldout_both": {
+            "count": 168,
+            "completed": 124,
+            "all_states_correct": 0,
+            "all_states_and_final_answer_correct": 0,
+            "all_updates_and_answers_correct": 0,
+            "step_correct": [
+              0,
+              16,
+              56,
+              124,
+              74
+            ],
+            "first_error_step": {
+              "1": 168,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0
+            }
+          },
+          "heldout_order": {
+            "count": 336,
+            "completed": 240,
+            "all_states_correct": 0,
+            "all_states_and_final_answer_correct": 0,
+            "all_updates_and_answers_correct": 0,
+            "step_correct": [
+              0,
+              48,
+              124,
+              240,
+              240
+            ],
+            "first_error_step": {
+              "1": 336,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0
+            }
+          },
+          "heldout_roles": {
+            "count": 168,
+            "completed": 168,
+            "all_states_correct": 102,
+            "all_states_and_final_answer_correct": 80,
+            "all_updates_and_answers_correct": 80,
+            "step_correct": [
+              168,
+              168,
+              168,
+              168,
+              102
+            ],
+            "first_error_step": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 66
+            }
+          }
+        }
+      },
+      "baseline_answer_only": {
+        "run": "mini-world-train-20260925T104517Z-439cd7",
+        "final_answer": {
+          "overall": {
+            "count": 672,
+            "correct": 646,
+            "accuracy": 0.9613095238095238,
+            "answer_counts": {
+              "kitchen": 224,
+              "garden": 224,
+              "hall": 224
+            }
+          },
+          "heldout_both": {
+            "count": 168,
+            "correct": 149,
+            "accuracy": 0.8869047619047619,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            }
+          },
+          "heldout_order": {
+            "count": 336,
+            "correct": 333,
+            "accuracy": 0.9910714285714286,
+            "answer_counts": {
+              "kitchen": 112,
+              "garden": 112,
+              "hall": 112
+            }
+          },
+          "heldout_roles": {
+            "count": 168,
+            "correct": 164,
+            "accuracy": 0.9761904761904762,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            }
+          }
+        },
+        "pairs": {
+          "overall": {
+            "stories": 672,
+            "pairs": 336,
+            "correct": 646,
+            "both_correct": 314,
+            "pair_accuracy": 0.9345238095238095,
+            "changed_answer": 314,
+            "answer_counts": {
+              "kitchen": 224,
+              "garden": 224,
+              "hall": 224
+            },
+            "prediction_counts": {
+              "kitchen": 230,
+              "garden": 220,
+              "hall": 222
+            }
+          },
+          "heldout_both": {
+            "stories": 168,
+            "pairs": 84,
+            "correct": 149,
+            "both_correct": 69,
+            "pair_accuracy": 0.8214285714285714,
+            "changed_answer": 69,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            },
+            "prediction_counts": {
+              "kitchen": 55,
+              "garden": 52,
+              "hall": 61
+            }
+          },
+          "heldout_order": {
+            "stories": 336,
+            "pairs": 168,
+            "correct": 333,
+            "both_correct": 165,
+            "pair_accuracy": 0.9821428571428571,
+            "changed_answer": 165,
+            "answer_counts": {
+              "kitchen": 112,
+              "garden": 112,
+              "hall": 112
+            },
+            "prediction_counts": {
+              "kitchen": 115,
+              "garden": 112,
+              "hall": 109
+            }
+          },
+          "heldout_roles": {
+            "stories": 168,
+            "pairs": 84,
+            "correct": 164,
+            "both_correct": 80,
+            "pair_accuracy": 0.9523809523809523,
+            "changed_answer": 80,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            },
+            "prediction_counts": {
+              "kitchen": 60,
+              "garden": 56,
+              "hall": 52
+            }
+          }
+        }
+      },
+      "outputs_sha256": {
+        "training_checkpoint.pt": "49aafeb0fd33e1a80aabb63a5e983bc24b08d2da3c40d7e84774169290931b0b",
+        "result.json": "3be31f5632d18c852fc06f03a689b8ad2d653a5a05947fad83ec02b9fdab4317",
+        "train_predictions.json": "5b3e68a8fdbfe36f0e3d2464d3891f293e75ef8009c4b3535426462b6ed990de",
+        "dev_predictions.json": "fdf0951370e415706bcc606cff96adbe4ea64943660e76e5b87520dd9ef15ff0",
+        "single_predictions.json": "e0ad3a4e8cc67417575e610a34fa575d2d345d9e08beaefb34b3c0ef011398f7",
+        "initial_predictions.json": "a920bc5867b148d7ed2b9afacfac6310b4f9858da2c0f21d13e644d5c2d79642",
+        "zero_predictions.json": "756c20a20f85e86d237dae7604a520e99b93c237b42eb8075f6ec3f817836188"
+      }
+    },
+    {
+      "steps": 5000,
+      "parameters": 562,
+      "training_seconds": 1.9513690420426428,
+      "categorical_targets": 320000,
+      "scores": {
+        "train": {
+          "final_answer": {
+            "overall": {
+              "count": 672,
+              "correct": 672,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "carrier_move": {
+              "count": 672,
+              "correct": 672,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            }
+          },
+          "pairs": {
+            "overall": {
+              "stories": 672,
+              "pairs": 336,
+              "correct": 672,
+              "both_correct": 336,
+              "pair_accuracy": 1.0,
+              "changed_answer": 336,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              },
+              "prediction_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "carrier_move": {
+              "stories": 672,
+              "pairs": 336,
+              "correct": 672,
+              "both_correct": 336,
+              "pair_accuracy": 1.0,
+              "changed_answer": 336,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              },
+              "prediction_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            }
+          },
+          "state": {
+            "overall": {
+              "count": 672,
+              "completed": 672,
+              "all_states_correct": 672,
+              "all_states_and_final_answer_correct": 672,
+              "all_updates_and_answers_correct": 672,
+              "step_correct": [
+                672,
+                672,
+                672,
+                672,
+                672
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "carrier_move": {
+              "count": 672,
+              "completed": 672,
+              "all_states_correct": 672,
+              "all_states_and_final_answer_correct": 672,
+              "all_updates_and_answers_correct": 672,
+              "step_correct": [
+                672,
+                672,
+                672,
+                672,
+                672
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            }
+          }
+        },
+        "dev": {
+          "final_answer": {
+            "overall": {
+              "count": 672,
+              "correct": 672,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "correct": 168,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "correct": 336,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "correct": 168,
+              "accuracy": 1.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            }
+          },
+          "pairs": {
+            "overall": {
+              "stories": 672,
+              "pairs": 336,
+              "correct": 672,
+              "both_correct": 336,
+              "pair_accuracy": 1.0,
+              "changed_answer": 336,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              },
+              "prediction_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "heldout_both": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 168,
+              "both_correct": 84,
+              "pair_accuracy": 1.0,
+              "changed_answer": 84,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            },
+            "heldout_order": {
+              "stories": 336,
+              "pairs": 168,
+              "correct": 336,
+              "both_correct": 168,
+              "pair_accuracy": 1.0,
+              "changed_answer": 168,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              },
+              "prediction_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              }
+            },
+            "heldout_roles": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 168,
+              "both_correct": 84,
+              "pair_accuracy": 1.0,
+              "changed_answer": 84,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            }
+          },
+          "state": {
+            "overall": {
+              "count": 672,
+              "completed": 672,
+              "all_states_correct": 672,
+              "all_states_and_final_answer_correct": 672,
+              "all_updates_and_answers_correct": 672,
+              "step_correct": [
+                672,
+                672,
+                672,
+                672,
+                672
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 168,
+              "all_states_and_final_answer_correct": 168,
+              "all_updates_and_answers_correct": 168,
+              "step_correct": [
+                168,
+                168,
+                168,
+                168,
+                168
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "completed": 336,
+              "all_states_correct": 336,
+              "all_states_and_final_answer_correct": 336,
+              "all_updates_and_answers_correct": 336,
+              "step_correct": [
+                336,
+                336,
+                336,
+                336,
+                336
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 168,
+              "all_states_and_final_answer_correct": 168,
+              "all_updates_and_answers_correct": 168,
+              "step_correct": [
+                168,
+                168,
+                168,
+                168,
+                168
+              ],
+              "first_error_step": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            }
+          }
+        }
+      },
+      "gold_state_diagnostic": {
+        "overall": {
+          "count": 3360,
+          "valid": 3360,
+          "state_correct": 3360,
+          "answer_correct": 3360,
+          "both_correct": 3360
+        },
+        "heldout_roles": {
+          "count": 840,
+          "valid": 840,
+          "state_correct": 840,
+          "answer_correct": 840,
+          "both_correct": 840
+        },
+        "step_1": {
+          "count": 672,
+          "valid": 672,
+          "state_correct": 672,
+          "answer_correct": 672,
+          "both_correct": 672
+        },
+        "unseen_input": {
+          "count": 2208,
+          "valid": 2208,
+          "state_correct": 2208,
+          "answer_correct": 2208,
+          "both_correct": 2208
+        },
+        "step_2": {
+          "count": 672,
+          "valid": 672,
+          "state_correct": 672,
+          "answer_correct": 672,
+          "both_correct": 672
+        },
+        "step_3": {
+          "count": 672,
+          "valid": 672,
+          "state_correct": 672,
+          "answer_correct": 672,
+          "both_correct": 672
+        },
+        "step_4": {
+          "count": 672,
+          "valid": 672,
+          "state_correct": 672,
+          "answer_correct": 672,
+          "both_correct": 672
+        },
+        "step_5": {
+          "count": 672,
+          "valid": 672,
+          "state_correct": 672,
+          "answer_correct": 672,
+          "both_correct": 672
+        },
+        "heldout_both": {
+          "count": 840,
+          "valid": 840,
+          "state_correct": 840,
+          "answer_correct": 840,
+          "both_correct": 840
+        },
+        "seen_input": {
+          "count": 1152,
+          "valid": 1152,
+          "state_correct": 1152,
+          "answer_correct": 1152,
+          "both_correct": 1152
+        },
+        "heldout_order": {
+          "count": 1680,
+          "valid": 1680,
+          "state_correct": 1680,
+          "answer_correct": 1680,
+          "both_correct": 1680
+        }
+      },
+      "feature_audit": {
+        "unique_training_feature_inputs": 8,
+        "unique_training_entity_inputs": 15,
+        "dev": {
+          "overall": {
+            "transitions": 3360,
+            "seen_feature_inputs": 2352,
+            "entity_inputs": 10080,
+            "seen_entity_inputs": 10080
+          },
+          "heldout_both": {
+            "transitions": 840,
+            "seen_feature_inputs": 504,
+            "entity_inputs": 2520,
+            "seen_entity_inputs": 2520
+          },
+          "heldout_order": {
+            "transitions": 1680,
+            "seen_feature_inputs": 1008,
+            "entity_inputs": 5040,
+            "seen_entity_inputs": 5040
+          },
+          "heldout_roles": {
+            "transitions": 840,
+            "seen_feature_inputs": 840,
+            "entity_inputs": 2520,
+            "seen_entity_inputs": 2520
+          }
+        }
+      },
+      "controls": {
+        "untrained": {
+          "final_answer": {
+            "overall": {
+              "count": 672,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            }
+          },
+          "pairs": {
+            "overall": {
+              "stories": 672,
+              "pairs": 336,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              },
+              "prediction_counts": {
+                "unknown": 672
+              }
+            },
+            "heldout_both": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "unknown": 168
+              }
+            },
+            "heldout_order": {
+              "stories": 336,
+              "pairs": 168,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              },
+              "prediction_counts": {
+                "unknown": 336
+              }
+            },
+            "heldout_roles": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "unknown": 168
+              }
+            }
+          },
+          "state": {
+            "overall": {
+              "count": 672,
+              "completed": 672,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 672,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 168,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "completed": 336,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 336,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 168,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            }
+          }
+        },
+        "zero_weights": {
+          "final_answer": {
+            "overall": {
+              "count": 672,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              }
+            }
+          },
+          "pairs": {
+            "overall": {
+              "stories": 672,
+              "pairs": 336,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 224,
+                "garden": 224,
+                "hall": 224
+              },
+              "prediction_counts": {
+                "unknown": 672
+              }
+            },
+            "heldout_both": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "unknown": 168
+              }
+            },
+            "heldout_order": {
+              "stories": 336,
+              "pairs": 168,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 112,
+                "garden": 112,
+                "hall": 112
+              },
+              "prediction_counts": {
+                "unknown": 336
+              }
+            },
+            "heldout_roles": {
+              "stories": 168,
+              "pairs": 84,
+              "correct": 0,
+              "both_correct": 0,
+              "pair_accuracy": 0.0,
+              "changed_answer": 0,
+              "answer_counts": {
+                "kitchen": 56,
+                "garden": 56,
+                "hall": 56
+              },
+              "prediction_counts": {
+                "unknown": 168
+              }
+            }
+          },
+          "state": {
+            "overall": {
+              "count": 672,
+              "completed": 672,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 672,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_both": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 168,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_order": {
+              "count": 336,
+              "completed": 336,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 336,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            },
+            "heldout_roles": {
+              "count": 168,
+              "completed": 168,
+              "all_states_correct": 0,
+              "all_states_and_final_answer_correct": 0,
+              "all_updates_and_answers_correct": 0,
+              "step_correct": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "first_error_step": {
+                "1": 168,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              }
+            }
+          }
+        }
+      },
+      "gates": {
+        "training_pairs": true,
+        "heldout_roles": true,
+        "heldout_order": true,
+        "heldout_both": true
+      },
+      "trace_gates": {
+        "heldout_roles": true,
+        "heldout_order": true,
+        "heldout_both": true
+      },
+      "passed": true,
+      "changed_heads": {
+        "update_net": true,
+        "readout_net": true
+      },
+      "seed": 43,
+      "run": "entity-tracker-20260925T125903Z-85331d",
+      "baseline_one_event_gpt": {
+        "final_answer": {
+          "overall": {
+            "count": 672,
+            "correct": 417,
+            "accuracy": 0.6205357142857143,
+            "answer_counts": {
+              "kitchen": 224,
+              "garden": 224,
+              "hall": 224
+            }
+          },
+          "heldout_both": {
+            "count": 168,
+            "correct": 88,
+            "accuracy": 0.5238095238095238,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            }
+          },
+          "heldout_order": {
+            "count": 336,
+            "correct": 201,
+            "accuracy": 0.5982142857142857,
+            "answer_counts": {
+              "kitchen": 112,
+              "garden": 112,
+              "hall": 112
+            }
+          },
+          "heldout_roles": {
+            "count": 168,
+            "correct": 128,
+            "accuracy": 0.7619047619047619,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            }
+          }
+        },
+        "pairs": {
+          "overall": {
+            "stories": 672,
+            "pairs": 336,
+            "correct": 417,
+            "both_correct": 202,
+            "pair_accuracy": 0.6011904761904762,
+            "changed_answer": 253,
+            "answer_counts": {
+              "kitchen": 224,
+              "garden": 224,
+              "hall": 224
+            },
+            "prediction_counts": {
+              "": 158,
+              "kitchen": 149,
+              "garden": 181,
+              "hall": 175,
+              "unknown": 9
+            }
+          },
+          "heldout_both": {
+            "stories": 168,
+            "pairs": 84,
+            "correct": 88,
+            "both_correct": 41,
+            "pair_accuracy": 0.4880952380952381,
+            "changed_answer": 53,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            },
+            "prediction_counts": {
+              "": 56,
+              "kitchen": 28,
+              "garden": 45,
+              "hall": 36,
+              "unknown": 3
+            }
+          },
+          "heldout_order": {
+            "stories": 336,
+            "pairs": 168,
+            "correct": 201,
+            "both_correct": 99,
+            "pair_accuracy": 0.5892857142857143,
+            "changed_answer": 123,
+            "answer_counts": {
+              "kitchen": 112,
+              "garden": 112,
+              "hall": 112
+            },
+            "prediction_counts": {
+              "": 92,
+              "unknown": 6,
+              "hall": 83,
+              "kitchen": 69,
+              "garden": 86
+            }
+          },
+          "heldout_roles": {
+            "stories": 168,
+            "pairs": 84,
+            "correct": 128,
+            "both_correct": 62,
+            "pair_accuracy": 0.7380952380952381,
+            "changed_answer": 77,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            },
+            "prediction_counts": {
+              "": 10,
+              "kitchen": 52,
+              "garden": 50,
+              "hall": 56
+            }
+          }
+        },
+        "state": {
+          "overall": {
+            "count": 672,
+            "completed": 514,
+            "all_states_correct": 111,
+            "all_states_and_final_answer_correct": 96,
+            "all_updates_and_answers_correct": 96,
+            "step_correct": [
+              168,
+              264,
+              424,
+              424,
+              373
+            ],
+            "first_error_step": {
+              "1": 504,
+              "2": 0,
+              "3": 0,
+              "4": 12,
+              "5": 45
+            }
+          },
+          "heldout_both": {
+            "count": 168,
+            "completed": 112,
+            "all_states_correct": 0,
+            "all_states_and_final_answer_correct": 0,
+            "all_updates_and_answers_correct": 0,
+            "step_correct": [
+              0,
+              32,
+              88,
+              76,
+              61
+            ],
+            "first_error_step": {
+              "1": 168,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0
+            }
+          },
+          "heldout_order": {
+            "count": 336,
+            "completed": 244,
+            "all_states_correct": 0,
+            "all_states_and_final_answer_correct": 0,
+            "all_updates_and_answers_correct": 0,
+            "step_correct": [
+              0,
+              64,
+              168,
+              192,
+              201
+            ],
+            "first_error_step": {
+              "1": 336,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0
+            }
+          },
+          "heldout_roles": {
+            "count": 168,
+            "completed": 158,
+            "all_states_correct": 111,
+            "all_states_and_final_answer_correct": 96,
+            "all_updates_and_answers_correct": 96,
+            "step_correct": [
+              168,
+              168,
+              168,
+              156,
+              111
+            ],
+            "first_error_step": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 12,
+              "5": 45
+            }
+          }
+        }
+      },
+      "baseline_answer_only": {
+        "run": "mini-world-train-20260925T104852Z-5d4bf6",
+        "final_answer": {
+          "overall": {
+            "count": 672,
+            "correct": 643,
+            "accuracy": 0.9568452380952381,
+            "answer_counts": {
+              "kitchen": 224,
+              "garden": 224,
+              "hall": 224
+            }
+          },
+          "heldout_both": {
+            "count": 168,
+            "correct": 165,
+            "accuracy": 0.9821428571428571,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            }
+          },
+          "heldout_order": {
+            "count": 336,
+            "correct": 310,
+            "accuracy": 0.9226190476190477,
+            "answer_counts": {
+              "kitchen": 112,
+              "garden": 112,
+              "hall": 112
+            }
+          },
+          "heldout_roles": {
+            "count": 168,
+            "correct": 168,
+            "accuracy": 1.0,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            }
+          }
+        },
+        "pairs": {
+          "overall": {
+            "stories": 672,
+            "pairs": 336,
+            "correct": 643,
+            "both_correct": 307,
+            "pair_accuracy": 0.9136904761904762,
+            "changed_answer": 313,
+            "answer_counts": {
+              "kitchen": 224,
+              "garden": 224,
+              "hall": 224
+            },
+            "prediction_counts": {
+              "kitchen": 238,
+              "garden": 222,
+              "hall": 212
+            }
+          },
+          "heldout_both": {
+            "stories": 168,
+            "pairs": 84,
+            "correct": 165,
+            "both_correct": 81,
+            "pair_accuracy": 0.9642857142857143,
+            "changed_answer": 84,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            },
+            "prediction_counts": {
+              "kitchen": 59,
+              "garden": 56,
+              "hall": 53
+            }
+          },
+          "heldout_order": {
+            "stories": 336,
+            "pairs": 168,
+            "correct": 310,
+            "both_correct": 142,
+            "pair_accuracy": 0.8452380952380952,
+            "changed_answer": 145,
+            "answer_counts": {
+              "kitchen": 112,
+              "garden": 112,
+              "hall": 112
+            },
+            "prediction_counts": {
+              "kitchen": 123,
+              "hall": 103,
+              "garden": 110
+            }
+          },
+          "heldout_roles": {
+            "stories": 168,
+            "pairs": 84,
+            "correct": 168,
+            "both_correct": 84,
+            "pair_accuracy": 1.0,
+            "changed_answer": 84,
+            "answer_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            },
+            "prediction_counts": {
+              "kitchen": 56,
+              "garden": 56,
+              "hall": 56
+            }
+          }
+        }
+      },
+      "outputs_sha256": {
+        "training_checkpoint.pt": "b92c902ca521150a53bfadc54c31b4a1e95ca524d716005733bf35ad8c24191e",
+        "result.json": "2ce73069593c3daa3f6ae3834a78ef7577e923f213f5edb98751a07cc40679ad",
+        "train_predictions.json": "5b3e68a8fdbfe36f0e3d2464d3891f293e75ef8009c4b3535426462b6ed990de",
+        "dev_predictions.json": "fdf0951370e415706bcc606cff96adbe4ea64943660e76e5b87520dd9ef15ff0",
+        "single_predictions.json": "e0ad3a4e8cc67417575e610a34fa575d2d345d9e08beaefb34b3c0ef011398f7",
+        "initial_predictions.json": "217603ba079b4c999d67048fd45fbead1a589c8b47aa9d6e8eff0d9483d0d54c",
+        "zero_predictions.json": "756c20a20f85e86d237dae7604a520e99b93c237b42eb8075f6ec3f817836188"
+      }
+    }
+  ]
+}

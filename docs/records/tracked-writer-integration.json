@@ -1,0 +1,185 @@
+{
+  "status": "passed",
+  "run": "tracked-writer-integration-20260927T183612Z",
+  "writer_option": "plan-1.7b",
+  "default": "small",
+  "large_outputs_match_frozen_evaluation": true,
+  "default_output_matches_prior_evaluation": true,
+  "accepted_and_fallback_verified": true,
+  "guard_tests_passed": 9,
+  "artifacts": {
+    "tracked-plan-location.json": "88631353cfc474d6a49d996a95c890b2607bbbeceeea23477544a409ad050f3c",
+    "outputs.json": "e2d3facf71938f6316148be94f6aabce2b2e7096610f3221c240d7e03a40bf2f",
+    "write_tracked_story.py": "85c31fb05c3015e472fb8133c675393e7a4bef3d0190803e5dc9b5783b114cdb",
+    "tracked-plan-ownership.json": "19e1e5e38157e474a116741098387a0d668f45528ba5a855ac6580197f77275d",
+    "writer_prompts.py": "74368910dc218277bee3de437514405f14add16f4c6d39441afa094e9b7d5a57",
+    "tracker_guided_writer.py": "9bcebde02645d01cf610ab993edcaa84490cccfcfd0fe19e1194d919d71bf281",
+    "tracker-writer-case.json": "c85a96edd48f1d2b37e7ff3d9607b10c2950b9cf450df417b58d0bbae47ca298"
+  },
+  "outputs": {
+    "location": {
+      "writer": "plan-1.7b",
+      "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "precision": "float16",
+      "prompt_version": "legacy",
+      "adapter_sha256": "9f47ebdf8e858b693a01551c2eb5fcd00895c3511cadbcaa73f27627e0d977ea",
+      "draft": "Amira retrieves the locket from the loft.",
+      "state": {
+        "family": "location",
+        "item": "locket",
+        "actor": "Amira",
+        "other": "Dario",
+        "object_room": "loft",
+        "bag_room": "courtyard",
+        "inside_bag": false,
+        "rooms": [
+          "loft",
+          "courtyard"
+        ]
+      },
+      "plan": [
+        {
+          "op": "retrieve",
+          "actor": "Amira",
+          "room": "loft"
+        }
+      ],
+      "delivery": {
+        "text": "Amira retrieves the locket from the loft.",
+        "source": "model",
+        "actions": [
+          {
+            "op": "retrieve",
+            "actor": "Amira",
+            "room": "loft"
+          }
+        ],
+        "final_state": {
+          "family": "location",
+          "item": "locket",
+          "actor": "Amira",
+          "other": "Dario",
+          "object_room": "loft",
+          "bag_room": "courtyard",
+          "inside_bag": false,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ],
+          "collected_by": "Amira"
+        },
+        "fallback_reason": null
+      },
+      "memory": {
+        "peak_driver_gib": 4.37725830078125,
+        "peak_rss_gib": 3.2748565673828125,
+        "max_swap_growth_mib": 0.0
+      },
+      "hit_token_limit": false
+    },
+    "ownership": {
+      "writer": "plan-1.7b",
+      "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "precision": "float16",
+      "prompt_version": "legacy",
+      "adapter_sha256": "9f47ebdf8e858b693a01551c2eb5fcd00895c3511cadbcaa73f27627e0d977ea",
+      "draft": "Amira hands the ukulele back to Amira.",
+      "state": {
+        "family": "ownership",
+        "item": "ukulele",
+        "actor": "Amira",
+        "other": "Dario",
+        "owner": "Amira",
+        "holder": "Amira"
+      },
+      "plan": [
+        {
+          "op": "store",
+          "actor": "Amira"
+        }
+      ],
+      "delivery": {
+        "text": "Amira puts away the ukulele.",
+        "source": "deterministic_fallback",
+        "actions": [
+          {
+            "op": "store",
+            "actor": "Amira"
+          }
+        ],
+        "final_state": {
+          "family": "ownership",
+          "item": "ukulele",
+          "actor": "Amira",
+          "other": "Dario",
+          "owner": "Amira",
+          "holder": "Amira",
+          "stored_by": "Amira"
+        },
+        "fallback_reason": "Unsupported sentence grammar"
+      },
+      "memory": {
+        "peak_driver_gib": 4.303253173828125,
+        "peak_rss_gib": 3.702911376953125,
+        "max_swap_growth_mib": 0.0
+      },
+      "hit_token_limit": false
+    },
+    "small_default": {
+      "writer": "small",
+      "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "precision": "float32",
+      "prompt_version": "legacy",
+      "adapter_sha256": "27dabaac90ad8c9ea6922d3503cad9e381e3dfe847274ccd016f8b429ad70fd4",
+      "draft": "Mina refills the jug with one cup of mango juice. Reed drinks one cup of the remaining juice, and there are no more cups needed.",
+      "state": {
+        "family": "supply",
+        "item": "mango juice",
+        "actor": "Mina",
+        "other": "Reed",
+        "amount": 0
+      },
+      "plan": [
+        {
+          "op": "refill",
+          "actor": "Mina"
+        },
+        {
+          "op": "serve",
+          "actor": "Mina",
+          "recipient": "Reed"
+        }
+      ],
+      "delivery": {
+        "text": "Mina refills the jug with mango juice. Mina pours one cup of mango juice for Reed.",
+        "source": "deterministic_fallback",
+        "actions": [
+          {
+            "op": "refill",
+            "actor": "Mina"
+          },
+          {
+            "op": "serve",
+            "actor": "Mina",
+            "recipient": "Reed"
+          }
+        ],
+        "final_state": {
+          "family": "supply",
+          "item": "mango juice",
+          "actor": "Mina",
+          "other": "Reed",
+          "amount": 0,
+          "served_to": "Reed"
+        },
+        "fallback_reason": "Unsupported sentence grammar"
+      },
+      "memory": {
+        "peak_driver_gib": 1.4705352783203125,
+        "peak_rss_gib": 1.149169921875,
+        "max_swap_growth_mib": 0.0
+      },
+      "hit_token_limit": false
+    }
+  }
+}

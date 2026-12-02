@@ -1,0 +1,24 @@
+{
+  "scores": {
+    "legacy": {
+      "state_correct": 10,
+      "readable": 11,
+      "plan_compliant": 5,
+      "guard_accepted": 0
+    },
+    "explicit": {
+      "state_correct": 2,
+      "readable": 3,
+      "plan_compliant": 1,
+      "guard_accepted": 0
+    }
+  },
+  "adopt_explicit": false,
+  "default": "legacy",
+  "evaluation_sha256": "777c13727f4b1823c5fdd3c2c7ee486f490fa4b95c9cec96342949a9deb81d28",
+  "review_sha256": "5262c86e5d1e8de6f06915dc324fda1de3c6e05be98081d7dea27e661bbd6192",
+  "legacy_reproduced": true,
+  "user_messages_identical": true,
+  "weights_unchanged": true,
+  "source_sha256": "34bb08d92cbefcfba07a96b118421b3155ec579507ae365db3b5d32f67b11fa0"
+}

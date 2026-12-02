@@ -1,0 +1,18 @@
+{
+  "parent": "story-scale-20260925T165227Z-84d6fa",
+  "model_seeds": [42, 43],
+  "sampling_seeds": [101, 202, 303],
+  "top_p": 0.9,
+  "temperature": 1.0,
+  "max_new_tokens": 96,
+  "prompts": [
+    "Lily baked some cookies for her friend. Before she could pack them, her dog jumped onto the table.",
+    "Ben borrowed a red scarf from his sister. He promised to bring it home before dinner.",
+    "A small turtle fell into a hole. Its friends found a rope and wanted to help.",
+    "Sara planted a flower in a pot. The next morning, she found the pot lying on its side.",
+    "A cat lost the little bell from its collar. A mouse heard a ringing sound under the bed.",
+    "Two children built a bridge across a stream. When they stepped onto it, one of the boards broke.",
+    "Tom was carrying a cup of milk to his grandmother. He saw a toy on the floor in front of him.",
+    "A little owl was afraid to fly in the dark. Its mother offered to stay beside it."
+  ]
+}

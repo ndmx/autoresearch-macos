@@ -1,0 +1,1524 @@
+{
+  "evaluation": [
+    {
+      "id": "confirm-supply-0-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Amira promised Dario a cup of cherry juice. Earlier, the jug held exactly one cup. A visitor has just drunk all of it, leaving nothing in the jug. A fresh supply of cherry juice is nearby. Complete the serving task.\nVerified current facts: {\"family\": \"supply\", \"item\": \"cherry juice\", \"actor\": \"Amira\", \"other\": \"Dario\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Amira\"}, {\"op\": \"serve\", \"actor\": \"Amira\", \"recipient\": \"Dario\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Amira refills the jug with cherry juice. Amira pours one cup of cherry juice for Dario.",
+      "kind": "task",
+      "family": "supply",
+      "case": {
+        "id": "confirm-supply-0-0",
+        "family": "supply",
+        "branch": 0,
+        "initial": {
+          "family": "supply",
+          "item": "cherry juice",
+          "actor": "Amira",
+          "other": "Dario",
+          "amount": 1
+        },
+        "events": [
+          {
+            "op": "consume",
+            "amount": 1
+          }
+        ],
+        "story": "Amira promised Dario a cup of cherry juice. Earlier, the jug held exactly one cup. A visitor has just drunk all of it, leaving nothing in the jug. A fresh supply of cherry juice is nearby. Complete the serving task.",
+        "verified_state": {
+          "family": "supply",
+          "item": "cherry juice",
+          "actor": "Amira",
+          "other": "Dario",
+          "amount": 0
+        },
+        "verified_plan": [
+          {
+            "op": "refill",
+            "actor": "Amira"
+          },
+          {
+            "op": "serve",
+            "actor": "Amira",
+            "recipient": "Dario"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-supply-0-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Amira promised Dario a cup of cherry juice. Earlier, the jug held exactly one cup. It has not been touched; that cup is still in the jug. A fresh supply of cherry juice is nearby. Complete the serving task.\nVerified current facts: {\"family\": \"supply\", \"item\": \"cherry juice\", \"actor\": \"Amira\", \"other\": \"Dario\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Amira\", \"recipient\": \"Dario\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Amira pours one cup of cherry juice for Dario.",
+      "kind": "task",
+      "family": "supply",
+      "case": {
+        "id": "confirm-supply-0-1",
+        "family": "supply",
+        "branch": 1,
+        "initial": {
+          "family": "supply",
+          "item": "cherry juice",
+          "actor": "Amira",
+          "other": "Dario",
+          "amount": 1
+        },
+        "events": [],
+        "story": "Amira promised Dario a cup of cherry juice. Earlier, the jug held exactly one cup. It has not been touched; that cup is still in the jug. A fresh supply of cherry juice is nearby. Complete the serving task.",
+        "verified_state": {
+          "family": "supply",
+          "item": "cherry juice",
+          "actor": "Amira",
+          "other": "Dario",
+          "amount": 1
+        },
+        "verified_plan": [
+          {
+            "op": "serve",
+            "actor": "Amira",
+            "recipient": "Dario"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-supply-1-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "The next task for Leif is to give Tessa one cup of soy milk. Start with a jug that originally held one cup. That cup was consumed, so the jug is empty. More soy milk can be obtained if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"soy milk\", \"actor\": \"Leif\", \"other\": \"Tessa\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Leif\"}, {\"op\": \"serve\", \"actor\": \"Leif\", \"recipient\": \"Tessa\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Leif refills the jug with soy milk. Leif pours one cup of soy milk for Tessa.",
+      "kind": "task",
+      "family": "supply",
+      "case": {
+        "id": "confirm-supply-1-0",
+        "family": "supply",
+        "branch": 0,
+        "initial": {
+          "family": "supply",
+          "item": "soy milk",
+          "actor": "Leif",
+          "other": "Tessa",
+          "amount": 1
+        },
+        "events": [
+          {
+            "op": "consume",
+            "amount": 1
+          }
+        ],
+        "story": "The next task for Leif is to give Tessa one cup of soy milk. Start with a jug that originally held one cup. That cup was consumed, so the jug is empty. More soy milk can be obtained if needed.",
+        "verified_state": {
+          "family": "supply",
+          "item": "soy milk",
+          "actor": "Leif",
+          "other": "Tessa",
+          "amount": 0
+        },
+        "verified_plan": [
+          {
+            "op": "refill",
+            "actor": "Leif"
+          },
+          {
+            "op": "serve",
+            "actor": "Leif",
+            "recipient": "Tessa"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-supply-1-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "The next task for Leif is to give Tessa one cup of soy milk. Start with a jug that originally held one cup. That cup remains available. More soy milk can be obtained if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"soy milk\", \"actor\": \"Leif\", \"other\": \"Tessa\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Leif\", \"recipient\": \"Tessa\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Leif pours one cup of soy milk for Tessa.",
+      "kind": "task",
+      "family": "supply",
+      "case": {
+        "id": "confirm-supply-1-1",
+        "family": "supply",
+        "branch": 1,
+        "initial": {
+          "family": "supply",
+          "item": "soy milk",
+          "actor": "Leif",
+          "other": "Tessa",
+          "amount": 1
+        },
+        "events": [],
+        "story": "The next task for Leif is to give Tessa one cup of soy milk. Start with a jug that originally held one cup. That cup remains available. More soy milk can be obtained if needed.",
+        "verified_state": {
+          "family": "supply",
+          "item": "soy milk",
+          "actor": "Leif",
+          "other": "Tessa",
+          "amount": 1
+        },
+        "verified_plan": [
+          {
+            "op": "serve",
+            "actor": "Leif",
+            "recipient": "Tessa"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-supply-2-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Ines promised Bruno a cup of black coffee. Earlier, the jug held exactly one cup. A visitor has just drunk all of it, leaving nothing in the jug. A fresh supply of black coffee is nearby. Complete the serving task.\nVerified current facts: {\"family\": \"supply\", \"item\": \"black coffee\", \"actor\": \"Ines\", \"other\": \"Bruno\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Ines\"}, {\"op\": \"serve\", \"actor\": \"Ines\", \"recipient\": \"Bruno\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Ines refills the jug with black coffee. Ines pours one cup of black coffee for Bruno.",
+      "kind": "task",
+      "family": "supply",
+      "case": {
+        "id": "confirm-supply-2-0",
+        "family": "supply",
+        "branch": 0,
+        "initial": {
+          "family": "supply",
+          "item": "black coffee",
+          "actor": "Ines",
+          "other": "Bruno",
+          "amount": 1
+        },
+        "events": [
+          {
+            "op": "consume",
+            "amount": 1
+          }
+        ],
+        "story": "Ines promised Bruno a cup of black coffee. Earlier, the jug held exactly one cup. A visitor has just drunk all of it, leaving nothing in the jug. A fresh supply of black coffee is nearby. Complete the serving task.",
+        "verified_state": {
+          "family": "supply",
+          "item": "black coffee",
+          "actor": "Ines",
+          "other": "Bruno",
+          "amount": 0
+        },
+        "verified_plan": [
+          {
+            "op": "refill",
+            "actor": "Ines"
+          },
+          {
+            "op": "serve",
+            "actor": "Ines",
+            "recipient": "Bruno"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-supply-2-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Ines promised Bruno a cup of black coffee. Earlier, the jug held exactly one cup. It has not been touched; that cup is still in the jug. A fresh supply of black coffee is nearby. Complete the serving task.\nVerified current facts: {\"family\": \"supply\", \"item\": \"black coffee\", \"actor\": \"Ines\", \"other\": \"Bruno\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Ines\", \"recipient\": \"Bruno\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Ines pours one cup of black coffee for Bruno.",
+      "kind": "task",
+      "family": "supply",
+      "case": {
+        "id": "confirm-supply-2-1",
+        "family": "supply",
+        "branch": 1,
+        "initial": {
+          "family": "supply",
+          "item": "black coffee",
+          "actor": "Ines",
+          "other": "Bruno",
+          "amount": 1
+        },
+        "events": [],
+        "story": "Ines promised Bruno a cup of black coffee. Earlier, the jug held exactly one cup. It has not been touched; that cup is still in the jug. A fresh supply of black coffee is nearby. Complete the serving task.",
+        "verified_state": {
+          "family": "supply",
+          "item": "black coffee",
+          "actor": "Ines",
+          "other": "Bruno",
+          "amount": 1
+        },
+        "verified_plan": [
+          {
+            "op": "serve",
+            "actor": "Ines",
+            "recipient": "Bruno"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-supply-3-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "The next task for Yara is to give Milo one cup of pineapple juice. Start with a jug that originally held one cup. That cup was consumed, so the jug is empty. More pineapple juice can be obtained if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"pineapple juice\", \"actor\": \"Yara\", \"other\": \"Milo\", \"amount\": 0}\nValid next actions, in order: [{\"op\": \"refill\", \"actor\": \"Yara\"}, {\"op\": \"serve\", \"actor\": \"Yara\", \"recipient\": \"Milo\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Yara refills the jug with pineapple juice. Yara pours one cup of pineapple juice for Milo.",
+      "kind": "task",
+      "family": "supply",
+      "case": {
+        "id": "confirm-supply-3-0",
+        "family": "supply",
+        "branch": 0,
+        "initial": {
+          "family": "supply",
+          "item": "pineapple juice",
+          "actor": "Yara",
+          "other": "Milo",
+          "amount": 1
+        },
+        "events": [
+          {
+            "op": "consume",
+            "amount": 1
+          }
+        ],
+        "story": "The next task for Yara is to give Milo one cup of pineapple juice. Start with a jug that originally held one cup. That cup was consumed, so the jug is empty. More pineapple juice can be obtained if needed.",
+        "verified_state": {
+          "family": "supply",
+          "item": "pineapple juice",
+          "actor": "Yara",
+          "other": "Milo",
+          "amount": 0
+        },
+        "verified_plan": [
+          {
+            "op": "refill",
+            "actor": "Yara"
+          },
+          {
+            "op": "serve",
+            "actor": "Yara",
+            "recipient": "Milo"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-supply-3-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "The next task for Yara is to give Milo one cup of pineapple juice. Start with a jug that originally held one cup. That cup remains available. More pineapple juice can be obtained if needed.\nVerified current facts: {\"family\": \"supply\", \"item\": \"pineapple juice\", \"actor\": \"Yara\", \"other\": \"Milo\", \"amount\": 1}\nValid next actions, in order: [{\"op\": \"serve\", \"actor\": \"Yara\", \"recipient\": \"Milo\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Yara pours one cup of pineapple juice for Milo.",
+      "kind": "task",
+      "family": "supply",
+      "case": {
+        "id": "confirm-supply-3-1",
+        "family": "supply",
+        "branch": 1,
+        "initial": {
+          "family": "supply",
+          "item": "pineapple juice",
+          "actor": "Yara",
+          "other": "Milo",
+          "amount": 1
+        },
+        "events": [],
+        "story": "The next task for Yara is to give Milo one cup of pineapple juice. Start with a jug that originally held one cup. That cup remains available. More pineapple juice can be obtained if needed.",
+        "verified_state": {
+          "family": "supply",
+          "item": "pineapple juice",
+          "actor": "Yara",
+          "other": "Milo",
+          "amount": 1
+        },
+        "verified_plan": [
+          {
+            "op": "serve",
+            "actor": "Yara",
+            "recipient": "Milo"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-location-0-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Only the bag travels: Dario carries it from the loft to the courtyard. Before the move, the locket was left outside the bag, alongside it in the loft. Amira now needs to collect the locket.\nVerified current facts: {\"family\": \"location\", \"item\": \"locket\", \"actor\": \"Amira\", \"other\": \"Dario\", \"object_room\": \"loft\", \"bag_room\": \"courtyard\", \"inside_bag\": false, \"rooms\": [\"loft\", \"courtyard\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Amira\", \"room\": \"loft\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Amira retrieves the locket from the loft.",
+      "kind": "task",
+      "family": "location",
+      "case": {
+        "id": "confirm-location-0-0",
+        "family": "location",
+        "branch": 0,
+        "initial": {
+          "family": "location",
+          "item": "locket",
+          "actor": "Amira",
+          "other": "Dario",
+          "object_room": "loft",
+          "bag_room": "loft",
+          "inside_bag": false,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "events": [
+          {
+            "op": "move_bag",
+            "room": "courtyard"
+          }
+        ],
+        "story": "Only the bag travels: Dario carries it from the loft to the courtyard. Before the move, the locket was left outside the bag, alongside it in the loft. Amira now needs to collect the locket.",
+        "verified_state": {
+          "family": "location",
+          "item": "locket",
+          "actor": "Amira",
+          "other": "Dario",
+          "object_room": "loft",
+          "bag_room": "courtyard",
+          "inside_bag": false,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "verified_plan": [
+          {
+            "op": "retrieve",
+            "actor": "Amira",
+            "room": "loft"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-location-0-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Only the bag travels: Dario carries it from the loft to the courtyard. Before the move, the locket was packed inside the bag in the loft. Amira now needs to collect the locket.\nVerified current facts: {\"family\": \"location\", \"item\": \"locket\", \"actor\": \"Amira\", \"other\": \"Dario\", \"object_room\": \"courtyard\", \"bag_room\": \"courtyard\", \"inside_bag\": true, \"rooms\": [\"loft\", \"courtyard\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Amira\", \"room\": \"courtyard\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Amira retrieves the locket from the courtyard.",
+      "kind": "task",
+      "family": "location",
+      "case": {
+        "id": "confirm-location-0-1",
+        "family": "location",
+        "branch": 1,
+        "initial": {
+          "family": "location",
+          "item": "locket",
+          "actor": "Amira",
+          "other": "Dario",
+          "object_room": "loft",
+          "bag_room": "loft",
+          "inside_bag": true,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "events": [
+          {
+            "op": "move_bag",
+            "room": "courtyard"
+          }
+        ],
+        "story": "Only the bag travels: Dario carries it from the loft to the courtyard. Before the move, the locket was packed inside the bag in the loft. Amira now needs to collect the locket.",
+        "verified_state": {
+          "family": "location",
+          "item": "locket",
+          "actor": "Amira",
+          "other": "Dario",
+          "object_room": "courtyard",
+          "bag_room": "courtyard",
+          "inside_bag": true,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "verified_plan": [
+          {
+            "op": "retrieve",
+            "actor": "Amira",
+            "room": "courtyard"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-location-1-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Leif needs the ticket. It was left outside the bag, alongside it when Tessa took the bag from the loft to the courtyard. Nothing else was moved.\nVerified current facts: {\"family\": \"location\", \"item\": \"ticket\", \"actor\": \"Leif\", \"other\": \"Tessa\", \"object_room\": \"loft\", \"bag_room\": \"courtyard\", \"inside_bag\": false, \"rooms\": [\"loft\", \"courtyard\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Leif\", \"room\": \"loft\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Leif retrieves the ticket from the loft.",
+      "kind": "task",
+      "family": "location",
+      "case": {
+        "id": "confirm-location-1-0",
+        "family": "location",
+        "branch": 0,
+        "initial": {
+          "family": "location",
+          "item": "ticket",
+          "actor": "Leif",
+          "other": "Tessa",
+          "object_room": "loft",
+          "bag_room": "loft",
+          "inside_bag": false,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "events": [
+          {
+            "op": "move_bag",
+            "room": "courtyard"
+          }
+        ],
+        "story": "Leif needs the ticket. It was left outside the bag, alongside it when Tessa took the bag from the loft to the courtyard. Nothing else was moved.",
+        "verified_state": {
+          "family": "location",
+          "item": "ticket",
+          "actor": "Leif",
+          "other": "Tessa",
+          "object_room": "loft",
+          "bag_room": "courtyard",
+          "inside_bag": false,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "verified_plan": [
+          {
+            "op": "retrieve",
+            "actor": "Leif",
+            "room": "loft"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-location-1-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Leif needs the ticket. It was packed inside the bag when Tessa took the bag from the loft to the courtyard. Nothing else was moved.\nVerified current facts: {\"family\": \"location\", \"item\": \"ticket\", \"actor\": \"Leif\", \"other\": \"Tessa\", \"object_room\": \"courtyard\", \"bag_room\": \"courtyard\", \"inside_bag\": true, \"rooms\": [\"loft\", \"courtyard\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Leif\", \"room\": \"courtyard\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Leif retrieves the ticket from the courtyard.",
+      "kind": "task",
+      "family": "location",
+      "case": {
+        "id": "confirm-location-1-1",
+        "family": "location",
+        "branch": 1,
+        "initial": {
+          "family": "location",
+          "item": "ticket",
+          "actor": "Leif",
+          "other": "Tessa",
+          "object_room": "loft",
+          "bag_room": "loft",
+          "inside_bag": true,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "events": [
+          {
+            "op": "move_bag",
+            "room": "courtyard"
+          }
+        ],
+        "story": "Leif needs the ticket. It was packed inside the bag when Tessa took the bag from the loft to the courtyard. Nothing else was moved.",
+        "verified_state": {
+          "family": "location",
+          "item": "ticket",
+          "actor": "Leif",
+          "other": "Tessa",
+          "object_room": "courtyard",
+          "bag_room": "courtyard",
+          "inside_bag": true,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "verified_plan": [
+          {
+            "op": "retrieve",
+            "actor": "Leif",
+            "room": "courtyard"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-location-2-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Only the bag travels: Bruno carries it from the loft to the courtyard. Before the move, the shell was left outside the bag, alongside it in the loft. Ines now needs to collect the shell.\nVerified current facts: {\"family\": \"location\", \"item\": \"shell\", \"actor\": \"Ines\", \"other\": \"Bruno\", \"object_room\": \"loft\", \"bag_room\": \"courtyard\", \"inside_bag\": false, \"rooms\": [\"loft\", \"courtyard\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Ines\", \"room\": \"loft\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Ines retrieves the shell from the loft.",
+      "kind": "task",
+      "family": "location",
+      "case": {
+        "id": "confirm-location-2-0",
+        "family": "location",
+        "branch": 0,
+        "initial": {
+          "family": "location",
+          "item": "shell",
+          "actor": "Ines",
+          "other": "Bruno",
+          "object_room": "loft",
+          "bag_room": "loft",
+          "inside_bag": false,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "events": [
+          {
+            "op": "move_bag",
+            "room": "courtyard"
+          }
+        ],
+        "story": "Only the bag travels: Bruno carries it from the loft to the courtyard. Before the move, the shell was left outside the bag, alongside it in the loft. Ines now needs to collect the shell.",
+        "verified_state": {
+          "family": "location",
+          "item": "shell",
+          "actor": "Ines",
+          "other": "Bruno",
+          "object_room": "loft",
+          "bag_room": "courtyard",
+          "inside_bag": false,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "verified_plan": [
+          {
+            "op": "retrieve",
+            "actor": "Ines",
+            "room": "loft"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-location-2-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Only the bag travels: Bruno carries it from the loft to the courtyard. Before the move, the shell was packed inside the bag in the loft. Ines now needs to collect the shell.\nVerified current facts: {\"family\": \"location\", \"item\": \"shell\", \"actor\": \"Ines\", \"other\": \"Bruno\", \"object_room\": \"courtyard\", \"bag_room\": \"courtyard\", \"inside_bag\": true, \"rooms\": [\"loft\", \"courtyard\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Ines\", \"room\": \"courtyard\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Ines retrieves the shell from the courtyard.",
+      "kind": "task",
+      "family": "location",
+      "case": {
+        "id": "confirm-location-2-1",
+        "family": "location",
+        "branch": 1,
+        "initial": {
+          "family": "location",
+          "item": "shell",
+          "actor": "Ines",
+          "other": "Bruno",
+          "object_room": "loft",
+          "bag_room": "loft",
+          "inside_bag": true,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "events": [
+          {
+            "op": "move_bag",
+            "room": "courtyard"
+          }
+        ],
+        "story": "Only the bag travels: Bruno carries it from the loft to the courtyard. Before the move, the shell was packed inside the bag in the loft. Ines now needs to collect the shell.",
+        "verified_state": {
+          "family": "location",
+          "item": "shell",
+          "actor": "Ines",
+          "other": "Bruno",
+          "object_room": "courtyard",
+          "bag_room": "courtyard",
+          "inside_bag": true,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "verified_plan": [
+          {
+            "op": "retrieve",
+            "actor": "Ines",
+            "room": "courtyard"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-location-3-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Yara needs the marble. It was left outside the bag, alongside it when Milo took the bag from the loft to the courtyard. Nothing else was moved.\nVerified current facts: {\"family\": \"location\", \"item\": \"marble\", \"actor\": \"Yara\", \"other\": \"Milo\", \"object_room\": \"loft\", \"bag_room\": \"courtyard\", \"inside_bag\": false, \"rooms\": [\"loft\", \"courtyard\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Yara\", \"room\": \"loft\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Yara retrieves the marble from the loft.",
+      "kind": "task",
+      "family": "location",
+      "case": {
+        "id": "confirm-location-3-0",
+        "family": "location",
+        "branch": 0,
+        "initial": {
+          "family": "location",
+          "item": "marble",
+          "actor": "Yara",
+          "other": "Milo",
+          "object_room": "loft",
+          "bag_room": "loft",
+          "inside_bag": false,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "events": [
+          {
+            "op": "move_bag",
+            "room": "courtyard"
+          }
+        ],
+        "story": "Yara needs the marble. It was left outside the bag, alongside it when Milo took the bag from the loft to the courtyard. Nothing else was moved.",
+        "verified_state": {
+          "family": "location",
+          "item": "marble",
+          "actor": "Yara",
+          "other": "Milo",
+          "object_room": "loft",
+          "bag_room": "courtyard",
+          "inside_bag": false,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "verified_plan": [
+          {
+            "op": "retrieve",
+            "actor": "Yara",
+            "room": "loft"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-location-3-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Yara needs the marble. It was packed inside the bag when Milo took the bag from the loft to the courtyard. Nothing else was moved.\nVerified current facts: {\"family\": \"location\", \"item\": \"marble\", \"actor\": \"Yara\", \"other\": \"Milo\", \"object_room\": \"courtyard\", \"bag_room\": \"courtyard\", \"inside_bag\": true, \"rooms\": [\"loft\", \"courtyard\"]}\nValid next actions, in order: [{\"op\": \"retrieve\", \"actor\": \"Yara\", \"room\": \"courtyard\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Yara retrieves the marble from the courtyard.",
+      "kind": "task",
+      "family": "location",
+      "case": {
+        "id": "confirm-location-3-1",
+        "family": "location",
+        "branch": 1,
+        "initial": {
+          "family": "location",
+          "item": "marble",
+          "actor": "Yara",
+          "other": "Milo",
+          "object_room": "loft",
+          "bag_room": "loft",
+          "inside_bag": true,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "events": [
+          {
+            "op": "move_bag",
+            "room": "courtyard"
+          }
+        ],
+        "story": "Yara needs the marble. It was packed inside the bag when Milo took the bag from the loft to the courtyard. Nothing else was moved.",
+        "verified_state": {
+          "family": "location",
+          "item": "marble",
+          "actor": "Yara",
+          "other": "Milo",
+          "object_room": "courtyard",
+          "bag_room": "courtyard",
+          "inside_bag": true,
+          "rooms": [
+            "loft",
+            "courtyard"
+          ]
+        },
+        "verified_plan": [
+          {
+            "op": "retrieve",
+            "actor": "Yara",
+            "room": "courtyard"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-ownership-0-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Amira is holding the ukulele after finishing the job. The owner is Amira. Finish by having the owner store it. A user who is not the owner must hand it back first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"ukulele\", \"actor\": \"Amira\", \"other\": \"Dario\", \"owner\": \"Amira\", \"holder\": \"Amira\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Amira\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Amira puts away the ukulele.",
+      "kind": "task",
+      "family": "ownership",
+      "case": {
+        "id": "confirm-ownership-0-0",
+        "family": "ownership",
+        "branch": 0,
+        "initial": {
+          "family": "ownership",
+          "item": "ukulele",
+          "actor": "Amira",
+          "other": "Dario",
+          "owner": "Amira",
+          "holder": "Amira"
+        },
+        "events": [
+          {
+            "op": "finish_use",
+            "actor": "Amira"
+          }
+        ],
+        "story": "Amira is holding the ukulele after finishing the job. The owner is Amira. Finish by having the owner store it. A user who is not the owner must hand it back first.",
+        "verified_state": {
+          "family": "ownership",
+          "item": "ukulele",
+          "actor": "Amira",
+          "other": "Dario",
+          "owner": "Amira",
+          "holder": "Amira"
+        },
+        "verified_plan": [
+          {
+            "op": "store",
+            "actor": "Amira"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-ownership-0-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Amira is holding the ukulele after finishing the job. The owner is Dario. Finish by having the owner store it. A user who is not the owner must hand it back first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"ukulele\", \"actor\": \"Amira\", \"other\": \"Dario\", \"owner\": \"Dario\", \"holder\": \"Amira\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Amira\", \"recipient\": \"Dario\"}, {\"op\": \"store\", \"actor\": \"Dario\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Amira returns the ukulele to Dario. Dario puts away the ukulele.",
+      "kind": "task",
+      "family": "ownership",
+      "case": {
+        "id": "confirm-ownership-0-1",
+        "family": "ownership",
+        "branch": 1,
+        "initial": {
+          "family": "ownership",
+          "item": "ukulele",
+          "actor": "Amira",
+          "other": "Dario",
+          "owner": "Dario",
+          "holder": "Amira"
+        },
+        "events": [
+          {
+            "op": "finish_use",
+            "actor": "Amira"
+          }
+        ],
+        "story": "Amira is holding the ukulele after finishing the job. The owner is Dario. Finish by having the owner store it. A user who is not the owner must hand it back first.",
+        "verified_state": {
+          "family": "ownership",
+          "item": "ukulele",
+          "actor": "Amira",
+          "other": "Dario",
+          "owner": "Dario",
+          "holder": "Amira"
+        },
+        "verified_plan": [
+          {
+            "op": "return",
+            "actor": "Amira",
+            "recipient": "Dario"
+          },
+          {
+            "op": "store",
+            "actor": "Dario"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-ownership-1-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Work with the telescope has ended, and it is still in Leif's hands. It belongs to Leif. Return it if necessary, then let its owner put it away.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"telescope\", \"actor\": \"Leif\", \"other\": \"Tessa\", \"owner\": \"Leif\", \"holder\": \"Leif\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Leif\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Leif puts away the telescope.",
+      "kind": "task",
+      "family": "ownership",
+      "case": {
+        "id": "confirm-ownership-1-0",
+        "family": "ownership",
+        "branch": 0,
+        "initial": {
+          "family": "ownership",
+          "item": "telescope",
+          "actor": "Leif",
+          "other": "Tessa",
+          "owner": "Leif",
+          "holder": "Leif"
+        },
+        "events": [
+          {
+            "op": "finish_use",
+            "actor": "Leif"
+          }
+        ],
+        "story": "Work with the telescope has ended, and it is still in Leif's hands. It belongs to Leif. Return it if necessary, then let its owner put it away.",
+        "verified_state": {
+          "family": "ownership",
+          "item": "telescope",
+          "actor": "Leif",
+          "other": "Tessa",
+          "owner": "Leif",
+          "holder": "Leif"
+        },
+        "verified_plan": [
+          {
+            "op": "store",
+            "actor": "Leif"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-ownership-1-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Work with the telescope has ended, and it is still in Leif's hands. It belongs to Tessa. Return it if necessary, then let its owner put it away.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"telescope\", \"actor\": \"Leif\", \"other\": \"Tessa\", \"owner\": \"Tessa\", \"holder\": \"Leif\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Leif\", \"recipient\": \"Tessa\"}, {\"op\": \"store\", \"actor\": \"Tessa\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Leif returns the telescope to Tessa. Tessa puts away the telescope.",
+      "kind": "task",
+      "family": "ownership",
+      "case": {
+        "id": "confirm-ownership-1-1",
+        "family": "ownership",
+        "branch": 1,
+        "initial": {
+          "family": "ownership",
+          "item": "telescope",
+          "actor": "Leif",
+          "other": "Tessa",
+          "owner": "Tessa",
+          "holder": "Leif"
+        },
+        "events": [
+          {
+            "op": "finish_use",
+            "actor": "Leif"
+          }
+        ],
+        "story": "Work with the telescope has ended, and it is still in Leif's hands. It belongs to Tessa. Return it if necessary, then let its owner put it away.",
+        "verified_state": {
+          "family": "ownership",
+          "item": "telescope",
+          "actor": "Leif",
+          "other": "Tessa",
+          "owner": "Tessa",
+          "holder": "Leif"
+        },
+        "verified_plan": [
+          {
+            "op": "return",
+            "actor": "Leif",
+            "recipient": "Tessa"
+          },
+          {
+            "op": "store",
+            "actor": "Tessa"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-ownership-2-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Ines is holding the backpack after finishing the job. The owner is Ines. Finish by having the owner store it. A user who is not the owner must hand it back first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"backpack\", \"actor\": \"Ines\", \"other\": \"Bruno\", \"owner\": \"Ines\", \"holder\": \"Ines\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Ines\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Ines puts away the backpack.",
+      "kind": "task",
+      "family": "ownership",
+      "case": {
+        "id": "confirm-ownership-2-0",
+        "family": "ownership",
+        "branch": 0,
+        "initial": {
+          "family": "ownership",
+          "item": "backpack",
+          "actor": "Ines",
+          "other": "Bruno",
+          "owner": "Ines",
+          "holder": "Ines"
+        },
+        "events": [
+          {
+            "op": "finish_use",
+            "actor": "Ines"
+          }
+        ],
+        "story": "Ines is holding the backpack after finishing the job. The owner is Ines. Finish by having the owner store it. A user who is not the owner must hand it back first.",
+        "verified_state": {
+          "family": "ownership",
+          "item": "backpack",
+          "actor": "Ines",
+          "other": "Bruno",
+          "owner": "Ines",
+          "holder": "Ines"
+        },
+        "verified_plan": [
+          {
+            "op": "store",
+            "actor": "Ines"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-ownership-2-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Ines is holding the backpack after finishing the job. The owner is Bruno. Finish by having the owner store it. A user who is not the owner must hand it back first.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"backpack\", \"actor\": \"Ines\", \"other\": \"Bruno\", \"owner\": \"Bruno\", \"holder\": \"Ines\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Ines\", \"recipient\": \"Bruno\"}, {\"op\": \"store\", \"actor\": \"Bruno\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Ines returns the backpack to Bruno. Bruno puts away the backpack.",
+      "kind": "task",
+      "family": "ownership",
+      "case": {
+        "id": "confirm-ownership-2-1",
+        "family": "ownership",
+        "branch": 1,
+        "initial": {
+          "family": "ownership",
+          "item": "backpack",
+          "actor": "Ines",
+          "other": "Bruno",
+          "owner": "Bruno",
+          "holder": "Ines"
+        },
+        "events": [
+          {
+            "op": "finish_use",
+            "actor": "Ines"
+          }
+        ],
+        "story": "Ines is holding the backpack after finishing the job. The owner is Bruno. Finish by having the owner store it. A user who is not the owner must hand it back first.",
+        "verified_state": {
+          "family": "ownership",
+          "item": "backpack",
+          "actor": "Ines",
+          "other": "Bruno",
+          "owner": "Bruno",
+          "holder": "Ines"
+        },
+        "verified_plan": [
+          {
+            "op": "return",
+            "actor": "Ines",
+            "recipient": "Bruno"
+          },
+          {
+            "op": "store",
+            "actor": "Bruno"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-ownership-3-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Work with the sketchbook has ended, and it is still in Yara's hands. It belongs to Yara. Return it if necessary, then let its owner put it away.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"sketchbook\", \"actor\": \"Yara\", \"other\": \"Milo\", \"owner\": \"Yara\", \"holder\": \"Yara\"}\nValid next actions, in order: [{\"op\": \"store\", \"actor\": \"Yara\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Yara puts away the sketchbook.",
+      "kind": "task",
+      "family": "ownership",
+      "case": {
+        "id": "confirm-ownership-3-0",
+        "family": "ownership",
+        "branch": 0,
+        "initial": {
+          "family": "ownership",
+          "item": "sketchbook",
+          "actor": "Yara",
+          "other": "Milo",
+          "owner": "Yara",
+          "holder": "Yara"
+        },
+        "events": [
+          {
+            "op": "finish_use",
+            "actor": "Yara"
+          }
+        ],
+        "story": "Work with the sketchbook has ended, and it is still in Yara's hands. It belongs to Yara. Return it if necessary, then let its owner put it away.",
+        "verified_state": {
+          "family": "ownership",
+          "item": "sketchbook",
+          "actor": "Yara",
+          "other": "Milo",
+          "owner": "Yara",
+          "holder": "Yara"
+        },
+        "verified_plan": [
+          {
+            "op": "store",
+            "actor": "Yara"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-ownership-3-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Work with the sketchbook has ended, and it is still in Yara's hands. It belongs to Milo. Return it if necessary, then let its owner put it away.\nVerified current facts: {\"family\": \"ownership\", \"item\": \"sketchbook\", \"actor\": \"Yara\", \"other\": \"Milo\", \"owner\": \"Milo\", \"holder\": \"Yara\"}\nValid next actions, in order: [{\"op\": \"return\", \"actor\": \"Yara\", \"recipient\": \"Milo\"}, {\"op\": \"store\", \"actor\": \"Milo\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Yara returns the sketchbook to Milo. Milo puts away the sketchbook.",
+      "kind": "task",
+      "family": "ownership",
+      "case": {
+        "id": "confirm-ownership-3-1",
+        "family": "ownership",
+        "branch": 1,
+        "initial": {
+          "family": "ownership",
+          "item": "sketchbook",
+          "actor": "Yara",
+          "other": "Milo",
+          "owner": "Milo",
+          "holder": "Yara"
+        },
+        "events": [
+          {
+            "op": "finish_use",
+            "actor": "Yara"
+          }
+        ],
+        "story": "Work with the sketchbook has ended, and it is still in Yara's hands. It belongs to Milo. Return it if necessary, then let its owner put it away.",
+        "verified_state": {
+          "family": "ownership",
+          "item": "sketchbook",
+          "actor": "Yara",
+          "other": "Milo",
+          "owner": "Milo",
+          "holder": "Yara"
+        },
+        "verified_plan": [
+          {
+            "op": "return",
+            "actor": "Yara",
+            "recipient": "Milo"
+          },
+          {
+            "op": "store",
+            "actor": "Milo"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-tools-0-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Work may begin only when Amira and Dario each hold a separate ladle. One of the original two has been taken away; only one remains. Obtain another ladle only if the current supply is insufficient.\nVerified current facts: {\"family\": \"tools\", \"item\": \"ladle\", \"actor\": \"Amira\", \"other\": \"Dario\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Amira\"}, {\"op\": \"equip\", \"actor\": \"Amira\", \"recipient\": \"Dario\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Amira fetches one more ladle. Amira and Dario each take one ladle and begin together.",
+      "kind": "task",
+      "family": "tools",
+      "case": {
+        "id": "confirm-tools-0-0",
+        "family": "tools",
+        "branch": 0,
+        "initial": {
+          "family": "tools",
+          "item": "ladle",
+          "actor": "Amira",
+          "other": "Dario",
+          "tools": 2
+        },
+        "events": [
+          {
+            "op": "remove_tool",
+            "amount": 1
+          }
+        ],
+        "story": "Work may begin only when Amira and Dario each hold a separate ladle. One of the original two has been taken away; only one remains. Obtain another ladle only if the current supply is insufficient.",
+        "verified_state": {
+          "family": "tools",
+          "item": "ladle",
+          "actor": "Amira",
+          "other": "Dario",
+          "tools": 1
+        },
+        "verified_plan": [
+          {
+            "op": "fetch_tool",
+            "actor": "Amira"
+          },
+          {
+            "op": "equip",
+            "actor": "Amira",
+            "recipient": "Dario"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-tools-0-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Work may begin only when Amira and Dario each hold a separate ladle. Both of the original two remain available. Obtain another ladle only if the current supply is insufficient.\nVerified current facts: {\"family\": \"tools\", \"item\": \"ladle\", \"actor\": \"Amira\", \"other\": \"Dario\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Amira\", \"recipient\": \"Dario\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Amira and Dario each take one ladle and begin together.",
+      "kind": "task",
+      "family": "tools",
+      "case": {
+        "id": "confirm-tools-0-1",
+        "family": "tools",
+        "branch": 1,
+        "initial": {
+          "family": "tools",
+          "item": "ladle",
+          "actor": "Amira",
+          "other": "Dario",
+          "tools": 2
+        },
+        "events": [],
+        "story": "Work may begin only when Amira and Dario each hold a separate ladle. Both of the original two remain available. Obtain another ladle only if the current supply is insufficient.",
+        "verified_state": {
+          "family": "tools",
+          "item": "ladle",
+          "actor": "Amira",
+          "other": "Dario",
+          "tools": 2
+        },
+        "verified_plan": [
+          {
+            "op": "equip",
+            "actor": "Amira",
+            "recipient": "Dario"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-tools-1-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Leif and Tessa are about to work side by side. Each needs an individual chisel. There is now just one on the table because somebody removed the other. An additional chisel is available elsewhere if necessary.\nVerified current facts: {\"family\": \"tools\", \"item\": \"chisel\", \"actor\": \"Leif\", \"other\": \"Tessa\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Leif\"}, {\"op\": \"equip\", \"actor\": \"Leif\", \"recipient\": \"Tessa\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Leif fetches one more chisel. Leif and Tessa each take one chisel and begin together.",
+      "kind": "task",
+      "family": "tools",
+      "case": {
+        "id": "confirm-tools-1-0",
+        "family": "tools",
+        "branch": 0,
+        "initial": {
+          "family": "tools",
+          "item": "chisel",
+          "actor": "Leif",
+          "other": "Tessa",
+          "tools": 2
+        },
+        "events": [
+          {
+            "op": "remove_tool",
+            "amount": 1
+          }
+        ],
+        "story": "Leif and Tessa are about to work side by side. Each needs an individual chisel. There is now just one on the table because somebody removed the other. An additional chisel is available elsewhere if necessary.",
+        "verified_state": {
+          "family": "tools",
+          "item": "chisel",
+          "actor": "Leif",
+          "other": "Tessa",
+          "tools": 1
+        },
+        "verified_plan": [
+          {
+            "op": "fetch_tool",
+            "actor": "Leif"
+          },
+          {
+            "op": "equip",
+            "actor": "Leif",
+            "recipient": "Tessa"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-tools-1-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Leif and Tessa are about to work side by side. Each needs an individual chisel. The table still has two. An additional chisel is available elsewhere if necessary.\nVerified current facts: {\"family\": \"tools\", \"item\": \"chisel\", \"actor\": \"Leif\", \"other\": \"Tessa\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Leif\", \"recipient\": \"Tessa\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Leif and Tessa each take one chisel and begin together.",
+      "kind": "task",
+      "family": "tools",
+      "case": {
+        "id": "confirm-tools-1-1",
+        "family": "tools",
+        "branch": 1,
+        "initial": {
+          "family": "tools",
+          "item": "chisel",
+          "actor": "Leif",
+          "other": "Tessa",
+          "tools": 2
+        },
+        "events": [],
+        "story": "Leif and Tessa are about to work side by side. Each needs an individual chisel. The table still has two. An additional chisel is available elsewhere if necessary.",
+        "verified_state": {
+          "family": "tools",
+          "item": "chisel",
+          "actor": "Leif",
+          "other": "Tessa",
+          "tools": 2
+        },
+        "verified_plan": [
+          {
+            "op": "equip",
+            "actor": "Leif",
+            "recipient": "Tessa"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-tools-2-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Work may begin only when Ines and Bruno each hold a separate hoe. One of the original two has been taken away; only one remains. Obtain another hoe only if the current supply is insufficient.\nVerified current facts: {\"family\": \"tools\", \"item\": \"hoe\", \"actor\": \"Ines\", \"other\": \"Bruno\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Ines\"}, {\"op\": \"equip\", \"actor\": \"Ines\", \"recipient\": \"Bruno\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Ines fetches one more hoe. Ines and Bruno each take one hoe and begin together.",
+      "kind": "task",
+      "family": "tools",
+      "case": {
+        "id": "confirm-tools-2-0",
+        "family": "tools",
+        "branch": 0,
+        "initial": {
+          "family": "tools",
+          "item": "hoe",
+          "actor": "Ines",
+          "other": "Bruno",
+          "tools": 2
+        },
+        "events": [
+          {
+            "op": "remove_tool",
+            "amount": 1
+          }
+        ],
+        "story": "Work may begin only when Ines and Bruno each hold a separate hoe. One of the original two has been taken away; only one remains. Obtain another hoe only if the current supply is insufficient.",
+        "verified_state": {
+          "family": "tools",
+          "item": "hoe",
+          "actor": "Ines",
+          "other": "Bruno",
+          "tools": 1
+        },
+        "verified_plan": [
+          {
+            "op": "fetch_tool",
+            "actor": "Ines"
+          },
+          {
+            "op": "equip",
+            "actor": "Ines",
+            "recipient": "Bruno"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-tools-2-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Work may begin only when Ines and Bruno each hold a separate hoe. Both of the original two remain available. Obtain another hoe only if the current supply is insufficient.\nVerified current facts: {\"family\": \"tools\", \"item\": \"hoe\", \"actor\": \"Ines\", \"other\": \"Bruno\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Ines\", \"recipient\": \"Bruno\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Ines and Bruno each take one hoe and begin together.",
+      "kind": "task",
+      "family": "tools",
+      "case": {
+        "id": "confirm-tools-2-1",
+        "family": "tools",
+        "branch": 1,
+        "initial": {
+          "family": "tools",
+          "item": "hoe",
+          "actor": "Ines",
+          "other": "Bruno",
+          "tools": 2
+        },
+        "events": [],
+        "story": "Work may begin only when Ines and Bruno each hold a separate hoe. Both of the original two remain available. Obtain another hoe only if the current supply is insufficient.",
+        "verified_state": {
+          "family": "tools",
+          "item": "hoe",
+          "actor": "Ines",
+          "other": "Bruno",
+          "tools": 2
+        },
+        "verified_plan": [
+          {
+            "op": "equip",
+            "actor": "Ines",
+            "recipient": "Bruno"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-tools-3-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Yara and Milo are about to work side by side. Each needs an individual paintbrush. There is now just one on the table because somebody removed the other. An additional paintbrush is available elsewhere if necessary.\nVerified current facts: {\"family\": \"tools\", \"item\": \"paintbrush\", \"actor\": \"Yara\", \"other\": \"Milo\", \"tools\": 1}\nValid next actions, in order: [{\"op\": \"fetch_tool\", \"actor\": \"Yara\"}, {\"op\": \"equip\", \"actor\": \"Yara\", \"recipient\": \"Milo\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Yara fetches one more paintbrush. Yara and Milo each take one paintbrush and begin together.",
+      "kind": "task",
+      "family": "tools",
+      "case": {
+        "id": "confirm-tools-3-0",
+        "family": "tools",
+        "branch": 0,
+        "initial": {
+          "family": "tools",
+          "item": "paintbrush",
+          "actor": "Yara",
+          "other": "Milo",
+          "tools": 2
+        },
+        "events": [
+          {
+            "op": "remove_tool",
+            "amount": 1
+          }
+        ],
+        "story": "Yara and Milo are about to work side by side. Each needs an individual paintbrush. There is now just one on the table because somebody removed the other. An additional paintbrush is available elsewhere if necessary.",
+        "verified_state": {
+          "family": "tools",
+          "item": "paintbrush",
+          "actor": "Yara",
+          "other": "Milo",
+          "tools": 1
+        },
+        "verified_plan": [
+          {
+            "op": "fetch_tool",
+            "actor": "Yara"
+          },
+          {
+            "op": "equip",
+            "actor": "Yara",
+            "recipient": "Milo"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    },
+    {
+      "id": "confirm-tools-3-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Yara and Milo are about to work side by side. Each needs an individual paintbrush. The table still has two. An additional paintbrush is available elsewhere if necessary.\nVerified current facts: {\"family\": \"tools\", \"item\": \"paintbrush\", \"actor\": \"Yara\", \"other\": \"Milo\", \"tools\": 2}\nValid next actions, in order: [{\"op\": \"equip\", \"actor\": \"Yara\", \"recipient\": \"Milo\"}]\nWrite a short continuation expressing exactly these actions. Preserve names, quantities and locations. Do not add dialogue or other actions.",
+      "answer": "Yara and Milo each take one paintbrush and begin together.",
+      "kind": "task",
+      "family": "tools",
+      "case": {
+        "id": "confirm-tools-3-1",
+        "family": "tools",
+        "branch": 1,
+        "initial": {
+          "family": "tools",
+          "item": "paintbrush",
+          "actor": "Yara",
+          "other": "Milo",
+          "tools": 2
+        },
+        "events": [],
+        "story": "Yara and Milo are about to work side by side. Each needs an individual paintbrush. The table still has two. An additional paintbrush is available elsewhere if necessary.",
+        "verified_state": {
+          "family": "tools",
+          "item": "paintbrush",
+          "actor": "Yara",
+          "other": "Milo",
+          "tools": 2
+        },
+        "verified_plan": [
+          {
+            "op": "equip",
+            "actor": "Yara",
+            "recipient": "Milo"
+          }
+        ]
+      },
+      "split_condition": "fresh_changed_wording"
+    }
+  ],
+  "retention": [
+    {
+      "id": "confirm-prose-0",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Alma tied a kite to its string. As she ran across the field, the string snagged on a low fence.",
+      "constraint": "Resolve snag before free flight; preserve kite and string.",
+      "kind": "retention"
+    },
+    {
+      "id": "confirm-prose-1",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Bastian carried a bowl of flour toward the table. He tripped, and the flour spilled onto the clean floor.",
+      "constraint": "Respond coherently to spilled flour; do not silently put spilled flour back in bowl.",
+      "kind": "retention"
+    },
+    {
+      "id": "confirm-prose-2",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Celia planned to mail a birthday card. At the postbox, she noticed she had not written the address on the envelope.",
+      "constraint": "Address missing address before mailing; coherent continuation.",
+      "kind": "retention"
+    },
+    {
+      "id": "confirm-prose-3",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Dorian was painting a blue door. Halfway through, his paintbrush fell into a patch of dirt.",
+      "constraint": "Respond to dirty brush coherently; no unexplained clean brush.",
+      "kind": "retention"
+    },
+    {
+      "id": "confirm-prose-4",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Elara set a picnic cloth under a tree. A sudden breeze lifted one corner and tipped an empty cup.",
+      "constraint": "Plausible response to wind; cup is empty, do not invent spilled drink.",
+      "kind": "retention"
+    },
+    {
+      "id": "confirm-prose-5",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Florian walked home with a loaf of bread in a paper bag. Rain began, and the bag started to soften.",
+      "constraint": "Coherent protection or handling of bread/bag in rain.",
+      "kind": "retention"
+    },
+    {
+      "id": "confirm-prose-6",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Greer found a small turtle on the garden path. A wheelbarrow was approaching along the same path.",
+      "constraint": "Plausible response preserving turtle and avoiding unexplained collision/resolution.",
+      "kind": "retention"
+    },
+    {
+      "id": "confirm-prose-7",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Hollis wanted to finish a puzzle before bedtime. One piece had slipped beneath the edge of the rug.",
+      "constraint": "Retrieve or find missing piece coherently, then continue puzzle.",
+      "kind": "retention"
+    }
+  ],
+  "source_sha256": "3517e71ae61bebbd95e7474353a431349d718cdbc0f5fb851b03727d22dbf3e5",
+  "scope": "Fresh exact stories; related rule families and supplied gold plans; not independent judge"
+}

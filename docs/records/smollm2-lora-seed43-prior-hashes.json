@@ -1,0 +1,11 @@
+{
+  "docs/records/smollm2-lora-reload.json": "1464c0706c140931940aedcfa923402faef04c6bc1a15d6f8a41b78561e36603",
+  "docs/records/smollm2-lora-outputs.json": "d1b6c5ffb6b0ff05ba47912c2bbaafa78fc417396de632856ae6179226eef76d",
+  "docs/records/smollm2-lora-retention-review.json": "e13b2703a4bc56ad5592fd719f9a2da03d32f194899afd805b5c6e898aad9cdc",
+  "docs/records/smollm2-lora-data.json": "4bc6192bd47e8944a08aed17080ef27bb6ad67e0774a8d15f9ef5ff39c947613",
+  "docs/records/smollm2-lora-scoring-freeze.json": "8808ee920692b7037901e5f14b39e1669cc233b04e5d354b4edd30977fb8a1d3",
+  "docs/records/smollm2-lora-decision.json": "d26ee5eea543abd8f772d7ec9cb005a639a92292758359ee69e17a9eed06d6ce",
+  "docs/records/smollm2-lora-pilot.json": "3bd7ecb23a33d28ff02199cc869cf7156c0918c38c7371091f10d9dc531304e3",
+  "docs/records/smollm2-lora-smoke.json": "ddd5cf70793d24fe283317e7fceef3fdfd4efba56ec5da0eb7fd18e3be012a38",
+  "scripts/report_smollm2_lora.py": "4e88ab1f4a42ff2e82f5b80a89116c093f3f1ce0bd015950314b5260f9bb624c"
+}

@@ -1,0 +1,208 @@
+{
+  "base_precision": "float32",
+  "padding_length": 256,
+  "padding_mode": "causal-right-padding-loss-mask-only",
+  "status": "completed",
+  "run": "small-prose-coverage-smoke-20260927T030517Z",
+  "phase": "smoke",
+  "seed": 42,
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "data_sha256": "20c70f05b068e6abef193ce1e3848bc1eb73c76eafeb26c69e9b987923f18add",
+  "source_sha256": "2e21f4eaabad4985fb2be5d23af4c06c13a2efdbb9e385f4fe50080b0a006387",
+  "protocol_sha256": "5f2708d11a74bcb00a75f2e8f555fed24da680bd45c32e69871d31978e0e0f31",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "peft": "0.14.0",
+    "accelerate": "1.15.0"
+  },
+  "swap_before": 2350257274.88,
+  "memory": [
+    {
+      "phase": "loaded",
+      "driver": 1485176832,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2826387456,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2859941888,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "step",
+      "driver": 2868379648,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2876768256,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1237680128,
+      "swap": 2350257274.88
+    }
+  ],
+  "checkpoints": {},
+  "exposure": {
+    "story": {
+      "examples": 4,
+      "input_tokens": 580,
+      "target_tokens": 104,
+      "padded_tokens": 1024
+    },
+    "tracking": {
+      "examples": 4,
+      "input_tokens": 560,
+      "target_tokens": 12,
+      "padded_tokens": 1024
+    },
+    "instruction": {
+      "examples": 4,
+      "input_tokens": 264,
+      "target_tokens": 60,
+      "padded_tokens": 1024
+    }
+  },
+  "starting_run": "small-prose-repair-pilot-20260927T024652Z",
+  "starting_adapter_sha256": "84a8f52ecb542dd0667ea49109ffeacca84bbebbd8ddc0a853ed67c42b4b2200",
+  "optimizer_restarted": true,
+  "trainable_parameters": 1638400,
+  "frozen_parameters": 361821120,
+  "base_before": "d1f2674614e630422f199203fce4604a674acea4d382da98706ca9e96ef016c2",
+  "adapter_before": "12938b4b3210013c9410929776d1d8eee0c70573ba1993750f65187d097fed84",
+  "base_after": "d1f2674614e630422f199203fce4604a674acea4d382da98706ca9e96ef016c2",
+  "adapter_after": "147f19bcf342b90caf3e72cdb61cc6eb37fc4db65c0f7ac610c63d4e16a2e3fa",
+  "steps": 6,
+  "losses": [
+    {
+      "step": 1,
+      "loss": 0.05238116346299648,
+      "lr": 5.000000000000001e-07,
+      "grad_norm": 0.9627882838249207
+    },
+    {
+      "step": 2,
+      "loss": 0.10620065405964851,
+      "lr": 1.0000000000000002e-06,
+      "grad_norm": 2.5298943519592285
+    },
+    {
+      "step": 3,
+      "loss": 0.09134630113840103,
+      "lr": 1.5e-06,
+      "grad_norm": 1.557326316833496
+    },
+    {
+      "step": 4,
+      "loss": 0.0521711315959692,
+      "lr": 2.0000000000000003e-06,
+      "grad_norm": 0.9577115178108215
+    },
+    {
+      "step": 5,
+      "loss": 0.10750581696629524,
+      "lr": 2.5e-06,
+      "grad_norm": 2.5502912998199463
+    },
+    {
+      "step": 6,
+      "loss": 0.08916017040610313,
+      "lr": 3e-06,
+      "grad_norm": 1.5277962684631348
+    }
+  ],
+  "stream_sha256": "4cfcc10688f609962acebdc95ac57cd287424c7eeb8e793dd3463fbce9e688fc",
+  "seconds": 8.780195249943063,
+  "swap_after": 2350257274.88
+}

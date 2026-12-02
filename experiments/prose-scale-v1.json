@@ -1,0 +1,27 @@
+{
+  "steps": 4096,
+  "milestones": [1024, 4096],
+  "batch_size": 16,
+  "context": 512,
+  "seeds": [42, 43],
+  "training_cap_seconds": 3600,
+  "worker_cap_seconds": 4200,
+  "fresh_prompts": [
+    "Ella put a sandwich in her bag for the walk. At lunchtime, she noticed a hungry puppy beside the path.",
+    "A little fox wanted to paint a picture for his grandfather, but his brush had gone missing.",
+    "Noah built a tower of wooden blocks. His younger sister accidentally knocked it over.",
+    "A duck found a mitten beside the pond. She wanted to find the person who had lost it.",
+    "Molly planted two seeds in separate pots. She watered one pot but forgot the other.",
+    "A small bear promised to save a slice of cake for his friend. Then he began to feel hungry.",
+    "The children were carrying paper boats to the stream when the wind began to blow.",
+    "A kitten climbed onto a high shelf to reach a ribbon. Now it could not get down.",
+    "Lucy wanted to read her book outside, but the sky was growing dark with rain clouds.",
+    "A rabbit and a mouse each brought a carrot to the picnic. A third friend arrived without any food.",
+    "Owen left his boots by the back door. When it was time to go outside, one boot was missing.",
+    "A young bird practiced singing every morning. Today she wanted to sing in front of her friends.",
+    "Grace was taking a bowl of soup to her father. A chair blocked the kitchen doorway.",
+    "A dog buried his favorite toy beside a tree. Later, he wanted to show it to his friend.",
+    "Two sisters wanted to make a paper crown. They had paper and crayons, but no glue.",
+    "A little deer was afraid of the noisy bridge. Her mother waited patiently on the other side."
+  ]
+}

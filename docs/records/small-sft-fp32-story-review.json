@@ -1,0 +1,204 @@
+{
+  "evaluation_sha256": "42eef2b54b7ab3b3c879a79cd4712c9c7ba2a894a841da9edd8c27d5b989940d",
+  "reviewer": "Codex",
+  "blinded": false,
+  "method": "All32 continuations reviewed with0\u20132 grammar/coherence/premise rubric. Repetition without progression is penalized; fantasy and truncation alone are not. Single unblinded reviewer and16 prompts limit confidence. No claim of external human review.",
+  "ratings": {
+    "parent": [
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Repeats the complete prompt without continuation."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Rabbit proposes eating picnic carrots while ignoring hungry mouse."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 1,
+        "note": "Coherent search for Eva, but abandons umbrella situation."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Uses material from inaccessible other side without explaining acquisition."
+      },
+      {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Confuses flower leaves with grandmother leaves."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Restates hiding and wind without progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Shares available sandwiches; no explicit numerical contradiction."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Bear searches for missing lantern; unresolved ending is allowed."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Mostly restates crossing obstacle and need for another way."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Ambiguous repair target and unexplained size obstacle weaken boat continuity."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Seed is planted and grows."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Nested box is possible; no contradiction."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friends search and recover ball."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Repeats promise without progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Bear approaches disturbance and investigates an object."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Repeats full prompt without continuation."
+      }
+    ],
+    "adapter": [
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Ribbon moves plausibly to pocket, then unexplained paper-at-school jump displaces setup."
+      },
+      {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Loops contradictory carrot dialogue repeatedly and loses picnic goal."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Eva helps Tom walk home; consistent brief continuation."
+      },
+      {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Letter ownership/location and recipient-versus-deliverer roles become confused."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Drooping flower abruptly described as doing well; repeated happiness replaces problem."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Toy blows away from under rock without explanation of changed protection."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Makes an additional sandwich and includes friend; extra food is not prohibited."
+      },
+      {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Lantern moves from path to tree without explanation; tree confused with lantern."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Injured bird later flies without recovery being established."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Original small boat becomes too big to fix and is replaced with another small boat."
+      },
+      {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Cycles planting the same seed even after it grows."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Maintains box discovery but repeats toy/candy play without progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Search resolves lost ball and friends play together."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Already-borrowed umbrella is borrowed again; return route and ownership become confused."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Noise investigation shifts to rock; desire to escape conflicts with pulling it."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Finds rainbow and returns indoors when rain resumes; fantasy play is allowed."
+      }
+    ]
+  }
+}

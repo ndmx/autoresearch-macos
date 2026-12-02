@@ -1,0 +1,56 @@
+{
+  "run": "smollm2-lora-mix-seed43-pilot-20260926T012016Z-8ea65a",
+  "outputs_sha256": "5815bf58b79adddf7a4328007628f25d8c8b6444fc8191236dfd4bb636da0ba0",
+  "reviewer": "Codex",
+  "blinded": false,
+  "ratings": [
+    {
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Wing injury is eventually treated before river crossing, but initial flight to village precedes treatment without explaining capability; weak transition rather than complete premise abandonment."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Friends react to sunk boat and plan stronger replacement."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Planting advances with motivation; seed premise preserved."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox opens same box and finds pearl."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Friend helps search for missing ball."
+    },
+    {
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Pure promise repetition lacks progression."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bear follows rustling noise, preserving investigation."
+    },
+    {
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Children see rainbow and run toward it; search goal preserved."
+    }
+  ]
+}

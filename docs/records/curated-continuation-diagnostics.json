@@ -1,0 +1,261 @@
+{
+  "runs": [
+    {
+      "run": "curated-continuation-20260925T140012Z-25628d",
+      "status": "failed",
+      "config": {
+        "seed": 42,
+        "smoke": true,
+        "total_steps": 2002,
+        "training_seconds": 240
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140107Z-e054a4",
+      "status": "failed",
+      "config": {
+        "seed": 42,
+        "smoke": true,
+        "total_steps": 2002,
+        "training_seconds": 240
+      },
+      "comparison": {
+        "batch_loss_matches": true,
+        "state_matches": {
+          "schema": true,
+          "identity": true,
+          "steps": true,
+          "supervised_tokens": true,
+          "model_state_dict": false,
+          "optimizer_state_dict": false,
+          "batch_state": true,
+          "torch_rng": true,
+          "python_rng": true,
+          "mps_rng": true,
+          "device": true
+        }
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140152Z-74ce1b",
+      "status": "failed",
+      "config": {
+        "seed": 42,
+        "smoke": true,
+        "total_steps": 2002,
+        "training_seconds": 240
+      },
+      "comparison": {
+        "batch_loss_matches": true,
+        "state_matches": {
+          "schema": true,
+          "identity": true,
+          "steps": true,
+          "supervised_tokens": true,
+          "model_state_dict": false,
+          "optimizer_state_dict": false,
+          "batch_state": true,
+          "torch_rng": true,
+          "python_rng": true,
+          "mps_rng": true,
+          "device": true
+        }
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140300Z-4659b1",
+      "status": "completed",
+      "config": {
+        "seed": 42,
+        "smoke": true,
+        "total_steps": 2002,
+        "training_seconds": 240
+      },
+      "comparison": {
+        "batch_loss_matches": true,
+        "state_exact_matches": {
+          "schema": true,
+          "identity": true,
+          "steps": true,
+          "supervised_tokens": true,
+          "model_state_dict": true,
+          "optimizer_state_dict": false,
+          "batch_state": true,
+          "torch_rng": true,
+          "python_rng": true,
+          "mps_rng": true,
+          "device": true
+        },
+        "model_max_abs_difference": 0.0,
+        "optimizer_max_abs_difference": 6.821210263296962e-13,
+        "model_atol": 1e-07,
+        "optimizer_atol": 1e-09,
+        "rtol": 0,
+        "numerical_match": true
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140307Z-fda60c",
+      "status": "failed",
+      "config": {
+        "seed": 43,
+        "smoke": true,
+        "total_steps": 2002,
+        "training_seconds": 240
+      },
+      "comparison": {
+        "batch_loss_matches": true,
+        "state_exact_matches": {
+          "schema": true,
+          "identity": true,
+          "steps": true,
+          "supervised_tokens": true,
+          "model_state_dict": false,
+          "optimizer_state_dict": false,
+          "batch_state": true,
+          "torch_rng": true,
+          "python_rng": true,
+          "mps_rng": true,
+          "device": true
+        },
+        "model_max_abs_difference": 1.1920928955078125e-07,
+        "optimizer_max_abs_difference": 3.725290298461914e-09,
+        "model_atol": 1e-07,
+        "optimizer_atol": 1e-09,
+        "rtol": 0,
+        "numerical_match": false
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140348Z-6e1d80",
+      "status": "completed",
+      "config": {
+        "seed": 42,
+        "smoke": true,
+        "deterministic_algorithms": true,
+        "total_steps": 2002,
+        "training_seconds": 240
+      },
+      "comparison": {
+        "batch_loss_matches": true,
+        "state_exact_matches": {
+          "schema": true,
+          "identity": true,
+          "steps": true,
+          "supervised_tokens": true,
+          "model_state_dict": true,
+          "optimizer_state_dict": false,
+          "batch_state": true,
+          "torch_rng": true,
+          "python_rng": true,
+          "mps_rng": true,
+          "device": true
+        },
+        "model_max_abs_difference": 0.0,
+        "optimizer_max_abs_difference": 4.547473508864641e-13,
+        "model_atol": 1e-07,
+        "optimizer_atol": 1e-09,
+        "rtol": 0,
+        "numerical_match": true
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140356Z-b725a6",
+      "status": "failed",
+      "config": {
+        "seed": 43,
+        "smoke": true,
+        "deterministic_algorithms": true,
+        "total_steps": 2002,
+        "training_seconds": 240
+      },
+      "comparison": {
+        "batch_loss_matches": true,
+        "state_exact_matches": {
+          "schema": true,
+          "identity": true,
+          "steps": true,
+          "supervised_tokens": true,
+          "model_state_dict": false,
+          "optimizer_state_dict": false,
+          "batch_state": true,
+          "torch_rng": true,
+          "python_rng": true,
+          "mps_rng": true,
+          "device": true
+        },
+        "model_max_abs_difference": 1.1920928955078125e-07,
+        "optimizer_max_abs_difference": 7.450580596923828e-09,
+        "model_atol": 1e-07,
+        "optimizer_atol": 1e-09,
+        "rtol": 0,
+        "numerical_match": false
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140435Z-5043ff",
+      "status": "completed",
+      "config": {
+        "seed": 42,
+        "smoke": true,
+        "total_steps": 2002,
+        "training_seconds": 240
+      },
+      "comparison": {
+        "batch_loss_matches": true,
+        "state_exact_matches": {
+          "schema": true,
+          "identity": true,
+          "steps": true,
+          "supervised_tokens": true,
+          "model_state_dict": true,
+          "optimizer_state_dict": false,
+          "batch_state": true,
+          "torch_rng": true,
+          "python_rng": true,
+          "mps_rng": true,
+          "device": true
+        },
+        "model_max_abs_difference": 0.0,
+        "optimizer_max_abs_difference": 9.094947017729282e-13,
+        "model_atol": 1e-06,
+        "optimizer_atol": 1e-07,
+        "rtol": 0,
+        "numerical_match": true
+      }
+    },
+    {
+      "run": "curated-continuation-20260925T140442Z-735e3f",
+      "status": "completed",
+      "config": {
+        "seed": 43,
+        "smoke": true,
+        "total_steps": 2002,
+        "training_seconds": 240
+      },
+      "comparison": {
+        "batch_loss_matches": true,
+        "state_exact_matches": {
+          "schema": true,
+          "identity": true,
+          "steps": true,
+          "supervised_tokens": true,
+          "model_state_dict": false,
+          "optimizer_state_dict": false,
+          "batch_state": true,
+          "torch_rng": true,
+          "python_rng": true,
+          "mps_rng": true,
+          "device": true
+        },
+        "model_max_abs_difference": 1.1920928955078125e-07,
+        "optimizer_max_abs_difference": 3.725290298461914e-09,
+        "model_atol": 1e-06,
+        "optimizer_atol": 1e-07,
+        "rtol": 0,
+        "numerical_match": true
+      }
+    }
+  ],
+  "note": "Disposable implementation diagnostics, not full-training outcomes or selected checkpoints; all parent snapshots preserved."
+}

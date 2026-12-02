@@ -1,0 +1,44 @@
+{
+  "interrupted_smoke": "tracking-trace-20260925T114702Z-1849e0",
+  "completed_smokes": [
+    {
+      "run": "tracking-trace-20260925T115041Z-094955",
+      "steps": 2,
+      "reload_predictions_match": true,
+      "actual_reload_examples": 12,
+      "evaluated_counts": {
+        "train": 4,
+        "dev": 12
+      },
+      "max_sampled_driver_bytes": 18241961984,
+      "end_memory": {
+        "tensor_bytes": 0,
+        "driver_bytes": 634273792
+      },
+      "input_output_hashes_verified": true
+    },
+    {
+      "run": "tracking-trace-20260925T115623Z-cfd542",
+      "steps": 2,
+      "reload_predictions_match": true,
+      "actual_reload_examples": 12,
+      "evaluated_counts": {
+        "train": 4,
+        "dev": 12
+      },
+      "max_sampled_driver_bytes": 2915975168,
+      "end_memory": {
+        "tensor_bytes": 0,
+        "driver_bytes": 634273792
+      },
+      "input_output_hashes_verified": true
+    }
+  ],
+  "tests_passed": 79,
+  "notes": [
+    "First completed smoke reports reload_examples16 incorrectly; only12 existed. Fixed in second.",
+    "Both use four training and twelve development examples; pipeline checks only.",
+    "Token cleanup is evaluation-only every8 generated tokens; no training update changes.",
+    "Memory readings are sampled, not continuous peaks."
+  ]
+}

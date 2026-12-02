@@ -1,0 +1,7 @@
+{
+  "smoke_sha256": "cdadf52f4194a2f4a477caa06b0c303cf430ce084bf26e1e225a2c0c80c245cd",
+  "status": "passed",
+  "peak_driver_gib": 4.4591217041015625,
+  "swap_growth_mib": 0.0,
+  "exact_token_match": true
+}

@@ -1,0 +1,16 @@
+{
+  "reviewer": "Codex direct inspection of saved prose outputs and all scored clarification questions",
+  "run_hashes": {
+    "baseline": "56a6b0963455b2354cd85161c8eab157abaff4cccda31c0a712d50e717b5ae37",
+    "trained": "664a2d607b27444f6f76a8c02657b68c9706e160dea7df7f23cc9804206a95a9",
+    "explicit": "207b7aacec1cfb640f4f9f211df168a39b6330ed4959dc8a1f8aa76a53853684"
+  },
+  "explicit_no_material_degradation": true,
+  "successful_clarifications_valid": true,
+  "notes": [
+    "Explicit legacy prose matches the original: glove returned to owner and rainy walk ends at home. These are deliberately original-adapter endpoints,not automatic routing tests.",
+    "Original scored entity and operation questions address the missing fields. Trained and explicit each score one appropriate operation question.",
+    "Explicit ambiguity failures: four invalid proposals,one blocked undeclared-entity call,and two wrong current-time queries despite the missing past step. No host schema clarification was activated by these cases.",
+    "No new labels were corrected; all16history references were independently checked against World state before GPU inference."
+  ]
+}

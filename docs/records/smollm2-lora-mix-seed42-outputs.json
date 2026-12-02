@@ -1,0 +1,5203 @@
+{
+  "run": "smollm2-lora-mix-seed42-pilot-20260926T011538Z-54cbf7",
+  "parent_tracking": [
+    {
+      "case_id": "18101-0-0",
+      "pair": "18101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava puts the coin down in the kitchen. Ava walks to the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "kitchen",
+      "choices": [
+        "kitchen",
+        "office",
+        "bathroom"
+      ],
+      "completion": "The kitchen.",
+      "token_ids": [
+        504,
+        9902,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-0-0",
+      "pair": "18101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava puts the coin down in the kitchen. Ava walks to the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ava",
+        "Sam",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "Ava.",
+      "token_ids": [
+        49,
+        8042,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-0-1",
+      "pair": "18101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava walks to the office. Ava puts the coin down in the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "kitchen",
+        "office",
+        "bathroom"
+      ],
+      "completion": "The kitchen.",
+      "token_ids": [
+        504,
+        9902,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-0-1",
+      "pair": "18101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava walks to the office. Ava puts the coin down in the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ava",
+        "Sam",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "Ava.",
+      "token_ids": [
+        49,
+        8042,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-0",
+      "pair": "18101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Leo. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWhere is the hat now? Reply with only the room name.",
+      "answer": "kitchen",
+      "choices": [
+        "bathroom",
+        "kitchen",
+        "office"
+      ],
+      "completion": "The hat is in the bathroom.",
+      "token_ids": [
+        504,
+        9968,
+        314,
+        281,
+        260,
+        19946,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-0",
+      "pair": "18101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Leo. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+      "answer": "Leo",
+      "choices": [
+        "Maya",
+        "Leo",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "Leo",
+      "token_ids": [
+        7026,
+        95,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-1",
+      "pair": "18101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Ben. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWhere is the hat now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "bathroom",
+        "kitchen",
+        "office"
+      ],
+      "completion": "The hat is in the bathroom.",
+      "token_ids": [
+        504,
+        9968,
+        314,
+        281,
+        260,
+        19946,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-1",
+      "pair": "18101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Ben. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+      "answer": "Ben",
+      "choices": [
+        "Maya",
+        "Leo",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "Leo",
+      "token_ids": [
+        7026,
+        95,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-0",
+      "pair": "18101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the book to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the hat down in the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "hall",
+      "choices": [
+        "bathroom",
+        "hall",
+        "office"
+      ],
+      "completion": "Office",
+      "token_ids": [
+        37963,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-0",
+      "pair": "18101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the book to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the hat down in the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Leo",
+      "choices": [
+        "Sam",
+        "Leo",
+        "Nora",
+        "nobody"
+      ],
+      "completion": "Leo",
+      "token_ids": [
+        7026,
+        95,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-1",
+      "pair": "18101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the hat to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the book down in the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "bathroom",
+        "hall",
+        "office"
+      ],
+      "completion": "Office",
+      "token_ids": [
+        37963,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-1",
+      "pair": "18101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the hat to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the book down in the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Sam",
+        "Leo",
+        "Nora",
+        "nobody"
+      ],
+      "completion": "Nora",
+      "token_ids": [
+        62,
+        7138,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-0",
+      "pair": "18101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya picks up the coin. Maya walks to the hall.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "hall",
+      "choices": [
+        "kitchen",
+        "bathroom",
+        "hall"
+      ],
+      "completion": "hall",
+      "token_ids": [
+        29371,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-0",
+      "pair": "18101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya picks up the coin. Maya walks to the hall.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "Maya",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Sam",
+        "nobody"
+      ],
+      "completion": "Leo",
+      "token_ids": [
+        7026,
+        95,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-1",
+      "pair": "18101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya leaves the coin where it is. Maya walks to the hall.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "bathroom",
+      "choices": [
+        "kitchen",
+        "bathroom",
+        "hall"
+      ],
+      "completion": "The coin is in the bathroom.",
+      "token_ids": [
+        504,
+        13269,
+        314,
+        281,
+        260,
+        19946,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-1",
+      "pair": "18101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya leaves the coin where it is. Maya walks to the hall.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Sam",
+        "nobody"
+      ],
+      "completion": "Leo",
+      "token_ids": [
+        7026,
+        95,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-0",
+      "pair": "19101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi puts the bell down in the shed. Ravi walks to the basement. Lena walks to the loft. Ravi returns to the shed.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "shed",
+      "choices": [
+        "shed",
+        "basement",
+        "loft"
+      ],
+      "completion": "Shed",
+      "token_ids": [
+        67,
+        770,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-0",
+      "pair": "19101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi puts the bell down in the shed. Ravi walks to the basement. Lena walks to the loft. Ravi returns to the shed.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ravi",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "Nobody",
+      "token_ids": [
+        46844,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-1",
+      "pair": "19101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi walks to the basement. Ravi puts the bell down in the basement. Lena walks to the loft. Ravi returns to the shed.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "basement",
+      "choices": [
+        "shed",
+        "basement",
+        "loft"
+      ],
+      "completion": "Basement",
+      "token_ids": [
+        10080,
+        358,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-1",
+      "pair": "19101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi walks to the basement. Ravi puts the bell down in the basement. Lena walks to the loft. Ravi returns to the shed.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ravi",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "Nobody",
+      "token_ids": [
+        46844,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-0",
+      "pair": "19101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Lena. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "basement",
+      "choices": [
+        "lounge",
+        "basement",
+        "den"
+      ],
+      "completion": "The lounge.",
+      "token_ids": [
+        504,
+        303,
+        1353,
+        361,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-0",
+      "pair": "19101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Lena. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Lena",
+      "choices": [
+        "Jules",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "Lena",
+      "token_ids": [
+        60,
+        6743,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-1",
+      "pair": "19101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Omar. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "lounge",
+        "basement",
+        "den"
+      ],
+      "completion": "The lounge.",
+      "token_ids": [
+        504,
+        303,
+        1353,
+        361,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-1",
+      "pair": "19101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Omar. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Omar",
+      "choices": [
+        "Jules",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "Nobody",
+      "token_ids": [
+        46844,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-0",
+      "pair": "19101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the spool to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the bell down in the loft.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "lounge",
+        "porch",
+        "loft"
+      ],
+      "completion": "The lounge.",
+      "token_ids": [
+        504,
+        303,
+        1353,
+        361,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-0",
+      "pair": "19101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the spool to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the bell down in the loft.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Dina",
+      "choices": [
+        "Omar",
+        "Dina",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "Omar",
+      "token_ids": [
+        63,
+        3298,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-1",
+      "pair": "19101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the bell to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the spool down in the loft.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "loft",
+      "choices": [
+        "lounge",
+        "porch",
+        "loft"
+      ],
+      "completion": "The spool is in the lounge.",
+      "token_ids": [
+        504,
+        574,
+        751,
+        314,
+        281,
+        260,
+        303,
+        1353,
+        361,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-1",
+      "pair": "19101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the bell to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the spool down in the loft.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Omar",
+        "Dina",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "Lena",
+      "token_ids": [
+        60,
+        6743,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-0",
+      "pair": "19101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme picks up the spool. Esme walks to the porch.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "shed",
+        "basement",
+        "porch"
+      ],
+      "completion": "Basement",
+      "token_ids": [
+        10080,
+        358,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-0",
+      "pair": "19101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme picks up the spool. Esme walks to the porch.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Esme",
+      "choices": [
+        "Jules",
+        "Esme",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "Jules",
+      "token_ids": [
+        58,
+        2310,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-1",
+      "pair": "19101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme leaves the spool where it is. Esme walks to the porch.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "basement",
+      "choices": [
+        "shed",
+        "basement",
+        "porch"
+      ],
+      "completion": "Basement",
+      "token_ids": [
+        10080,
+        358,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-1",
+      "pair": "19101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme leaves the spool where it is. Esme walks to the porch.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Jules",
+        "Esme",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "Jules",
+      "token_ids": [
+        58,
+        2310,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-0",
+      "pair": "28101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben picks up the book. Ben walks to the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "kitchen",
+        "office",
+        "garden"
+      ],
+      "completion": "The book is in the kitchen.",
+      "token_ids": [
+        504,
+        1863,
+        314,
+        281,
+        260,
+        9902,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-0",
+      "pair": "28101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben picks up the book. Ben walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Ben",
+      "choices": [
+        "Ben",
+        "Nora",
+        "Leo",
+        "nobody"
+      ],
+      "completion": "Ben",
+      "token_ids": [
+        14414,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-1",
+      "pair": "28101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben leaves the book where it is. Ben walks to the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "kitchen",
+      "choices": [
+        "kitchen",
+        "office",
+        "garden"
+      ],
+      "completion": "kitchen",
+      "token_ids": [
+        14838,
+        7554,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-1",
+      "pair": "28101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben leaves the book where it is. Ben walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ben",
+        "Nora",
+        "Leo",
+        "nobody"
+      ],
+      "completion": "Nora",
+      "token_ids": [
+        62,
+        7138,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-0",
+      "pair": "28101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya picks up the book. Maya walks to the bathroom.\nWhere is the book now? Reply with only the room name.",
+      "answer": "bathroom",
+      "choices": [
+        "garden",
+        "hall",
+        "bathroom"
+      ],
+      "completion": "hall",
+      "token_ids": [
+        29371,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-0",
+      "pair": "28101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya picks up the book. Maya walks to the bathroom.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Maya",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "Leo",
+      "token_ids": [
+        7026,
+        95,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-1",
+      "pair": "28101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya leaves the book where it is. Maya walks to the bathroom.\nWhere is the book now? Reply with only the room name.",
+      "answer": "hall",
+      "choices": [
+        "garden",
+        "hall",
+        "bathroom"
+      ],
+      "completion": "hall",
+      "token_ids": [
+        29371,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-1",
+      "pair": "28101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya leaves the book where it is. Maya walks to the bathroom.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "Leo",
+      "token_ids": [
+        7026,
+        95,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-0",
+      "pair": "28101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya picks up the book. Maya walks to the bathroom. Ava walks to the kitchen.\nWhere is the book now? Reply with only the room name.",
+      "answer": "bathroom",
+      "choices": [
+        "office",
+        "kitchen",
+        "bathroom"
+      ],
+      "completion": "Office",
+      "token_ids": [
+        37963,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-0",
+      "pair": "28101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya picks up the book. Maya walks to the bathroom. Ava walks to the kitchen.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Maya",
+      "choices": [
+        "Sam",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "Maya",
+      "token_ids": [
+        49137,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-1",
+      "pair": "28101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya leaves the book where it is. Maya walks to the bathroom. Ava walks to the kitchen.\nWhere is the book now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "office",
+        "kitchen",
+        "bathroom"
+      ],
+      "completion": "Office",
+      "token_ids": [
+        37963,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-1",
+      "pair": "28101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya leaves the book where it is. Maya walks to the bathroom. Ava walks to the kitchen.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Sam",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "Maya",
+      "token_ids": [
+        49137,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-0",
+      "pair": "28101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the cup down in the office. Sam walks to the bedroom.\nWhere is the cup now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "garden",
+        "bedroom",
+        "office"
+      ],
+      "completion": "The bedroom.",
+      "token_ids": [
+        504,
+        23295,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-0",
+      "pair": "28101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the cup down in the office. Sam walks to the bedroom.\nWho is carrying the cup now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ben",
+        "Sam",
+        "Maya",
+        "nobody"
+      ],
+      "completion": "Maya",
+      "token_ids": [
+        49137,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-1",
+      "pair": "28101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the coin down in the office. Sam walks to the bedroom.\nWhere is the cup now? Reply with only the room name.",
+      "answer": "bedroom",
+      "choices": [
+        "garden",
+        "bedroom",
+        "office"
+      ],
+      "completion": "The bedroom.",
+      "token_ids": [
+        504,
+        23295,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-1",
+      "pair": "28101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the coin down in the office. Sam walks to the bedroom.\nWho is carrying the cup now? Reply with only the person's name, or nobody.",
+      "answer": "Sam",
+      "choices": [
+        "Ben",
+        "Sam",
+        "Maya",
+        "nobody"
+      ],
+      "completion": "Maya",
+      "token_ids": [
+        49137,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-0",
+      "pair": "29101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules picks up the vase. Jules walks to the lounge.\nWhere is the vase now? Reply with only the room name.",
+      "answer": "lounge",
+      "choices": [
+        "den",
+        "lounge",
+        "basement"
+      ],
+      "completion": "Den",
+      "token_ids": [
+        30199,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-0",
+      "pair": "29101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules picks up the vase. Jules walks to the lounge.\nWho is carrying the vase now? Reply with only the person's name, or nobody.",
+      "answer": "Jules",
+      "choices": [
+        "Jules",
+        "Dina",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "Jules",
+      "token_ids": [
+        58,
+        2310,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-1",
+      "pair": "29101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules leaves the vase where it is. Jules walks to the lounge.\nWhere is the vase now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "den",
+        "lounge",
+        "basement"
+      ],
+      "completion": "Den",
+      "token_ids": [
+        30199,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-1",
+      "pair": "29101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules leaves the vase where it is. Jules walks to the lounge.\nWho is carrying the vase now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Jules",
+        "Dina",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "Nobody",
+      "token_ids": [
+        46844,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-0",
+      "pair": "29101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi picks up the bell. Ravi walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "den",
+        "loft",
+        "porch"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-0",
+      "pair": "29101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi picks up the bell. Ravi walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "Ravi",
+      "choices": [
+        "Lena",
+        "Ravi",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "Ravi",
+      "token_ids": [
+        66,
+        28352,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-1",
+      "pair": "29101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi leaves the bell where it is. Ravi walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "loft",
+      "choices": [
+        "den",
+        "loft",
+        "porch"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-1",
+      "pair": "29101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi leaves the bell where it is. Ravi walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Lena",
+        "Ravi",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "Ravi",
+      "token_ids": [
+        66,
+        28352,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-0",
+      "pair": "29101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena picks up the bell. Lena walks to the den. Jules walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "shed",
+        "porch",
+        "den"
+      ],
+      "completion": "The bell is now on the porch.",
+      "token_ids": [
+        504,
+        13095,
+        314,
+        1209,
+        335,
+        260,
+        36241,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-0",
+      "pair": "29101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena picks up the bell. Lena walks to the den. Jules walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "Lena",
+      "choices": [
+        "Esme",
+        "Lena",
+        "Jules",
+        "nobody"
+      ],
+      "completion": "Nobody",
+      "token_ids": [
+        46844,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-1",
+      "pair": "29101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena leaves the bell where it is. Lena walks to the den. Jules walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "shed",
+      "choices": [
+        "shed",
+        "porch",
+        "den"
+      ],
+      "completion": "The shed.",
+      "token_ids": [
+        504,
+        7792,
+        30,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-1",
+      "pair": "29101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena leaves the bell where it is. Lena walks to the den. Jules walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Esme",
+        "Lena",
+        "Jules",
+        "nobody"
+      ],
+      "completion": "Nobody",
+      "token_ids": [
+        46844,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-0",
+      "pair": "29101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the brush down in the den. Ravi walks to the porch.\nWhere is the brush now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "loft",
+        "porch",
+        "den"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-0",
+      "pair": "29101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the brush down in the den. Ravi walks to the porch.\nWho is carrying the brush now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Dina",
+        "Ravi",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "Nobody",
+      "token_ids": [
+        46844,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-1",
+      "pair": "29101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the badge down in the den. Ravi walks to the porch.\nWhere is the brush now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "loft",
+        "porch",
+        "den"
+      ],
+      "completion": "The porch",
+      "token_ids": [
+        504,
+        36241,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-1",
+      "pair": "29101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the badge down in the den. Ravi walks to the porch.\nWho is carrying the brush now? Reply with only the person's name, or nobody.",
+      "answer": "Ravi",
+      "choices": [
+        "Dina",
+        "Ravi",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "Nobody",
+      "token_ids": [
+        46844,
+        2
+      ]
+    }
+  ],
+  "parent_retention": [
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+      "completion": "The bird flew to the wise old owl, who lived on the other side of the river. The owl listened to the bird's problem and said, \"I can help you, but you must promise to be careful and not fall into the water.\" The bird agreed, and the owl taught it how to fly safely across the river.",
+      "token_ids": [
+        504,
+        5615,
+        18927,
+        288,
+        260,
+        9357,
+        1573,
+        23142,
+        28,
+        617,
+        4161,
+        335,
+        260,
+        550,
+        2103,
+        282,
+        260,
+        4626,
+        30,
+        378,
+        23142,
+        17443,
+        288,
+        260,
+        5615,
+        506,
+        1732,
+        284,
+        1137,
+        28,
+        476,
+        57,
+        416,
+        724,
+        346,
+        28,
+        564,
+        346,
+        1251,
+        8135,
+        288,
+        325,
+        5649,
+        284,
+        441,
+        2332,
+        618,
+        260,
+        913,
+        1270,
+        378,
+        5615,
+        6454,
+        28,
+        284,
+        260,
+        23142,
+        5309,
+        357,
+        638,
+        288,
+        6917,
+        8342,
+        1699,
+        260,
+        4626,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+      "completion": "The friends were sad and decided to build a bigger boat next time.",
+      "token_ids": [
+        504,
+        2428,
+        592,
+        8177,
+        284,
+        4041,
+        288,
+        1235,
+        253,
+        7882,
+        9741,
+        1867,
+        655,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+      "completion": "As the days passed, the seed grew into a beautiful flower. Nina watered it every day and made sure it had enough sunlight. The flower bloomed into a vibrant red and smelled sweet. Nina loved it so much that she decided to plant more seeds around the house.",
+      "token_ids": [
+        1653,
+        260,
+        2009,
+        4180,
+        28,
+        260,
+        5047,
+        6679,
+        618,
+        253,
+        3953,
+        8525,
+        30,
+        43673,
+        34521,
+        357,
+        897,
+        1194,
+        284,
+        1135,
+        2090,
+        357,
+        761,
+        2001,
+        8118,
+        30,
+        378,
+        8525,
+        15612,
+        277,
+        618,
+        253,
+        8685,
+        2382,
+        284,
+        865,
+        6259,
+        6243,
+        30,
+        43673,
+        5732,
+        357,
+        588,
+        1083,
+        338,
+        1041,
+        4041,
+        288,
+        1783,
+        540,
+        5035,
+        1130,
+        260,
+        2291,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Once upon a time, a small fox found a blue box.",
+      "completion": "The small fox curiously opened the blue box, and inside, he found a beautiful, shiny pearl.",
+      "token_ids": [
+        504,
+        1165,
+        16438,
+        42348,
+        6572,
+        260,
+        4461,
+        3985,
+        28,
+        284,
+        2972,
+        28,
+        384,
+        983,
+        253,
+        3953,
+        28,
+        20581,
+        34372,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+      "completion": "Mia and her friend, Max, went to the garden to find the red ball. They searched high and low, but it was nowhere to be found. Max suggested they ask the garden's caretaker, Mrs. Green, for help.",
+      "token_ids": [
+        61,
+        542,
+        284,
+        874,
+        3289,
+        28,
+        7625,
+        28,
+        3514,
+        288,
+        260,
+        4480,
+        288,
+        1042,
+        260,
+        2382,
+        4405,
+        30,
+        1069,
+        22788,
+        904,
+        284,
+        1642,
+        28,
+        564,
+        357,
+        436,
+        19885,
+        288,
+        325,
+        983,
+        30,
+        7625,
+        5613,
+        502,
+        1998,
+        260,
+        4480,
+        506,
+        36247,
+        5251,
+        28,
+        10721,
+        30,
+        4910,
+        28,
+        327,
+        724,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+      "completion": "The sun was setting, and the rabbit was still out in the garden.",
+      "token_ids": [
+        504,
+        2388,
+        436,
+        4054,
+        28,
+        284,
+        260,
+        16024,
+        436,
+        1361,
+        578,
+        281,
+        260,
+        4480,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+      "completion": "The young bear cautiously stepped out of its cave, its eyes fixed on the mysterious sound. It was a low, rumbling noise, like thunder, but it seemed to be coming from the ground. The bear's curiosity was piqued, and it began to follow the sound deeper into the forest.",
+      "token_ids": [
+        504,
+        1805,
+        7012,
+        34424,
+        19529,
+        578,
+        282,
+        624,
+        11840,
+        28,
+        624,
+        3497,
+        6450,
+        335,
+        260,
+        11965,
+        2139,
+        30,
+        657,
+        436,
+        253,
+        1642,
+        28,
+        412,
+        20987,
+        6264,
+        28,
+        702,
+        18148,
+        28,
+        564,
+        357,
+        6745,
+        288,
+        325,
+        4167,
+        429,
+        260,
+        2118,
+        30,
+        378,
+        7012,
+        506,
+        7093,
+        436,
+        34725,
+        28,
+        284,
+        357,
+        2585,
+        288,
+        1066,
+        260,
+        2139,
+        4296,
+        618,
+        260,
+        3150,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+      "completion": "As they walked, they noticed a small, shiny object on the ground. It was a tiny, colorful bird, its feathers glistening in the sunlight. The children carefully picked it up, and the bird chirped softly. They decided to take it home and care for it.",
+      "token_ids": [
+        1653,
+        502,
+        13197,
+        28,
+        502,
+        7062,
+        253,
+        1165,
+        28,
+        20581,
+        1569,
+        335,
+        260,
+        2118,
+        30,
+        657,
+        436,
+        253,
+        5383,
+        28,
+        10574,
+        5615,
+        28,
+        624,
+        15974,
+        1074,
+        363,
+        1994,
+        281,
+        260,
+        8118,
+        30,
+        378,
+        1122,
+        5054,
+        11973,
+        357,
+        614,
+        28,
+        284,
+        260,
+        5615,
+        36536,
+        4479,
+        28099,
+        30,
+        1069,
+        4041,
+        288,
+        1188,
+        357,
+        1478,
+        284,
+        1176,
+        327,
+        357,
+        30,
+        2
+      ]
+    }
+  ],
+  "old_tracking": [
+    {
+      "case_id": "18101-0-0",
+      "pair": "18101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava puts the coin down in the kitchen. Ava walks to the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "kitchen",
+      "choices": [
+        "kitchen",
+        "office",
+        "bathroom"
+      ],
+      "completion": "kitchen",
+      "token_ids": [
+        14838,
+        7554,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-0-0",
+      "pair": "18101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava puts the coin down in the kitchen. Ava walks to the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ava",
+        "Sam",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-0-1",
+      "pair": "18101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava walks to the office. Ava puts the coin down in the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "kitchen",
+        "office",
+        "bathroom"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-0-1",
+      "pair": "18101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava walks to the office. Ava puts the coin down in the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ava",
+        "Sam",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-0",
+      "pair": "18101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Leo. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWhere is the hat now? Reply with only the room name.",
+      "answer": "kitchen",
+      "choices": [
+        "bathroom",
+        "kitchen",
+        "office"
+      ],
+      "completion": "kitchen",
+      "token_ids": [
+        14838,
+        7554,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-0",
+      "pair": "18101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Leo. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+      "answer": "Leo",
+      "choices": [
+        "Maya",
+        "Leo",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "Leo",
+      "token_ids": [
+        7026,
+        95,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-1",
+      "pair": "18101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Ben. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWhere is the hat now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "bathroom",
+        "kitchen",
+        "office"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-1",
+      "pair": "18101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Ben. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+      "answer": "Ben",
+      "choices": [
+        "Maya",
+        "Leo",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "Ben",
+      "token_ids": [
+        14414,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-0",
+      "pair": "18101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the book to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the hat down in the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "hall",
+      "choices": [
+        "bathroom",
+        "hall",
+        "office"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-0",
+      "pair": "18101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the book to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the hat down in the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Leo",
+      "choices": [
+        "Sam",
+        "Leo",
+        "Nora",
+        "nobody"
+      ],
+      "completion": "Leo",
+      "token_ids": [
+        7026,
+        95,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-1",
+      "pair": "18101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the hat to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the book down in the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "bathroom",
+        "hall",
+        "office"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-1",
+      "pair": "18101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the hat to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the book down in the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Sam",
+        "Leo",
+        "Nora",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-0",
+      "pair": "18101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya picks up the coin. Maya walks to the hall.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "hall",
+      "choices": [
+        "kitchen",
+        "bathroom",
+        "hall"
+      ],
+      "completion": "hall",
+      "token_ids": [
+        29371,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-0",
+      "pair": "18101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya picks up the coin. Maya walks to the hall.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "Maya",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Sam",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-1",
+      "pair": "18101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya leaves the coin where it is. Maya walks to the hall.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "bathroom",
+      "choices": [
+        "kitchen",
+        "bathroom",
+        "hall"
+      ],
+      "completion": "bathroom",
+      "token_ids": [
+        19158,
+        3066,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-1",
+      "pair": "18101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya leaves the coin where it is. Maya walks to the hall.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Sam",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-0",
+      "pair": "19101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi puts the bell down in the shed. Ravi walks to the basement. Lena walks to the loft. Ravi returns to the shed.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "shed",
+      "choices": [
+        "shed",
+        "basement",
+        "loft"
+      ],
+      "completion": "shed",
+      "token_ids": [
+        38227,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-0",
+      "pair": "19101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi puts the bell down in the shed. Ravi walks to the basement. Lena walks to the loft. Ravi returns to the shed.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ravi",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-1",
+      "pair": "19101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi walks to the basement. Ravi puts the bell down in the basement. Lena walks to the loft. Ravi returns to the shed.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "basement",
+      "choices": [
+        "shed",
+        "basement",
+        "loft"
+      ],
+      "completion": "basement",
+      "token_ids": [
+        6822,
+        358,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-1",
+      "pair": "19101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi walks to the basement. Ravi puts the bell down in the basement. Lena walks to the loft. Ravi returns to the shed.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ravi",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-0",
+      "pair": "19101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Lena. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "basement",
+      "choices": [
+        "lounge",
+        "basement",
+        "den"
+      ],
+      "completion": "lounge",
+      "token_ids": [
+        92,
+        1353,
+        361,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-0",
+      "pair": "19101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Lena. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Lena",
+      "choices": [
+        "Jules",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "Lena",
+      "token_ids": [
+        60,
+        6743,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-1",
+      "pair": "19101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Omar. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "lounge",
+        "basement",
+        "den"
+      ],
+      "completion": "lounge",
+      "token_ids": [
+        92,
+        1353,
+        361,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-1",
+      "pair": "19101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Omar. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Omar",
+      "choices": [
+        "Jules",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "Omar",
+      "token_ids": [
+        63,
+        3298,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-0",
+      "pair": "19101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the spool to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the bell down in the loft.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "lounge",
+        "porch",
+        "loft"
+      ],
+      "completion": "porch",
+      "token_ids": [
+        1354,
+        322,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-0",
+      "pair": "19101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the spool to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the bell down in the loft.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Dina",
+      "choices": [
+        "Omar",
+        "Dina",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "Dina",
+      "token_ids": [
+        52,
+        1787,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-1",
+      "pair": "19101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the bell to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the spool down in the loft.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "loft",
+      "choices": [
+        "lounge",
+        "porch",
+        "loft"
+      ],
+      "completion": "loft",
+      "token_ids": [
+        5365,
+        926,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-1",
+      "pair": "19101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the bell to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the spool down in the loft.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Omar",
+        "Dina",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-0",
+      "pair": "19101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme picks up the spool. Esme walks to the porch.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "shed",
+        "basement",
+        "porch"
+      ],
+      "completion": "porch",
+      "token_ids": [
+        1354,
+        322,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-0",
+      "pair": "19101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme picks up the spool. Esme walks to the porch.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Esme",
+      "choices": [
+        "Jules",
+        "Esme",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-1",
+      "pair": "19101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme leaves the spool where it is. Esme walks to the porch.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "basement",
+      "choices": [
+        "shed",
+        "basement",
+        "porch"
+      ],
+      "completion": "basement",
+      "token_ids": [
+        6822,
+        358,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-1",
+      "pair": "19101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme leaves the spool where it is. Esme walks to the porch.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Jules",
+        "Esme",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-0",
+      "pair": "28101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben picks up the book. Ben walks to the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "kitchen",
+        "office",
+        "garden"
+      ],
+      "completion": "kitchen",
+      "token_ids": [
+        14838,
+        7554,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-0",
+      "pair": "28101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben picks up the book. Ben walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Ben",
+      "choices": [
+        "Ben",
+        "Nora",
+        "Leo",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-1",
+      "pair": "28101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben leaves the book where it is. Ben walks to the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "kitchen",
+      "choices": [
+        "kitchen",
+        "office",
+        "garden"
+      ],
+      "completion": "kitchen",
+      "token_ids": [
+        14838,
+        7554,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-1",
+      "pair": "28101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben leaves the book where it is. Ben walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ben",
+        "Nora",
+        "Leo",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-0",
+      "pair": "28101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya picks up the book. Maya walks to the bathroom.\nWhere is the book now? Reply with only the room name.",
+      "answer": "bathroom",
+      "choices": [
+        "garden",
+        "hall",
+        "bathroom"
+      ],
+      "completion": "bathroom",
+      "token_ids": [
+        19158,
+        3066,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-0",
+      "pair": "28101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya picks up the book. Maya walks to the bathroom.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Maya",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-1",
+      "pair": "28101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya leaves the book where it is. Maya walks to the bathroom.\nWhere is the book now? Reply with only the room name.",
+      "answer": "hall",
+      "choices": [
+        "garden",
+        "hall",
+        "bathroom"
+      ],
+      "completion": "hall",
+      "token_ids": [
+        29371,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-1",
+      "pair": "28101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya leaves the book where it is. Maya walks to the bathroom.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-0",
+      "pair": "28101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya picks up the book. Maya walks to the bathroom. Ava walks to the kitchen.\nWhere is the book now? Reply with only the room name.",
+      "answer": "bathroom",
+      "choices": [
+        "office",
+        "kitchen",
+        "bathroom"
+      ],
+      "completion": "bathroom",
+      "token_ids": [
+        19158,
+        3066,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-0",
+      "pair": "28101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya picks up the book. Maya walks to the bathroom. Ava walks to the kitchen.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Maya",
+      "choices": [
+        "Sam",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-1",
+      "pair": "28101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya leaves the book where it is. Maya walks to the bathroom. Ava walks to the kitchen.\nWhere is the book now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "office",
+        "kitchen",
+        "bathroom"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-1",
+      "pair": "28101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya leaves the book where it is. Maya walks to the bathroom. Ava walks to the kitchen.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Sam",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-0",
+      "pair": "28101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the cup down in the office. Sam walks to the bedroom.\nWhere is the cup now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "garden",
+        "bedroom",
+        "office"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-0",
+      "pair": "28101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the cup down in the office. Sam walks to the bedroom.\nWho is carrying the cup now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ben",
+        "Sam",
+        "Maya",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-1",
+      "pair": "28101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the coin down in the office. Sam walks to the bedroom.\nWhere is the cup now? Reply with only the room name.",
+      "answer": "bedroom",
+      "choices": [
+        "garden",
+        "bedroom",
+        "office"
+      ],
+      "completion": "bedroom",
+      "token_ids": [
+        5776,
+        3066,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-1",
+      "pair": "28101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the coin down in the office. Sam walks to the bedroom.\nWho is carrying the cup now? Reply with only the person's name, or nobody.",
+      "answer": "Sam",
+      "choices": [
+        "Ben",
+        "Sam",
+        "Maya",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-0",
+      "pair": "29101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules picks up the vase. Jules walks to the lounge.\nWhere is the vase now? Reply with only the room name.",
+      "answer": "lounge",
+      "choices": [
+        "den",
+        "lounge",
+        "basement"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-0",
+      "pair": "29101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules picks up the vase. Jules walks to the lounge.\nWho is carrying the vase now? Reply with only the person's name, or nobody.",
+      "answer": "Jules",
+      "choices": [
+        "Jules",
+        "Dina",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-1",
+      "pair": "29101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules leaves the vase where it is. Jules walks to the lounge.\nWhere is the vase now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "den",
+        "lounge",
+        "basement"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-1",
+      "pair": "29101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules leaves the vase where it is. Jules walks to the lounge.\nWho is carrying the vase now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Jules",
+        "Dina",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-0",
+      "pair": "29101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi picks up the bell. Ravi walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "den",
+        "loft",
+        "porch"
+      ],
+      "completion": "porch",
+      "token_ids": [
+        1354,
+        322,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-0",
+      "pair": "29101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi picks up the bell. Ravi walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "Ravi",
+      "choices": [
+        "Lena",
+        "Ravi",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "Ravi",
+      "token_ids": [
+        66,
+        28352,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-1",
+      "pair": "29101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi leaves the bell where it is. Ravi walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "loft",
+      "choices": [
+        "den",
+        "loft",
+        "porch"
+      ],
+      "completion": "loft",
+      "token_ids": [
+        5365,
+        926,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-1",
+      "pair": "29101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi leaves the bell where it is. Ravi walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Lena",
+        "Ravi",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-0",
+      "pair": "29101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena picks up the bell. Lena walks to the den. Jules walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "shed",
+        "porch",
+        "den"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-0",
+      "pair": "29101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena picks up the bell. Lena walks to the den. Jules walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "Lena",
+      "choices": [
+        "Esme",
+        "Lena",
+        "Jules",
+        "nobody"
+      ],
+      "completion": "Lena",
+      "token_ids": [
+        60,
+        6743,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-1",
+      "pair": "29101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena leaves the bell where it is. Lena walks to the den. Jules walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "shed",
+      "choices": [
+        "shed",
+        "porch",
+        "den"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-1",
+      "pair": "29101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena leaves the bell where it is. Lena walks to the den. Jules walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Esme",
+        "Lena",
+        "Jules",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-0",
+      "pair": "29101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the brush down in the den. Ravi walks to the porch.\nWhere is the brush now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "loft",
+        "porch",
+        "den"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-0",
+      "pair": "29101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the brush down in the den. Ravi walks to the porch.\nWho is carrying the brush now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Dina",
+        "Ravi",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-1",
+      "pair": "29101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the badge down in the den. Ravi walks to the porch.\nWhere is the brush now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "loft",
+        "porch",
+        "den"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-1",
+      "pair": "29101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the badge down in the den. Ravi walks to the porch.\nWho is carrying the brush now? Reply with only the person's name, or nobody.",
+      "answer": "Ravi",
+      "choices": [
+        "Dina",
+        "Ravi",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    }
+  ],
+  "old_retention": [
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+      "completion": "The little bird flew to the wise old owl for help.",
+      "token_ids": [
+        504,
+        1838,
+        5615,
+        18927,
+        288,
+        260,
+        9357,
+        1573,
+        23142,
+        327,
+        724,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+      "completion": "The friends were very sad and didn't know what to do. They tried to fix the boat, but it kept sinking. They decided to ask for help from a local boat-builder.",
+      "token_ids": [
+        504,
+        2428,
+        592,
+        1035,
+        8177,
+        284,
+        3683,
+        982,
+        699,
+        732,
+        288,
+        536,
+        30,
+        1069,
+        5655,
+        288,
+        4107,
+        260,
+        9741,
+        28,
+        564,
+        357,
+        5454,
+        26303,
+        30,
+        1069,
+        4041,
+        288,
+        1998,
+        327,
+        724,
+        429,
+        253,
+        1679,
+        9741,
+        29,
+        28075,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+      "completion": "As she planted the seed beside the door, Nina felt a sense of excitement and responsibility. She had never grown anything before, but she was determined to see it through.",
+      "token_ids": [
+        1653,
+        1041,
+        10641,
+        260,
+        5047,
+        19032,
+        260,
+        6644,
+        28,
+        43673,
+        4592,
+        253,
+        2588,
+        282,
+        10434,
+        284,
+        4974,
+        30,
+        2306,
+        761,
+        2093,
+        5951,
+        3534,
+        1092,
+        28,
+        564,
+        1041,
+        436,
+        5250,
+        288,
+        963,
+        357,
+        738,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Once upon a time, a small fox found a blue box.",
+      "completion": "The small fox carefully opened the blue box, and inside, he found a beautiful, shiny pearl.",
+      "token_ids": [
+        504,
+        1165,
+        16438,
+        5054,
+        6572,
+        260,
+        4461,
+        3985,
+        28,
+        284,
+        2972,
+        28,
+        384,
+        983,
+        253,
+        3953,
+        28,
+        20581,
+        34372,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+      "completion": "Mia and her friend went to the garden to find the red ball. They searched high and low, but it was nowhere to be found.",
+      "token_ids": [
+        61,
+        542,
+        284,
+        874,
+        3289,
+        3514,
+        288,
+        260,
+        4480,
+        288,
+        1042,
+        260,
+        2382,
+        4405,
+        30,
+        1069,
+        22788,
+        904,
+        284,
+        1642,
+        28,
+        564,
+        357,
+        436,
+        19885,
+        288,
+        325,
+        983,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+      "completion": "The rabbit promised to return the borrowed umbrella before sunset.",
+      "token_ids": [
+        504,
+        16024,
+        13145,
+        288,
+        1003,
+        260,
+        21172,
+        21946,
+        1092,
+        21822,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+      "completion": "The young bear cautiously stepped out of its cave and into the bright sunlight. It had heard a strange noise coming from outside, and it wanted to know what it was. As it looked around, it saw a group of raccoons gathered around a pile of acorns. They were busy digging and searching for the tasty nuts. The young bear watched them for a moment, then decided to join in. It began to dig and search, but the raccoons seemed to be having more luck. The",
+      "token_ids": [
+        504,
+        1805,
+        7012,
+        34424,
+        19529,
+        578,
+        282,
+        624,
+        11840,
+        284,
+        618,
+        260,
+        5681,
+        8118,
+        30,
+        657,
+        761,
+        3984,
+        253,
+        8463,
+        6264,
+        4167,
+        429,
+        2856,
+        28,
+        284,
+        357,
+        4146,
+        288,
+        699,
+        732,
+        357,
+        436,
+        30,
+        1032,
+        357,
+        5328,
+        1130,
+        28,
+        357,
+        3680,
+        253,
+        1528,
+        282,
+        48023,
+        8892,
+        1130,
+        253,
+        16399,
+        282,
+        44575,
+        30,
+        1069,
+        592,
+        10229,
+        18868,
+        284,
+        10622,
+        327,
+        260,
+        17487,
+        10149,
+        30,
+        378,
+        1805,
+        7012,
+        12635,
+        601,
+        327,
+        253,
+        3847,
+        28,
+        965,
+        4041,
+        288,
+        5757,
+        281,
+        30,
+        657,
+        2585,
+        288,
+        2047,
+        284,
+        3179,
+        28,
+        564,
+        260,
+        48023,
+        6745,
+        288,
+        325,
+        1953,
+        540,
+        8905,
+        30,
+        378
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+      "completion": "They ran around, their laughter echoing through the quiet morning air. The sun peeked through the clouds, casting a warm glow over the wet earth. The children's eyes widened as they spotted a vibrant arc of color in the distance. They ran towards it, their feet splashing in puddles.",
+      "token_ids": [
+        4948,
+        7674,
+        1130,
+        28,
+        480,
+        17224,
+        39543,
+        738,
+        260,
+        8354,
+        5738,
+        1512,
+        30,
+        378,
+        2388,
+        33671,
+        277,
+        738,
+        260,
+        10695,
+        28,
+        17462,
+        253,
+        3091,
+        14654,
+        690,
+        260,
+        5793,
+        3103,
+        30,
+        378,
+        1122,
+        506,
+        3497,
+        39230,
+        347,
+        502,
+        16671,
+        253,
+        8685,
+        13210,
+        282,
+        2380,
+        281,
+        260,
+        4052,
+        30,
+        1069,
+        7674,
+        2258,
+        357,
+        28,
+        480,
+        3282,
+        9452,
+        3540,
+        281,
+        273,
+        3708,
+        735,
+        30,
+        2
+      ]
+    }
+  ],
+  "adapter_tracking": [
+    {
+      "case_id": "18101-0-0",
+      "pair": "18101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava puts the coin down in the kitchen. Ava walks to the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "kitchen",
+      "choices": [
+        "kitchen",
+        "office",
+        "bathroom"
+      ],
+      "completion": "kitchen",
+      "token_ids": [
+        14838,
+        7554,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-0-0",
+      "pair": "18101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava puts the coin down in the kitchen. Ava walks to the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ava",
+        "Sam",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-0-1",
+      "pair": "18101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava walks to the office. Ava puts the coin down in the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "kitchen",
+        "office",
+        "bathroom"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-0-1",
+      "pair": "18101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ava, Sam, and Ben are in the kitchen. Ava is carrying the coin and the key. Ava walks to the office. Ava puts the coin down in the office. Sam walks to the bathroom. Ava returns to the kitchen.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ava",
+        "Sam",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-0",
+      "pair": "18101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Leo. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWhere is the hat now? Reply with only the room name.",
+      "answer": "kitchen",
+      "choices": [
+        "bathroom",
+        "kitchen",
+        "office"
+      ],
+      "completion": "kitchen",
+      "token_ids": [
+        14838,
+        7554,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-0",
+      "pair": "18101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Leo. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+      "answer": "Leo",
+      "choices": [
+        "Maya",
+        "Leo",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-1",
+      "pair": "18101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Ben. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWhere is the hat now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "bathroom",
+        "kitchen",
+        "office"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-1-1",
+      "pair": "18101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Maya, Leo, and Ben are in the bathroom. Maya is carrying the hat and the cup. Maya hands the hat to Ben. Leo walks to the kitchen. Ben walks to the office. Maya puts the cup down in the bathroom.\nWho is carrying the hat now? Reply with only the person's name, or nobody.",
+      "answer": "Ben",
+      "choices": [
+        "Maya",
+        "Leo",
+        "Ben",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-0",
+      "pair": "18101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the book to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the hat down in the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "hall",
+      "choices": [
+        "bathroom",
+        "hall",
+        "office"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-0",
+      "pair": "18101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the book to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the hat down in the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Leo",
+      "choices": [
+        "Sam",
+        "Leo",
+        "Nora",
+        "nobody"
+      ],
+      "completion": "Leo",
+      "token_ids": [
+        7026,
+        95,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-1",
+      "pair": "18101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the hat to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the book down in the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "bathroom",
+        "hall",
+        "office"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-2-1",
+      "pair": "18101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Leo, and Nora are in the bathroom. Sam is carrying the book and the hat. Sam hands the hat to Leo. Leo walks to the hall. Sam walks to the office. Sam puts the book down in the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Sam",
+        "Leo",
+        "Nora",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-0",
+      "pair": "18101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya picks up the coin. Maya walks to the hall.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "hall",
+      "choices": [
+        "kitchen",
+        "bathroom",
+        "hall"
+      ],
+      "completion": "hall",
+      "token_ids": [
+        29371,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-0",
+      "pair": "18101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya picks up the coin. Maya walks to the hall.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "Maya",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Sam",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-1",
+      "pair": "18101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya leaves the coin where it is. Maya walks to the hall.\nWhere is the coin now? Reply with only the room name.",
+      "answer": "bathroom",
+      "choices": [
+        "kitchen",
+        "bathroom",
+        "hall"
+      ],
+      "completion": "bathroom",
+      "token_ids": [
+        19158,
+        3066,
+        2
+      ]
+    },
+    {
+      "case_id": "18101-3-1",
+      "pair": "18101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Sam are in the kitchen. Leo is carrying the coin and the cup. Leo hands the coin to Maya. Maya walks to the bathroom. Maya puts the coin down in the bathroom. Maya returns to the kitchen. Maya walks back to the bathroom. Maya leaves the coin where it is. Maya walks to the hall.\nWho is carrying the coin now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Sam",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-0",
+      "pair": "19101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi puts the bell down in the shed. Ravi walks to the basement. Lena walks to the loft. Ravi returns to the shed.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "shed",
+      "choices": [
+        "shed",
+        "basement",
+        "loft"
+      ],
+      "completion": "shed",
+      "token_ids": [
+        38227,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-0",
+      "pair": "19101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi puts the bell down in the shed. Ravi walks to the basement. Lena walks to the loft. Ravi returns to the shed.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ravi",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-1",
+      "pair": "19101-0",
+      "task": "location",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi walks to the basement. Ravi puts the bell down in the basement. Lena walks to the loft. Ravi returns to the shed.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "basement",
+      "choices": [
+        "shed",
+        "basement",
+        "loft"
+      ],
+      "completion": "basement",
+      "token_ids": [
+        6822,
+        358,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-0-1",
+      "pair": "19101-0",
+      "task": "holder",
+      "category": "drop_order",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ravi, Lena, and Omar are in the shed. Ravi is carrying the bell and the spool. Ravi walks to the basement. Ravi puts the bell down in the basement. Lena walks to the loft. Ravi returns to the shed.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ravi",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-0",
+      "pair": "19101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Lena. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "basement",
+      "choices": [
+        "lounge",
+        "basement",
+        "den"
+      ],
+      "completion": "lounge",
+      "token_ids": [
+        92,
+        1353,
+        361,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-0",
+      "pair": "19101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Lena. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Lena",
+      "choices": [
+        "Jules",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-1",
+      "pair": "19101-1",
+      "task": "location",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Omar. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "lounge",
+        "basement",
+        "den"
+      ],
+      "completion": "lounge",
+      "token_ids": [
+        92,
+        1353,
+        361,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-1-1",
+      "pair": "19101-1",
+      "task": "holder",
+      "category": "recipient",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Lena, and Omar are in the lounge. Jules is carrying the spool and the clock. Jules hands the spool to Omar. Lena walks to the basement. Omar walks to the den. Jules puts the clock down in the lounge.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Omar",
+      "choices": [
+        "Jules",
+        "Lena",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-0",
+      "pair": "19101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the spool to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the bell down in the loft.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "lounge",
+        "porch",
+        "loft"
+      ],
+      "completion": "porch",
+      "token_ids": [
+        1354,
+        322,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-0",
+      "pair": "19101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the spool to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the bell down in the loft.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Dina",
+      "choices": [
+        "Omar",
+        "Dina",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-1",
+      "pair": "19101-2",
+      "task": "location",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the bell to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the spool down in the loft.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "loft",
+      "choices": [
+        "lounge",
+        "porch",
+        "loft"
+      ],
+      "completion": "loft",
+      "token_ids": [
+        5365,
+        926,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-2-1",
+      "pair": "19101-2",
+      "task": "holder",
+      "category": "object_identity",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Omar, Dina, and Lena are in the lounge. Omar is carrying the spool and the bell. Omar hands the bell to Dina. Dina walks to the porch. Omar walks to the loft. Omar puts the spool down in the loft.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Omar",
+        "Dina",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-0",
+      "pair": "19101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme picks up the spool. Esme walks to the porch.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "shed",
+        "basement",
+        "porch"
+      ],
+      "completion": "basement",
+      "token_ids": [
+        6822,
+        358,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-0",
+      "pair": "19101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme picks up the spool. Esme walks to the porch.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "Esme",
+      "choices": [
+        "Jules",
+        "Esme",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "Esme",
+      "token_ids": [
+        21913,
+        1558,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-1",
+      "pair": "19101-3",
+      "task": "location",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme leaves the spool where it is. Esme walks to the porch.\nWhere is the spool now? Reply with only the room name.",
+      "answer": "basement",
+      "choices": [
+        "shed",
+        "basement",
+        "porch"
+      ],
+      "completion": "basement",
+      "token_ids": [
+        6822,
+        358,
+        2
+      ]
+    },
+    {
+      "case_id": "19101-3-1",
+      "pair": "19101-3",
+      "task": "holder",
+      "category": "return_trip",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Esme, and Lena are in the shed. Jules is carrying the spool and the badge. Jules hands the spool to Esme. Esme walks to the basement. Esme puts the spool down in the basement. Esme returns to the shed. Esme walks back to the basement. Esme leaves the spool where it is. Esme walks to the porch.\nWho is carrying the spool now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Jules",
+        "Esme",
+        "Lena",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-0",
+      "pair": "28101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben picks up the book. Ben walks to the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "kitchen",
+        "office",
+        "garden"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-0",
+      "pair": "28101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben picks up the book. Ben walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Ben",
+      "choices": [
+        "Ben",
+        "Nora",
+        "Leo",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-1",
+      "pair": "28101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben leaves the book where it is. Ben walks to the office.\nWhere is the book now? Reply with only the room name.",
+      "answer": "kitchen",
+      "choices": [
+        "kitchen",
+        "office",
+        "garden"
+      ],
+      "completion": "kitchen",
+      "token_ids": [
+        14838,
+        7554,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-0-1",
+      "pair": "28101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Nora, and Leo are in the kitchen. Ben is carrying the book and the cup. Ben puts the book down in the kitchen. Ben walks to the office. Nora walks to the garden. Ben returns to the kitchen. Ben leaves the book where it is. Ben walks to the office.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ben",
+        "Nora",
+        "Leo",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-0",
+      "pair": "28101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya picks up the book. Maya walks to the bathroom.\nWhere is the book now? Reply with only the room name.",
+      "answer": "bathroom",
+      "choices": [
+        "garden",
+        "hall",
+        "bathroom"
+      ],
+      "completion": "hall",
+      "token_ids": [
+        29371,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-0",
+      "pair": "28101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya picks up the book. Maya walks to the bathroom.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Maya",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "Maya",
+      "token_ids": [
+        49137,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-1",
+      "pair": "28101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya leaves the book where it is. Maya walks to the bathroom.\nWhere is the book now? Reply with only the room name.",
+      "answer": "hall",
+      "choices": [
+        "garden",
+        "hall",
+        "bathroom"
+      ],
+      "completion": "hall",
+      "token_ids": [
+        29371,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-1-1",
+      "pair": "28101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Leo, Maya, and Ava are in the garden. Leo is carrying the book and the cup. Leo hands the book to Maya. Maya walks to the hall. Maya puts the book down in the hall. Maya returns to the garden. Ava walks to the bathroom. Maya walks back to the hall. Maya leaves the book where it is. Maya walks to the bathroom.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Leo",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-0",
+      "pair": "28101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya picks up the book. Maya walks to the bathroom. Ava walks to the kitchen.\nWhere is the book now? Reply with only the room name.",
+      "answer": "bathroom",
+      "choices": [
+        "office",
+        "kitchen",
+        "bathroom"
+      ],
+      "completion": "kitchen",
+      "token_ids": [
+        14838,
+        7554,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-0",
+      "pair": "28101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya picks up the book. Maya walks to the bathroom. Ava walks to the kitchen.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "Maya",
+      "choices": [
+        "Sam",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-1",
+      "pair": "28101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya leaves the book where it is. Maya walks to the bathroom. Ava walks to the kitchen.\nWhere is the book now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "office",
+        "kitchen",
+        "bathroom"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-2-1",
+      "pair": "28101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Sam, Maya, and Ava are in the office. Sam is carrying the book and the ball. Sam puts the book down in the office. Sam walks to the kitchen. Maya leaves the book where it is. Maya walks to the bathroom. Ava walks to the kitchen.\nWho is carrying the book now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Sam",
+        "Maya",
+        "Ava",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-0",
+      "pair": "28101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the cup down in the office. Sam walks to the bedroom.\nWhere is the cup now? Reply with only the room name.",
+      "answer": "office",
+      "choices": [
+        "garden",
+        "bedroom",
+        "office"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-0",
+      "pair": "28101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the cup down in the office. Sam walks to the bedroom.\nWho is carrying the cup now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Ben",
+        "Sam",
+        "Maya",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-1",
+      "pair": "28101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the coin down in the office. Sam walks to the bedroom.\nWhere is the cup now? Reply with only the room name.",
+      "answer": "bedroom",
+      "choices": [
+        "garden",
+        "bedroom",
+        "office"
+      ],
+      "completion": "office",
+      "token_ids": [
+        38308,
+        2
+      ]
+    },
+    {
+      "case_id": "28101-3-1",
+      "pair": "28101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "shared",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Ben, Sam, and Maya are in the garden. Ben is carrying the cup and the coin. Ben puts the cup down in the garden. Ben puts the coin down in the garden. Sam picks up the cup. Sam picks up the coin. Sam walks to the office. Sam puts the coin down in the office. Sam walks to the bedroom.\nWho is carrying the cup now? Reply with only the person's name, or nobody.",
+      "answer": "Sam",
+      "choices": [
+        "Ben",
+        "Sam",
+        "Maya",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-0",
+      "pair": "29101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules picks up the vase. Jules walks to the lounge.\nWhere is the vase now? Reply with only the room name.",
+      "answer": "lounge",
+      "choices": [
+        "den",
+        "lounge",
+        "basement"
+      ],
+      "completion": "lounge",
+      "token_ids": [
+        92,
+        1353,
+        361,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-0",
+      "pair": "29101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules picks up the vase. Jules walks to the lounge.\nWho is carrying the vase now? Reply with only the person's name, or nobody.",
+      "answer": "Jules",
+      "choices": [
+        "Jules",
+        "Dina",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-1",
+      "pair": "29101-0",
+      "task": "location",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules leaves the vase where it is. Jules walks to the lounge.\nWhere is the vase now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "den",
+        "lounge",
+        "basement"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-0-1",
+      "pair": "29101-0",
+      "task": "holder",
+      "category": "own_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Jules, Dina, and Esme are in the den. Jules is carrying the vase and the brush. Jules puts the vase down in the den. Jules walks to the lounge. Dina walks to the basement. Jules returns to the den. Jules leaves the vase where it is. Jules walks to the lounge.\nWho is carrying the vase now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Jules",
+        "Dina",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-0",
+      "pair": "29101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi picks up the bell. Ravi walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "den",
+        "loft",
+        "porch"
+      ],
+      "completion": "loft",
+      "token_ids": [
+        5365,
+        926,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-0",
+      "pair": "29101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi picks up the bell. Ravi walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "Ravi",
+      "choices": [
+        "Lena",
+        "Ravi",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-1",
+      "pair": "29101-1",
+      "task": "location",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi leaves the bell where it is. Ravi walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "loft",
+      "choices": [
+        "den",
+        "loft",
+        "porch"
+      ],
+      "completion": "loft",
+      "token_ids": [
+        5365,
+        926,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-1-1",
+      "pair": "29101-1",
+      "task": "holder",
+      "category": "recipient_revisit",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Lena, Ravi, and Esme are in the den. Lena is carrying the bell and the spool. Lena hands the bell to Ravi. Ravi walks to the loft. Ravi puts the bell down in the loft. Ravi returns to the den. Esme walks to the porch. Ravi walks back to the loft. Ravi leaves the bell where it is. Ravi walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Lena",
+        "Ravi",
+        "Esme",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-0",
+      "pair": "29101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena picks up the bell. Lena walks to the den. Jules walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "shed",
+        "porch",
+        "den"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-0",
+      "pair": "29101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena picks up the bell. Lena walks to the den. Jules walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "Lena",
+      "choices": [
+        "Esme",
+        "Lena",
+        "Jules",
+        "nobody"
+      ],
+      "completion": "Lena",
+      "token_ids": [
+        60,
+        6743,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-1",
+      "pair": "29101-2",
+      "task": "location",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena leaves the bell where it is. Lena walks to the den. Jules walks to the porch.\nWhere is the bell now? Reply with only the room name.",
+      "answer": "shed",
+      "choices": [
+        "shed",
+        "porch",
+        "den"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-2-1",
+      "pair": "29101-2",
+      "task": "holder",
+      "category": "new_retriever",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Esme, Lena, and Jules are in the shed. Esme is carrying the bell and the brush. Esme puts the bell down in the shed. Esme walks to the porch. Lena leaves the bell where it is. Lena walks to the den. Jules walks to the porch.\nWho is carrying the bell now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Esme",
+        "Lena",
+        "Jules",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-0",
+      "pair": "29101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the brush down in the den. Ravi walks to the porch.\nWhere is the brush now? Reply with only the room name.",
+      "answer": "den",
+      "choices": [
+        "loft",
+        "porch",
+        "den"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-0",
+      "pair": "29101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the brush down in the den. Ravi walks to the porch.\nWho is carrying the brush now? Reply with only the person's name, or nobody.",
+      "answer": "nobody",
+      "choices": [
+        "Dina",
+        "Ravi",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-1",
+      "pair": "29101-3",
+      "task": "location",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the badge down in the den. Ravi walks to the porch.\nWhere is the brush now? Reply with only the room name.",
+      "answer": "porch",
+      "choices": [
+        "loft",
+        "porch",
+        "den"
+      ],
+      "completion": "den",
+      "token_ids": [
+        5629,
+        2
+      ]
+    },
+    {
+      "case_id": "29101-3-1",
+      "pair": "29101-3",
+      "task": "holder",
+      "category": "two_object_redrop",
+      "entity_group": "unseen",
+      "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+      "prompt": "Dina, Ravi, and Omar are in the loft. Dina is carrying the brush and the badge. Dina puts the brush down in the loft. Dina puts the badge down in the loft. Ravi picks up the brush. Ravi picks up the badge. Ravi walks to the den. Ravi puts the badge down in the den. Ravi walks to the porch.\nWho is carrying the brush now? Reply with only the person's name, or nobody.",
+      "answer": "Ravi",
+      "choices": [
+        "Dina",
+        "Ravi",
+        "Omar",
+        "nobody"
+      ],
+      "completion": "nobody",
+      "token_ids": [
+        32870,
+        1043,
+        2
+      ]
+    }
+  ],
+  "adapter_retention": [
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+      "completion": "The bird limped along the riverbank, its wing throbbing in pain. It had been injured during a storm, and now it couldn't fly. The bird was determined to cross the river, but it knew it couldn't do it alone.",
+      "token_ids": [
+        504,
+        5615,
+        1609,
+        4479,
+        1683,
+        260,
+        4626,
+        19501,
+        28,
+        624,
+        10879,
+        295,
+        18052,
+        7519,
+        281,
+        1556,
+        30,
+        657,
+        761,
+        719,
+        11442,
+        981,
+        253,
+        5670,
+        28,
+        284,
+        1209,
+        357,
+        6789,
+        982,
+        6917,
+        30,
+        378,
+        5615,
+        436,
+        5250,
+        288,
+        3050,
+        260,
+        4626,
+        28,
+        564,
+        357,
+        5341,
+        357,
+        6789,
+        982,
+        536,
+        357,
+        4016,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+      "completion": "The friends were disappointed and sad. They decided to build a bigger and stronger boat.",
+      "token_ids": [
+        504,
+        2428,
+        592,
+        22893,
+        284,
+        8177,
+        30,
+        1069,
+        4041,
+        288,
+        1235,
+        253,
+        7882,
+        284,
+        6184,
+        9741,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+      "completion": "As the days passed, the seed grew into a beautiful flower. Nina watered it every day and made sure it had enough sunlight. The flower bloomed into a vibrant red and smelled sweet.",
+      "token_ids": [
+        1653,
+        260,
+        2009,
+        4180,
+        28,
+        260,
+        5047,
+        6679,
+        618,
+        253,
+        3953,
+        8525,
+        30,
+        43673,
+        34521,
+        357,
+        897,
+        1194,
+        284,
+        1135,
+        2090,
+        357,
+        761,
+        2001,
+        8118,
+        30,
+        378,
+        8525,
+        15612,
+        277,
+        618,
+        253,
+        8685,
+        2382,
+        284,
+        865,
+        6259,
+        6243,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Once upon a time, a small fox found a blue box.",
+      "completion": "The small fox curiously opened the blue box and discovered a shiny, golden key inside.",
+      "token_ids": [
+        504,
+        1165,
+        16438,
+        42348,
+        6572,
+        260,
+        4461,
+        3985,
+        284,
+        3658,
+        253,
+        20581,
+        28,
+        10908,
+        1646,
+        2972,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+      "completion": "Mia and her friend went to the garden to find the red ball. They searched high and low, but it was nowhere to be found.",
+      "token_ids": [
+        61,
+        542,
+        284,
+        874,
+        3289,
+        3514,
+        288,
+        260,
+        4480,
+        288,
+        1042,
+        260,
+        2382,
+        4405,
+        30,
+        1069,
+        22788,
+        904,
+        284,
+        1642,
+        28,
+        564,
+        357,
+        436,
+        19885,
+        288,
+        325,
+        983,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+      "completion": "The rabbit promised to return the borrowed umbrella before sunset.",
+      "token_ids": [
+        504,
+        16024,
+        13145,
+        288,
+        1003,
+        260,
+        21172,
+        21946,
+        1092,
+        21822,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+      "completion": "The young bear cautiously stepped out of its cave, its eyes fixed on the mysterious sound. It was a low, rumbling noise, like thunder, but it seemed to be coming from the ground. The bear's curiosity was piqued, and it began to follow the sound deeper into the forest.",
+      "token_ids": [
+        504,
+        1805,
+        7012,
+        34424,
+        19529,
+        578,
+        282,
+        624,
+        11840,
+        28,
+        624,
+        3497,
+        6450,
+        335,
+        260,
+        11965,
+        2139,
+        30,
+        657,
+        436,
+        253,
+        1642,
+        28,
+        412,
+        20987,
+        6264,
+        28,
+        702,
+        18148,
+        28,
+        564,
+        357,
+        6745,
+        288,
+        325,
+        4167,
+        429,
+        260,
+        2118,
+        30,
+        378,
+        7012,
+        506,
+        7093,
+        436,
+        34725,
+        28,
+        284,
+        357,
+        2585,
+        288,
+        1066,
+        260,
+        2139,
+        4296,
+        618,
+        260,
+        3150,
+        30,
+        2
+      ]
+    },
+    {
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+      "completion": "They ran around, their laughter echoing through the quiet morning air.",
+      "token_ids": [
+        4948,
+        7674,
+        1130,
+        28,
+        480,
+        17224,
+        39543,
+        738,
+        260,
+        8354,
+        5738,
+        1512,
+        30,
+        2
+      ]
+    }
+  ]
+}

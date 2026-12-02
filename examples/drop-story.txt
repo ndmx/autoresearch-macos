@@ -1,0 +1,9 @@
+Maya moves to the kitchen.
+Leo moves to the garden.
+The key is in the kitchen.
+Maya picks up the key.
+Maya moves to the garden.
+Maya drops the key.
+Maya moves to the hall.
+Leo picks up the key.
+Leo moves to the kitchen.

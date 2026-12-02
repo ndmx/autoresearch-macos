@@ -1,0 +1,7 @@
+{
+  "bos": 8188,
+  "bos_count": 200000,
+  "legacy_stop_1_decodes_as": "'\\x01'",
+  "legacy_stop_1_training_count": 0,
+  "note": "Legacy generator also stops on ID1, which is a control byte rather than EOS; final verification independently checks BOS-only decoding gives identical outputs."
+}

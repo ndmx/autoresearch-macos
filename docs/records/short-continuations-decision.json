@@ -1,0 +1,157 @@
+{
+  "run": "short-continuations-20260925T190214Z-9459f2",
+  "quality": {
+    "parent-42": {
+      "broad": {
+        "grammar": 1.9375,
+        "coherence": 0.375,
+        "premise": 0.625,
+        "words": 64.8125,
+        "repeat": 0.07095419684304237,
+        "empty": 0
+      },
+      "short": {
+        "grammar": 2,
+        "coherence": 0.625,
+        "premise": 0,
+        "words": 44.25,
+        "repeat": 0.01524390243902439,
+        "empty": 0
+      }
+    },
+    "control-42": {
+      "broad": {
+        "grammar": 2,
+        "coherence": 0.6875,
+        "premise": 0.8125,
+        "words": 65,
+        "repeat": 0.08836074794985352,
+        "empty": 0
+      },
+      "short": {
+        "grammar": 1.75,
+        "coherence": 0,
+        "premise": 0,
+        "words": 44.375,
+        "repeat": 0.12634631195677706,
+        "empty": 0
+      }
+    },
+    "targeted-42": {
+      "broad": {
+        "grammar": 1.9375,
+        "coherence": 0.5,
+        "premise": 0.625,
+        "words": 64.8125,
+        "repeat": 0.09326510145573852,
+        "empty": 0
+      },
+      "short": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1.125,
+        "words": 12.375,
+        "repeat": 0.008928571428571428,
+        "empty": 0
+      }
+    },
+    "parent-43": {
+      "broad": {
+        "grammar": 1.875,
+        "coherence": 0.5,
+        "premise": 0.5,
+        "words": 64.25,
+        "repeat": 0.05879757231209337,
+        "empty": 0
+      },
+      "short": {
+        "grammar": 2,
+        "coherence": 0.625,
+        "premise": 0,
+        "words": 43.5,
+        "repeat": 0.03968897534534009,
+        "empty": 0
+      }
+    },
+    "control-43": {
+      "broad": {
+        "grammar": 1.875,
+        "coherence": 0.4375,
+        "premise": 0.5,
+        "words": 63.875,
+        "repeat": 0.06626306535769623,
+        "empty": 0
+      },
+      "short": {
+        "grammar": 1.875,
+        "coherence": 0.375,
+        "premise": 0.125,
+        "words": 45.125,
+        "repeat": 0.07779214710335083,
+        "empty": 0
+      }
+    },
+    "targeted-43": {
+      "broad": {
+        "grammar": 1.9375,
+        "coherence": 0.4375,
+        "premise": 0.75,
+        "words": 56.1875,
+        "repeat": 0.04134615979768279,
+        "empty": 0
+      },
+      "short": {
+        "grammar": 2,
+        "coherence": 1.25,
+        "premise": 1.625,
+        "words": 12.375,
+        "repeat": 0.008928571428571428,
+        "empty": 0
+      }
+    }
+  },
+  "gates": {
+    "42": {
+      "combinations_preference": true,
+      "combinations_nll": true,
+      "arrangements_preference": true,
+      "arrangements_nll": true,
+      "new_stories_retention": true,
+      "pilot_stories_retention": true,
+      "broad_grammar": false,
+      "broad_coherence": false,
+      "broad_premise": false,
+      "broad_repeat": false,
+      "broad_length": true,
+      "nonempty": true,
+      "short_coherence": true,
+      "short_premise": true,
+      "adopt": false
+    },
+    "43": {
+      "combinations_preference": true,
+      "combinations_nll": true,
+      "arrangements_preference": true,
+      "arrangements_nll": true,
+      "new_stories_retention": true,
+      "pilot_stories_retention": true,
+      "broad_grammar": true,
+      "broad_coherence": false,
+      "broad_premise": true,
+      "broad_repeat": true,
+      "broad_length": true,
+      "nonempty": true,
+      "short_coherence": true,
+      "short_premise": true,
+      "adopt": false
+    }
+  },
+  "adopt": false,
+  "records_sha256": {
+    "short-continuations-result.json": "c8cd6fd0f114a76a7a2ef56a579bd5248f939b0e3a3c50c0ee56193eae53ccc3",
+    "short-continuations-review.json": "9c4c62be8c7f73bb11b9ce3457e702f01147debc1067c820e4093dbd9f25485b",
+    "short-continuations-blind.json": "2e2f695ae9a5601e162ebbe7427e3474aac1762a5cc4b5b152455ec2a21b10bf",
+    "short-continuations-key.json": "516293ba22c4cc1bb5b59474669c2cf15c4db28418b4506ac9f189329a6101b3"
+  },
+  "script_sha256": "13d5a060561f6c12c2f80b1f5f9701ff0a37274922a06a8906b003f99434867a"
+}

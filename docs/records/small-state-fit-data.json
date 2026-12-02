@@ -1,0 +1,1398 @@
+{
+  "rows": [
+    {
+      "id": "train-supply-14-0-0",
+      "pair_id": "train-supply-14-0",
+      "branch": 0,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Nia wants to serve a cup of water to Noel. The jug is empty. Fresh water is available in the kitchen. Nia will refill the jug only if needed.",
+      "answer": "Nia refills the empty jug with water, then pours a cup for Noel.",
+      "initial_state": {
+        "amount": 0,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "refill",
+          null
+        ],
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Must acquire/refill before pouring; do not invent remaining liquid.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-14-0-1",
+      "pair_id": "train-supply-14-0",
+      "branch": 1,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Nia wants to serve a cup of water to Noel. The jug is holding enough for one cup. Fresh water is available in the kitchen. Nia will refill the jug only if needed.",
+      "answer": "Nia pours a cup of the water already in the jug and gives it to Noel.",
+      "initial_state": {
+        "amount": 1,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Use existing liquid without falsely calling jug empty or requiring a refill.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-0-2-0",
+      "pair_id": "train-supply-0-2",
+      "branch": 0,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Ada wants to serve a cup of milk to Theo. The jug is empty. Fresh milk is available in the kitchen. Ada will refill the jug only if needed.",
+      "answer": "Ada refills the empty jug with milk, then pours a cup for Theo.",
+      "initial_state": {
+        "amount": 0,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "refill",
+          null
+        ],
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Must acquire/refill before pouring; do not invent remaining liquid.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-0-2-1",
+      "pair_id": "train-supply-0-2",
+      "branch": 1,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Ada wants to serve a cup of milk to Theo. The jug is holding enough for one cup. Fresh milk is available in the kitchen. Ada will refill the jug only if needed.",
+      "answer": "Ada pours a cup of the milk already in the jug and gives it to Theo.",
+      "initial_state": {
+        "amount": 1,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Use existing liquid without falsely calling jug empty or requiring a refill.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-6-0-0",
+      "pair_id": "train-supply-6-0",
+      "branch": 0,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Uma wants to serve a cup of water to Max. The jug is empty. Fresh water is available in the kitchen. Uma will refill the jug only if needed.",
+      "answer": "Uma refills the empty jug with water, then pours a cup for Max.",
+      "initial_state": {
+        "amount": 0,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "refill",
+          null
+        ],
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Must acquire/refill before pouring; do not invent remaining liquid.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-6-0-1",
+      "pair_id": "train-supply-6-0",
+      "branch": 1,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Uma wants to serve a cup of water to Max. The jug is holding enough for one cup. Fresh water is available in the kitchen. Uma will refill the jug only if needed.",
+      "answer": "Uma pours a cup of the water already in the jug and gives it to Max.",
+      "initial_state": {
+        "amount": 1,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Use existing liquid without falsely calling jug empty or requiring a refill.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-12-2-0",
+      "pair_id": "train-supply-12-2",
+      "branch": 0,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Cora wants to serve a cup of milk to Finn. The jug is empty. Fresh milk is available in the kitchen. Cora will refill the jug only if needed.",
+      "answer": "Cora refills the empty jug with milk, then pours a cup for Finn.",
+      "initial_state": {
+        "amount": 0,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "refill",
+          null
+        ],
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Must acquire/refill before pouring; do not invent remaining liquid.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-12-2-1",
+      "pair_id": "train-supply-12-2",
+      "branch": 1,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Cora wants to serve a cup of milk to Finn. The jug is holding enough for one cup. Fresh milk is available in the kitchen. Cora will refill the jug only if needed.",
+      "answer": "Cora pours a cup of the milk already in the jug and gives it to Finn.",
+      "initial_state": {
+        "amount": 1,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Use existing liquid without falsely calling jug empty or requiring a refill.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-9-0-0",
+      "pair_id": "train-supply-9-0",
+      "branch": 0,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Owen wants to serve a cup of water to Nia. The jug is empty. Fresh water is available in the kitchen. Owen will refill the jug only if needed.",
+      "answer": "Owen refills the empty jug with water, then pours a cup for Nia.",
+      "initial_state": {
+        "amount": 0,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "refill",
+          null
+        ],
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Must acquire/refill before pouring; do not invent remaining liquid.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-9-0-1",
+      "pair_id": "train-supply-9-0",
+      "branch": 1,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Owen wants to serve a cup of water to Nia. The jug is holding enough for one cup. Fresh water is available in the kitchen. Owen will refill the jug only if needed.",
+      "answer": "Owen pours a cup of the water already in the jug and gives it to Nia.",
+      "initial_state": {
+        "amount": 1,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Use existing liquid without falsely calling jug empty or requiring a refill.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-6-3-0",
+      "pair_id": "train-supply-6-3",
+      "branch": 0,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Uma wants to serve a cup of tea to Max. The jug is empty. Fresh tea is available in the kitchen. Uma will refill the jug only if needed.",
+      "answer": "Uma refills the empty jug with tea, then pours a cup for Max.",
+      "initial_state": {
+        "amount": 0,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "refill",
+          null
+        ],
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Must acquire/refill before pouring; do not invent remaining liquid.",
+      "template": "supply"
+    },
+    {
+      "id": "train-supply-6-3-1",
+      "pair_id": "train-supply-6-3",
+      "branch": 1,
+      "family": "supply",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Uma wants to serve a cup of tea to Max. The jug is holding enough for one cup. Fresh tea is available in the kitchen. Uma will refill the jug only if needed.",
+      "answer": "Uma pours a cup of the tea already in the jug and gives it to Max.",
+      "initial_state": {
+        "amount": 1,
+        "served": false
+      },
+      "target_actions": [
+        [
+          "pour",
+          null
+        ]
+      ],
+      "final_state": {
+        "amount": 0,
+        "served": true
+      },
+      "review_constraint": "Use existing liquid without falsely calling jug empty or requiring a refill.",
+      "template": "supply"
+    },
+    {
+      "id": "train-location-11-2-0",
+      "pair_id": "train-location-11-2",
+      "branch": 0,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Max leaves a toy beside a bag in the kitchen. Ada carries only the bag to the hall. Max now wants the toy.",
+      "answer": "Max goes to the kitchen and retrieves the toy, which stayed behind when the bag moved.",
+      "initial_state": {
+        "object_room": "kitchen",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "kitchen"
+        ]
+      ],
+      "final_state": {
+        "object_room": "kitchen",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from kitchen; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-11-2-1",
+      "pair_id": "train-location-11-2",
+      "branch": 1,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Max leaves a toy inside a bag in the kitchen. Ada carries only the bag to the hall. Max now wants the toy.",
+      "answer": "Max goes to the hall and retrieves the toy from inside the bag.",
+      "initial_state": {
+        "object_room": "hall",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "hall"
+        ]
+      ],
+      "final_state": {
+        "object_room": "hall",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from hall; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-7-3-0",
+      "pair_id": "train-location-7-3",
+      "branch": 0,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Will leaves a pencil beside a bag in the kitchen. Cora carries only the bag to the hall. Will now wants the pencil.",
+      "answer": "Will goes to the kitchen and retrieves the pencil, which stayed behind when the bag moved.",
+      "initial_state": {
+        "object_room": "kitchen",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "kitchen"
+        ]
+      ],
+      "final_state": {
+        "object_room": "kitchen",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from kitchen; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-7-3-1",
+      "pair_id": "train-location-7-3",
+      "branch": 1,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Will leaves a pencil inside a bag in the kitchen. Cora carries only the bag to the hall. Will now wants the pencil.",
+      "answer": "Will goes to the hall and retrieves the pencil from inside the bag.",
+      "initial_state": {
+        "object_room": "hall",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "hall"
+        ]
+      ],
+      "final_state": {
+        "object_room": "hall",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from hall; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-1-3-0",
+      "pair_id": "train-location-1-3",
+      "branch": 0,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Finn leaves a pencil beside a bag in the kitchen. Uma carries only the bag to the hall. Finn now wants the pencil.",
+      "answer": "Finn goes to the kitchen and retrieves the pencil, which stayed behind when the bag moved.",
+      "initial_state": {
+        "object_room": "kitchen",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "kitchen"
+        ]
+      ],
+      "final_state": {
+        "object_room": "kitchen",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from kitchen; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-1-3-1",
+      "pair_id": "train-location-1-3",
+      "branch": 1,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Finn leaves a pencil inside a bag in the kitchen. Uma carries only the bag to the hall. Finn now wants the pencil.",
+      "answer": "Finn goes to the hall and retrieves the pencil from inside the bag.",
+      "initial_state": {
+        "object_room": "hall",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "hall"
+        ]
+      ],
+      "final_state": {
+        "object_room": "hall",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from hall; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-2-1-0",
+      "pair_id": "train-location-2-1",
+      "branch": 0,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Iris leaves a ribbon beside a bag in the kitchen. Will carries only the bag to the hall. Iris now wants the ribbon.",
+      "answer": "Iris goes to the kitchen and retrieves the ribbon, which stayed behind when the bag moved.",
+      "initial_state": {
+        "object_room": "kitchen",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "kitchen"
+        ]
+      ],
+      "final_state": {
+        "object_room": "kitchen",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from kitchen; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-2-1-1",
+      "pair_id": "train-location-2-1",
+      "branch": 1,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Iris leaves a ribbon inside a bag in the kitchen. Will carries only the bag to the hall. Iris now wants the ribbon.",
+      "answer": "Iris goes to the hall and retrieves the ribbon from inside the bag.",
+      "initial_state": {
+        "object_room": "hall",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "hall"
+        ]
+      ],
+      "final_state": {
+        "object_room": "hall",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from hall; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-12-3-0",
+      "pair_id": "train-location-12-3",
+      "branch": 0,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Cora leaves a pencil beside a bag in the kitchen. Finn carries only the bag to the hall. Cora now wants the pencil.",
+      "answer": "Cora goes to the kitchen and retrieves the pencil, which stayed behind when the bag moved.",
+      "initial_state": {
+        "object_room": "kitchen",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "kitchen"
+        ]
+      ],
+      "final_state": {
+        "object_room": "kitchen",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from kitchen; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-12-3-1",
+      "pair_id": "train-location-12-3",
+      "branch": 1,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Cora leaves a pencil inside a bag in the kitchen. Finn carries only the bag to the hall. Cora now wants the pencil.",
+      "answer": "Cora goes to the hall and retrieves the pencil from inside the bag.",
+      "initial_state": {
+        "object_room": "hall",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "hall"
+        ]
+      ],
+      "final_state": {
+        "object_room": "hall",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from hall; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-7-1-0",
+      "pair_id": "train-location-7-1",
+      "branch": 0,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Will leaves a ribbon beside a bag in the kitchen. Cora carries only the bag to the hall. Will now wants the ribbon.",
+      "answer": "Will goes to the kitchen and retrieves the ribbon, which stayed behind when the bag moved.",
+      "initial_state": {
+        "object_room": "kitchen",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "kitchen"
+        ]
+      ],
+      "final_state": {
+        "object_room": "kitchen",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from kitchen; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-location-7-1-1",
+      "pair_id": "train-location-7-1",
+      "branch": 1,
+      "family": "location",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Will leaves a ribbon inside a bag in the kitchen. Cora carries only the bag to the hall. Will now wants the ribbon.",
+      "answer": "Will goes to the hall and retrieves the ribbon from inside the bag.",
+      "initial_state": {
+        "object_room": "hall",
+        "retrieved": false
+      },
+      "target_actions": [
+        [
+          "retrieve",
+          "hall"
+        ]
+      ],
+      "final_state": {
+        "object_room": "hall",
+        "retrieved": true
+      },
+      "review_constraint": "Object must be retrieved from hall; no unexplained movement to the other room.",
+      "template": "location"
+    },
+    {
+      "id": "train-ownership-6-0-0",
+      "pair_id": "train-ownership-6-0",
+      "branch": 0,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Uma has finished using a notebook. It belongs to Uma. Uma wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Uma puts away the notebook, which is already with its owner.",
+      "initial_state": {
+        "owner": "Uma",
+        "holder": "Uma",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "store",
+          "Uma"
+        ]
+      ],
+      "final_state": {
+        "owner": "Uma",
+        "holder": "Uma",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Uma; do not invent a loan or different owner.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-6-0-1",
+      "pair_id": "train-ownership-6-0",
+      "branch": 1,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Uma has finished using a notebook. It belongs to Max. Uma wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Uma returns the borrowed notebook to Max, who puts it away.",
+      "initial_state": {
+        "owner": "Max",
+        "holder": "Uma",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "return",
+          "Max"
+        ],
+        [
+          "store",
+          "Max"
+        ]
+      ],
+      "final_state": {
+        "owner": "Max",
+        "holder": "Max",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Max; return borrowed item to owner before owner stores it.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-12-2-0",
+      "pair_id": "train-ownership-12-2",
+      "branch": 0,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Cora has finished using an umbrella. It belongs to Cora. Cora wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Cora puts away the umbrella, which is already with its owner.",
+      "initial_state": {
+        "owner": "Cora",
+        "holder": "Cora",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "store",
+          "Cora"
+        ]
+      ],
+      "final_state": {
+        "owner": "Cora",
+        "holder": "Cora",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Cora; do not invent a loan or different owner.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-12-2-1",
+      "pair_id": "train-ownership-12-2",
+      "branch": 1,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Cora has finished using an umbrella. It belongs to Finn. Cora wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Cora returns the borrowed umbrella to Finn, who puts it away.",
+      "initial_state": {
+        "owner": "Finn",
+        "holder": "Cora",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "return",
+          "Finn"
+        ],
+        [
+          "store",
+          "Finn"
+        ]
+      ],
+      "final_state": {
+        "owner": "Finn",
+        "holder": "Finn",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Finn; return borrowed item to owner before owner stores it.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-11-2-0",
+      "pair_id": "train-ownership-11-2",
+      "branch": 0,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Max has finished using an umbrella. It belongs to Max. Max wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Max puts away the umbrella, which is already with its owner.",
+      "initial_state": {
+        "owner": "Max",
+        "holder": "Max",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "store",
+          "Max"
+        ]
+      ],
+      "final_state": {
+        "owner": "Max",
+        "holder": "Max",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Max; do not invent a loan or different owner.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-11-2-1",
+      "pair_id": "train-ownership-11-2",
+      "branch": 1,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Max has finished using an umbrella. It belongs to Ada. Max wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Max returns the borrowed umbrella to Ada, who puts it away.",
+      "initial_state": {
+        "owner": "Ada",
+        "holder": "Max",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "return",
+          "Ada"
+        ],
+        [
+          "store",
+          "Ada"
+        ]
+      ],
+      "final_state": {
+        "owner": "Ada",
+        "holder": "Ada",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Ada; return borrowed item to owner before owner stores it.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-14-3-0",
+      "pair_id": "train-ownership-14-3",
+      "branch": 0,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Nia has finished using a ruler. It belongs to Nia. Nia wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Nia puts away the ruler, which is already with its owner.",
+      "initial_state": {
+        "owner": "Nia",
+        "holder": "Nia",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "store",
+          "Nia"
+        ]
+      ],
+      "final_state": {
+        "owner": "Nia",
+        "holder": "Nia",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Nia; do not invent a loan or different owner.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-14-3-1",
+      "pair_id": "train-ownership-14-3",
+      "branch": 1,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Nia has finished using a ruler. It belongs to Noel. Nia wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Nia returns the borrowed ruler to Noel, who puts it away.",
+      "initial_state": {
+        "owner": "Noel",
+        "holder": "Nia",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "return",
+          "Noel"
+        ],
+        [
+          "store",
+          "Noel"
+        ]
+      ],
+      "final_state": {
+        "owner": "Noel",
+        "holder": "Noel",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Noel; return borrowed item to owner before owner stores it.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-0-1-0",
+      "pair_id": "train-ownership-0-1",
+      "branch": 0,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Ada has finished using a hammer. It belongs to Ada. Ada wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Ada puts away the hammer, which is already with its owner.",
+      "initial_state": {
+        "owner": "Ada",
+        "holder": "Ada",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "store",
+          "Ada"
+        ]
+      ],
+      "final_state": {
+        "owner": "Ada",
+        "holder": "Ada",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Ada; do not invent a loan or different owner.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-0-1-1",
+      "pair_id": "train-ownership-0-1",
+      "branch": 1,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Ada has finished using a hammer. It belongs to Theo. Ada wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Ada returns the borrowed hammer to Theo, who puts it away.",
+      "initial_state": {
+        "owner": "Theo",
+        "holder": "Ada",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "return",
+          "Theo"
+        ],
+        [
+          "store",
+          "Theo"
+        ]
+      ],
+      "final_state": {
+        "owner": "Theo",
+        "holder": "Theo",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Theo; return borrowed item to owner before owner stores it.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-8-1-0",
+      "pair_id": "train-ownership-8-1",
+      "branch": 0,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Zara has finished using a hammer. It belongs to Zara. Zara wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Zara puts away the hammer, which is already with its owner.",
+      "initial_state": {
+        "owner": "Zara",
+        "holder": "Zara",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "store",
+          "Zara"
+        ]
+      ],
+      "final_state": {
+        "owner": "Zara",
+        "holder": "Zara",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Zara; do not invent a loan or different owner.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-ownership-8-1-1",
+      "pair_id": "train-ownership-8-1",
+      "branch": 1,
+      "family": "ownership",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Zara has finished using a hammer. It belongs to Eli. Zara wants its owner to put it away and will return it if it was borrowed.",
+      "answer": "Zara returns the borrowed hammer to Eli, who puts it away.",
+      "initial_state": {
+        "owner": "Eli",
+        "holder": "Zara",
+        "stored": false
+      },
+      "target_actions": [
+        [
+          "return",
+          "Eli"
+        ],
+        [
+          "store",
+          "Eli"
+        ]
+      ],
+      "final_state": {
+        "owner": "Eli",
+        "holder": "Eli",
+        "stored": true
+      },
+      "review_constraint": "Preserve ownership by Eli; return borrowed item to owner before owner stores it.",
+      "template": "ownership"
+    },
+    {
+      "id": "train-tools-5-0-0",
+      "pair_id": "train-tools-5-0",
+      "branch": 0,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Theo and June each need a brush to start work at the same time. There is one on the table. They will fetch an extra only if there are not enough.",
+      "answer": "Theo fetches one more brush. Now there are two, so Theo and June each take one and start together.",
+      "initial_state": {
+        "tools": 1,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "fetch_tool",
+          null
+        ],
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Obtain second tool before both start; do not duplicate the single tool.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-5-0-1",
+      "pair_id": "train-tools-5-0",
+      "branch": 1,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Theo and June each need a brush to start work at the same time. There are two on the table. They will fetch an extra only if there are not enough.",
+      "answer": "Theo and June each take one of the two tools already on the table and start together.",
+      "initial_state": {
+        "tools": 2,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Give each person an existing tool; do not pretend there is only one or fetch an unneeded extra.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-10-1-0",
+      "pair_id": "train-tools-10-1",
+      "branch": 0,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "June and Hugo each need a spoon to start work at the same time. There is one on the table. They will fetch an extra only if there are not enough.",
+      "answer": "June fetches one more spoon. Now there are two, so June and Hugo each take one and start together.",
+      "initial_state": {
+        "tools": 1,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "fetch_tool",
+          null
+        ],
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Obtain second tool before both start; do not duplicate the single tool.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-10-1-1",
+      "pair_id": "train-tools-10-1",
+      "branch": 1,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "June and Hugo each need a spoon to start work at the same time. There are two on the table. They will fetch an extra only if there are not enough.",
+      "answer": "June and Hugo each take one of the two tools already on the table and start together.",
+      "initial_state": {
+        "tools": 2,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Give each person an existing tool; do not pretend there is only one or fetch an unneeded extra.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-5-1-0",
+      "pair_id": "train-tools-5-1",
+      "branch": 0,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Theo and June each need a spoon to start work at the same time. There is one on the table. They will fetch an extra only if there are not enough.",
+      "answer": "Theo fetches one more spoon. Now there are two, so Theo and June each take one and start together.",
+      "initial_state": {
+        "tools": 1,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "fetch_tool",
+          null
+        ],
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Obtain second tool before both start; do not duplicate the single tool.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-5-1-1",
+      "pair_id": "train-tools-5-1",
+      "branch": 1,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Theo and June each need a spoon to start work at the same time. There are two on the table. They will fetch an extra only if there are not enough.",
+      "answer": "Theo and June each take one of the two tools already on the table and start together.",
+      "initial_state": {
+        "tools": 2,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Give each person an existing tool; do not pretend there is only one or fetch an unneeded extra.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-10-3-0",
+      "pair_id": "train-tools-10-3",
+      "branch": 0,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "June and Hugo each need a small shovel to start work at the same time. There is one on the table. They will fetch an extra only if there are not enough.",
+      "answer": "June fetches one more small shovel. Now there are two, so June and Hugo each take one and start together.",
+      "initial_state": {
+        "tools": 1,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "fetch_tool",
+          null
+        ],
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Obtain second tool before both start; do not duplicate the single tool.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-10-3-1",
+      "pair_id": "train-tools-10-3",
+      "branch": 1,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "June and Hugo each need a small shovel to start work at the same time. There are two on the table. They will fetch an extra only if there are not enough.",
+      "answer": "June and Hugo each take one of the two tools already on the table and start together.",
+      "initial_state": {
+        "tools": 2,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Give each person an existing tool; do not pretend there is only one or fetch an unneeded extra.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-3-2-0",
+      "pair_id": "train-tools-3-2",
+      "branch": 0,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Noel and Zara each need a pencil to start work at the same time. There is one on the table. They will fetch an extra only if there are not enough.",
+      "answer": "Noel fetches one more pencil. Now there are two, so Noel and Zara each take one and start together.",
+      "initial_state": {
+        "tools": 1,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "fetch_tool",
+          null
+        ],
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Obtain second tool before both start; do not duplicate the single tool.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-3-2-1",
+      "pair_id": "train-tools-3-2",
+      "branch": 1,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Noel and Zara each need a pencil to start work at the same time. There are two on the table. They will fetch an extra only if there are not enough.",
+      "answer": "Noel and Zara each take one of the two tools already on the table and start together.",
+      "initial_state": {
+        "tools": 2,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Give each person an existing tool; do not pretend there is only one or fetch an unneeded extra.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-14-3-0",
+      "pair_id": "train-tools-14-3",
+      "branch": 0,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Nia and Noel each need a small shovel to start work at the same time. There is one on the table. They will fetch an extra only if there are not enough.",
+      "answer": "Nia fetches one more small shovel. Now there are two, so Nia and Noel each take one and start together.",
+      "initial_state": {
+        "tools": 1,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "fetch_tool",
+          null
+        ],
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Obtain second tool before both start; do not duplicate the single tool.",
+      "template": "tools"
+    },
+    {
+      "id": "train-tools-14-3-1",
+      "pair_id": "train-tools-14-3",
+      "branch": 1,
+      "family": "tools",
+      "kind": "paired_generation",
+      "category": "state_pair",
+      "system": "Continue the story in simple English. Return only the continuation, without repeating the beginning.",
+      "prompt": "Nia and Noel each need a small shovel to start work at the same time. There are two on the table. They will fetch an extra only if there are not enough.",
+      "answer": "Nia and Noel each take one of the two tools already on the table and start together.",
+      "initial_state": {
+        "tools": 2,
+        "assigned": false
+      },
+      "target_actions": [
+        [
+          "assign_tools",
+          null
+        ]
+      ],
+      "final_state": {
+        "tools": 0,
+        "assigned": true
+      },
+      "review_constraint": "Give each person an existing tool; do not pretend there is only one or fetch an unneeded extra.",
+      "template": "tools"
+    }
+  ],
+  "seed": 610109,
+  "training_data_sha256": "1befb42beeeb98cc6e83a4e12531040368ad0e3e2fcf52dee142eeef022dacd1"
+}

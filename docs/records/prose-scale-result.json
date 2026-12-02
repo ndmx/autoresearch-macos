@@ -1,0 +1,713 @@
+{
+  "run": "prose-scale-20260925T193853Z-39624f",
+  "hashes_verified": 358,
+  "live_python_sources_verified": 34,
+  "replayed_checkpoints": 8,
+  "replayed_loss_values": 16,
+  "replayed_stories": 96,
+  "independent_bos_only_generations": 96,
+  "legacy_stop_id_1_used": false,
+  "results": {
+    "small-42": {
+      "parameters": 8061128,
+      "training_seconds": 987.6735260684509,
+      "input_stream_sha256": "8c715f54851af32a5da783695b4cace9a8fb788cb29ba2c0b378bddf214acfa8",
+      "evaluations": {
+        "1024": {
+          "losses": {
+            "new_stories": 1.694483671337366,
+            "pilot_stories": 1.6225180923938751
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793"
+          },
+          "stories": [],
+          "step": 1024,
+          "tokens": 8388608,
+          "training_seconds": 245.7977489741752,
+          "initial_hash": "7a4eb1a0e4f092304488ee62f01eeb0a8398fc2768e1ed3aeb14e7c740f6f8d1",
+          "final_hash": "f20833df85fa3d47f77df3adce644fafc4964d74a9ad9b2402042db08b6a196b",
+          "input_stream_sha256": "95bba99da346489a403f74360de45a2f88bc5bd7fa66c6bf50006ee6786c36a9",
+          "unique_emitted_records_including_buffer": 36195,
+          "emitted_tokens_including_buffer": 8388925
+        },
+        "4096": {
+          "losses": {
+            "new_stories": 1.382812276482582,
+            "pilot_stories": 1.3143088668584824
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793"
+          },
+          "stories": [
+            {
+              "prompt": "Ella put a sandwich in her bag for the walk. At lunchtime, she noticed a hungry puppy beside the path.",
+              "completion": " She was so excited and ran over to the puppy and asked if she could have it. \nThe puppy said yes and gave her a big hug. She said, \"I'm so happy to have this hungry puppy. I'm so glad I found it!\"\nThe puppy smiled and said, \"That's a very nice puppy. I'm so glad you like it.\"\nThe puppy",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A little fox wanted to paint a picture for his grandfather, but his brush had gone missing.",
+              "completion": " He was very sad and started to cry. His mom saw him crying and asked, \"Why are you crying, little fox?\"\nThe fox said, \"I'm sorry, I was just playing a game. I was looking for my grandfather's brush. I'm sorry I was so sad.\" The fox smiled and said, \"It's okay,",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Noah built a tower of wooden blocks. His younger sister accidentally knocked it over.",
+              "completion": " She was very sad and started to cry. Her mom heard her cry and came to help. She said, \"What's wrong, sweetheer?\"\nHer mom said, \"I'm sorry, my sweetie. I'm sorry. I didn't mean to make you sad. I'm sorry I was mean to you.\"\nHer mom said, \"It's okay,",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A duck found a mitten beside the pond. She wanted to find the person who had lost it.",
+              "completion": " She asked her mom, \"Can you help me find the person who lost the mitten?\" Her mom said, \"Yes, I will help you.\"\nThey looked everywhere for the mitten. They looked under the bed, behind the door, and in the closet. Finally, they found the person who lost the mitten. The person was very happy and said, \"Thank you, duck!\"",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Molly planted two seeds in separate pots. She watered one pot but forgot the other.",
+              "completion": " She was so happy that she had to give it a try. She watered the seeds and watered them every day.\nOne day, Molly was walking in the garden when she saw a big, dark cloud. She was scared and started to cry. She wanted to help her mom, so she ran to the cloud and gave it a big hug. She said, \"I'm sorry",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A small bear promised to save a slice of cake for his friend. Then he began to feel hungry.",
+              "completion": " He wanted to eat the cake, but he was too small. He tried to reach the cake, but he was too small. He felt sad and started to cry.\nHis friend, a little bird, saw him crying. The bird flew down and said, \"Why are you crying, little bear?\"\nThe little bear said, \"I'm sor",
+              "category": "fresh"
+            },
+            {
+              "prompt": "The children were carrying paper boats to the stream when the wind began to blow.",
+              "completion": " The children were very excited. They ran around the stream and the boats. They were so happy to see the boats blowing. \nThe children ran around the stream and the boats were having fun. They laughed and laughed as they watched the boats blow blow. The children were so happy to see the boats blow blow blow blow blow blow blow b",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A kitten climbed onto a high shelf to reach a ribbon. Now it could not get down.",
+              "completion": " Amy was sad and started to cry. She looked around and saw a big tree. She thought, \"I can help the tree!\"\nAmy's mom came and saw the tree. She said, \"Don't worry, Amy. I will help you get down.\" She picked up the tree and put it on the tree. The tree was very happy and thanked Amy.\nAmy and her mom went",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Lucy wanted to read her book outside, but the sky was growing dark with rain clouds.",
+              "completion": " She was scared, but she knew it was important to be careful. She ran outside and saw a big tree with a hole in it. She thought it would be fun to climb the tree.\nAs she climbed higher, she saw a little bird. The bird was singing a beautiful song. Lucy wanted to be friends with the bird, so she said, \"Hi, bird",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A rabbit and a mouse each brought a carrot to the picnic. A third friend arrived without any food.",
+              "completion": " The rabbit was very excited and said, \"I want to eat this carrot!\"\nThe mouse said, \"No, I want to eat this carrot!\" The mouse was sad and said, \"No, I want to eat this carrot.\"\nThe rabbit was sad and said, \"I want to eat this carrot, but I can't reach it.\" The mouse said, \"I can help you,",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Owen left his boots by the back door. When it was time to go outside, one boot was missing.",
+              "completion": " He looked around and saw a big, dark cloud. He was so excited to see what it was.\nHe ran to the door and opened it. Inside, he found a big, dark cloud. He was so excited! He ran to the door and opened it. Inside, he found a big, friendly dog. The dog was so happy to see him. He said, \"Hi, I'm",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A young bird practiced singing every morning. Today she wanted to sing in front of her friends.",
+              "completion": " She was so excited to see her friends singing and singing. She sang a song and sang a happy song. \nThe young bird sang a happy song and sang a happy song. Everyone clapped and cheered for her. The young bird felt so proud of herself. She flew around her and sang a happy song. \nThe young bird sang a happ",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Grace was taking a bowl of soup to her father. A chair blocked the kitchen doorway.",
+              "completion": " She was so excited to see it. She ran to the kitchen and opened the door. Inside, she saw a big, yummy cake. She was so excited to eat it.\nSuddenly, the cake started to shake. It was a big, yummy cake! Grace was so excited. She wanted to eat it all up. But then, she saw a big, yummy cake on",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A dog buried his favorite toy beside a tree. Later, he wanted to show it to his friend.",
+              "completion": " He ran to the tree and started to climb. He was very careful not to fall.\nWhen he got to the top, he saw a big bird. The bird was very hungry. The dog wanted to eat the bird. He tried to climb the tree, but he was too small. He felt sad.\nThen, a little bird came to help. The bird said, \"I",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Two sisters wanted to make a paper crown. They had paper and crayons, but no glue.",
+              "completion": " They were very sad and angry. They wanted to make the crown crown look nice.\nThey asked their mom for help. She said, \"Let's make the crown crown look nice. It is very nice and nice. We can make it look nice and nice.\"\nTom and Lily nodded. They worked hard and made the crown look nice. They made the crown look",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A little deer was afraid of the noisy bridge. Her mother waited patiently on the other side.",
+              "completion": " She was very excited to see the noisy bridge. She asked her mother, \"What is that noisy bridge?\"\nHer mother smiled and said, \"That is a noisy bridge. It is a very old bridge. It is very old and dangerous. It can hurt you.\"\nHer mother nodded and said, \"Okay, mother.",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Once upon a time, a small fox found a blue box.",
+              "completion": " The box was very pretty. The fox wanted to show the box to his friends. He ran to his friends and said, \"Look at my blue box! I found a blue box!\"\nHis friends were happy to see the blue box. They all wanted to see it. They all took turns using the blue box. They put the blue box in the box and waited for the blue box to open.\nWhen the blue",
+              "category": "old"
+            },
+            {
+              "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+              "completion": " Mia was very happy and said, \"Thank you, Mia!\"\nMia and her friend went to the garden to look for the ball. They saw a big, red ball. Mia said, \"Let's play with the ball!\" They ran to the ball and started to play with it.\nAs they played, Mia's friend Tom came over. \"What are you doing?\" Tom asked. Mia said,",
+              "category": "old"
+            },
+            {
+              "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+              "completion": " The rainbow was so bright that it started to rain. The children were so excited to see the rainbow.\nThe rainbow said, \"Let's go outside and play in the rainbow!\" The children ran outside and ran outside. They ran and jumped in the rain. The rainbow was so beautiful that the children couldn't see the rainbow. \nThe children were so happy to see the rainbow. They ran back inside",
+              "category": "old"
+            },
+            {
+              "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+              "completion": " The bird flew to the other side of the river and saw a big tree. The bird was very happy and said, \"I want to cross the river!\"\nThe bird flew to the tree and said, \"I will help you cross the river. I will be careful and not hurt you.\" The bird flew to the other side of the river and said, \"Thank you,",
+              "category": "old"
+            },
+            {
+              "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+              "completion": " He was so excited to go on an adventure. He hopped around the garden and found a big, red ball. He was so excited to play with it.\nHe ran around the garden and found a big, red ball. He picked it up and started to play with it. He threw the ball, and it rolled around, and then he threw it back and forth. He was so happy to see the ball.\nB",
+              "category": "old"
+            },
+            {
+              "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+              "completion": " They were so excited to see it. They put the boat in the water and watched it float in the water. They were so excited to see it.\nThey sailed the boat and sailed the boat. They sailed the boat and sailed the boat. They sailed the boat and sailed the boat. They had so much fun.\nBut then, something unexpected happened. The boat started to sail",
+              "category": "old"
+            },
+            {
+              "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+              "completion": " She was so excited to see what was inside. She asked her mom, \"What is this?\" Her mom said, \"It's a seed. It's a seed.\"\nNina was so excited. She wanted to see what was inside the seed. She asked her mom, \"What is this seed?\" Her mom said, \"It is a seed. It is a seed. It is a seed.\"\nNina",
+              "category": "old"
+            },
+            {
+              "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+              "completion": " As the noise came from the cave, the bear saw a big, friendly bear. The bear was very scared and ran away. The bear was scared and ran away. The bear was so scared that he ran away. The bear was safe and the bear was safe. The bear was happy to be safe and he thanked the bear for his help.",
+              "category": "old"
+            }
+          ],
+          "step": 4096,
+          "tokens": 33554432,
+          "training_seconds": 987.6735260684509,
+          "initial_hash": "7a4eb1a0e4f092304488ee62f01eeb0a8398fc2768e1ed3aeb14e7c740f6f8d1",
+          "final_hash": "94ba982f49816fcc1dca9bda9a58c47d9171cbc050adfbc92184825f9f31d43d",
+          "input_stream_sha256": "8c715f54851af32a5da783695b4cace9a8fb788cb29ba2c0b378bddf214acfa8",
+          "unique_emitted_records_including_buffer": 144738,
+          "emitted_tokens_including_buffer": 33554520
+        }
+      },
+      "memory": {
+        "max_driver": 3000336384,
+        "max_tensors": 71419904,
+        "released": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 428654592
+        }
+      }
+    },
+    "large-42": {
+      "parameters": 19661000,
+      "training_seconds": 1613.4260457513155,
+      "input_stream_sha256": "8c715f54851af32a5da783695b4cace9a8fb788cb29ba2c0b378bddf214acfa8",
+      "evaluations": {
+        "1024": {
+          "losses": {
+            "new_stories": 1.6119555085897446,
+            "pilot_stories": 1.5479560047388077
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793"
+          },
+          "stories": [],
+          "step": 1024,
+          "tokens": 8388608,
+          "training_seconds": 415.08330940874293,
+          "initial_hash": "cecba85ac79b44cb9d447f303152d688abaf21e9ba209cf2152ee38e8a10b822",
+          "final_hash": "c353e80d2948a59ad754f5e0db211ffc738189f6d2cea9769cc55e00d53faf8d",
+          "input_stream_sha256": "95bba99da346489a403f74360de45a2f88bc5bd7fa66c6bf50006ee6786c36a9",
+          "unique_emitted_records_including_buffer": 36195,
+          "emitted_tokens_including_buffer": 8388925
+        },
+        "4096": {
+          "losses": {
+            "new_stories": 1.2797112464904785,
+            "pilot_stories": 1.2110229134559631
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793"
+          },
+          "stories": [
+            {
+              "prompt": "Ella put a sandwich in her bag for the walk. At lunchtime, she noticed a hungry puppy beside the path.",
+              "completion": " She was so excited and ran to the puppy and said, \"Hello, puppy! I'm so hungry!\"\nThe puppy barked and wagged its tail. It was so happy to have a new friend. They played together for a long time, running and laughing. \nThe puppy was so happy to have a new friend. They played together all day long. \nThe end",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A little fox wanted to paint a picture for his grandfather, but his brush had gone missing.",
+              "completion": " He looked everywhere, but he couldn't find it. He was very sad.\nHe asked his friend, the wise old owl, \"Have you seen my brush?\" The owl said, \"No, I have not seen it. I think it is in the forest.\"\nThe fox was very sad. He wanted to help his friend. He asked the wise old owl, \"What do I do?\"\n",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Noah built a tower of wooden blocks. His younger sister accidentally knocked it over.",
+              "completion": " The blocks fell down and made a loud noise. The blocks fell down and the blocks fell down. The blocks fell down and the blocks were all over the floor.\nThe little girl was sad and started to cry. Her mom came over and saw the mess. She was not happy. She said, \"What happened, sweetie? Why did you knock over the blocks?\"\nThe",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A duck found a mitten beside the pond. She wanted to find the person who had lost it.",
+              "completion": " She asked her dad, \"Dad, can you help me find the person who lost the mitten?\"\nHer dad said, \"Yes, I will help you. Let's look for it together.\"\nThey looked around the house and found a big box. The duck was very happy. She said, \"Thank you, duck! I will give you the mitten.\"\nThe duck and the duck went",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Molly planted two seeds in separate pots. She watered one pot but forgot the other.",
+              "completion": " She was so excited to see what was inside. She opened the pot and saw a big, red apple. She was so happy and excited. She picked it up and took a big bite. It was so sweet and juicy! She smiled and said, \"Yum! This apple is so yummy!\"\nMolly wanted to try it. She took a bite and it was so sweet. She took",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A small bear promised to save a slice of cake for his friend. Then he began to feel hungry.",
+              "completion": " He asked his mom, \"Can I have some cake, please?\" His mom said, \"Yes, but be careful.\"\nThe bear was very happy and he ate the cake. He was so happy that he could save his friend. He ran to the kitchen and started to eat the cake. But then, something unexpected happened. The cake started to talk! The bear said, \"I am",
+              "category": "fresh"
+            },
+            {
+              "prompt": "The children were carrying paper boats to the stream when the wind began to blow.",
+              "completion": " The boats were so excited to see the water. They were so excited to see the water and the boats. \nThe boats were so excited to see the water. They ran to the stream and started to splash around. The boats were so happy to see the water and the boats. \nThe boats were so happy to see the water. They all laughed and splashed around. \nThe boats were so",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A kitten climbed onto a high shelf to reach a ribbon. Now it could not get down.",
+              "completion": " The kitten was very sad and scared. It wanted to go back home, but it was too high for the kitten to reach.\nA little girl saw the kitten and said, \"Don't worry, kitten. I will help you get down.\" She climbed onto the high shelf and reached up high. The kitten was so happy and said, \"Thank you, little gir",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Lucy wanted to read her book outside, but the sky was growing dark with rain clouds.",
+              "completion": " She asked her mom, \"Can I read a book, please?\" Her mom said, \"Yes, but be careful.\"\nLucy was very excited. She opened the book and started to read. She read her book and read her book. She saw a big, red ball. She wanted to play with it. She picked up the ball and started to read.\nAs she read, she saw a small, sad dog",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A rabbit and a mouse each brought a carrot to the picnic. A third friend arrived without any food.",
+              "completion": " The rabbit was very excited and said, \"Let's go!\"\nThe mouse said, \"Yes, let's go!\"\nThey ran to the picnic and started to eat. The rabbit was so happy and said, \"Yum! I love carrots!\"\nThe mouse said, \"I love carrots too! Can I have some carrots too?\"\nThe mouse said, \"Yes, you can have",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Owen left his boots by the back door. When it was time to go outside, one boot was missing.",
+              "completion": " He looked around and saw a big, dark cloud in the sky. He was so scared that he ran back to his house.\nHe saw a little girl walking by. She was looking for her lost toy. She asked him, \"Is this your toy?\"\nThe little girl looked up and saw the dark cloud. She was so scared that she ran away.\n",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A young bird practiced singing every morning. Today she wanted to sing in front of her friends.",
+              "completion": " She was so excited to sing and sing. She sang a song about the sun and the clouds. She sang a happy song and sang a happy song.\nThe bird sang a happy song and sang a happy song. She sang a happy song and sang a happy song. She sang a happy song and sang a happy song. She sang a happy song and s",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Grace was taking a bowl of soup to her father. A chair blocked the kitchen doorway.",
+              "completion": " She was so excited to see it. She ran to the kitchen and grabbed the soup. She was so excited to eat it! \nWhen she got to the kitchen, she saw a big bowl of soup. She was so excited! She ran to the kitchen and started to eat the soup. \nBut then, she heard a voice. It was her mom. She said",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A dog buried his favorite toy beside a tree. Later, he wanted to show it to his friend.",
+              "completion": " He ran to his friend, a cat named Tom.\n\"Look at my bike!\" said Tom. \"It is so big and shiny!\"\nTom looked at the bike and said, \"Wow, that's a nice bike! Can I try it too?\"\nTom said, \"Yes, you can try it. But you must be careful and don't let it get hurt.\"\nTom took",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Two sisters wanted to make a paper crown. They had paper and crayons, but no glue.",
+              "completion": " Tom was very sad. He wanted to make a crown.\nHe asked his mom for help. She said, \"Let's make a crown for the crown.\" Tom was happy. He said, \"Yes, let's do it!\"\nThey worked together to make the crown. They put the crown on the crown and the crown on the crown. They put the crown on the crown and the c",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A little deer was afraid of the noisy bridge. Her mother waited patiently on the other side.",
+              "completion": " She was very patient and always waited for the bridge to come.\nOne day, the deer was walking in the forest when she saw a big, scary bear. The bear was very scared and ran away. The deer was very scared and ran away.\nThe deer was very sad and scared. She wanted to go back home, but she was too scared to go back home.",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Once upon a time, a small fox found a blue box.",
+              "completion": " The box was very pretty. The fox wanted to show his friends the blue box. He ran to his friend, the bird, and said, \"Look at my blue box! I found it!\"\nThe bird looked at the box and said, \"Wow, that's a pretty blue box! Let's open it and see what's inside.\" They opened the box and found a big, red ball. The f",
+              "category": "old"
+            },
+            {
+              "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+              "completion": " He looked around and saw a big tree with a hole in it. He thought it would be fun to hide the ball in the hole.\nMia ran to the hole and found a small hole in the tree. She put the ball in the hole and covered it with dirt. She was very happy to see her ball getting dirty.\nBut then, something unexpected happened. The hole started to shake and wiggle",
+              "category": "old"
+            },
+            {
+              "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+              "completion": " The rainbow was so beautiful that the children wanted to go outside and play. \nThe children ran to the rainbow and started to play. They ran around and laughed as they ran around the garden. \nThe rainbow was so beautiful that the children were so happy to see it. They ran around and laughed as they played in the rainbow. \nThe children had so much fun playing in the rain",
+              "category": "old"
+            },
+            {
+              "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+              "completion": " The bird was sad and didn't know what to do. It wanted to fly, but it was too small.\nA kind girl saw the bird and said, \"Don't worry, little bird. I will help you.\" She took the bird to her house and put it on the river. The bird was very happy and said, \"Thank you, kind girl!\"\nThe girl and",
+              "category": "old"
+            },
+            {
+              "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+              "completion": " He hopped around the garden, looking for something to do. He hopped around the garden, looking for something to do. He saw a big, red apple tree. He hopped over to the tree and picked it up. He hopped around the apple tree and picked it up. He hopped around the apple tree and then hopped back to his house. He was so happy to have found something so special.",
+              "category": "old"
+            },
+            {
+              "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+              "completion": " Tim was very excited to see what it was.\nTim and his friends went to the pond and saw a big frog. The frog was hopping around and making a lot of noise. Tim and his friends were very surprised.\nThe frog said, \"I am a magic frog. I can make your boat come to life!\" Tim and his friends were very excited. They all play",
+              "category": "old"
+            },
+            {
+              "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+              "completion": " She was so excited to see what was inside. She ran to her mom and said, \"Mom, look! I found a seed!\"\nHer mom smiled and said, \"That's a very special seed, sweetheart. You can plant it in the garden and watch it grow.\"\nThe next day, the sun was shining and the sky was blue. The sun was shining and the birds were singing.",
+              "category": "old"
+            },
+            {
+              "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+              "completion": " He saw a little bird flying around and he was very curious. He walked closer and saw a big, friendly bear. The bear was very friendly and said, \"Hello, bear! I'm here to help you.\"\nThe bear said, \"Hello, little bear. I'm a bear. I'm a bear. I'm a bear. I'm a bear. I'm",
+              "category": "old"
+            }
+          ],
+          "step": 4096,
+          "tokens": 33554432,
+          "training_seconds": 1613.4260457513155,
+          "initial_hash": "cecba85ac79b44cb9d447f303152d688abaf21e9ba209cf2152ee38e8a10b822",
+          "final_hash": "86c0920fc8f2c59f29122d3c5cc065558deb995fd852803fea162c5483460e21",
+          "input_stream_sha256": "8c715f54851af32a5da783695b4cace9a8fb788cb29ba2c0b378bddf214acfa8",
+          "unique_emitted_records_including_buffer": 144738,
+          "emitted_tokens_including_buffer": 33554520
+        }
+      },
+      "memory": {
+        "max_driver": 4018503680,
+        "max_tensors": 175179776,
+        "released": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 433897472
+        }
+      }
+    },
+    "small-43": {
+      "parameters": 8061128,
+      "training_seconds": 899.0509860591264,
+      "input_stream_sha256": "418af1f1eb21b808499a2b11943618f762965137bc774737ea2f8b61894376b9",
+      "evaluations": {
+        "1024": {
+          "losses": {
+            "new_stories": 1.6903182305395603,
+            "pilot_stories": 1.6155681759119034
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793"
+          },
+          "stories": [],
+          "step": 1024,
+          "tokens": 8388608,
+          "training_seconds": 217.2420208194526,
+          "initial_hash": "1d92e1e288a410daab66b1e60e90f22c8bc8ecd10a7000be03108bc76c6c295d",
+          "final_hash": "03331dccddf86a4afa498faebe90f2aac6c0544a4e5c8b15c2287c4a8b4e3489",
+          "input_stream_sha256": "e3a54065219eee157a7e6e87f520aa950cabd67644f329fb5d06eb716a23bd5e",
+          "unique_emitted_records_including_buffer": 36150,
+          "emitted_tokens_including_buffer": 8388846
+        },
+        "4096": {
+          "losses": {
+            "new_stories": 1.386335838586092,
+            "pilot_stories": 1.3176680654287338
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793"
+          },
+          "stories": [
+            {
+              "prompt": "Ella put a sandwich in her bag for the walk. At lunchtime, she noticed a hungry puppy beside the path.",
+              "completion": " She was so excited and wanted to take it home.\nBut when she got home, she saw a big, scary monster. It was very loud and scary. She was scared and ran away.\nThe monster was very scared and ran away. She never got home and she never got home. She was very sad and scared.",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A little fox wanted to paint a picture for his grandfather, but his brush had gone missing.",
+              "completion": " He was very sad and didn't know what to do.\nThen, he heard a voice. It was his grandfather. He looked around and saw a little bird with a hurt wing. The bird was so sad that he couldn't fly anymore. The little bird felt bad for the bird and wanted to help.\nThe little bird flew up to",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Noah built a tower of wooden blocks. His younger sister accidentally knocked it over.",
+              "completion": " She said, \"Oh no, what did you do?\"\nHis sister said, \"I'm sorry, I didn't mean to knock it over. I just wanted to play.\"\nHis sister smiled and said, \"It's okay, sweetheart. I'm glad you're here. Let's play together.\"\nSo, His sister and his sister played with the blocks and built a",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A duck found a mitten beside the pond. She wanted to find the person who had lost it.",
+              "completion": " So, she asked her dad for help. Her dad said, \"Yes, I will help you find your lost mitten.\"\nThey looked everywhere for the mitten. They looked under the bed, behind the door, and in the closet. But they could not find it. The duck was very sad. She wanted to find the mitten.\nThen, something unexpected happened. A big",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Molly planted two seeds in separate pots. She watered one pot but forgot the other.",
+              "completion": " She was very sad and started to cry.\nMolly's mom saw her crying and asked, \"Why are you sad, Molly?\"\nMolly said, \"I'm sorry, Molly. I didn't know what to do.\" Her mom smiled and said, \"It's okay, Molly. We can make a new pots together.\"\nMolly and her",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A small bear promised to save a slice of cake for his friend. Then he began to feel hungry.",
+              "completion": " He looked around and saw a big bowl of cake. He thought it was so cute and he wanted to eat it. \nHe asked his friend, the bird, \"Can I have some cake, please?\" The bird said, \"Yes, you can have some cake. But be careful, it might be too hurt.\"\nThe bird was so happy that he ate the cake. He",
+              "category": "fresh"
+            },
+            {
+              "prompt": "The children were carrying paper boats to the stream when the wind began to blow.",
+              "completion": " They were so excited to see the water. They were so excited to see the water.\n\"Let's go and see the water!\" said the children.\n\"OK!\" said the children.\nThey ran to the stream and started to swim. The children laughed and laughed.\n\"Let's go to the stream!\" said the children.\nThe children ran to the stream and started to swim. They swam and swam until they",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A kitten climbed onto a high shelf to reach a ribbon. Now it could not get down.",
+              "completion": " The kitten was sad and scared. \nA little girl saw the kitten and asked, \"Why are you sad?\" The kitten said, \"I want to reach the ribbon, but I can't reach it.\" The little girl thought for a moment and said, \"I can help you get the ribbon.\"\nThe little girl climbed up the high shelf and got",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Lucy wanted to read her book outside, but the sky was growing dark with rain clouds.",
+              "completion": " She was so excited that she couldn't wait to read it.\nSuddenly, she heard a voice. It was her mom. She looked around and saw a little girl standing in the corner. She was so surprised that she couldn't believe her eyes. She asked her mom, \"What is that?\"\nHer mom smiled and said, \"That is a book. It is a book that can",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A rabbit and a mouse each brought a carrot to the picnic. A third friend arrived without any food.",
+              "completion": " He was so excited to see the carrot! He ran to the picnic and started to dig. \nThe rabbit was so excited to see the carrot! He ran around the picnic and started to dig. He dug and dug until he was tired. \nThe rabbit was so happy that he had found the carrot. He had found a special place to rest. He was so",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Owen left his boots by the back door. When it was time to go outside, one boot was missing.",
+              "completion": " He looked around and saw a big, red ball. He was so excited that he ran to get it.\nHe ran to the door and tried to open it. But it was too hard for him. He tried and tried, but he couldn't open it. He was so sad that he couldn't open it.\nThen, a little girl came out of the door. She saw him and asked,",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A young bird practiced singing every morning. Today she wanted to sing in front of her friends.",
+              "completion": " She flew around the park, looking for a place to sing.\nSuddenly, she heard a voice. It was her friend, the bird. The bird said, \"Hello, young bird! I'm singing a song. I'm singing a song!\"\nThe young bird was so surprised. She asked the bird, \"Can I sing with you?\"\nThe bird said",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Grace was taking a bowl of soup to her father. A chair blocked the kitchen doorway.",
+              "completion": " She was so excited to get it.\n\"What is that?\" she asked.\n\"It's a soup!\" said her mother.\n\"It's a soup, soup,\" said her mother.\n\"Let's go and get it!\" said her mother.\nSo they went to the kitchen and got the soup. It was very hot and soft. It was soft and warm.\n\"Mommy, can",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A dog buried his favorite toy beside a tree. Later, he wanted to show it to his friend.",
+              "completion": " He went to the park and saw his friend, a little bird named Tweet. Tweet was sad because he lost his toy bird.\n\"Hi, Tweet!\" said the bird. \"I want to help you find your toy bird.\" Tweet was happy and said, \"Thank you, bird!\" They looked for the toy bird together.\nThey looked under the tree, behind the",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Two sisters wanted to make a paper crown. They had paper and crayons, but no glue.",
+              "completion": " They were very sad.\n\"Let's make a paper crown!\" Tom said. \"We can make a paper crown.\"\n\"OK!\" Lily said. \"But we have to be careful. The paper crown is not for you.\"\nThey started to make a paper crown. They made a paper crown and a pink crown. They made a paper crown and a pink crown. They made a paper crown",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A little deer was afraid of the noisy bridge. Her mother waited patiently on the other side.",
+              "completion": " She was very careful not to get too close to the bridge.\nOne day, the little deer was walking through the forest when she saw a big, scary monster. The monster was scared and ran away. The little deer was scared and ran away.\nThe little deer was very sad and scared. She wanted to go home, but she was too scared to",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Once upon a time, a small fox found a blue box.",
+              "completion": " The fox was very curious and wanted to see what was inside. So, he opened the box and found a big, shiny ball. He was very happy and wanted to play with it.\nThe fox tried to open the box, but it was too hard. He tried and tried, but the box would not open. He felt sad and wanted to find a way to open the box. He asked",
+              "category": "old"
+            },
+            {
+              "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+              "completion": " She was very excited and said, \"Let's go to the park and play with my ball!\"\nThe girl was excited and said, \"Yes, let's go!\" They ran to the park and started to play. The girl was very happy and said, \"Thank you, Mia!\"\nBut then, something unexpected happened. The girl's red ball started to bounce up and down. Mia was sad and said",
+              "category": "old"
+            },
+            {
+              "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+              "completion": " They saw a big tree with a lot of colorful flowers. The children were so happy to see the rainbow.\n\"Let's go inside and get the rainbow!\" said the children.\nThe children ran to the tree and started to climb. They saw a big, red ball. The children started to play with the ball.\n\"Let's play catch!\" said the children.\nThe children ran after the ball, but the ball was too fast",
+              "category": "old"
+            },
+            {
+              "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+              "completion": " It felt sad and wanted to find a way to help the bird.\nThe little bird flew around the river and saw a big fish. The fish was very strong and could swim very fast. The little bird was scared, but it wanted to help the fish.\nThe little bird flew up to the fish and said, \"Don't worry, little bird. I",
+              "category": "old"
+            },
+            {
+              "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+              "completion": " He was so excited to go and play with it. He ran around the garden, looking for the most beautiful butterflies. \nSuddenly, he heard a loud noise. It was a big, scary monster! The monster was scared and ran away. He was scared and ran away.\nThe rabbit was so scared that he ran away. He never returned to the garden again.",
+              "category": "old"
+            },
+            {
+              "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+              "completion": " They were so excited to see it. They wanted to see it up close, so they started to fight.\nSuddenly, a big storm came. The wind blew and the wind blew harder. The boat and the boat were scared. They didn't know what to do.\nThen, a big wind came and blew the boat away. The boat and the boat were safe.",
+              "category": "old"
+            },
+            {
+              "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+              "completion": " She watered it and waited for the seed to grow. \nWhen she woke up, she was so excited to see the seed. She ran to the seed and started to plant it. She watered it every day and it grew so big that it made her very happy. \nThe seed was so excited that she couldn't wait to show it to her friends. She ran to the seed and",
+              "category": "old"
+            },
+            {
+              "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+              "completion": " It was a big, scary monster! The monster was scared and ran away.\nThe bear was scared and started to cry. He was scared and ran away. He was so scared that he ran away.\nThe bear was very sad and scared. He had no friends to play with. The bear was never seen again.",
+              "category": "old"
+            }
+          ],
+          "step": 4096,
+          "tokens": 33554432,
+          "training_seconds": 899.0509860591264,
+          "initial_hash": "1d92e1e288a410daab66b1e60e90f22c8bc8ecd10a7000be03108bc76c6c295d",
+          "final_hash": "02e3788eb5045ec580986ef2e30374565b86bb63c2b7625d483fbc5ecce0b642",
+          "input_stream_sha256": "418af1f1eb21b808499a2b11943618f762965137bc774737ea2f8b61894376b9",
+          "unique_emitted_records_including_buffer": 144510,
+          "emitted_tokens_including_buffer": 33554510
+        }
+      },
+      "memory": {
+        "max_driver": 3000336384,
+        "max_tensors": 71419904,
+        "released": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 421969920
+        }
+      }
+    },
+    "large-43": {
+      "parameters": 19661000,
+      "training_seconds": 1667.5986974132247,
+      "input_stream_sha256": "418af1f1eb21b808499a2b11943618f762965137bc774737ea2f8b61894376b9",
+      "evaluations": {
+        "1024": {
+          "losses": {
+            "new_stories": 1.6064851433038712,
+            "pilot_stories": 1.5215423256158829
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793"
+          },
+          "stories": [],
+          "step": 1024,
+          "tokens": 8388608,
+          "training_seconds": 438.09950122912414,
+          "initial_hash": "1d274ccb6f2ea459d07de009690766fbb5aff369f9d5b69346e62214afd0701c",
+          "final_hash": "2ff1ba7e51760ce695d472d445a10dbfcb08ca1951e2b683a5c8c970ca1014da",
+          "input_stream_sha256": "e3a54065219eee157a7e6e87f520aa950cabd67644f329fb5d06eb716a23bd5e",
+          "unique_emitted_records_including_buffer": 36150,
+          "emitted_tokens_including_buffer": 8388846
+        },
+        "4096": {
+          "losses": {
+            "new_stories": 1.2807483561336994,
+            "pilot_stories": 1.218958929181099
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793"
+          },
+          "stories": [
+            {
+              "prompt": "Ella put a sandwich in her bag for the walk. At lunchtime, she noticed a hungry puppy beside the path.",
+              "completion": " She ran to the puppy and said, \"Hello, puppy! Do you want to play with me?\"\nThe puppy looked at her and said, \"Yes, I want to play with you. But I have a big bag of food. I can't open it.\"\nElla was sad. She wanted to help the puppy. She said, \"I can help you open the bag of food. I",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A little fox wanted to paint a picture for his grandfather, but his brush had gone missing.",
+              "completion": " He looked everywhere, but he could not find it. He was very sad.\nThen, he saw a big tree with a hole in it. He thought, \"I can use this tree to paint my picture!\" So, he started to paint the picture. He painted the picture with bright colors. He painted the picture with bright colors.\nWhen he was done, he showed his grandfather the picture",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Noah built a tower of wooden blocks. His younger sister accidentally knocked it over.",
+              "completion": " She was very sad and started to cry.\nHer mom heard her cry and came to see what was wrong. She saw the sad face and asked what was wrong. She told her sister what happened and she said, \"It's ok, son. I'm sorry I was mean to you.\"\nHer sister smiled and said, \"It's ok, son.",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A duck found a mitten beside the pond. She wanted to find the person who had lost it.",
+              "completion": " She asked her friend, the frog, \"Do you know who lost this mitten?\"\nThe frog said, \"Yes, I know. I know where it is. Follow me!\" So, the duck and the frog went to a big tree. The tree had many leaves. The duck and the frog were very happy.\nBut then, something unexpected happened. The tree started to sh",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Molly planted two seeds in separate pots. She watered one pot but forgot the other.",
+              "completion": " She was so sad and started to cry.\nMolly's mom saw her crying and asked, \"Why are you crying, Molly?\"\nMolly said, \"I want to grow big and strong like the other seeds.\"\nMolly's mom smiled and said, \"That's okay, Molly. You can grow big and strong like the other seeds.\"\nMolly was so",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A small bear promised to save a slice of cake for his friend. Then he began to feel hungry.",
+              "completion": " He looked around and saw a big bowl of cake on the table. He was so excited! He wanted to eat the cake, but he was too small to reach it. He tried to jump, but he couldn't reach it. He was so sad.\nHe asked his friend, the bird, for help. The bird said, \"I can help you get the cake.\" The bird flew",
+              "category": "fresh"
+            },
+            {
+              "prompt": "The children were carrying paper boats to the stream when the wind began to blow.",
+              "completion": " The boats were so excited to see the boats. They were so excited to see them.\nThe boats were so excited to see the boats. They were so excited to see them. They ran to the boats and started to blow them down. The boats were so happy to see the boats and the boats.\nThe boats were so happy to see the boats and the boats. They all had a great time.",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A kitten climbed onto a high shelf to reach a ribbon. Now it could not get down.",
+              "completion": " She was so scared that she started to cry.\nSuddenly, a friendly bird flew down and said, \"Don't worry, I will help you get down.\" The bird flew up and got the ribbon for the kitten. The kitten was so happy and thanked the bird.\nThe bird flew away and the kitten was safe. She was so happy",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Lucy wanted to read her book outside, but the sky was growing dark with rain clouds.",
+              "completion": " She asked her mom, \"Can I read my book?\"\nHer mom said, \"Yes, but be careful. It is very dark and can hurt you.\"\nLucy was excited. She ran to the window and saw a big tree. She wanted to climb it. She started to climb the tree. She was very careful not to hurt the tree.\nBut then, something bad",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A rabbit and a mouse each brought a carrot to the picnic. A third friend arrived without any food.",
+              "completion": " The rabbit was very sad and asked the mouse, \"Why are you sad?\"\nThe mouse said, \"I lost my toy car. I can't find it anywhere.\" The rabbit wanted to help the mouse, so he said, \"I will help you find your toy car.\"\nThe rabbit and the mouse looked for the toy car. They looked under the trees and",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Owen left his boots by the back door. When it was time to go outside, one boot was missing.",
+              "completion": " He looked everywhere, but he couldn't find it. He was very sad.\nHe looked everywhere, but he couldn't find it. He looked under the bed, in the closet, and in the closet. He couldn't find it anywhere. He was very sad.\nThen, he saw a big, friendly dog. The dog had the boot in its mouth! The dog had taken it to",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A young bird practiced singing every morning. Today she wanted to sing in front of her friends.",
+              "completion": " She sang a beautiful song and sang a song. Everyone in the town clapped and cheered. \nThe young bird was so happy. She sang a song and sang a song. Everyone clapped and cheered. The young bird was so happy that she sang a song. \nThe young bird sang a song and the young bird sang. Everyone clapped and cheered. The",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Grace was taking a bowl of soup to her father. A chair blocked the kitchen doorway.",
+              "completion": " She was so excited to see what was inside.\nWhen she opened the door, she saw a big, scary monster. The monster was very scary and scary. Grace was scared and started to cry.\nThe monster was very scared and ran away. Grace was so scared that she ran away. She never saw her father again.",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A dog buried his favorite toy beside a tree. Later, he wanted to show it to his friend.",
+              "completion": " He ran to the tree and started to climb it. He was very excited to see the brave dog.\nWhen he got to the top, he saw a big bird. The bird was very nice and wanted to play with the dog. The dog was scared and ran away. Later, the dog came back with a big bone. The bird was sad and scared.\nLater, the bird",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Two sisters wanted to make a paper crown. They had paper and crayons, but no glue.",
+              "completion": " They were very sad and angry.\n\"Let's make a paper crown!\" Tom said. He grabbed a paper crown and started to make a paper crown.\n\"No, Tom, don't make a crown!\" said his friend. He pushed the crown and made a paper crown.\n\"I don't know, Tom. Let's make a paper crown!\" said his friend. They worked together",
+              "category": "fresh"
+            },
+            {
+              "prompt": "A little deer was afraid of the noisy bridge. Her mother waited patiently on the other side.",
+              "completion": " She was so excited to see the bridge that she couldn't wait to see what it was.\nWhen the bridge was over, the little deer was so excited. She ran to the bridge and started to climb. She was so excited to see the bridge that she couldn't wait to see what it was.\nWhen she got to the bridge, she saw that it was a big, scary mon",
+              "category": "fresh"
+            },
+            {
+              "prompt": "Once upon a time, a small fox found a blue box.",
+              "completion": " The box was very pretty and shiny. The fox wanted to show his friend, the bird. He ran to the bird and said, \"Look at this blue box! It is so pretty!\"\nThe bird looked at the box and said, \"Wow! That is a nice box! Let's open it and see what's inside.\" The fox was very happy. They opened the box",
+              "category": "old"
+            },
+            {
+              "prompt": "Mia lost her red ball in the garden. Her friend offered to help.",
+              "completion": " Mia was very happy and said, \"Thank you, Mia! You are a good friend.\"\nMia smiled and said, \"You're welcome, Mia. I'm glad you're here. I'm glad you're here.\"\nMia smiled and said, \"Thank you, Mia. You're a good friend.\"\nMia and Mia played together in the garden. They had a lot of fun. Mia was",
+              "category": "old"
+            },
+            {
+              "prompt": "The rain stopped, and two children went outside to look for a rainbow.",
+              "completion": " They saw a big rainbow in the sky and they were so excited. They ran to the rainbow and started to jump in. \nThe rainbow was so beautiful that the children couldn't believe it. They ran around and jumped in the rainbow. They laughed and laughed as they watched the rainbow. \nThe rainbow was so beautiful that the children couldn't believe it. They ran around",
+              "category": "old"
+            },
+            {
+              "prompt": "A little bird wanted to cross the river, but its wing was hurt.",
+              "completion": " It was very sad and couldn't fly. \nThe little bird asked its friend, the wise old owl, for help. The owl said, \"I can help you. I will take you to the river and make sure you are safe.\"\nThe little bird was very happy. It thanked the wise old owl and the little bird. They worked together to make the river safe and sound",
+              "category": "old"
+            },
+            {
+              "prompt": "A rabbit promised to return a borrowed umbrella before sunset.",
+              "completion": " He was so excited to go outside and explore the world. \nThe rabbit hopped and hopped until he came to a big tree. He was so excited to see what was inside. He hopped around the tree and saw a beautiful flower. He was so happy and he wanted to show it to his friends. \nHe hopped around the tree and hopped around the flower. He was so happy to see the flower",
+              "category": "old"
+            },
+            {
+              "prompt": "Two friends built a small boat, but it sank when they put it in the pond.",
+              "completion": " They were very happy and proud of their boat. They wanted to sail it to the other children in the pond.\nOne day, they decided to sail their boat to the pond. They put on their boats and boots and went to the pond. They sailed their boat and sailed their boat. They sailed their boat and sailed their boat.\nBut then, something unexpected happ",
+              "category": "old"
+            },
+            {
+              "prompt": "Nina found a seed in her pocket and decided to plant it beside the door.",
+              "completion": " She was so excited to see what was inside. She put the seed in the sun and waited for it to grow.\nWhen the seed grew, it grew bigger and bigger. It was so big that it filled the whole room. Nina was so happy to see it. She wanted to show it to her friends.\nBut then, something unexpected happened. The seed started to grow and grow! It g",
+              "category": "old"
+            },
+            {
+              "prompt": "A young bear heard a strange noise outside its cave and went to investigate.",
+              "completion": " It was a big, scary monster! The bear was scared and ran away. The bear was very scared and ran away. The bear was very scared and ran away. The bear was very sad and scared. He never saw the monster again.",
+              "category": "old"
+            }
+          ],
+          "step": 4096,
+          "tokens": 33554432,
+          "training_seconds": 1667.5986974132247,
+          "initial_hash": "1d274ccb6f2ea459d07de009690766fbb5aff369f9d5b69346e62214afd0701c",
+          "final_hash": "b6b6234a000b03c4de465469f32a1a1af176dc65675fdd7112c2a4125a69057c",
+          "input_stream_sha256": "418af1f1eb21b808499a2b11943618f762965137bc774737ea2f8b61894376b9",
+          "unique_emitted_records_including_buffer": 144510,
+          "emitted_tokens_including_buffer": 33554510
+        }
+      },
+      "memory": {
+        "max_driver": 4018503680,
+        "max_tensors": 175179776,
+        "released": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 433897472
+        }
+      }
+    }
+  },
+  "script_sha256": "05dbea9e580540ac8303af3cb4e2031b9f7bd1aa63ce0c8f6850697dd2536f53"
+}

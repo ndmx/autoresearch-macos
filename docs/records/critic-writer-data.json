@@ -1,0 +1,590 @@
+{
+  "cases": [
+    {
+      "id": "supply-0-0",
+      "family": "supply",
+      "branch": 0,
+      "initial": {
+        "family": "supply",
+        "item": "apple juice",
+        "actor": "Nadia",
+        "other": "Owen",
+        "amount": 1
+      },
+      "events": [
+        {
+          "op": "consume",
+          "amount": 1
+        }
+      ],
+      "story": "A jug contains one cup of apple juice. A visitor drinks that last cup. Nadia wants to serve one cup to Owen. More apple juice is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "apple juice",
+        "actor": "Nadia",
+        "other": "Owen",
+        "amount": 0
+      },
+      "verified_plan": [
+        {
+          "op": "refill",
+          "actor": "Nadia"
+        },
+        {
+          "op": "serve",
+          "actor": "Nadia",
+          "recipient": "Owen"
+        }
+      ]
+    },
+    {
+      "id": "supply-0-1",
+      "family": "supply",
+      "branch": 1,
+      "initial": {
+        "family": "supply",
+        "item": "apple juice",
+        "actor": "Nadia",
+        "other": "Owen",
+        "amount": 1
+      },
+      "events": [],
+      "story": "A jug contains one cup of apple juice. Nobody drinks from it. Nadia wants to serve one cup to Owen. More apple juice is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "apple juice",
+        "actor": "Nadia",
+        "other": "Owen",
+        "amount": 1
+      },
+      "verified_plan": [
+        {
+          "op": "serve",
+          "actor": "Nadia",
+          "recipient": "Owen"
+        }
+      ]
+    },
+    {
+      "id": "supply-1-0",
+      "family": "supply",
+      "branch": 0,
+      "initial": {
+        "family": "supply",
+        "item": "grape juice",
+        "actor": "Petra",
+        "other": "Felix",
+        "amount": 1
+      },
+      "events": [
+        {
+          "op": "consume",
+          "amount": 1
+        }
+      ],
+      "story": "A jug contains one cup of grape juice. A visitor drinks that last cup. Petra wants to serve one cup to Felix. More grape juice is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "grape juice",
+        "actor": "Petra",
+        "other": "Felix",
+        "amount": 0
+      },
+      "verified_plan": [
+        {
+          "op": "refill",
+          "actor": "Petra"
+        },
+        {
+          "op": "serve",
+          "actor": "Petra",
+          "recipient": "Felix"
+        }
+      ]
+    },
+    {
+      "id": "supply-1-1",
+      "family": "supply",
+      "branch": 1,
+      "initial": {
+        "family": "supply",
+        "item": "grape juice",
+        "actor": "Petra",
+        "other": "Felix",
+        "amount": 1
+      },
+      "events": [],
+      "story": "A jug contains one cup of grape juice. Nobody drinks from it. Petra wants to serve one cup to Felix. More grape juice is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "grape juice",
+        "actor": "Petra",
+        "other": "Felix",
+        "amount": 1
+      },
+      "verified_plan": [
+        {
+          "op": "serve",
+          "actor": "Petra",
+          "recipient": "Felix"
+        }
+      ]
+    },
+    {
+      "id": "location-0-0",
+      "family": "location",
+      "branch": 0,
+      "initial": {
+        "family": "location",
+        "item": "notebook",
+        "actor": "Nadia",
+        "other": "Owen",
+        "object_room": "bedroom",
+        "bag_room": "bedroom",
+        "inside_bag": false,
+        "rooms": [
+          "bedroom",
+          "patio"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "patio"
+        }
+      ],
+      "story": "Nadia leaves a notebook beside a bag in the bedroom. Owen carries the bag to the patio. Nadia wants to collect the notebook.",
+      "verified_state": {
+        "family": "location",
+        "item": "notebook",
+        "actor": "Nadia",
+        "other": "Owen",
+        "object_room": "bedroom",
+        "bag_room": "patio",
+        "inside_bag": false,
+        "rooms": [
+          "bedroom",
+          "patio"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Nadia",
+          "room": "bedroom"
+        }
+      ]
+    },
+    {
+      "id": "location-0-1",
+      "family": "location",
+      "branch": 1,
+      "initial": {
+        "family": "location",
+        "item": "notebook",
+        "actor": "Nadia",
+        "other": "Owen",
+        "object_room": "bedroom",
+        "bag_room": "bedroom",
+        "inside_bag": true,
+        "rooms": [
+          "bedroom",
+          "patio"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "patio"
+        }
+      ],
+      "story": "Nadia leaves a notebook inside a bag in the bedroom. Owen carries the bag to the patio. Nadia wants to collect the notebook.",
+      "verified_state": {
+        "family": "location",
+        "item": "notebook",
+        "actor": "Nadia",
+        "other": "Owen",
+        "object_room": "patio",
+        "bag_room": "patio",
+        "inside_bag": true,
+        "rooms": [
+          "bedroom",
+          "patio"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Nadia",
+          "room": "patio"
+        }
+      ]
+    },
+    {
+      "id": "location-1-0",
+      "family": "location",
+      "branch": 0,
+      "initial": {
+        "family": "location",
+        "item": "scarf",
+        "actor": "Petra",
+        "other": "Felix",
+        "object_room": "bedroom",
+        "bag_room": "bedroom",
+        "inside_bag": false,
+        "rooms": [
+          "bedroom",
+          "patio"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "patio"
+        }
+      ],
+      "story": "Petra leaves a scarf beside a bag in the bedroom. Felix carries the bag to the patio. Petra wants to collect the scarf.",
+      "verified_state": {
+        "family": "location",
+        "item": "scarf",
+        "actor": "Petra",
+        "other": "Felix",
+        "object_room": "bedroom",
+        "bag_room": "patio",
+        "inside_bag": false,
+        "rooms": [
+          "bedroom",
+          "patio"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Petra",
+          "room": "bedroom"
+        }
+      ]
+    },
+    {
+      "id": "location-1-1",
+      "family": "location",
+      "branch": 1,
+      "initial": {
+        "family": "location",
+        "item": "scarf",
+        "actor": "Petra",
+        "other": "Felix",
+        "object_room": "bedroom",
+        "bag_room": "bedroom",
+        "inside_bag": true,
+        "rooms": [
+          "bedroom",
+          "patio"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "patio"
+        }
+      ],
+      "story": "Petra leaves a scarf inside a bag in the bedroom. Felix carries the bag to the patio. Petra wants to collect the scarf.",
+      "verified_state": {
+        "family": "location",
+        "item": "scarf",
+        "actor": "Petra",
+        "other": "Felix",
+        "object_room": "patio",
+        "bag_room": "patio",
+        "inside_bag": true,
+        "rooms": [
+          "bedroom",
+          "patio"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Petra",
+          "room": "patio"
+        }
+      ]
+    },
+    {
+      "id": "ownership-0-0",
+      "family": "ownership",
+      "branch": 0,
+      "initial": {
+        "family": "ownership",
+        "item": "guitar",
+        "actor": "Nadia",
+        "other": "Owen",
+        "owner": "Nadia",
+        "holder": "Nadia"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Nadia"
+        }
+      ],
+      "story": "Nadia is using a guitar that belongs to Nadia. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "guitar",
+        "actor": "Nadia",
+        "other": "Owen",
+        "owner": "Nadia",
+        "holder": "Nadia"
+      },
+      "verified_plan": [
+        {
+          "op": "store",
+          "actor": "Nadia"
+        }
+      ]
+    },
+    {
+      "id": "ownership-0-1",
+      "family": "ownership",
+      "branch": 1,
+      "initial": {
+        "family": "ownership",
+        "item": "guitar",
+        "actor": "Nadia",
+        "other": "Owen",
+        "owner": "Owen",
+        "holder": "Nadia"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Nadia"
+        }
+      ],
+      "story": "Nadia is using a guitar that belongs to Owen. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "guitar",
+        "actor": "Nadia",
+        "other": "Owen",
+        "owner": "Owen",
+        "holder": "Nadia"
+      },
+      "verified_plan": [
+        {
+          "op": "return",
+          "actor": "Nadia",
+          "recipient": "Owen"
+        },
+        {
+          "op": "store",
+          "actor": "Owen"
+        }
+      ]
+    },
+    {
+      "id": "ownership-1-0",
+      "family": "ownership",
+      "branch": 0,
+      "initial": {
+        "family": "ownership",
+        "item": "mug",
+        "actor": "Petra",
+        "other": "Felix",
+        "owner": "Petra",
+        "holder": "Petra"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Petra"
+        }
+      ],
+      "story": "Petra is using a mug that belongs to Petra. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "mug",
+        "actor": "Petra",
+        "other": "Felix",
+        "owner": "Petra",
+        "holder": "Petra"
+      },
+      "verified_plan": [
+        {
+          "op": "store",
+          "actor": "Petra"
+        }
+      ]
+    },
+    {
+      "id": "ownership-1-1",
+      "family": "ownership",
+      "branch": 1,
+      "initial": {
+        "family": "ownership",
+        "item": "mug",
+        "actor": "Petra",
+        "other": "Felix",
+        "owner": "Felix",
+        "holder": "Petra"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Petra"
+        }
+      ],
+      "story": "Petra is using a mug that belongs to Felix. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "mug",
+        "actor": "Petra",
+        "other": "Felix",
+        "owner": "Felix",
+        "holder": "Petra"
+      },
+      "verified_plan": [
+        {
+          "op": "return",
+          "actor": "Petra",
+          "recipient": "Felix"
+        },
+        {
+          "op": "store",
+          "actor": "Felix"
+        }
+      ]
+    },
+    {
+      "id": "tools-0-0",
+      "family": "tools",
+      "branch": 0,
+      "initial": {
+        "family": "tools",
+        "item": "spoon",
+        "actor": "Nadia",
+        "other": "Owen",
+        "tools": 2
+      },
+      "events": [
+        {
+          "op": "remove_tool",
+          "amount": 1
+        }
+      ],
+      "story": "There are two tools of the same kind on a table. Someone takes one away. Nadia and Owen each need a spoon to begin work together. These tools are spoons. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "spoon",
+        "actor": "Nadia",
+        "other": "Owen",
+        "tools": 1
+      },
+      "verified_plan": [
+        {
+          "op": "fetch_tool",
+          "actor": "Nadia"
+        },
+        {
+          "op": "equip",
+          "actor": "Nadia",
+          "recipient": "Owen"
+        }
+      ]
+    },
+    {
+      "id": "tools-0-1",
+      "family": "tools",
+      "branch": 1,
+      "initial": {
+        "family": "tools",
+        "item": "spoon",
+        "actor": "Nadia",
+        "other": "Owen",
+        "tools": 2
+      },
+      "events": [],
+      "story": "There are two tools of the same kind on a table. Both remain on the table. Nadia and Owen each need a spoon to begin work together. These tools are spoons. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "spoon",
+        "actor": "Nadia",
+        "other": "Owen",
+        "tools": 2
+      },
+      "verified_plan": [
+        {
+          "op": "equip",
+          "actor": "Nadia",
+          "recipient": "Owen"
+        }
+      ]
+    },
+    {
+      "id": "tools-1-0",
+      "family": "tools",
+      "branch": 0,
+      "initial": {
+        "family": "tools",
+        "item": "rake",
+        "actor": "Petra",
+        "other": "Felix",
+        "tools": 2
+      },
+      "events": [
+        {
+          "op": "remove_tool",
+          "amount": 1
+        }
+      ],
+      "story": "There are two tools of the same kind on a table. Someone takes one away. Petra and Felix each need a rake to begin work together. These tools are rakes. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "rake",
+        "actor": "Petra",
+        "other": "Felix",
+        "tools": 1
+      },
+      "verified_plan": [
+        {
+          "op": "fetch_tool",
+          "actor": "Petra"
+        },
+        {
+          "op": "equip",
+          "actor": "Petra",
+          "recipient": "Felix"
+        }
+      ]
+    },
+    {
+      "id": "tools-1-1",
+      "family": "tools",
+      "branch": 1,
+      "initial": {
+        "family": "tools",
+        "item": "rake",
+        "actor": "Petra",
+        "other": "Felix",
+        "tools": 2
+      },
+      "events": [],
+      "story": "There are two tools of the same kind on a table. Both remain on the table. Petra and Felix each need a rake to begin work together. These tools are rakes. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "rake",
+        "actor": "Petra",
+        "other": "Felix",
+        "tools": 2
+      },
+      "verified_plan": [
+        {
+          "op": "equip",
+          "actor": "Petra",
+          "recipient": "Felix"
+        }
+      ]
+    }
+  ]
+}

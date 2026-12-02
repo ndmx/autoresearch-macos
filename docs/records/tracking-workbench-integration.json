@@ -1,0 +1,97 @@
+{
+  "date": "2026-09-27",
+  "status": "completed",
+  "unit_tests": {
+    "workbench": 11,
+    "writer_guard": 9
+  },
+  "live_report": "runs/workbench-live-smoke/report.json",
+  "live_report_sha256": "54f042c9051e191f87d315898d0787cec80ab6d3b7a7ed2181b2dd863d6cba38",
+  "live_calls": 4,
+  "reviewed_outputs": [
+    {
+      "case": "confirm-location-0-0",
+      "writer": "parent-1.7b",
+      "review": {
+        "id": "confirm-location-0-0",
+        "pass": false,
+        "note": "Retrieves locket from bag even though it stayed outside bag in loft."
+      },
+      "raw_and_delivery_match_frozen": true,
+      "memory": {
+        "peak_driver_gib": 4.41082763671875,
+        "peak_rss_gib": 3.5466156005859375,
+        "max_swap_growth_mib": 0.0
+      }
+    },
+    {
+      "case": "confirm-location-0-0",
+      "writer": "plan-1.7b",
+      "review": {
+        "id": "confirm-location-0-0",
+        "pass": true,
+        "note": "Correct actors, item, order and goal; wording paraphrases allowed, with no extra action."
+      },
+      "raw_and_delivery_match_frozen": true,
+      "memory": {
+        "peak_driver_gib": 4.37725830078125,
+        "peak_rss_gib": 3.0690460205078125,
+        "max_swap_growth_mib": -8.0
+      }
+    },
+    {
+      "case": "confirm-ownership-0-0",
+      "writer": "parent-1.7b",
+      "review": {
+        "id": "confirm-ownership-0-0",
+        "pass": true,
+        "note": "Owner stores ukulele; care description is not separate action."
+      },
+      "raw_and_delivery_match_frozen": true,
+      "memory": {
+        "peak_driver_gib": 4.350860595703125,
+        "peak_rss_gib": 3.5493621826171875,
+        "max_swap_growth_mib": 0.0
+      }
+    },
+    {
+      "case": "confirm-ownership-0-0",
+      "writer": "plan-1.7b",
+      "review": {
+        "id": "confirm-ownership-0-0",
+        "pass": false,
+        "note": "Hands ukulele back to same person instead of storing it; wrong operation and goal incomplete."
+      },
+      "raw_and_delivery_match_frozen": true,
+      "memory": {
+        "peak_driver_gib": 4.303253173828125,
+        "peak_rss_gib": 3.5463409423828125,
+        "max_swap_growth_mib": 0.0
+      }
+    }
+  ],
+  "peak_driver_gib": 4.41082763671875,
+  "positive_swap_growth_mib": 0,
+  "source_hashes": {
+    "scripts/tracking_workbench.py": "c1e8afb2cda5418700aef93c7eab674fceee25dc47217c9df111987089ad4815",
+    "scripts/write_tracked_story.py": "378605da25b28efd6bc73a1d7cd7489fdfeca8e4957011a3bd67903a2e38fbfd",
+    "workbench/viewer.html": "51ba0c1d2642655dc0dc4df5003a1db06e2a6c40ed58ea4a3fbd290d1c29a8ec",
+    "tests/test_tracking_workbench.py": "3582e3ca1a3556659f672e32ed1d3735df97dfd06bd0226eef9ccb4e0e750a88"
+  },
+  "ui_checks": [
+    "32-case frozen import",
+    "manual regression filter isolates one case",
+    "family filter",
+    "event replay and state delta",
+    "live report upload with unreviewed outputs",
+    "manual review editor saves browser annotation",
+    "1200px desktop layout",
+    "375px mobile layout without horizontal overflow",
+    "no browser console errors"
+  ],
+  "limitations": [
+    "Live batch predates addition of model_provenance metadata; latest metadata path verified by mocked batch test. Saved live source snapshots remain unchanged.",
+    "Live outputs reviewed here; original raw batch report intentionally retains review=null.",
+    "No weight updates or new model-quality evidence."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "fresh_run": "experiment-20260923T234148Z-9d796b",
+  "interrupted_resumed_run": "experiment-20260923T234542Z-38e930",
+  "interrupt_exit_code": 130,
+  "restored_step": 3,
+  "completed_steps": 52,
+  "strict_checkpoint_reload": true,
+  "finite_forward_loss": 12.335511207580566,
+  "tests_passed": 23,
+  "limitations": [
+    "20-second functional check, not a model-quality comparison",
+    "Resume checked on MPS with default EMA disabled",
+    "Resume preserves measured training budget; total_seconds covers the final process attempt"
+  ]
+}

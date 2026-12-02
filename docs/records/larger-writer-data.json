@@ -1,0 +1,590 @@
+{
+  "cases": [
+    {
+      "id": "supply-0-0",
+      "family": "supply",
+      "branch": 0,
+      "initial": {
+        "family": "supply",
+        "item": "pear juice",
+        "actor": "Talia",
+        "other": "Marco",
+        "amount": 1
+      },
+      "events": [
+        {
+          "op": "consume",
+          "amount": 1
+        }
+      ],
+      "story": "A jug contains one cup of pear juice. A visitor drinks that last cup. Talia wants to serve one cup to Marco. More pear juice is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "pear juice",
+        "actor": "Talia",
+        "other": "Marco",
+        "amount": 0
+      },
+      "verified_plan": [
+        {
+          "op": "refill",
+          "actor": "Talia"
+        },
+        {
+          "op": "serve",
+          "actor": "Talia",
+          "recipient": "Marco"
+        }
+      ]
+    },
+    {
+      "id": "supply-0-1",
+      "family": "supply",
+      "branch": 1,
+      "initial": {
+        "family": "supply",
+        "item": "pear juice",
+        "actor": "Talia",
+        "other": "Marco",
+        "amount": 1
+      },
+      "events": [],
+      "story": "A jug contains one cup of pear juice. Nobody drinks from it. Talia wants to serve one cup to Marco. More pear juice is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "pear juice",
+        "actor": "Talia",
+        "other": "Marco",
+        "amount": 1
+      },
+      "verified_plan": [
+        {
+          "op": "serve",
+          "actor": "Talia",
+          "recipient": "Marco"
+        }
+      ]
+    },
+    {
+      "id": "supply-1-0",
+      "family": "supply",
+      "branch": 0,
+      "initial": {
+        "family": "supply",
+        "item": "lemonade",
+        "actor": "Hana",
+        "other": "Luis",
+        "amount": 1
+      },
+      "events": [
+        {
+          "op": "consume",
+          "amount": 1
+        }
+      ],
+      "story": "A jug contains one cup of lemonade. A visitor drinks that last cup. Hana wants to serve one cup to Luis. More lemonade is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "lemonade",
+        "actor": "Hana",
+        "other": "Luis",
+        "amount": 0
+      },
+      "verified_plan": [
+        {
+          "op": "refill",
+          "actor": "Hana"
+        },
+        {
+          "op": "serve",
+          "actor": "Hana",
+          "recipient": "Luis"
+        }
+      ]
+    },
+    {
+      "id": "supply-1-1",
+      "family": "supply",
+      "branch": 1,
+      "initial": {
+        "family": "supply",
+        "item": "lemonade",
+        "actor": "Hana",
+        "other": "Luis",
+        "amount": 1
+      },
+      "events": [],
+      "story": "A jug contains one cup of lemonade. Nobody drinks from it. Hana wants to serve one cup to Luis. More lemonade is available in the kitchen if needed.",
+      "verified_state": {
+        "family": "supply",
+        "item": "lemonade",
+        "actor": "Hana",
+        "other": "Luis",
+        "amount": 1
+      },
+      "verified_plan": [
+        {
+          "op": "serve",
+          "actor": "Hana",
+          "recipient": "Luis"
+        }
+      ]
+    },
+    {
+      "id": "location-0-0",
+      "family": "location",
+      "branch": 0,
+      "initial": {
+        "family": "location",
+        "item": "compass",
+        "actor": "Talia",
+        "other": "Marco",
+        "object_room": "study",
+        "bag_room": "study",
+        "inside_bag": false,
+        "rooms": [
+          "study",
+          "garage"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "garage"
+        }
+      ],
+      "story": "Talia leaves a compass beside a bag in the study. Marco carries the bag to the garage. Talia wants to collect the compass.",
+      "verified_state": {
+        "family": "location",
+        "item": "compass",
+        "actor": "Talia",
+        "other": "Marco",
+        "object_room": "study",
+        "bag_room": "garage",
+        "inside_bag": false,
+        "rooms": [
+          "study",
+          "garage"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Talia",
+          "room": "study"
+        }
+      ]
+    },
+    {
+      "id": "location-0-1",
+      "family": "location",
+      "branch": 1,
+      "initial": {
+        "family": "location",
+        "item": "compass",
+        "actor": "Talia",
+        "other": "Marco",
+        "object_room": "study",
+        "bag_room": "study",
+        "inside_bag": true,
+        "rooms": [
+          "study",
+          "garage"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "garage"
+        }
+      ],
+      "story": "Talia leaves a compass inside a bag in the study. Marco carries the bag to the garage. Talia wants to collect the compass.",
+      "verified_state": {
+        "family": "location",
+        "item": "compass",
+        "actor": "Talia",
+        "other": "Marco",
+        "object_room": "garage",
+        "bag_room": "garage",
+        "inside_bag": true,
+        "rooms": [
+          "study",
+          "garage"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Talia",
+          "room": "garage"
+        }
+      ]
+    },
+    {
+      "id": "location-1-0",
+      "family": "location",
+      "branch": 0,
+      "initial": {
+        "family": "location",
+        "item": "lantern",
+        "actor": "Hana",
+        "other": "Luis",
+        "object_room": "study",
+        "bag_room": "study",
+        "inside_bag": false,
+        "rooms": [
+          "study",
+          "garage"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "garage"
+        }
+      ],
+      "story": "Hana leaves a lantern beside a bag in the study. Luis carries the bag to the garage. Hana wants to collect the lantern.",
+      "verified_state": {
+        "family": "location",
+        "item": "lantern",
+        "actor": "Hana",
+        "other": "Luis",
+        "object_room": "study",
+        "bag_room": "garage",
+        "inside_bag": false,
+        "rooms": [
+          "study",
+          "garage"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Hana",
+          "room": "study"
+        }
+      ]
+    },
+    {
+      "id": "location-1-1",
+      "family": "location",
+      "branch": 1,
+      "initial": {
+        "family": "location",
+        "item": "lantern",
+        "actor": "Hana",
+        "other": "Luis",
+        "object_room": "study",
+        "bag_room": "study",
+        "inside_bag": true,
+        "rooms": [
+          "study",
+          "garage"
+        ]
+      },
+      "events": [
+        {
+          "op": "move_bag",
+          "room": "garage"
+        }
+      ],
+      "story": "Hana leaves a lantern inside a bag in the study. Luis carries the bag to the garage. Hana wants to collect the lantern.",
+      "verified_state": {
+        "family": "location",
+        "item": "lantern",
+        "actor": "Hana",
+        "other": "Luis",
+        "object_room": "garage",
+        "bag_room": "garage",
+        "inside_bag": true,
+        "rooms": [
+          "study",
+          "garage"
+        ]
+      },
+      "verified_plan": [
+        {
+          "op": "retrieve",
+          "actor": "Hana",
+          "room": "garage"
+        }
+      ]
+    },
+    {
+      "id": "ownership-0-0",
+      "family": "ownership",
+      "branch": 0,
+      "initial": {
+        "family": "ownership",
+        "item": "camera",
+        "actor": "Talia",
+        "other": "Marco",
+        "owner": "Talia",
+        "holder": "Talia"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Talia"
+        }
+      ],
+      "story": "Talia is using a camera that belongs to Talia. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "camera",
+        "actor": "Talia",
+        "other": "Marco",
+        "owner": "Talia",
+        "holder": "Talia"
+      },
+      "verified_plan": [
+        {
+          "op": "store",
+          "actor": "Talia"
+        }
+      ]
+    },
+    {
+      "id": "ownership-0-1",
+      "family": "ownership",
+      "branch": 1,
+      "initial": {
+        "family": "ownership",
+        "item": "camera",
+        "actor": "Talia",
+        "other": "Marco",
+        "owner": "Marco",
+        "holder": "Talia"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Talia"
+        }
+      ],
+      "story": "Talia is using a camera that belongs to Marco. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "camera",
+        "actor": "Talia",
+        "other": "Marco",
+        "owner": "Marco",
+        "holder": "Talia"
+      },
+      "verified_plan": [
+        {
+          "op": "return",
+          "actor": "Talia",
+          "recipient": "Marco"
+        },
+        {
+          "op": "store",
+          "actor": "Marco"
+        }
+      ]
+    },
+    {
+      "id": "ownership-1-0",
+      "family": "ownership",
+      "branch": 0,
+      "initial": {
+        "family": "ownership",
+        "item": "flask",
+        "actor": "Hana",
+        "other": "Luis",
+        "owner": "Hana",
+        "holder": "Hana"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Hana"
+        }
+      ],
+      "story": "Hana is using a flask that belongs to Hana. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "flask",
+        "actor": "Hana",
+        "other": "Luis",
+        "owner": "Hana",
+        "holder": "Hana"
+      },
+      "verified_plan": [
+        {
+          "op": "store",
+          "actor": "Hana"
+        }
+      ]
+    },
+    {
+      "id": "ownership-1-1",
+      "family": "ownership",
+      "branch": 1,
+      "initial": {
+        "family": "ownership",
+        "item": "flask",
+        "actor": "Hana",
+        "other": "Luis",
+        "owner": "Luis",
+        "holder": "Hana"
+      },
+      "events": [
+        {
+          "op": "finish_use",
+          "actor": "Hana"
+        }
+      ],
+      "story": "Hana is using a flask that belongs to Luis. The work is now finished. The item must be put away by its owner; if borrowed, it must be returned first.",
+      "verified_state": {
+        "family": "ownership",
+        "item": "flask",
+        "actor": "Hana",
+        "other": "Luis",
+        "owner": "Luis",
+        "holder": "Hana"
+      },
+      "verified_plan": [
+        {
+          "op": "return",
+          "actor": "Hana",
+          "recipient": "Luis"
+        },
+        {
+          "op": "store",
+          "actor": "Luis"
+        }
+      ]
+    },
+    {
+      "id": "tools-0-0",
+      "family": "tools",
+      "branch": 0,
+      "initial": {
+        "family": "tools",
+        "item": "hammer",
+        "actor": "Talia",
+        "other": "Marco",
+        "tools": 2
+      },
+      "events": [
+        {
+          "op": "remove_tool",
+          "amount": 1
+        }
+      ],
+      "story": "There are two tools of the same kind on a table. Someone takes one away. Talia and Marco each need a hammer to begin work together. These tools are hammers. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "hammer",
+        "actor": "Talia",
+        "other": "Marco",
+        "tools": 1
+      },
+      "verified_plan": [
+        {
+          "op": "fetch_tool",
+          "actor": "Talia"
+        },
+        {
+          "op": "equip",
+          "actor": "Talia",
+          "recipient": "Marco"
+        }
+      ]
+    },
+    {
+      "id": "tools-0-1",
+      "family": "tools",
+      "branch": 1,
+      "initial": {
+        "family": "tools",
+        "item": "hammer",
+        "actor": "Talia",
+        "other": "Marco",
+        "tools": 2
+      },
+      "events": [],
+      "story": "There are two tools of the same kind on a table. Both remain on the table. Talia and Marco each need a hammer to begin work together. These tools are hammers. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "hammer",
+        "actor": "Talia",
+        "other": "Marco",
+        "tools": 2
+      },
+      "verified_plan": [
+        {
+          "op": "equip",
+          "actor": "Talia",
+          "recipient": "Marco"
+        }
+      ]
+    },
+    {
+      "id": "tools-1-0",
+      "family": "tools",
+      "branch": 0,
+      "initial": {
+        "family": "tools",
+        "item": "brush",
+        "actor": "Hana",
+        "other": "Luis",
+        "tools": 2
+      },
+      "events": [
+        {
+          "op": "remove_tool",
+          "amount": 1
+        }
+      ],
+      "story": "There are two tools of the same kind on a table. Someone takes one away. Hana and Luis each need a brush to begin work together. These tools are brushes. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "brush",
+        "actor": "Hana",
+        "other": "Luis",
+        "tools": 1
+      },
+      "verified_plan": [
+        {
+          "op": "fetch_tool",
+          "actor": "Hana"
+        },
+        {
+          "op": "equip",
+          "actor": "Hana",
+          "recipient": "Luis"
+        }
+      ]
+    },
+    {
+      "id": "tools-1-1",
+      "family": "tools",
+      "branch": 1,
+      "initial": {
+        "family": "tools",
+        "item": "brush",
+        "actor": "Hana",
+        "other": "Luis",
+        "tools": 2
+      },
+      "events": [],
+      "story": "There are two tools of the same kind on a table. Both remain on the table. Hana and Luis each need a brush to begin work together. These tools are brushes. They can fetch one more if needed.",
+      "verified_state": {
+        "family": "tools",
+        "item": "brush",
+        "actor": "Hana",
+        "other": "Luis",
+        "tools": 2
+      },
+      "verified_plan": [
+        {
+          "op": "equip",
+          "actor": "Hana",
+          "recipient": "Luis"
+        }
+      ]
+    }
+  ]
+}

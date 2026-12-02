@@ -1,0 +1,208 @@
+{
+  "base_precision": "float32",
+  "padding_length": 256,
+  "padding_mode": "causal-right-padding-loss-mask-only",
+  "status": "completed",
+  "run": "small-state-pairs-smoke-20260927T141751Z",
+  "phase": "smoke",
+  "seed": 42,
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "data_sha256": "1befb42beeeb98cc6e83a4e12531040368ad0e3e2fcf52dee142eeef022dacd1",
+  "source_sha256": "fd01e1ad5713e2d0f1729a0490fb84c6c0f14d0d57e1d09438e5c9c75b979f69",
+  "protocol_sha256": "d4e6b97a33a0c7210a05d773fc420f62a06d77a9ad5667b98e9fd4132ce9ee87",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "peft": "0.14.0",
+    "accelerate": "1.15.0"
+  },
+  "swap_before": 2241205370.88,
+  "memory": [
+    {
+      "phase": "loaded",
+      "driver": 1485176832,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2826387456,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2859941888,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "step",
+      "driver": 2868379648,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2876768256,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "backward",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    },
+    {
+      "phase": "step",
+      "driver": 2918711296,
+      "rss": 1238974464,
+      "swap": 2241205370.88
+    }
+  ],
+  "checkpoints": {},
+  "exposure": {
+    "story": {
+      "examples": 4,
+      "input_tokens": 580,
+      "target_tokens": 104,
+      "padded_tokens": 1024
+    },
+    "tracking": {
+      "examples": 4,
+      "input_tokens": 560,
+      "target_tokens": 12,
+      "padded_tokens": 1024
+    },
+    "instruction": {
+      "examples": 4,
+      "input_tokens": 264,
+      "target_tokens": 60,
+      "padded_tokens": 1024
+    }
+  },
+  "starting_run": "small-prose-coverage-pilot-20260927T030604Z",
+  "starting_adapter_sha256": "eb14a1a343f0a82cd3890568c2764f78210fa0dd7cb764ae725c8ab129e603ee",
+  "optimizer_restarted": true,
+  "trainable_parameters": 1638400,
+  "frozen_parameters": 361821120,
+  "base_before": "d1f2674614e630422f199203fce4604a674acea4d382da98706ca9e96ef016c2",
+  "adapter_before": "2bc41092f5421839c3f410520a9f6f50c6f23a8f49d17bf5f960143791aa4c37",
+  "base_after": "d1f2674614e630422f199203fce4604a674acea4d382da98706ca9e96ef016c2",
+  "adapter_after": "9d352aa8caa5c7559cdf8b10502e9badb209ebde76b72aba366de3b9d553aed3",
+  "steps": 6,
+  "losses": [
+    {
+      "step": 1,
+      "loss": 0.003871821565553546,
+      "lr": 5.000000000000001e-07,
+      "grad_norm": 0.3788319528102875
+    },
+    {
+      "step": 2,
+      "loss": 0.00234114722115919,
+      "lr": 1.0000000000000002e-06,
+      "grad_norm": 0.33992043137550354
+    },
+    {
+      "step": 3,
+      "loss": 0.019355228170752525,
+      "lr": 1.5e-06,
+      "grad_norm": 0.541791558265686
+    },
+    {
+      "step": 4,
+      "loss": 0.003815190983004868,
+      "lr": 2.0000000000000003e-06,
+      "grad_norm": 0.35038870573043823
+    },
+    {
+      "step": 5,
+      "loss": 0.0025228543672710657,
+      "lr": 2.5e-06,
+      "grad_norm": 0.3738499581813812
+    },
+    {
+      "step": 6,
+      "loss": 0.020296256057918072,
+      "lr": 3e-06,
+      "grad_norm": 0.5702171325683594
+    }
+  ],
+  "stream_sha256": "b92c7c2a76e25046e6ad5e80cf41446f6d7c4028a33fcc202cb1ddf5eef517f7",
+  "seconds": 8.518774957978167,
+  "swap_after": 2241205370.88
+}

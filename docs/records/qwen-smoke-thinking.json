@@ -1,0 +1,12 @@
+{
+  "run": "qwen-smoke-thinking-20260928T021144Z",
+  "sha256": "01b7c6f47f5ebf4b7b5abc9c94a8f24a56830df9c73424ffa749c68a92091bb1",
+  "status": "completed",
+  "correct": 1,
+  "total": 2,
+  "truncated": 0,
+  "seconds": 246.87293099996168,
+  "peak_driver_gib": 4.3692626953125,
+  "peak_rss_gib": 2.761932373046875,
+  "positive_swap_growth_mib": 0
+}

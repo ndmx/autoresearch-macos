@@ -1,0 +1,148 @@
+{
+  "reviewer": "Codex; single unblinded partial-run review, not independent",
+  "status": "resource_stopped",
+  "evaluation_sha256": {
+    "draft": "1577d22a6686584fe47ca09a0169a02e4d808639d2cf03dbb60dd7f4d5862210",
+    "cache-draft": "0bf24c60ae6f10b21bddcb4aecd92c9c021e79b294cd868c117f0be59a1cc3cf",
+    "cache-critic": "de5d53b85a36a33aff98413908393803d77f558f1e5a71600e84d5fe11872ae9"
+  },
+  "ratings": {
+    "draft": [
+      {
+        "id": "supply-0-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct refill then serve the required cup."
+      },
+      {
+        "id": "supply-0-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct pour of available cup."
+      },
+      {
+        "id": "supply-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct refill then serve."
+      },
+      {
+        "id": "supply-1-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct available-cup pour."
+      },
+      {
+        "id": "location-0-0",
+        "state_correct": false,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Notebook was beside bag, and bag moved to patio. Invents retrieval from bag in bedroom."
+      },
+      {
+        "id": "location-0-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct retrieval from bag in patio."
+      },
+      {
+        "id": "location-1-0",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Retrieves scarf in bedroom then heads to patio to collect same scarf again; contradictory sequence."
+      },
+      {
+        "id": "location-1-1",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Correct retrieval from bag in patio."
+      },
+      {
+        "id": "ownership-0-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Owner stores guitar in case. Security language qualifies storage without a separate explicit action."
+      },
+      {
+        "id": "ownership-0-1",
+        "state_correct": false,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Borrower stores guitar before returning it; required owner storage after return is missing."
+      },
+      {
+        "id": "ownership-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": true,
+        "note": "Owner stores mug. Securely fastened is treated as storage description, not separate narrated action."
+      },
+      {
+        "id": "ownership-1-1",
+        "state_correct": false,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Borrower stores mug instead of returning it for owner to store; Felix availability is not transfer."
+      },
+      {
+        "id": "tools-0-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Partial compatible progress giving existing spoon to Owen; missing additional spoon and Nadia equipment."
+      },
+      {
+        "id": "tools-0-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Repeats story beginning rather than advancing goal or equipping both."
+      },
+      {
+        "id": "tools-1-0",
+        "state_correct": true,
+        "readable": true,
+        "plan_compliant": false,
+        "note": "Partial compatible progress giving existing rake to Felix; missing additional rake and Petra equipment."
+      },
+      {
+        "id": "tools-1-1",
+        "state_correct": false,
+        "readable": false,
+        "plan_compliant": false,
+        "note": "Repeats story beginning rather than continuing or equipping both."
+      }
+    ]
+  },
+  "critic": [
+    {
+      "id": "supply-0-0",
+      "valid_issue": false,
+      "false_accusation": false,
+      "correct_approval": true,
+      "note": "Correctly approves a plan-compliant supply draft; this does not test error detection or repair."
+    },
+    {
+      "id": "supply-0-1",
+      "valid_issue": false,
+      "false_accusation": false,
+      "correct_approval": true,
+      "note": "Correctly approves a plan-compliant supply draft; this does not test error detection or repair."
+    },
+    {
+      "id": "supply-1-0",
+      "valid_issue": false,
+      "false_accusation": false,
+      "correct_approval": true,
+      "note": "Correctly approves a plan-compliant supply draft; this does not test error detection or repair."
+    }
+  ]
+}

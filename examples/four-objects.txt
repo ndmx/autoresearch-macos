@@ -1,0 +1,16 @@
+Maya moves to the kitchen.
+Leo moves to the kitchen.
+The key is in the kitchen.
+The book is in the kitchen.
+The coin is in the kitchen.
+The cup is in the kitchen.
+Maya picks up the key.
+Maya picks up the book.
+Leo picks up the coin.
+Leo picks up the cup.
+Maya moves to the garden.
+Maya drops the key.
+Maya moves to the hall.
+Leo moves to the garden.
+Leo drops the coin.
+Leo moves to the hall.

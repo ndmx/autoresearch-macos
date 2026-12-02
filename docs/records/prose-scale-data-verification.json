@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "documents": 200000,
+  "tokens": 46391917,
+  "files": 132,
+  "manifest_sha256": "ec305302dd9c83ae8f77ffd8fa51539e12ef41e02b8e3443be130ec737f2b877",
+  "verifier_sha256": "5433542fa55ef642c43d96caffa7f84931d1c740870fd7b397c2111efbe71150"
+}

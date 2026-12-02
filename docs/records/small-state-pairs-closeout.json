@@ -1,0 +1,13 @@
+{
+  "status": "completed_failed_quality_gates",
+  "verified_checkpoints": 4,
+  "verified_outputs": 528,
+  "reviewed_generations": 144,
+  "baseline_prose_reused_after_exact_output_match": true,
+  "decision_sha256": "c847a51b7418874f6925d0337948f6c50c1a8a99473f63dfc8f20526737d2354",
+  "review_sha256": "6b6aa70322f4d9ae8aa91081bb89cc81c1d8346725cbd2b8d5e856aa2efdf338",
+  "base_unchanged": true,
+  "adapter_changed": true,
+  "default_unchanged": true,
+  "additional_training_started": false
+}

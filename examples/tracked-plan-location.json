@@ -1,0 +1,45 @@
+{
+  "id": "confirm-location-0-0",
+  "family": "location",
+  "branch": 0,
+  "initial": {
+    "family": "location",
+    "item": "locket",
+    "actor": "Amira",
+    "other": "Dario",
+    "object_room": "loft",
+    "bag_room": "loft",
+    "inside_bag": false,
+    "rooms": [
+      "loft",
+      "courtyard"
+    ]
+  },
+  "events": [
+    {
+      "op": "move_bag",
+      "room": "courtyard"
+    }
+  ],
+  "story": "Only the bag travels: Dario carries it from the loft to the courtyard. Before the move, the locket was left outside the bag, alongside it in the loft. Amira now needs to collect the locket.",
+  "verified_state": {
+    "family": "location",
+    "item": "locket",
+    "actor": "Amira",
+    "other": "Dario",
+    "object_room": "loft",
+    "bag_room": "courtyard",
+    "inside_bag": false,
+    "rooms": [
+      "loft",
+      "courtyard"
+    ]
+  },
+  "verified_plan": [
+    {
+      "op": "retrieve",
+      "actor": "Amira",
+      "room": "loft"
+    }
+  ]
+}

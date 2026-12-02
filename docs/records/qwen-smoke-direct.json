@@ -1,0 +1,12 @@
+{
+  "run": "qwen-smoke-direct-20260928T021614Z",
+  "sha256": "3ae437fcab13e2b598d9f2c33c1bf7f05a2129effc34b1f4afffdbf64783bbac",
+  "status": "completed",
+  "correct": 2,
+  "total": 2,
+  "truncated": 0,
+  "seconds": 18.20893570908811,
+  "peak_driver_gib": 3.8802337646484375,
+  "peak_rss_gib": 0.9713134765625,
+  "positive_swap_growth_mib": 0
+}

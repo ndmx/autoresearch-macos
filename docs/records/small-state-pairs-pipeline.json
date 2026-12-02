@@ -1,0 +1,16 @@
+{
+  "status": "completed_reviewed",
+  "pid": 37957,
+  "started_unix": 1790518705.825802,
+  "completed_phases": [
+    "training",
+    "evaluation",
+    "scoring",
+    "generation_review"
+  ],
+  "phase": "review",
+  "seconds": 2686.6364119052887,
+  "review_status": "completed",
+  "gates_pass": false,
+  "closeout_record": "small-state-pairs-closeout.json"
+}

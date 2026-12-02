@@ -1,0 +1,311 @@
+{
+  "status": "completed",
+  "diagnostic_only": "Teacher-forced loss on training contexts; not independent validation",
+  "source_sha256": "487fe93c29786e1de8d08c8978ea83843e6ed215614be13bab9e75e78c1414ef",
+  "arm": "adapter",
+  "data_sha256": "5d350f7d5e83e4cc8a8344e554aceeab37c1b41cdaf1998577a24a095035298b",
+  "adapter_sha256": "11c0d046a88033a7b7b0f958eb01a11e0c772b8370d6d28f35a10052003d1029",
+  "rows": [
+    {
+      "id": "stopping-teacher-arithmetic-1000-stop",
+      "kind": "stop",
+      "target_tokens": 11,
+      "nll": 1.1229579448699951
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1000-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.13051685690879822
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1001-stop",
+      "kind": "stop",
+      "target_tokens": 12,
+      "nll": 0.9581329226493835
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1001-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.04636788368225098
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1003-stop",
+      "kind": "stop",
+      "target_tokens": 11,
+      "nll": 1.0990641117095947
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1003-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.11678209900856018
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1004-stop",
+      "kind": "stop",
+      "target_tokens": 12,
+      "nll": 1.065566897392273
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1004-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.1319217085838318
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1005-stop",
+      "kind": "stop",
+      "target_tokens": 11,
+      "nll": 0.7273402214050293
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1005-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.03579327464103699
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1006-stop",
+      "kind": "stop",
+      "target_tokens": 11,
+      "nll": 1.1756796836853027
+    },
+    {
+      "id": "stopping-teacher-arithmetic-1006-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.1155916154384613
+    },
+    {
+      "id": "stopping-teacher-tracking-1003-stop",
+      "kind": "stop",
+      "target_tokens": 7,
+      "nll": 1.7057350873947144
+    },
+    {
+      "id": "stopping-teacher-tracking-1003-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.12066641449928284
+    },
+    {
+      "id": "stopping-teacher-tracking-1004-stop",
+      "kind": "stop",
+      "target_tokens": 7,
+      "nll": 1.1105780601501465
+    },
+    {
+      "id": "stopping-teacher-tracking-1004-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.2056419551372528
+    },
+    {
+      "id": "stopping-teacher-tracking-1007-stop",
+      "kind": "stop",
+      "target_tokens": 7,
+      "nll": 3.1126608848571777
+    },
+    {
+      "id": "stopping-teacher-tracking-1007-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.2955712080001831
+    },
+    {
+      "id": "stopping-teacher-planning-1002-stop",
+      "kind": "stop",
+      "target_tokens": 9,
+      "nll": 1.7297937870025635
+    },
+    {
+      "id": "stopping-teacher-planning-1002-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.41552501916885376
+    },
+    {
+      "id": "stopping-teacher-planning-1003-stop",
+      "kind": "stop",
+      "target_tokens": 11,
+      "nll": 1.5947366952896118
+    },
+    {
+      "id": "stopping-teacher-planning-1003-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.4156714677810669
+    },
+    {
+      "id": "stopping-teacher-planning-1004-stop",
+      "kind": "stop",
+      "target_tokens": 8,
+      "nll": 1.6126863956451416
+    },
+    {
+      "id": "stopping-teacher-planning-1004-continue",
+      "kind": "continue",
+      "target_tokens": 64,
+      "nll": 0.4456186592578888
+    }
+  ],
+  "memory": [
+    {
+      "active_peak_gib": 0.9015380069613457,
+      "live_plus_cache_gib": 0.9015369489789009,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 1.9870627596974373,
+      "live_plus_cache_gib": 1.068864829838276,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 1.9870627596974373,
+      "live_plus_cache_gib": 0.9075183942914009,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 1.9870627596974373,
+      "live_plus_cache_gib": 1.0982685163617134,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 1.9870627596974373,
+      "live_plus_cache_gib": 1.0948810651898384,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 1.9870627596974373,
+      "live_plus_cache_gib": 1.070955291390419,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 1.9870627596974373,
+      "live_plus_cache_gib": 1.036577232182026,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 1.1395893171429634,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 0.9437434859573841,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 1.1214923933148384,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 1.115526206791401,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 0.9075183942914009,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 0.9075183942914009,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 1.0626850202679634,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 1.0360126569867134,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 1.0495929792523384,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 0.90751888230443,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 1.141557715833187,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 1.0611896589398384,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 1.1129017025232315,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.0274526849389076,
+      "live_plus_cache_gib": 1.064592368900776,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.1457998156547546,
+      "live_plus_cache_gib": 1.279054656624794,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.1457998156547546,
+      "live_plus_cache_gib": 1.2049579694867134,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.1457998156547546,
+      "live_plus_cache_gib": 1.0748267993330956,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    },
+    {
+      "active_peak_gib": 2.1457998156547546,
+      "live_plus_cache_gib": 1.0662863329052925,
+      "rss_gib": 1.31982421875,
+      "swap_growth_mib": 0.0
+    }
+  ],
+  "mean_nll": {
+    "stop": 1.417911057670911,
+    "continue": 0.2063056801756223
+  },
+  "seconds": 12.693880541017279
+}

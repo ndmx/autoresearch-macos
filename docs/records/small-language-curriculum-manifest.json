@@ -1,0 +1,111 @@
+{
+  "name": "small-language-curriculum-v1",
+  "stage": "candidate_not_trained",
+  "source": {
+    "repository": "roneneldan/TinyStories",
+    "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+    "source_split": "train",
+    "file": "TinyStoriesV2-GPT4-train.txt",
+    "url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStoriesV2-GPT4-train.txt",
+    "license_from_card": "CDLA-Sharing-1.0",
+    "downloaded_bytes": 4194304,
+    "max_bytes": 4194304,
+    "source_sha256": "be824a366367d58f115992415e6ea5b2cb54535d5c29fd2b01dcf760b8e03332",
+    "headers": {
+      "status": 206,
+      "content_range": "bytes 0-4194303/2227753162",
+      "etag": "\"02e40cc51c59a4bc6c51bd7bc9acda4316e208745be060558eaf500cd14e9f96\""
+    },
+    "limitation": "Convenience prefix, not a random sample; incomplete trailing document excluded."
+  },
+  "story_audit": {
+    "complete_source_records": 5061,
+    "accepted": 1200,
+    "rejected": {
+      "length_or_incomplete_ending": 56
+    },
+    "near_duplicate_jaccard": 0.8
+  },
+  "counts": {
+    "train": {
+      "stories": {
+        "documents": 1071,
+        "tokens": 247929,
+        "max_record_tokens": 529
+      },
+      "arithmetic": {
+        "documents": 1102,
+        "tokens": 15428,
+        "max_record_tokens": 14
+      },
+      "tracking": {
+        "documents": 672,
+        "tokens": 59140,
+        "max_record_tokens": 114
+      }
+    },
+    "validation": {
+      "stories": {
+        "documents": 129,
+        "tokens": 28948,
+        "max_record_tokens": 499
+      },
+      "arithmetic": {
+        "documents": 98,
+        "tokens": 1372,
+        "max_record_tokens": 14
+      },
+      "tracking": {
+        "documents": 240,
+        "tokens": 26325,
+        "max_record_tokens": 159
+      }
+    }
+  },
+  "text_bytes": {
+    "train": {
+      "stories": 813662,
+      "arithmetic": 41975,
+      "tracking": 173342
+    },
+    "validation": {
+      "stories": 94948,
+      "arithmetic": 3744,
+      "tracking": 77578
+    }
+  },
+  "tokenizer_sha256": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5",
+  "builder_sha256": "499551fe3a7c31c43510f0327033576d2c8e91420298a90e46d4821bbbfefb5c",
+  "mixture_weights": {
+    "stories": 0.6,
+    "arithmetic": 0.2,
+    "tracking": 0.2
+  },
+  "mixture_note": "Proposed sampling by tokens; raw stored proportions differ. No training performed.",
+  "evaluation": "Same held-out streams for old-data and new-data models; task accuracy separately from language loss. Original specialist final test excluded.",
+  "limitations": [
+    "Prefix sample is not representative.",
+    "Story fluency/factuality not manually certified.",
+    "No code or general-assistant instructions yet.",
+    "Synthetic exercises are narrow."
+  ],
+  "files_sha256": {
+    "validation.tracking.offsets.npy": "dac38e72b00f93db8fda09117c3d56b7d4f10eaf62197bfd73291a88a5a57d3f",
+    "train.jsonl": "4620cd7199276ddb4943de78ce6bec762abe7981bcc6403f1afd0e09af2425c0",
+    "train.stories.tokens.npy": "e8c9415ac2fe88b3185570146c04aa195f689ac19f2d618b484cc8d41c1af21c",
+    "source.json": "d11df51439c148593161fa5b7b454bfc7dd2299ea401c2121a0f31351bf5d33a",
+    "validation.stories.offsets.npy": "cc6f946d742bc3e7a2385e0b789f26add4106f77976babe0af58aba308442ebb",
+    "train.stories.offsets.npy": "ac7a07f188382d669b46d745636d282b3aaf4e21e4c9c96b16961419feccddec",
+    "train.tracking.offsets.npy": "127a2f40f91bdbc2fe3977280f0f9256a2baaf4182d8155f5e49aea04358f0e1",
+    "source-prefix.txt": "be824a366367d58f115992415e6ea5b2cb54535d5c29fd2b01dcf760b8e03332",
+    "validation.stories.tokens.npy": "0a35f3d3fad4c3b4b445500913b93056e2f2670ee3e6a0de8e1f1eb675372c66",
+    "validation.arithmetic.offsets.npy": "d42c59c6d52692ba74bcbdbd0de20c0ba0c4ef5c16308a35776ce34d56fbcdc3",
+    "SOURCE_README.md": "f67b71c3ffe761795b9428222444bfc1ec447d45cb13b00821b7e6c1ceecf7c5",
+    "validation.jsonl": "ac8b615045c5732c9b6ab2d30e05b23785289a0339049a2215aede5b8e54663e",
+    "train.arithmetic.tokens.npy": "821745c802d8b4bd4de3d351c3dd836f2c8375216f123038a991a7f467af8400",
+    "train.arithmetic.offsets.npy": "ba8b9a8686f5697968beb6b97012629b492b664865f7d7cc5b8494075cae2e23",
+    "train.tracking.tokens.npy": "fc408b0bb15b8f1a1559b1ef789d63462ec3c515db48f3d567a5b466d602b23f",
+    "validation.tracking.tokens.npy": "51553518838874e1bc408ef424e992d55202403389452761547c46d5a56ae01b",
+    "validation.arithmetic.tokens.npy": "13379159e1e93df5ed51999b21314d8930cc772a60d30fd27b897973fd1ee8b4"
+  }
+}

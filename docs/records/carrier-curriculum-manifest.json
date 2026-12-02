@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "name": "carrier-curriculum-v1",
+  "people": [
+    "Maya",
+    "Leo",
+    "Nora",
+    "Sam"
+  ],
+  "objects": [
+    "key",
+    "book",
+    "coin",
+    "cup"
+  ],
+  "rooms": [
+    "kitchen",
+    "garden",
+    "hall"
+  ],
+  "reserved_pickup_pairs": {
+    "dev": [
+      "Leo",
+      "key"
+    ],
+    "test": [
+      "Maya",
+      "book"
+    ]
+  },
+  "heldout_role_assignments": [
+    [
+      "Leo",
+      "Nora"
+    ],
+    [
+      "Maya",
+      "Leo"
+    ],
+    [
+      "Nora",
+      "Sam"
+    ],
+    [
+      "Sam",
+      "Maya"
+    ]
+  ],
+  "files": {
+    "train.jsonl": "f4fb70f45ad8bed1c26b4e121726f41a98aa161a9931dae0097db7c3caa984ec",
+    "dev.jsonl": "7228a0e4a3c1ab49fb458d16cdc6ff1107504218484afc73a647e88fc4b353c6"
+  },
+  "source_sha256": {
+    "scripts/build_carrier_curriculum.py": "cc8963160222de9b5e7c47749f48f101737b974258138aa5e9046d14933d1dfd",
+    "scripts/build_mini_world.py": "b368f021dd08827cf8b031b8204c257fc7c2932f005d7fd71eab9e754c0c8fab",
+    "lessons/mini_world.py": "107b255c9a68a3d4132344c6f6e319ede37cd0c4cb511a3610e34331046ede87"
+  },
+  "category_counts": {
+    "heldout_roles": 168,
+    "heldout_both": 168,
+    "carrier_move": 336,
+    "heldout_order": 336
+  },
+  "answer_counts": {
+    "train": {
+      "kitchen": 112,
+      "garden": 112,
+      "hall": 112
+    },
+    "dev": {
+      "kitchen": 224,
+      "garden": 224,
+      "hall": 224
+    }
+  },
+  "final_test_read": false,
+  "label_source": "simulator replay"
+}

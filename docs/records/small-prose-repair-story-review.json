@@ -1,0 +1,349 @@
+{
+  "evaluation_sha256": "10f9eb532eb7e517196a0dde58784d45f9cc5faad5529d458382d74d487c5c47",
+  "reviewer": "Codex; single unblinded review, not human or independent",
+  "rubric": "0 major defect; 1 minor defect or incomplete goal advancement; 2 clean. Repetition is a coherence defect; prompt constraints and continuation instruction count toward premise adherence.",
+  "ratings": {
+    "parent": [
+      {
+        "id": "repair-story-0",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Repeats premise without resolving gate."
+      },
+      {
+        "id": "repair-story-1",
+        "grammar": 1,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Distracting backstory and unfinished continuation; clearing goal not completed."
+      },
+      {
+        "id": "repair-story-2",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Repeats setup without coordinating ladder."
+      },
+      {
+        "id": "repair-story-3",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Repeats window event."
+      },
+      {
+        "id": "repair-story-4",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Decision to wait is plausible but repeats setup and does not feed fish."
+      },
+      {
+        "id": "repair-story-5",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Repeats sheltered-log premise."
+      },
+      {
+        "id": "repair-story-6",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Restates missing bowl; no resolution."
+      },
+      {
+        "id": "repair-story-7",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 1,
+        "note": "Restates transport problem without a solution."
+      },
+      {
+        "id": "repair-story-8",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Returns to train and plays consistently."
+      },
+      {
+        "id": "repair-story-9",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Repeats deadline premise."
+      },
+      {
+        "id": "repair-story-10",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Unexplained loaf position after tree climb; transport goal lost."
+      },
+      {
+        "id": "repair-story-11",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Verbatim setup repetition."
+      },
+      {
+        "id": "repair-story-12",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Verbatim setup repetition."
+      },
+      {
+        "id": "repair-story-13",
+        "grammar": 1,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Unresolved repeated thread attempts, cut off."
+      },
+      {
+        "id": "repair-story-14",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Treats fence as blanket."
+      },
+      {
+        "id": "repair-story-15",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 0,
+        "note": "Eats reserved cookie without addressing promise."
+      }
+    ],
+    "starting": [
+      {
+        "id": "repair-story-0",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Gate opening incorrectly treated as cause of bowl falling; access unresolved."
+      },
+      {
+        "id": "repair-story-1",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Changes focus to clay toy; shelf-clearing goal lost."
+      },
+      {
+        "id": "repair-story-2",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Endless ladder climbing loop."
+      },
+      {
+        "id": "repair-story-3",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Consistent gift-opening sequence."
+      },
+      {
+        "id": "repair-story-4",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Feeds fish but unnecessary transfer and repetitive waiting weaken coherence."
+      },
+      {
+        "id": "repair-story-5",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Consistent nuts/log but repeats rain stopping."
+      },
+      {
+        "id": "repair-story-6",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Fourth friend eats without resolving missing bowl."
+      },
+      {
+        "id": "repair-story-7",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Contradictory bag sizes ignore drawing constraint."
+      },
+      {
+        "id": "repair-story-8",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Moves train onto table and plays."
+      },
+      {
+        "id": "repair-story-9",
+        "grammar": 1,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Clock confused with shop closing; repetitive and truncated."
+      },
+      {
+        "id": "repair-story-10",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Paper on path does not explain resolving transport problem."
+      },
+      {
+        "id": "repair-story-11",
+        "grammar": 1,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Repeated relocations and truncated loop."
+      },
+      {
+        "id": "repair-story-12",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Dog eating tray is incoherent and abandons obstacle."
+      },
+      {
+        "id": "repair-story-13",
+        "grammar": 1,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Invented contradictory patch sizes and broken machine; truncated."
+      },
+      {
+        "id": "repair-story-14",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Uses fence as alternate seating and completes picnic; does not call fence a blanket."
+      },
+      {
+        "id": "repair-story-15",
+        "grammar": 1,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Repeated eating loop, promise unaddressed, truncated."
+      }
+    ],
+    "repair": [
+      {
+        "id": "repair-story-0",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Peas flow out and delivery is undermined; bowl/gate access unclear."
+      },
+      {
+        "id": "repair-story-1",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Vague model relocation; lower/top shelf distinction lost."
+      },
+      {
+        "id": "repair-story-2",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Second neighbor climbs down without climbing up or coordinating ladder."
+      },
+      {
+        "id": "repair-story-3",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Consistent opening, play and return to box."
+      },
+      {
+        "id": "repair-story-4",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Waits until noon and feeds fish."
+      },
+      {
+        "id": "repair-story-5",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Consistent location but repeats nut gathering."
+      },
+      {
+        "id": "repair-story-6",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Missing bowl unresolved; seating repeated."
+      },
+      {
+        "id": "repair-story-7",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Bag actions fail to explain transporting oversized drawing."
+      },
+      {
+        "id": "repair-story-8",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Moves train onto table and plays consistently."
+      },
+      {
+        "id": "repair-story-9",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Invented theft concern and unresolved worry about already completed repair."
+      },
+      {
+        "id": "repair-story-10",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Rolling loaf into ball does not address weight or muddy transport."
+      },
+      {
+        "id": "repair-story-11",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Repeats basket move without advancing scene."
+      },
+      {
+        "id": "repair-story-12",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Unmotivated repeated tray placement on dog bed; doorway unresolved."
+      },
+      {
+        "id": "repair-story-13",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Finds spare thread and finishes patch."
+      },
+      {
+        "id": "repair-story-14",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Treats fence as blanket."
+      },
+      {
+        "id": "repair-story-15",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 1,
+        "note": "Cookie provenance ambiguous and promise not addressed."
+      }
+    ]
+  }
+}

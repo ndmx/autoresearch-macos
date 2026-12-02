@@ -1,0 +1,347 @@
+{
+  "evaluation_sha256": "215e8a445102cc699d73309616700ea3e2614a8cfbd99161f8009cc6ac8fe0f2",
+  "reviewer": "Codex; single unblinded review; not human or independent",
+  "rubric": "Frozen protocol: 0 major defect,1 minor defect or incomplete goal advancement,2 clean; full means coherence and premise both2. Ordinary implicit handling and plausible new events allowed; explicit contradictions, duplicated actions and unexplained state changes penalized.",
+  "ratings": {
+    "starting": [
+      {
+        "id": "coverage-story-0",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Recovers music, but falling out when door opens muddles the already stated gust event."
+      },
+      {
+        "id": "coverage-story-1",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 1,
+        "note": "Restates promise without returning the borrowed item or handling delay."
+      },
+      {
+        "id": "coverage-story-2",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Explicit sharing respects the single brush; no duplicate brush is introduced."
+      },
+      {
+        "id": "coverage-story-3",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Repeatedly places the already boxed bracelet into the box without removing it."
+      },
+      {
+        "id": "coverage-story-4",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Turns back but does not resolve blocked passage or advance watering goal."
+      },
+      {
+        "id": "coverage-story-5",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 1,
+        "note": "Switches to cookies without explaining whether four eggs suffice or adapting the recipe."
+      },
+      {
+        "id": "coverage-story-6",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Recovers leaves but changes nest goal to hiding in a pile."
+      },
+      {
+        "id": "coverage-story-7",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Gives brother the correct blue marble."
+      },
+      {
+        "id": "coverage-story-8",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Finds kite in garage, consistent with aunt moving it there."
+      },
+      {
+        "id": "coverage-story-9",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 0,
+        "note": "Invents cake falling and reboxes it without addressing lid clearance."
+      },
+      {
+        "id": "coverage-story-10",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Pours more juice after jug is empty, with no refill."
+      },
+      {
+        "id": "coverage-story-11",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Spring repeatedly put into dish despite already being there; request unresolved."
+      },
+      {
+        "id": "coverage-story-12",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Kitten suddenly on step and falls while boy abandons carrying constraint."
+      },
+      {
+        "id": "coverage-story-13",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Boards absent grandfather after boat leaves without explaining arrival or access."
+      },
+      {
+        "id": "coverage-story-14",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Acknowledges damaged egg but invents detached wheel and replaces it without cause."
+      },
+      {
+        "id": "coverage-story-15",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Unexplained fall and says back in basket though glasses were beside it."
+      },
+      {
+        "id": "coverage-story-16",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Presents ticket, attendant checks and returns it."
+      },
+      {
+        "id": "coverage-story-17",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 0,
+        "note": "Dries wet ribbon then crosses again without solving exposure problem."
+      },
+      {
+        "id": "coverage-story-18",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Retrieves hole punch in another room and makes needed hole."
+      },
+      {
+        "id": "coverage-story-19",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Guest uses towels rather than chair; replaces towels and leaves seating unresolved."
+      },
+      {
+        "id": "coverage-story-20",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 0,
+        "note": "Gives bruised cherries without addressing their condition."
+      },
+      {
+        "id": "coverage-story-21",
+        "grammar": 1,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Repeated handovers without returns, contradictory reactions, and truncated sentence."
+      },
+      {
+        "id": "coverage-story-22",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 0,
+        "note": "Sees star through covered sky without explaining clearing."
+      },
+      {
+        "id": "coverage-story-23",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Cuts required third star and completes card."
+      }
+    ],
+    "repair": [
+      {
+        "id": "coverage-story-0",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Secures loose music in a box before completing door opening; no instrument loss stated."
+      },
+      {
+        "id": "coverage-story-1",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Explicitly returns magnifying glass after lunch; beetle aside does not break promise."
+      },
+      {
+        "id": "coverage-story-2",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Begins sensible turn-taking but duplicates brush and repaints completed poster."
+      },
+      {
+        "id": "coverage-story-3",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Explicitly removes bracelet from boxed drawer location and places it in pocket."
+      },
+      {
+        "id": "coverage-story-4",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Full watering can becomes empty without explanation; obstacle unresolved."
+      },
+      {
+        "id": "coverage-story-5",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Four eggs become zero without an event, despite later acquiring eggs."
+      },
+      {
+        "id": "coverage-story-6",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Recovers scattered leaves and puts them in nest; waiting for dryness is compatible."
+      },
+      {
+        "id": "coverage-story-7",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Correct colors initially, but hands same blue marble over twice without return."
+      },
+      {
+        "id": "coverage-story-8",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Kite inexplicably back on porch, then moved onto wet porch contrary to setup."
+      },
+      {
+        "id": "coverage-story-9",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Icing disappears without explaining removal or how lid clearance is resolved."
+      },
+      {
+        "id": "coverage-story-10",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Invents remaining juice after empty jug and repeats pouring."
+      },
+      {
+        "id": "coverage-story-11",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Visitor moves dish but clockmaker does not address spring protection or requested use."
+      },
+      {
+        "id": "coverage-story-12",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Carried kitten inexplicably on a bed and falls; stair obstacle mishandled."
+      },
+      {
+        "id": "coverage-story-13",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Waits for grandfather and keeps seat empty until he joins them."
+      },
+      {
+        "id": "coverage-story-14",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Separates cracked egg and transports remaining eggs."
+      },
+      {
+        "id": "coverage-story-15",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Glasses knocked off reading glasses is incoherent; original location not preserved."
+      },
+      {
+        "id": "coverage-story-16",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Presents ticket and attendant checks it."
+      },
+      {
+        "id": "coverage-story-17",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Stick could protect ribbon, but unexplained drying and repeated carrying undermine sequence."
+      },
+      {
+        "id": "coverage-story-18",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Finds an alternative tool capable of punching the hole and completes mobile."
+      },
+      {
+        "id": "coverage-story-19",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Moves chair to guest room and guest removes towels, making chair available."
+      },
+      {
+        "id": "coverage-story-20",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 0,
+        "note": "Bags and gives bruised cherries without handling quality or informing neighbor."
+      },
+      {
+        "id": "coverage-story-21",
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Pebble simultaneously handed over and still in pouch; repeated handover."
+      },
+      {
+        "id": "coverage-story-22",
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Explicit sky clearing respects visibility, but telescope shifts indoors without explanation."
+      },
+      {
+        "id": "coverage-story-23",
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Cuts third star and completes decoration."
+      }
+    ]
+  }
+}

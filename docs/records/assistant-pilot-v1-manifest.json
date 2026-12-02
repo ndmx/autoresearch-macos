@@ -1,0 +1,44 @@
+{
+  "name": "assistant-pilot-v1",
+  "repository": "HuggingFaceTB/smol-smoltalk",
+  "revision": "f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc",
+  "source_split": "train",
+  "source_card_license": "apache-2.0",
+  "scanned": 518,
+  "accepted": 512,
+  "rejected": {
+    "over_12000_characters": 5,
+    "no_completed_answer": 1
+  },
+  "split_counts": {
+    "train": 456,
+    "validation": 56
+  },
+  "source_counts": {
+    "smol-magpie-ultra-short": 307,
+    "smol-contraints": 35,
+    "self-oss-instruct": 58,
+    "smollm-rewrite-30k": 21,
+    "openhermes-50k": 56,
+    "smol-summarize-20k": 30,
+    "explore-instruct-rewrite": 3,
+    "smol-summarize-5k": 2
+  },
+  "split_policy": "sha256 of all prompt messages, mod10=0 validation; exact prompt deduplication",
+  "files_sha256": {
+    "SOURCE_README.md": "4de8fe5ebb738a835f780332c35ec5a7dd1e8dae058308e7caa176dca6bbf808",
+    "train.messages.jsonl": "ea40350a616c1c565858d4c338163e20743bd521267a8897dbc2c68651303c71",
+    "validation.messages.jsonl": "5e1198638e7e767a9c7f4442e1cc3fdbef4ddf620037ead3968db83a507c91f3",
+    "audit.jsonl": "b16aecdccf9ff81b471cb68b4ca3eeaf3cd8b1284815b3f58c51cc13f185b3a4"
+  },
+  "builder_sha256": "f7d844b86d4ba8b1c1bce29de3d96a51ab5fd4ef8913756bcd1c235de24e5528",
+  "training_launched": false,
+  "limitations": [
+    "First usable 512 rows within first 2000 scanned; not a representative random sample",
+    "Schema, length and exact prompt checks only; answers not independently fact-checked",
+    "Near-duplicate and semantic overlap not audited",
+    "Character cap is not a tokenizer/context-length guarantee",
+    "Pilot validates a future SFT pipeline; not evidence of a useful assistant",
+    "Use a compatible chat trainer and pretrained model; not the specialist runner"
+  ]
+}

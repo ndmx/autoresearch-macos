@@ -1,0 +1,16 @@
+{
+  "status": "completed_reviewed",
+  "pid": 36431,
+  "started_unix": 1790478362.4339368,
+  "completed_phases": [
+    "training",
+    "evaluation",
+    "scoring",
+    "story_review"
+  ],
+  "phase": "review",
+  "seconds": 2488.547486305237,
+  "review_status": "completed",
+  "relative_gates_pass": false,
+  "closeout_record": "small-prose-coverage-closeout.json"
+}

@@ -1,0 +1,36 @@
+{
+  "greedy_no_think": {
+    "correct": 1,
+    "total": 8,
+    "valid_json_choice": 5,
+    "median_tokens": 7.0,
+    "median_seconds": 0.407421333482489,
+    "length_stops": 0
+  },
+  "sampled_no_think": {
+    "correct": 1,
+    "total": 8,
+    "valid_json_choice": 5,
+    "median_tokens": 7.0,
+    "median_seconds": 0.40470697899581864,
+    "length_stops": 0
+  },
+  "sampled_think": {
+    "correct": 8,
+    "total": 8,
+    "valid_json_choice": 8,
+    "median_tokens": 594.5,
+    "median_seconds": 5.3294423334882595,
+    "length_stops": 0
+  },
+  "reproduced": 8,
+  "template_checks": 16,
+  "seconds": 46.81937816692516,
+  "peak_memory": {
+    "active_gib": 1.5981482192873955,
+    "rss_gib": 1.3200836181640625,
+    "swap_growth_mib": 0.0
+  },
+  "run": "tracker-diagnostic-20260928T180812Z",
+  "sha256": "70f44ba07e47da593dc9d0d90ac43e44e2f8caf9c6dff38bfde8d137822ed435"
+}

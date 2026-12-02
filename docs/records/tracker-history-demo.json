@@ -1,0 +1,77 @@
+{
+  "task": "runs/tracker-acceptance-20260929T025942Z/2301-20-task.json",
+  "journal": "runs/tracker-acceptance-20260929T025942Z/2301-20-full-journal.json",
+  "journal_sha256": "dcd64fa1fc4a0d922ec40ee01a0ff541ac992975261a4dc890d35a5f93505e19",
+  "queries": [
+    {
+      "kind": "location",
+      "entity": "amber bead",
+      "at_step": 0
+    },
+    {
+      "kind": "location",
+      "entity": "amber bead",
+      "at_step": 4
+    },
+    {
+      "kind": "holder",
+      "entity": "amber bead",
+      "before_step": 10
+    }
+  ],
+  "answers": [
+    {
+      "kind": "location",
+      "entity": "amber bead",
+      "value": "unknown",
+      "status": "unknown",
+      "evidence": [],
+      "source": "validated_journal_replay",
+      "at_step": 0,
+      "committed_steps": 20,
+      "full_story_complete": true
+    },
+    {
+      "kind": "location",
+      "entity": "amber bead",
+      "value": "rear den",
+      "status": "known",
+      "evidence": [
+        {
+          "step": 4,
+          "sentence": "The amber bead is in the rear den."
+        }
+      ],
+      "source": "validated_journal_replay",
+      "at_step": 4,
+      "committed_steps": 20,
+      "full_story_complete": true
+    },
+    {
+      "kind": "holder",
+      "entity": "amber bead",
+      "value": "Belan",
+      "status": "held",
+      "evidence": [
+        {
+          "step": 2,
+          "sentence": "Belan moves to the rear den."
+        },
+        {
+          "step": 4,
+          "sentence": "The amber bead is in the rear den."
+        },
+        {
+          "step": 7,
+          "sentence": "Belan picks up the amber bead."
+        }
+      ],
+      "source": "validated_journal_replay",
+      "at_step": 9,
+      "committed_steps": 20,
+      "full_story_complete": true
+    }
+  ],
+  "journal_unchanged": true,
+  "model_loaded": false
+}

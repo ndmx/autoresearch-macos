@@ -1,0 +1,9 @@
+{
+  "status": "passed_bounded_pilot",
+  "scope": "Verified state and plan to short continuation; not autonomous tracking",
+  "base": "data/smollm2-reference-v1",
+  "adapter": "runs/smollm2-lora-seed42-pilot-20260927T181305Z-87af02/adapter",
+  "adapter_sha256": "9f47ebdf8e858b693a01551c2eb5fcd00895c3511cadbcaa73f27627e0d977ea",
+  "decision_sha256": "cbf4d397b321373952f2b858dead831803ff6e51a1155a151d88105a1acb21d4",
+  "default_changed": false
+}

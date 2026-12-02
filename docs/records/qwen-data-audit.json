@@ -1,0 +1,18 @@
+{
+  "verified": 2424,
+  "families": {
+    "planning": 808,
+    "tracking": 808,
+    "arithmetic": 808
+  },
+  "methods": {
+    "arithmetic": "Independent fully parenthesized expression evaluation",
+    "tracking": "Reverse scan for last event about queried object",
+    "planning": "Exhaustive simple-path enumeration for minimum edge count"
+  },
+  "confirmation": "Not read for this audit; reserved",
+  "limitations": [
+    "Tracking is explicit relocation, not carried-object or nested-container inference.",
+    "Training route text states a verified shortest route; it does not demonstrate a learned BFS algorithm."
+  ]
+}

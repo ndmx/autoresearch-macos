@@ -1,0 +1,20 @@
+{
+  "run": "project-memory-continuation-20260930T132118138738Z",
+  "status": "failed",
+  "new_outputs": 0,
+  "inherited_outputs": 3,
+  "unfinished_outputs": 45,
+  "seconds": 4.508531749946997,
+  "inflight": {
+    "id": "Cedar-02",
+    "arm": "raw"
+  },
+  "swap_limit_mib": 512,
+  "memory_peaks": {
+    "active_gib": 1.9905459620058537,
+    "live_plus_cache_gib": 1.0557881016284227,
+    "rss_gib": 1.120452880859375,
+    "swap_growth_mib": 1703.6899999999996
+  },
+  "note": "User-authorized restart stopped at system-wide swap guard; no automatic further attempt."
+}

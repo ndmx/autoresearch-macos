@@ -1,0 +1,18 @@
+{
+  "docs/records/smollm2-lora-mix-data.json": "2f53fdb4a1d4744b038880ab26fa52cd3469279792fbac78f2e7a0cc8b88fbef",
+  "docs/records/smollm2-lora-seed43-retention-review.json": "b28b4a2286626fb4a9a3f1304700bff699135a51b9c182c2f27cf0c7b65de3ae",
+  "docs/records/smollm2-lora-seed43-decision.json": "438c9663a0c4ee5cf7a6da278a8e7f4a89fc8d4ff4ca371e08e00eea15ff0d63",
+  "docs/records/smollm2-lora-reload.json": "1464c0706c140931940aedcfa923402faef04c6bc1a15d6f8a41b78561e36603",
+  "docs/records/smollm2-lora-outputs.json": "d1b6c5ffb6b0ff05ba47912c2bbaafa78fc417396de632856ae6179226eef76d",
+  "docs/records/smollm2-lora-retention-review.json": "e13b2703a4bc56ad5592fd719f9a2da03d32f194899afd805b5c6e898aad9cdc",
+  "docs/records/smollm2-lora-data.json": "4bc6192bd47e8944a08aed17080ef27bb6ad67e0774a8d15f9ef5ff39c947613",
+  "docs/records/smollm2-lora-scoring-freeze.json": "8808ee920692b7037901e5f14b39e1669cc233b04e5d354b4edd30977fb8a1d3",
+  "docs/records/smollm2-lora-seed43-reload.json": "6f5266b210fac112ebaef2a235a1ebcc16b35af948d445603d82f65f9100cf5f",
+  "docs/records/smollm2-lora-decision.json": "d26ee5eea543abd8f772d7ec9cb005a639a92292758359ee69e17a9eed06d6ce",
+  "docs/records/smollm2-lora-seed43-outputs.json": "599f6db672ea13b2e96742d64500a77010e0fb19a399cf669746e77f3cdcb855",
+  "docs/records/smollm2-lora-seed43-prior-hashes.json": "7013fbf0ac1f355f3f19080a9453d2ac7ec52b2b8d22cc0b648fc9ef1655ec7c",
+  "docs/records/smollm2-lora-pilot.json": "3bd7ecb23a33d28ff02199cc869cf7156c0918c38c7371091f10d9dc531304e3",
+  "docs/records/smollm2-lora-seed43-pilot.json": "133d30dc02bd6e6a7d4f39feb7a2d80f04818461da53b71476fb88d8ef26143d",
+  "docs/records/smollm2-lora-smoke.json": "ddd5cf70793d24fe283317e7fceef3fdfd4efba56ec5da0eb7fd18e3be012a38",
+  "scripts/report_smollm2_lora.py": "4e88ab1f4a42ff2e82f5b80a89116c093f3f1ce0bd015950314b5260f9bb624c"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "name": "mini-world-contrasts-depth4",
+  "seed": 42,
+  "data": "data/mini-world-contrasts-v1",
+  "tokenizer": "data/reconstructed-v1/cache/tokenizer",
+  "tokenizer_sha256": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5",
+  "model": {
+    "sequence_len": 512,
+    "vocab_size": 8192,
+    "n_layer": 4,
+    "n_head": 2,
+    "n_kv_head": 2,
+    "n_embd": 128,
+    "window_pattern": "L"
+  },
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "max_new_tokens": 8,
+  "training_seconds": 300,
+  "max_steps": 2000,
+  "smoke_seconds": 60,
+  "smoke_steps": 200,
+  "smoke_examples_per_answer": 2,
+  "smoke_accuracy": 0.875,
+  "smoke_loss_ratio": 0.5,
+  "success": {
+    "familiar": 0.8,
+    "reserved_pair": 0.8,
+    "long": 0.8,
+    "unknown": 0.9
+  }
+}

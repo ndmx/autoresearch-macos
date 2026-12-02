@@ -1,0 +1,176 @@
+{
+  "source_sha256": "8836d14e864242e0d5c8c0671594f72f8a0b4291cc5b87ca8aa6468b70976a5b",
+  "reviewer": "Single unblinded Codex final-answer review; all failures inspected",
+  "correct": 15,
+  "total": 24,
+  "rows": [
+    {
+      "id": "concise-development-arithmetic-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0002",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "O,Q,N,R is valid but three roads instead of shortest O,N,R (two)."
+    },
+    {
+      "id": "concise-development-planning-0007",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "N,Q,L,K,O uses nonexistent Q->L."
+    },
+    {
+      "id": "concise-development-arithmetic-0005",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "3213*14 should be44982, not45002; final359856, not360016."
+    },
+    {
+      "id": "concise-development-arithmetic-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0001",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "P,K,M,Q,L,N,O takes six roads; direct Q->N gives five."
+    },
+    {
+      "id": "concise-development-arithmetic-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-arithmetic-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-arithmetic-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0005",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "R,O,N,K uses nonexistent N->K."
+    },
+    {
+      "id": "concise-development-tracking-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-arithmetic-0001",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "58*12 should be696, not700; final676, not680."
+    },
+    {
+      "id": "concise-development-tracking-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0006",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Route stops at O instead of destination N."
+    },
+    {
+      "id": "concise-development-tracking-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0003",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Q,M,N,L,R,K,P uses nonexistent N->L."
+    },
+    {
+      "id": "concise-development-tracking-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-arithmetic-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-tracking-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches checked oracle; trace not certified."
+    },
+    {
+      "id": "concise-development-planning-0004",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Q,K,P,M,L takes four roads; Q,N,L takes two."
+    }
+  ]
+}

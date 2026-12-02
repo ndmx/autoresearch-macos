@@ -1,0 +1,7 @@
+{
+  "tokenizer.json": true,
+  "tokenizer_config.json": true,
+  "special_tokens_map.json": true,
+  "merges.txt": true,
+  "vocab.json": true
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "cases": 208,
+  "generations": 232,
+  "replayed_calls": 24,
+  "dataset_files": 61,
+  "parent_unchanged": true,
+  "training_base_unchanged": true,
+  "training_adapter_changed": true
+}

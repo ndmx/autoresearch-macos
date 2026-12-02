@@ -1,0 +1,30 @@
+{
+  "old": {
+    "max_tokens": 134,
+    "mean_tokens": 106.9375,
+    "seeds": {
+      "42": {
+        "input_tokens_presented": 17050,
+        "target_tokens_presented": 433
+      },
+      "43": {
+        "input_tokens_presented": 17087,
+        "target_tokens_presented": 430
+      }
+    }
+  },
+  "revised": {
+    "max_tokens": 137,
+    "mean_tokens": 112.8359375,
+    "seeds": {
+      "42": {
+        "input_tokens_presented": 18031,
+        "target_tokens_presented": 427
+      },
+      "43": {
+        "input_tokens_presented": 18092,
+        "target_tokens_presented": 427
+      }
+    }
+  }
+}

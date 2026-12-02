@@ -1,0 +1,557 @@
+{
+  "runs": [
+    {
+      "parent": "entity-tracker-20260925T125828Z-7c657a",
+      "seed": 42,
+      "checkpoint_sha256_before": "49aafeb0fd33e1a80aabb63a5e983bc24b08d2da3c40d7e84774169290931b0b",
+      "checkpoint_sha256_after": "49aafeb0fd33e1a80aabb63a5e983bc24b08d2da3c40d7e84774169290931b0b",
+      "model_tensors_unchanged": true,
+      "optimizer_updates": 0,
+      "scores": {
+        "groups": {
+          "overall": {
+            "stories": 432,
+            "events": 19440,
+            "final_correct": 432,
+            "states_correct": 19440,
+            "answers_correct": 19440,
+            "all_states_and_answers_correct": 432
+          },
+          "length_10": {
+            "stories": 144,
+            "events": 1440,
+            "final_correct": 144,
+            "states_correct": 1440,
+            "answers_correct": 1440,
+            "all_states_and_answers_correct": 144
+          },
+          "early_pickup": {
+            "stories": 144,
+            "events": 6480,
+            "final_correct": 144,
+            "states_correct": 6480,
+            "answers_correct": 6480,
+            "all_states_and_answers_correct": 144
+          },
+          "original": {
+            "stories": 216,
+            "events": 9720,
+            "final_correct": 216,
+            "states_correct": 9720,
+            "answers_correct": 9720,
+            "all_states_and_answers_correct": 216
+          },
+          "10:early_pickup:original": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "renamed": {
+            "stories": 216,
+            "events": 9720,
+            "final_correct": 216,
+            "states_correct": 9720,
+            "answers_correct": 9720,
+            "all_states_and_answers_correct": 216
+          },
+          "10:early_pickup:renamed": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "late_pickup": {
+            "stories": 144,
+            "events": 6480,
+            "final_correct": 144,
+            "states_correct": 6480,
+            "answers_correct": 6480,
+            "all_states_and_answers_correct": 144
+          },
+          "10:late_pickup:original": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "10:late_pickup:renamed": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "late_placement": {
+            "stories": 144,
+            "events": 6480,
+            "final_correct": 144,
+            "states_correct": 6480,
+            "answers_correct": 6480,
+            "all_states_and_answers_correct": 144
+          },
+          "10:late_placement:original": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "10:late_placement:renamed": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "length_25": {
+            "stories": 144,
+            "events": 3600,
+            "final_correct": 144,
+            "states_correct": 3600,
+            "answers_correct": 3600,
+            "all_states_and_answers_correct": 144
+          },
+          "25:early_pickup:original": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "25:early_pickup:renamed": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "25:late_pickup:original": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "25:late_pickup:renamed": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "25:late_placement:original": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "25:late_placement:renamed": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "length_100": {
+            "stories": 144,
+            "events": 14400,
+            "final_correct": 144,
+            "states_correct": 14400,
+            "answers_correct": 14400,
+            "all_states_and_answers_correct": 144
+          },
+          "100:early_pickup:original": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          },
+          "100:early_pickup:renamed": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          },
+          "100:late_pickup:original": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          },
+          "100:late_pickup:renamed": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          },
+          "100:late_placement:original": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          },
+          "100:late_placement:renamed": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          }
+        },
+        "pairs": {
+          "count": 216,
+          "both_correct": 216
+        },
+        "errors": []
+      },
+      "renaming": {
+        "trajectory_pairs": 216,
+        "event_pairs": 9720,
+        "mismatches": [],
+        "passed": true
+      },
+      "gates": {
+        "10:early_pickup:original": true,
+        "10:early_pickup:renamed": true,
+        "10:late_pickup:original": true,
+        "10:late_pickup:renamed": true,
+        "10:late_placement:original": true,
+        "10:late_placement:renamed": true,
+        "25:early_pickup:original": true,
+        "25:early_pickup:renamed": true,
+        "25:late_pickup:original": true,
+        "25:late_pickup:renamed": true,
+        "25:late_placement:original": true,
+        "25:late_placement:renamed": true,
+        "100:early_pickup:original": true,
+        "100:early_pickup:renamed": true,
+        "100:late_pickup:original": true,
+        "100:late_pickup:renamed": true,
+        "100:late_placement:original": true,
+        "100:late_placement:renamed": true,
+        "pairs": true,
+        "renaming": true
+      },
+      "passed": true
+    },
+    {
+      "parent": "entity-tracker-20260925T125903Z-85331d",
+      "seed": 43,
+      "checkpoint_sha256_before": "b92c902ca521150a53bfadc54c31b4a1e95ca524d716005733bf35ad8c24191e",
+      "checkpoint_sha256_after": "b92c902ca521150a53bfadc54c31b4a1e95ca524d716005733bf35ad8c24191e",
+      "model_tensors_unchanged": true,
+      "optimizer_updates": 0,
+      "scores": {
+        "groups": {
+          "overall": {
+            "stories": 432,
+            "events": 19440,
+            "final_correct": 432,
+            "states_correct": 19440,
+            "answers_correct": 19440,
+            "all_states_and_answers_correct": 432
+          },
+          "length_10": {
+            "stories": 144,
+            "events": 1440,
+            "final_correct": 144,
+            "states_correct": 1440,
+            "answers_correct": 1440,
+            "all_states_and_answers_correct": 144
+          },
+          "early_pickup": {
+            "stories": 144,
+            "events": 6480,
+            "final_correct": 144,
+            "states_correct": 6480,
+            "answers_correct": 6480,
+            "all_states_and_answers_correct": 144
+          },
+          "original": {
+            "stories": 216,
+            "events": 9720,
+            "final_correct": 216,
+            "states_correct": 9720,
+            "answers_correct": 9720,
+            "all_states_and_answers_correct": 216
+          },
+          "10:early_pickup:original": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "renamed": {
+            "stories": 216,
+            "events": 9720,
+            "final_correct": 216,
+            "states_correct": 9720,
+            "answers_correct": 9720,
+            "all_states_and_answers_correct": 216
+          },
+          "10:early_pickup:renamed": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "late_pickup": {
+            "stories": 144,
+            "events": 6480,
+            "final_correct": 144,
+            "states_correct": 6480,
+            "answers_correct": 6480,
+            "all_states_and_answers_correct": 144
+          },
+          "10:late_pickup:original": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "10:late_pickup:renamed": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "late_placement": {
+            "stories": 144,
+            "events": 6480,
+            "final_correct": 144,
+            "states_correct": 6480,
+            "answers_correct": 6480,
+            "all_states_and_answers_correct": 144
+          },
+          "10:late_placement:original": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "10:late_placement:renamed": {
+            "stories": 24,
+            "events": 240,
+            "final_correct": 24,
+            "states_correct": 240,
+            "answers_correct": 240,
+            "all_states_and_answers_correct": 24
+          },
+          "length_25": {
+            "stories": 144,
+            "events": 3600,
+            "final_correct": 144,
+            "states_correct": 3600,
+            "answers_correct": 3600,
+            "all_states_and_answers_correct": 144
+          },
+          "25:early_pickup:original": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "25:early_pickup:renamed": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "25:late_pickup:original": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "25:late_pickup:renamed": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "25:late_placement:original": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "25:late_placement:renamed": {
+            "stories": 24,
+            "events": 600,
+            "final_correct": 24,
+            "states_correct": 600,
+            "answers_correct": 600,
+            "all_states_and_answers_correct": 24
+          },
+          "length_100": {
+            "stories": 144,
+            "events": 14400,
+            "final_correct": 144,
+            "states_correct": 14400,
+            "answers_correct": 14400,
+            "all_states_and_answers_correct": 144
+          },
+          "100:early_pickup:original": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          },
+          "100:early_pickup:renamed": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          },
+          "100:late_pickup:original": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          },
+          "100:late_pickup:renamed": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          },
+          "100:late_placement:original": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          },
+          "100:late_placement:renamed": {
+            "stories": 24,
+            "events": 2400,
+            "final_correct": 24,
+            "states_correct": 2400,
+            "answers_correct": 2400,
+            "all_states_and_answers_correct": 24
+          }
+        },
+        "pairs": {
+          "count": 216,
+          "both_correct": 216
+        },
+        "errors": []
+      },
+      "renaming": {
+        "trajectory_pairs": 216,
+        "event_pairs": 9720,
+        "mismatches": [],
+        "passed": true
+      },
+      "gates": {
+        "10:early_pickup:original": true,
+        "10:early_pickup:renamed": true,
+        "10:late_pickup:original": true,
+        "10:late_pickup:renamed": true,
+        "10:late_placement:original": true,
+        "10:late_placement:renamed": true,
+        "25:early_pickup:original": true,
+        "25:early_pickup:renamed": true,
+        "25:late_pickup:original": true,
+        "25:late_pickup:renamed": true,
+        "25:late_placement:original": true,
+        "25:late_placement:renamed": true,
+        "100:early_pickup:original": true,
+        "100:early_pickup:renamed": true,
+        "100:late_pickup:original": true,
+        "100:late_pickup:renamed": true,
+        "100:late_placement:original": true,
+        "100:late_placement:renamed": true,
+        "pairs": true,
+        "renaming": true
+      },
+      "passed": true
+    }
+  ],
+  "both_pass": true,
+  "coverage": {
+    "events": 19440,
+    "seen_full_inputs": 5060,
+    "seen_entity_inputs": 48384,
+    "entity_inputs": 58320,
+    "unique_full_inputs": 47,
+    "unseen_unique_full_inputs": 39,
+    "unique_entity_inputs": 19,
+    "unseen_unique_entity_inputs": 4,
+    "no_state_change_events": 5912,
+    "stories": 432,
+    "story_overlap_with_original_train_dev": 0,
+    "dataset_seed": 20260925
+  },
+  "final_test_read": false,
+  "training_updates": 0,
+  "run": "entity-stress-20260925T131134Z-d53b82",
+  "verification": {
+    "tests_passed": 97,
+    "all_snapshot_hashes": true,
+    "dataset_reproduced": true,
+    "simulator_labels_replayed": true,
+    "all_scores_and_renaming_recomputed": true,
+    "coverage_recomputed": true,
+    "parent_checkpoints_unchanged": true,
+    "model_code_unchanged": true,
+    "original_train_dev_story_overlap": 0
+  }
+}

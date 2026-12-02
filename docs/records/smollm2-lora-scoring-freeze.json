@@ -1,0 +1,5 @@
+{
+  "scripts/report_smollm2_lora.py": "4e88ab1f4a42ff2e82f5b80a89116c093f3f1ce0bd015950314b5260f9bb624c",
+  "tests/test_smollm2_lora_scoring.py": "82735acdfbada0e050e329a20570f5d305dd4fd553c042765c62e876baaa6c0e",
+  "docs/records/smollm2-lora-data.json": "4bc6192bd47e8944a08aed17080ef27bb6ad67e0774a8d15f9ef5ff39c947613"
+}

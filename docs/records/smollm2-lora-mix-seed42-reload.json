@@ -1,0 +1,13 @@
+{
+  "run": "smollm2-lora-mix-seed42-pilot-20260926T011538Z-54cbf7",
+  "adapter_sha256": "9eef6ac8b7e8b0e2f492c1261ec59c0d0e5284e1d1ea149824131be8e8caa1b2",
+  "source_sha256": "c7354beb61f90702e18c040777b06cf2ce599fa7f9ae0743c8ced6530eacf08a",
+  "token_ids": [
+    14838,
+    7554,
+    2
+  ],
+  "completion": "kitchen",
+  "reproduced": true,
+  "scope": "one held-out answer after fresh disk reload"
+}

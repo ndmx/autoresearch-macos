@@ -1,0 +1,105 @@
+{
+  "status": "completed",
+  "weights_changed": false,
+  "records": {
+    "scale": {
+      "status": "completed",
+      "run": "tracker-scale-20260929T024546Z",
+      "sha256": "481df63eb7a872fb7c67e9d63555cc2cc915679be32713ab9ceb74f403fff70c",
+      "correct": 12,
+      "total": 12
+    },
+    "acceptance": {
+      "status": "failed",
+      "run": "tracker-acceptance-20260929T025942Z",
+      "sha256": "bfa447dfeeb501f0237fdb5ef4e504a150ea7f80f03400c99b04834ac08b53bd",
+      "fresh_correct": 1,
+      "resume_correct": 0,
+      "retention_correct": 0
+    },
+    "completion": {
+      "status": "completed",
+      "run": "tracker-acceptance-completion-20260929T030210Z",
+      "sha256": "f09d3cb79baa84f5f31a3842ace125ffacf4d78553b219ad9e283c2da8cd1eb3"
+    }
+  },
+  "scale": {
+    "correct": 12,
+    "executions": 12,
+    "distinct_stories": 6,
+    "events": 680,
+    "max_events": 100,
+    "max_people": 6,
+    "max_objects": 8,
+    "rooms": 5
+  },
+  "fresh": [
+    {
+      "id": "2300-20",
+      "status": "invalid_event",
+      "processed": 6,
+      "correct": false,
+      "rejected": "{\"action\": \"move\", \"subject\": \"Belan\", \"target\": \"den\"}"
+    },
+    {
+      "id": "2301-20",
+      "status": "completed",
+      "processed": 20,
+      "correct": true,
+      "rejected": null
+    },
+    {
+      "id": "2302-20",
+      "status": "invalid_event",
+      "processed": 1,
+      "correct": false,
+      "rejected": "{\"action\": \"move\", \"subject\": \"Belan\", \"target\": \"den\"}"
+    },
+    {
+      "id": "2303-20",
+      "status": "invalid_event",
+      "processed": 1,
+      "correct": false,
+      "rejected": "{\"action\": \"move\", \"subject\": \"Belan\", \"target\": \"den\"}"
+    }
+  ],
+  "resume": [
+    {
+      "id": "2300-20",
+      "equivalent": true,
+      "completed": false,
+      "reused_events": 5,
+      "new_calls": 2,
+      "complete_replay_without_model": false
+    },
+    {
+      "id": "2301-20",
+      "equivalent": true,
+      "completed": true,
+      "reused_events": 5,
+      "new_calls": 15,
+      "complete_replay_without_model": true
+    }
+  ],
+  "retention": {
+    "correct": 64,
+    "total": 64
+  },
+  "raw_generations_verified": 802,
+  "tests": 86,
+  "resources": {
+    "active_gib": 1.2249285243451595,
+    "live_plus_cache_gib": 0.9466992449015379,
+    "rss_gib": 1.3207550048828125,
+    "swap_growth_mib": 0.0
+  },
+  "gates": {
+    "scale": true,
+    "fresh_stories": false,
+    "retention": true,
+    "resume_equivalence": true,
+    "resume_full_completion": false
+  },
+  "decision": "Do not promote expanded extraction reliability; retain prior narrow candidate and rejection-only safeguards.",
+  "limitation": "Three fresh stories fail on the same full entity-copy error: front den becomes den. No failed event was applied. Acceptance harness stopped after correctly refused failed-journal replay; only unexecuted checks were subsequently completed."
+}

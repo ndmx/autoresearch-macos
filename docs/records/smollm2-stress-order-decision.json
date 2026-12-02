@@ -1,0 +1,201 @@
+{
+  "stage": "order",
+  "run": "smollm2-stress-order-20260926T022153Z",
+  "seeds": {
+    "42": {
+      "primary": {
+        "baseline": {
+          "correct": 14,
+          "total": 16,
+          "exact": 14,
+          "format_valid": 16,
+          "objects_correct": 6,
+          "objects_total": 8,
+          "worlds_correct": 6,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 6,
+              "total": 8
+            },
+            "holder": {
+              "correct": 8,
+              "total": 8
+            }
+          }
+        },
+        "reordered": {
+          "correct": 14,
+          "total": 16,
+          "exact": 14,
+          "format_valid": 16,
+          "objects_correct": 6,
+          "objects_total": 8,
+          "worlds_correct": 6,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 8,
+              "total": 8
+            },
+            "holder": {
+              "correct": 6,
+              "total": 8
+            }
+          }
+        }
+      },
+      "all_objects": {
+        "baseline": {
+          "correct": 14,
+          "total": 16,
+          "exact": 14,
+          "format_valid": 16,
+          "objects_correct": 6,
+          "objects_total": 8,
+          "worlds_correct": 6,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 6,
+              "total": 8
+            },
+            "holder": {
+              "correct": 8,
+              "total": 8
+            }
+          }
+        },
+        "reordered": {
+          "correct": 14,
+          "total": 16,
+          "exact": 14,
+          "format_valid": 16,
+          "objects_correct": 6,
+          "objects_total": 8,
+          "worlds_correct": 6,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 8,
+              "total": 8
+            },
+            "holder": {
+              "correct": 6,
+              "total": 8
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "reordered": {
+          "correct_to_wrong": 2,
+          "wrong_to_correct": 2,
+          "candidate_changes": 4,
+          "questions": 16,
+          "accuracy_delta": 0,
+          "fragility_flag": false
+        }
+      }
+    },
+    "43": {
+      "primary": {
+        "baseline": {
+          "correct": 16,
+          "total": 16,
+          "exact": 16,
+          "format_valid": 16,
+          "objects_correct": 8,
+          "objects_total": 8,
+          "worlds_correct": 8,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 8,
+              "total": 8
+            },
+            "holder": {
+              "correct": 8,
+              "total": 8
+            }
+          }
+        },
+        "reordered": {
+          "correct": 15,
+          "total": 16,
+          "exact": 15,
+          "format_valid": 16,
+          "objects_correct": 7,
+          "objects_total": 8,
+          "worlds_correct": 7,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 7,
+              "total": 8
+            },
+            "holder": {
+              "correct": 8,
+              "total": 8
+            }
+          }
+        }
+      },
+      "all_objects": {
+        "baseline": {
+          "correct": 16,
+          "total": 16,
+          "exact": 16,
+          "format_valid": 16,
+          "objects_correct": 8,
+          "objects_total": 8,
+          "worlds_correct": 8,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 8,
+              "total": 8
+            },
+            "holder": {
+              "correct": 8,
+              "total": 8
+            }
+          }
+        },
+        "reordered": {
+          "correct": 15,
+          "total": 16,
+          "exact": 15,
+          "format_valid": 16,
+          "objects_correct": 7,
+          "objects_total": 8,
+          "worlds_correct": 7,
+          "worlds_total": 8,
+          "by_task": {
+            "location": {
+              "correct": 7,
+              "total": 8
+            },
+            "holder": {
+              "correct": 8,
+              "total": 8
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "reordered": {
+          "correct_to_wrong": 1,
+          "wrong_to_correct": 0,
+          "candidate_changes": 1,
+          "questions": 16,
+          "accuracy_delta": -1,
+          "fragility_flag": false
+        }
+      }
+    }
+  },
+  "raw_sha256": "3a7d2fa8c4f7725845abd25cac36182481cbf10917fd05eb2bca3e8045d0e4ff",
+  "report_sha256": "4bc9cf3b1338544fb2f7c759f93abe75fbb2a54892e3e219e3d5628fb176d185",
+  "scorer_sha256": "4e88ab1f4a42ff2e82f5b80a89116c093f3f1ce0bd015950314b5260f9bb624c"
+}

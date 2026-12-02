@@ -1,0 +1,138 @@
+{
+  "run": "answer-focus-20260925T163114Z-bc593a",
+  "decision": "Reject answer-focused training as an overall upgrade under the predeclared gates. Retain its repeatable tracking gain as a scoped research result; original curated parents remain comparison baselines. No further runs queued.",
+  "gates": {
+    "42": {
+      "parent_scores": {
+        "arithmetic_exposed": {
+          "correct": 13,
+          "total": 60,
+          "accuracy": 0.21666666666666667
+        },
+        "arithmetic_primary": {
+          "correct": 5,
+          "total": 38,
+          "accuracy": 0.13157894736842105
+        },
+        "tracking_familiar": {
+          "correct": 35,
+          "total": 48,
+          "accuracy": 0.7291666666666666
+        },
+        "tracking_all": {
+          "correct": 163,
+          "total": 240,
+          "accuracy": 0.6791666666666667
+        },
+        "tracking_wording": {
+          "correct": 30,
+          "total": 48,
+          "accuracy": 0.625
+        },
+        "tracking_order": {
+          "correct": 34,
+          "total": 48,
+          "accuracy": 0.7083333333333334
+        },
+        "tracking_both": {
+          "correct": 32,
+          "total": 48,
+          "accuracy": 0.6666666666666666
+        },
+        "tracking_long": {
+          "correct": 32,
+          "total": 48,
+          "accuracy": 0.6666666666666666
+        },
+        "tracking_pairs": {
+          "correct": 45,
+          "total": 120
+        }
+      },
+      "parent_story_nll": 2.6189448833465576,
+      "arithmetic_gate": false,
+      "tracking_gate": true,
+      "story_gate": false,
+      "story_nll_change_vs_parent": 0.07570201820704181,
+      "story_nll_change_vs_full": -0.005048388193101161,
+      "prefer_focus": false,
+      "reliable": false
+    },
+    "43": {
+      "parent_scores": {
+        "arithmetic_exposed": {
+          "correct": 6,
+          "total": 60,
+          "accuracy": 0.1
+        },
+        "arithmetic_primary": {
+          "correct": 10,
+          "total": 38,
+          "accuracy": 0.2631578947368421
+        },
+        "tracking_familiar": {
+          "correct": 45,
+          "total": 48,
+          "accuracy": 0.9375
+        },
+        "tracking_all": {
+          "correct": 221,
+          "total": 240,
+          "accuracy": 0.9208333333333333
+        },
+        "tracking_wording": {
+          "correct": 43,
+          "total": 48,
+          "accuracy": 0.8958333333333334
+        },
+        "tracking_order": {
+          "correct": 46,
+          "total": 48,
+          "accuracy": 0.9583333333333334
+        },
+        "tracking_both": {
+          "correct": 44,
+          "total": 48,
+          "accuracy": 0.9166666666666666
+        },
+        "tracking_long": {
+          "correct": 43,
+          "total": 48,
+          "accuracy": 0.8958333333333334
+        },
+        "tracking_pairs": {
+          "correct": 101,
+          "total": 120
+        }
+      },
+      "parent_story_nll": 2.643893241882324,
+      "arithmetic_gate": false,
+      "tracking_gate": true,
+      "story_gate": false,
+      "story_nll_change_vs_parent": 0.07178990777770133,
+      "story_nll_change_vs_full": -0.0040791816875588305,
+      "prefer_focus": false,
+      "reliable": false
+    }
+  },
+  "story_rubric_means_out_of_six": {
+    "full-42": 2.0,
+    "focus-42": 2.25,
+    "full-43": 3.0,
+    "focus-43": 2.5
+  },
+  "next_task": "Before choosing new training, measure frozen training-set arithmetic answers alongside the existing38 primary cases for parents/full/focus, stratified by operation and operand coverage. Distinguish training-fit failure from transfer failure; do not select a new winner from repeated development-set inspection.",
+  "limits": [
+    "Primary arithmetic38 examples only; repeated development sets, not fresh final tests.",
+    "Focus changes masking and per-domain normalization together, using fewer directly supervised positions with the same input tokens.",
+    "No focused model reaches95% tracking or arithmetic; no reliable or general model claim.",
+    "Four subjective story prompts per model do not establish storytelling quality.",
+    "Fresh identical optimizer states for the two branches; this is warm-start fine-tuning, not exact optimizer continuation."
+  ],
+  "records_sha256": {
+    "answer-focus-result.json": "4d1a41c612519e928280e9f3a66ce08d2b21c794f1d680808022faa463483db1",
+    "answer-focus-story-review.json": "d2123269bf10a4c4b8799f524aace2643de13a1212aa7d7bf79ad6c7c5d0d1e0",
+    "answer-focus-story-key.json": "44b7593ede0d98c37f8feb7df17e2c5c2961ea190f514daf77338b3679b7d934",
+    "answer-focus-blind-stories.json": "c5d079022df509a0ad7720091f1943a1bd40249c6d1dedac8fbbe06c41994df4"
+  }
+}

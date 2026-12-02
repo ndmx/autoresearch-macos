@@ -1,0 +1,4463 @@
+{
+  "run": "smollm2-tracking-20260926T002646Z-9476f7",
+  "status": "completed",
+  "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "inputs": {
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/config.json": "994f50b16abb4ae00880baefe03c10260b5bd608d2bf586f7056ca05a534feea",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/README.md": "b00c0570dbc43674a0028d088fc72f40d83eea90f47cd987706ca2f95ed114c0",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/eval_results.json": "fb82804b504f34c680f766dcb2b22da23cc7f93cd37f23186900559c8ee33109",
+    "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1/model.safetensors": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8"
+  },
+  "source_sha256": "8edd8effff1b34deb6cf0a1ab04aa3aac3adf3ba6dbf3e301756ea1b0d0b118c",
+  "protocol_sha256": "277ddabfe27a7575134f62b8c478c29eab3e2d4a8e414fa8a465e475f062577c",
+  "baseline_sha256": "093dd85447787950af343e4bd1458f2da345172d2c9888f5bdc87842c4fadd64",
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "accelerate": "1.4.0",
+    "tokenizers": "0.21.4",
+    "safetensors": "0.8.0"
+  },
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.10.20 (main, Jun 23 2026, 15:45:03) [Clang 22.1.3 ]",
+  "device": "mps",
+  "dtype": "float16",
+  "system": "Follow the user instruction using only the stated story facts. Do not repeat the story.",
+  "swap_before": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+  "parameters": 1711376384,
+  "model_config": {
+    "vocab_size": 49152,
+    "max_position_embeddings": 8192,
+    "hidden_size": 2048,
+    "intermediate_size": 8192,
+    "num_hidden_layers": 24,
+    "num_attention_heads": 32,
+    "num_key_value_heads": 32,
+    "hidden_act": "silu",
+    "initializer_range": 0.02,
+    "rms_norm_eps": 1e-05,
+    "pretraining_tp": 1,
+    "use_cache": true,
+    "rope_theta": 130000,
+    "rope_scaling": null,
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "mlp_bias": false,
+    "head_dim": 64,
+    "return_dict": true,
+    "output_hidden_states": false,
+    "output_attentions": false,
+    "torchscript": false,
+    "torch_dtype": "float16",
+    "use_bfloat16": false,
+    "tf_legacy_loss": false,
+    "pruned_heads": {},
+    "tie_word_embeddings": true,
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "is_decoder": false,
+    "cross_attention_hidden_size": null,
+    "add_cross_attention": false,
+    "tie_encoder_decoder": false,
+    "max_length": 20,
+    "min_length": 0,
+    "do_sample": false,
+    "early_stopping": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "diversity_penalty": 0.0,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "typical_p": 1.0,
+    "repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "encoder_no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "num_return_sequences": 1,
+    "output_scores": false,
+    "return_dict_in_generate": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "architectures": [
+      "LlamaForCausalLM"
+    ],
+    "finetuning_task": null,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "tokenizer_class": null,
+    "prefix": null,
+    "bos_token_id": 1,
+    "pad_token_id": 2,
+    "eos_token_id": 2,
+    "sep_token_id": null,
+    "decoder_start_token_id": null,
+    "task_specific_params": null,
+    "problem_type": null,
+    "_name_or_path": "/Users/ndmx0/Codehub/AI/autoresearch-macos/data/smollm2-reference-v1",
+    "_attn_implementation_autoset": true,
+    "transformers_version": "4.49.0",
+    "model_type": "llama",
+    "transformers.js_config": {
+      "dtype": "q4",
+      "kv_cache_dtype": {
+        "q4f16": "float16",
+        "fp16": "float16"
+      },
+      "use_external_data_format": {
+        "model.onnx": true,
+        "model_fp16.onnx": true
+      }
+    }
+  },
+  "weights_before": "7c6fdf96c2489792315a773d9f8c5fc279ddf4fd5b4088734c4abf9237e53183",
+  "parameter_breakdown": {
+    "token_embeddings": 100663296,
+    "blocks": 1610711040,
+    "final_norm": 2048
+  },
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "weights_after": "7c6fdf96c2489792315a773d9f8c5fc279ddf4fd5b4088734c4abf9237e53183",
+  "seconds": 70.13494537502993,
+  "replayed_stories": 32,
+  "no_cache_argmax_mismatches": 0,
+  "outputs_sha256": "b45b650b54062666362ffe6419a80d27a72c3009ef3ef27d28b13787bd8f36c8",
+  "memory": [
+    {
+      "phase": "loaded",
+      "tensors": 3422753024,
+      "driver": 4303765504,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "fingerprinted",
+      "tensors": 3422753024,
+      "driver": 4303749120,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "smoke",
+      "tensors": 3422753024,
+      "driver": 4365385728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422763264,
+      "driver": 4365385728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422773248,
+      "driver": 4392353792,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3458621184,
+      "driver": 4425924608,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3457310720,
+      "driver": 4425940992,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3457310720,
+      "driver": 4425940992,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3457310720,
+      "driver": 4425940992,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3457310720,
+      "driver": 4425940992,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3457310720,
+      "driver": 4425924608,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3457310720,
+      "driver": 4425940992,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3457310720,
+      "driver": 4425940992,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4343857152,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4343857152,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4404412416,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3460136192,
+      "driver": 4404445184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404428800,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404428800,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404428800,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404428800,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404428800,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404445184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404445184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404445184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404428800,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404445184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404445184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404445184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404445184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404428800,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404445184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404428800,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4404445184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4347789312,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4347789312,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4406509568,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461166336,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462968832,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462968832,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462968832,
+      "driver": 4406509568,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462968832,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462968832,
+      "driver": 4406509568,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462968832,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462968832,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4347789312,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4347789312,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4406509568,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3460136192,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406509568,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406509568,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406509568,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461905920,
+      "driver": 4406525952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4347789312,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4347789312,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4408115200,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462208768,
+      "driver": 4408131584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408131584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408131584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408147968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408147968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408147968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408147968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408131584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408147968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408147968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408147968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408131584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464044032,
+      "driver": 4408147968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4351459328,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4351459328,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422783232,
+      "driver": 4410425344,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461193472,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410425344,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410425344,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410425344,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410425344,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410425344,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410425344,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410425344,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463122688,
+      "driver": 4410441728,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462995968,
+      "driver": 4410425344,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463122688,
+      "driver": 4410425344,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4358176768,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4358176768,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4418535424,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462739200,
+      "driver": 4418568192,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464590848,
+      "driver": 4418568192,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464590848,
+      "driver": 4418568192,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464590848,
+      "driver": 4418568192,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464590848,
+      "driver": 4418568192,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464590848,
+      "driver": 4418568192,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464590848,
+      "driver": 4418568192,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464590848,
+      "driver": 4418568192,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4361732096,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4361732096,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422783488,
+      "driver": 4422139904,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461718016,
+      "driver": 4422156288,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422156288,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422156288,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422156288,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422156288,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463657472,
+      "driver": 4422156288,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463657472,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463536896,
+      "driver": 4422172672,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4365778944,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4365778944,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4424499200,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461690624,
+      "driver": 4424499200,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4424515584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4424515584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4424515584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4424515584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4424515584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4424515584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4424515584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4367613952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4367613952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422782976,
+      "driver": 4427857920,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3460681216,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462599680,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462599680,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4369154048,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4369154048,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3461690624,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463509504,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4369154048,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4369154048,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422782976,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3460681216,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462599680,
+      "driver": 4427874304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462599680,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462467328,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462599680,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3462599680,
+      "driver": 4427890688,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4369170432,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755584,
+      "driver": 4369170432,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756864,
+      "driver": 4606558208,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448315904,
+      "driver": 4606590976,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448512768,
+      "driver": 4606590976,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448709376,
+      "driver": 4606590976,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448905984,
+      "driver": 4606590976,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449102592,
+      "driver": 4606590976,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449299200,
+      "driver": 4606590976,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449495808,
+      "driver": 4606574592,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449692416,
+      "driver": 4606574592,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4374151168,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4374151168,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422771456,
+      "driver": 4645027840,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448035584,
+      "driver": 4645060608,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448261120,
+      "driver": 4645060608,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448453632,
+      "driver": 4645060608,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448650240,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448842752,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449039360,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449235968,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449440768,
+      "driver": 4645060608,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449629184,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449833984,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450018304,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450223104,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450411520,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450616320,
+      "driver": 4645060608,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450812928,
+      "driver": 4645060608,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452369408,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463010816,
+      "driver": 4645044224,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4379344896,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755584,
+      "driver": 4379344896,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756864,
+      "driver": 4614225920,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448709120,
+      "driver": 4614242304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448905984,
+      "driver": 4614242304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449102592,
+      "driver": 4614225920,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449299200,
+      "driver": 4614225920,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449495808,
+      "driver": 4614242304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449692416,
+      "driver": 4614242304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449889024,
+      "driver": 4614242304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450085632,
+      "driver": 4614242304,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4381884416,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755584,
+      "driver": 4381884416,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756864,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448315904,
+      "driver": 4969349120,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448512768,
+      "driver": 4969349120,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448709376,
+      "driver": 4969349120,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3448905984,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449102592,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449299200,
+      "driver": 4969349120,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449495808,
+      "driver": 4969349120,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449692416,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449889024,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450085632,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450282240,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450478848,
+      "driver": 4969349120,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450675456,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450872064,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451068672,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451265280,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451461888,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451658496,
+      "driver": 4969332736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451855104,
+      "driver": 4969349120,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452051712,
+      "driver": 4969349120,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4385046528,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4385046528,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4453892096,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464330496,
+      "driver": 4453908480,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466231296,
+      "driver": 4453924864,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466231296,
+      "driver": 4453924864,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466231296,
+      "driver": 4453924864,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4388683776,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4388683776,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422769664,
+      "driver": 4449075200,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463277056,
+      "driver": 4449107968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449107968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449107968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449107968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449107968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449107968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449107968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449107968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449107968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465247232,
+      "driver": 4449107968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465247232,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4449091584,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4392747008,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4392747008,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4459855872,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464330496,
+      "driver": 4459872256,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466231296,
+      "driver": 4459872256,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466231296,
+      "driver": 4459872256,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466231296,
+      "driver": 4459872256,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4392747008,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4392747008,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422769664,
+      "driver": 4451467264,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463277056,
+      "driver": 4451483648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451467264,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451467264,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451483648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451467264,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451467264,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451483648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451467264,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451467264,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451483648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451467264,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451483648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451483648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451483648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451483648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451483648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465145088,
+      "driver": 4451483648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4394975232,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4394975232,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4463837184,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464873216,
+      "driver": 4463869952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466790400,
+      "driver": 4463869952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466790400,
+      "driver": 4463869952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466790400,
+      "driver": 4463869952,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4396744704,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4396744704,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422784512,
+      "driver": 4465557504,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463828480,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465808384,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465808384,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465712896,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4398465024,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4398465024,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464330496,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466231296,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466231296,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466231296,
+      "driver": 4465573888,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4398465024,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4398465024,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422784256,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3463291648,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465261824,
+      "driver": 4457185280,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465261824,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465159680,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465261824,
+      "driver": 4457201664,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4398481408,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4398481408,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465958656,
+      "driver": 4465606656,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3467908608,
+      "driver": 4465606656,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3467908608,
+      "driver": 4465606656,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3467908608,
+      "driver": 4465590272,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4400447488,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4400447488,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422770176,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464887296,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467572736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467572736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467572736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467572736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467572736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467572736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467572736,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466886656,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466886656,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466886656,
+      "driver": 4467556352,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4402937856,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4402937856,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756096,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3465958656,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3467908608,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3467908608,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3467908608,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4402937856,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755072,
+      "driver": 4402937856,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422770176,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3464887296,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466886656,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466886656,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466804480,
+      "driver": 4470046720,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3466886656,
+      "driver": 4470063104,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4402937856,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755584,
+      "driver": 4402937856,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756864,
+      "driver": 4839342080,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450281984,
+      "driver": 4839342080,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450478848,
+      "driver": 4839358464,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450675456,
+      "driver": 4839358464,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450872064,
+      "driver": 4839358464,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451068672,
+      "driver": 4839358464,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451265280,
+      "driver": 4839358464,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451461888,
+      "driver": 4839342080,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451658496,
+      "driver": 4839358464,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451855104,
+      "driver": 4839342080,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452051712,
+      "driver": 4839358464,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452248320,
+      "driver": 4839358464,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452444928,
+      "driver": 4839358464,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452641536,
+      "driver": 4839358464,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452838144,
+      "driver": 4839342080,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4406214656,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755584,
+      "driver": 4406214656,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422790912,
+      "driver": 5228789760,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3449922816,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450119680,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450316288,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450512896,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450709504,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450906112,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451102720,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451299328,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451495936,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451692544,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451889152,
+      "driver": 5228789760,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452085760,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452282368,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452478976,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452675584,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452872192,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453068800,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453265408,
+      "driver": 5228789760,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453462016,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453658624,
+      "driver": 5228789760,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453855232,
+      "driver": 5228789760,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3454051840,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3454248448,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3454445056,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3454641664,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3454838272,
+      "driver": 5228806144,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4410195968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755584,
+      "driver": 4410195968,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422756864,
+      "driver": 4857380864,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450675200,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450872064,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451068672,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451265280,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451461888,
+      "driver": 4857397248,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451658496,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451855104,
+      "driver": 4857397248,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452051712,
+      "driver": 4857397248,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452248320,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452444928,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452641536,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452838144,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453034752,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453231360,
+      "driver": 4857413632,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4415946752,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "before_generate",
+      "tensors": 3422755584,
+      "driver": 4415946752,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "generated",
+      "tensors": 3422773504,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450298624,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450495488,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450692096,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3450888704,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451085312,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451281920,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451478528,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451675136,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3451871744,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452068352,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452264960,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452461568,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452658176,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3452854784,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453051392,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453248000,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453444608,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453641216,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3453837824,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3454034432,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3454231040,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3454427648,
+      "driver": 5145772032,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "replay_token",
+      "tensors": 3454624256,
+      "driver": 5145755648,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "story_done",
+      "tensors": 3422753024,
+      "driver": 4419371008,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "final_fingerprint",
+      "tensors": 3422753024,
+      "driver": 4419371008,
+      "peak_rss": 3527786496
+    },
+    {
+      "phase": "released",
+      "tensors": 0,
+      "driver": 116015104,
+      "peak_rss": 3527786496
+    }
+  ],
+  "median_tokens_per_second": 15.51406805233804,
+  "swap_after": "vm.swapusage: total = 4096.00M  used = 2386.31M  free = 1709.69M  (encrypted)",
+  "stories": [
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris puts the compass down in the studio. Iris walks to the pantry. Felix walks to the attic. Iris returns to the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "drop_order/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris puts the compass down in the studio. Iris walks to the pantry. Felix walks to the attic. Iris returns to the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 110,
+      "completion": "The compass is in the studio.",
+      "prefix60": "The compass is in the studio.",
+      "token_ids": [
+        504,
+        23006,
+        314,
+        281,
+        260,
+        18373,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.6779937499668449,
+      "tokens_per_second": 11.799518801450919,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris puts the compass down in the studio. Iris walks to the pantry. Felix walks to the attic. Iris returns to the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "drop_order/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris puts the compass down in the studio. Iris walks to the pantry. Felix walks to the attic. Iris returns to the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 108,
+      "completion": "Iris retrieves the compass from the studio and uses it to navigate the attic.",
+      "prefix60": "Iris retrieves the compass from the studio and uses it to navigate the attic.",
+      "token_ids": [
+        57,
+        4593,
+        12394,
+        1099,
+        260,
+        23006,
+        429,
+        260,
+        18373,
+        284,
+        2925,
+        357,
+        288,
+        6776,
+        260,
+        31841,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.2717331669991836,
+      "tokens_per_second": 14.15391252433346,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris walks to the pantry. Iris puts the compass down in the pantry. Felix walks to the attic. Iris returns to the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "drop_order/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris walks to the pantry. Iris puts the compass down in the pantry. Felix walks to the attic. Iris returns to the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 110,
+      "completion": "The compass is in the pantry.",
+      "prefix60": "The compass is in the pantry.",
+      "token_ids": [
+        504,
+        23006,
+        314,
+        281,
+        260,
+        42483,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.5082184169441462,
+      "tokens_per_second": 15.741263467197825,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris walks to the pantry. Iris puts the compass down in the pantry. Felix walks to the attic. Iris returns to the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "drop_order/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris walks to the pantry. Iris puts the compass down in the pantry. Felix walks to the attic. Iris returns to the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 108,
+      "completion": "Iris retrieves the compass from the pantry and uses it to navigate the studio.",
+      "prefix60": "Iris retrieves the compass from the pantry and uses it to navigate the studio.",
+      "token_ids": [
+        57,
+        4593,
+        12394,
+        1099,
+        260,
+        23006,
+        429,
+        260,
+        42483,
+        284,
+        2925,
+        357,
+        288,
+        6776,
+        260,
+        18373,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.050325500080362,
+      "tokens_per_second": 17.137544502749666,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "recipient/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 112,
+      "completion": "The compass is in the studio. Nobody is carrying it.",
+      "prefix60": "The compass is in the studio. Nobody is carrying it.",
+      "token_ids": [
+        504,
+        23006,
+        314,
+        281,
+        260,
+        18373,
+        30,
+        32304,
+        314,
+        7980,
+        357,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.8184713330119848,
+      "tokens_per_second": 15.883268571129836,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "recipient/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 110,
+      "completion": "Iris retrieves the compass from the studio and hands it to Felix, who walks to the attic.",
+      "prefix60": "Iris retrieves the compass from the studio and hands it to Felix, who walks to the attic.",
+      "token_ids": [
+        57,
+        4593,
+        12394,
+        1099,
+        260,
+        23006,
+        429,
+        260,
+        18373,
+        284,
+        3288,
+        357,
+        288,
+        39146,
+        28,
+        617,
+        16028,
+        288,
+        260,
+        31841,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.3694349579745904,
+      "tokens_per_second": 16.065020008353113,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Cora. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "recipient/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Cora. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 113,
+      "completion": "The compass is in the studio.",
+      "prefix60": "The compass is in the studio.",
+      "token_ids": [
+        504,
+        23006,
+        314,
+        281,
+        260,
+        18373,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.5904450829839334,
+      "tokens_per_second": 13.549100891094538,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Cora. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "recipient/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Cora. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 111,
+      "completion": "Iris retrieves the compass from the studio and hands it to Felix, who walks back to the studio.",
+      "prefix60": "Iris retrieves the compass from the studio and hands it to Felix, who walks back to the studio.",
+      "token_ids": [
+        57,
+        4593,
+        12394,
+        1099,
+        260,
+        23006,
+        429,
+        260,
+        18373,
+        284,
+        3288,
+        357,
+        288,
+        39146,
+        28,
+        617,
+        16028,
+        1056,
+        288,
+        260,
+        18373,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.4399727080017328,
+      "tokens_per_second": 15.972524945918853,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the ribbon down in the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "object_identity/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the ribbon down in the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 111,
+      "completion": "The compass is in the attic.",
+      "prefix60": "The compass is in the attic.",
+      "token_ids": [
+        504,
+        23006,
+        314,
+        281,
+        260,
+        31841,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.5118932080222294,
+      "tokens_per_second": 15.628259712429303,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the ribbon down in the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "object_identity/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the ribbon down in the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 109,
+      "completion": "Iris retrieves the compass from the attic and hands it to Felix, who walks back to the studio.",
+      "prefix60": "Iris retrieves the compass from the attic and hands it to Felix, who walks back to the studio.",
+      "token_ids": [
+        57,
+        4593,
+        12394,
+        1099,
+        260,
+        23006,
+        429,
+        260,
+        31841,
+        284,
+        3288,
+        357,
+        288,
+        39146,
+        28,
+        617,
+        16028,
+        1056,
+        288,
+        260,
+        18373,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.4120455419179052,
+      "tokens_per_second": 16.288426482874158,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the ribbon to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the compass down in the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "object_identity/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the ribbon to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the compass down in the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 111,
+      "completion": "The compass is in the attic.",
+      "prefix60": "The compass is in the attic.",
+      "token_ids": [
+        504,
+        23006,
+        314,
+        281,
+        260,
+        31841,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.5083550829440355,
+      "tokens_per_second": 15.737031591519887,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the ribbon to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the compass down in the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "object_identity/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the ribbon to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the compass down in the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 109,
+      "completion": "Iris retrieves the compass from the attic and hands it to Felix, who then uses it to navigate the studio.",
+      "prefix60": "Iris retrieves the compass from the attic and hands it to Felix, who then uses it to navigate the studio.",
+      "token_ids": [
+        57,
+        4593,
+        12394,
+        1099,
+        260,
+        23006,
+        429,
+        260,
+        31841,
+        284,
+        3288,
+        357,
+        288,
+        39146,
+        28,
+        617,
+        965,
+        2925,
+        357,
+        288,
+        6776,
+        260,
+        18373,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.470054707955569,
+      "tokens_per_second": 17.0061698144336,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix picks up the compass. Felix walks to the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "return_trip/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix picks up the compass. Felix walks to the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 130,
+      "completion": "The compass is in the attic.",
+      "prefix60": "The compass is in the attic.",
+      "token_ids": [
+        504,
+        23006,
+        314,
+        281,
+        260,
+        31841,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.6664403328904882,
+      "tokens_per_second": 12.004075391569357,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix picks up the compass. Felix walks to the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "return_trip/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix picks up the compass. Felix walks to the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 128,
+      "completion": "Felix retrieves the compass from the attic and hands it to Iris.",
+      "prefix60": "Felix retrieves the compass from the attic and hands it to Iris.",
+      "token_ids": [
+        54,
+        299,
+        1088,
+        12394,
+        1099,
+        260,
+        23006,
+        429,
+        260,
+        31841,
+        284,
+        3288,
+        357,
+        288,
+        44283,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.295212083030492,
+      "tokens_per_second": 13.12526359407024,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix leaves the compass where it is. Felix walks to the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "return_trip/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix leaves the compass where it is. Felix walks to the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 132,
+      "completion": "The compass is in the pantry.",
+      "prefix60": "The compass is in the pantry.",
+      "token_ids": [
+        504,
+        23006,
+        314,
+        281,
+        260,
+        42483,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.5124972079647705,
+      "tokens_per_second": 15.6098411380027,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix leaves the compass where it is. Felix walks to the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "return_trip/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nIris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix leaves the compass where it is. Felix walks to the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 130,
+      "completion": "Cora retrieves the compass from the pantry, and then uses it to navigate the studio.",
+      "prefix60": "Cora retrieves the compass from the pantry, and then uses it to navigate the studio.",
+      "token_ids": [
+        51,
+        7138,
+        12394,
+        1099,
+        260,
+        23006,
+        429,
+        260,
+        42483,
+        28,
+        284,
+        965,
+        2925,
+        357,
+        288,
+        6776,
+        260,
+        18373,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.2971602919278666,
+      "tokens_per_second": 15.41829496667338,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas puts the lantern down in the garage. Tomas walks to the library. Zara walks to the cellar. Tomas returns to the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "drop_order/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas puts the lantern down in the garage. Tomas walks to the library. Zara walks to the cellar. Tomas returns to the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 116,
+      "completion": "room | nobody",
+      "prefix60": "room | nobody",
+      "token_ids": [
+        3066,
+        2504,
+        14938,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.3627890420611948,
+      "tokens_per_second": 11.02569134192671,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas puts the lantern down in the garage. Tomas walks to the library. Zara walks to the cellar. Tomas returns to the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "drop_order/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas puts the lantern down in the garage. Tomas walks to the library. Zara walks to the cellar. Tomas returns to the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 114,
+      "completion": "Tomas retrieves the lantern from the garage and uses it to light the way to the library.",
+      "prefix60": "Tomas retrieves the lantern from the garage and uses it to light the way to the library.",
+      "token_ids": [
+        68,
+        4815,
+        12394,
+        1099,
+        260,
+        44588,
+        429,
+        260,
+        26297,
+        284,
+        2925,
+        357,
+        288,
+        1420,
+        260,
+        970,
+        288,
+        260,
+        4971,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.3275521249743178,
+      "tokens_per_second": 15.818587914509386,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas walks to the library. Tomas puts the lantern down in the library. Zara walks to the cellar. Tomas returns to the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "drop_order/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas walks to the library. Tomas puts the lantern down in the library. Zara walks to the cellar. Tomas returns to the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 116,
+      "completion": "room | nobody",
+      "prefix60": "room | nobody",
+      "token_ids": [
+        3066,
+        2504,
+        14938,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.3059069999726489,
+      "tokens_per_second": 13.075869464764256,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas walks to the library. Tomas puts the lantern down in the library. Zara walks to the cellar. Tomas returns to the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "drop_order/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas walks to the library. Tomas puts the lantern down in the library. Zara walks to the cellar. Tomas returns to the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 114,
+      "completion": "Tomas retrieves the lantern from the library and walks back to the garage.",
+      "prefix60": "Tomas retrieves the lantern from the library and walks back to the garage.",
+      "token_ids": [
+        68,
+        4815,
+        12394,
+        1099,
+        260,
+        44588,
+        429,
+        260,
+        4971,
+        284,
+        16028,
+        1056,
+        288,
+        260,
+        26297,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.9953462079865858,
+      "tokens_per_second": 17.079484367944776,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "recipient/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 117,
+      "completion": "room | nobody",
+      "prefix60": "room | nobody",
+      "token_ids": [
+        3066,
+        2504,
+        14938,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.37965958297718316,
+      "tokens_per_second": 10.535754079043995,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "recipient/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 115,
+      "completion": "Tomas retrieves the lantern from the garage and hands it to Zara, who walks to the library.",
+      "prefix60": "Tomas retrieves the lantern from the garage and hands it to Zara, who walks to the library.",
+      "token_ids": [
+        68,
+        4815,
+        12394,
+        1099,
+        260,
+        44588,
+        429,
+        260,
+        26297,
+        284,
+        3288,
+        357,
+        288,
+        1777,
+        4075,
+        28,
+        617,
+        16028,
+        288,
+        260,
+        4971,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.387657375074923,
+      "tokens_per_second": 16.574696616849078,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Hugo. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "recipient/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Hugo. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 116,
+      "completion": "room | nobody",
+      "prefix60": "room | nobody",
+      "token_ids": [
+        3066,
+        2504,
+        14938,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.30128599994350225,
+      "tokens_per_second": 13.276421741302576,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Hugo. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "recipient/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Hugo. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 114,
+      "completion": "Tomas retrieves the lantern from the garage and hands it to Zara, who walks back to the library.",
+      "prefix60": "Tomas retrieves the lantern from the garage and hands it to Zara, who walks back to the library.",
+      "token_ids": [
+        68,
+        4815,
+        12394,
+        1099,
+        260,
+        44588,
+        429,
+        260,
+        26297,
+        284,
+        3288,
+        357,
+        288,
+        1777,
+        4075,
+        28,
+        617,
+        16028,
+        1056,
+        288,
+        260,
+        4971,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.3830192500026897,
+      "tokens_per_second": 17.353337634276112,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the marble down in the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "object_identity/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the marble down in the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 119,
+      "completion": "room | nobody",
+      "prefix60": "room | nobody",
+      "token_ids": [
+        3066,
+        2504,
+        14938,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.33343141700606793,
+      "tokens_per_second": 11.996470026479857,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the marble down in the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "object_identity/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the marble down in the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 117,
+      "completion": "Tomas retrieves the lantern from the cellar and uses it to light the way to the library.",
+      "prefix60": "Tomas retrieves the lantern from the cellar and uses it to light the way to the library.",
+      "token_ids": [
+        68,
+        4815,
+        12394,
+        1099,
+        260,
+        44588,
+        429,
+        260,
+        1297,
+        280,
+        284,
+        2925,
+        357,
+        288,
+        1420,
+        260,
+        970,
+        288,
+        260,
+        4971,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.2824697910109535,
+      "tokens_per_second": 17.15440016926847,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the marble to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the lantern down in the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "object_identity/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the marble to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the lantern down in the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 119,
+      "completion": "room | nobody",
+      "prefix60": "room | nobody",
+      "token_ids": [
+        3066,
+        2504,
+        14938,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.3118605420459062,
+      "tokens_per_second": 12.82624590388609,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the marble to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the lantern down in the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "object_identity/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the marble to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the lantern down in the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 117,
+      "completion": "Tomas retrieves the lantern from the cellar and uses it to light the way to the library.",
+      "prefix60": "Tomas retrieves the lantern from the cellar and uses it to light the way to the library.",
+      "token_ids": [
+        68,
+        4815,
+        12394,
+        1099,
+        260,
+        44588,
+        429,
+        260,
+        1297,
+        280,
+        284,
+        2925,
+        357,
+        288,
+        1420,
+        260,
+        970,
+        288,
+        260,
+        4971,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.2778771669836715,
+      "tokens_per_second": 17.216052190625856,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara picks up the lantern. Zara walks to the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "return_trip/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara picks up the lantern. Zara walks to the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 140,
+      "completion": "The lantern is in the cellar. Nobody is carrying it.",
+      "prefix60": "The lantern is in the cellar. Nobody is carrying it.",
+      "token_ids": [
+        504,
+        44588,
+        314,
+        281,
+        260,
+        1297,
+        280,
+        30,
+        32304,
+        314,
+        7980,
+        357,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.0027159579331055,
+      "tokens_per_second": 13.96207957920421,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara picks up the lantern. Zara walks to the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "return_trip/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara picks up the lantern. Zara walks to the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 138,
+      "completion": "Zara retrieves the lantern from the library and walks to the cellar, where she uses it to light the way.",
+      "prefix60": "Zara retrieves the lantern from the library and walks to the cellar, where she uses it to light the way.",
+      "token_ids": [
+        74,
+        4075,
+        12394,
+        1099,
+        260,
+        44588,
+        429,
+        260,
+        4971,
+        284,
+        16028,
+        288,
+        260,
+        1297,
+        280,
+        28,
+        837,
+        1041,
+        2925,
+        357,
+        288,
+        1420,
+        260,
+        970,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.728182457969524,
+      "tokens_per_second": 15.044707739105233,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara leaves the lantern where it is. Zara walks to the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "category": "return_trip/answer",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara leaves the lantern where it is. Zara walks to the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 142,
+      "completion": "The lantern is in the library. Tomas is carrying it.",
+      "prefix60": "The lantern is in the library. Tomas is carrying it.",
+      "token_ids": [
+        504,
+        44588,
+        314,
+        281,
+        260,
+        4971,
+        30,
+        312,
+        4815,
+        314,
+        7980,
+        357,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 0.9732513331109658,
+      "tokens_per_second": 14.384773515027677,
+      "no_cache_argmax_mismatches": []
+    },
+    {
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara leaves the lantern where it is. Zara walks to the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.",
+      "category": "return_trip/continuation",
+      "rendered_prompt": "<|im_start|>system\nFollow the user instruction using only the stated story facts. Do not repeat the story.<|im_end|>\n<|im_start|>user\nTomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara leaves the lantern where it is. Zara walks to the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit.<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_tokens": 140,
+      "completion": "Zara retrieves the lantern from the library and uses it to light the way while exploring the cellar.",
+      "prefix60": "Zara retrieves the lantern from the library and uses it to light the way while exploring the cellar.",
+      "token_ids": [
+        74,
+        4075,
+        12394,
+        1099,
+        260,
+        44588,
+        429,
+        260,
+        4971,
+        284,
+        2925,
+        357,
+        288,
+        1420,
+        260,
+        970,
+        979,
+        3415,
+        260,
+        1297,
+        280,
+        30,
+        2
+      ],
+      "ended_eos": true,
+      "generation_seconds": 1.5047393339918926,
+      "tokens_per_second": 15.285039395483711,
+      "no_cache_argmax_mismatches": []
+    }
+  ]
+}

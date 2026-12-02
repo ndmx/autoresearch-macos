@@ -1,0 +1,176 @@
+{
+  "source_sha256": "acd79f6722c8f812a9b56a3f9f539363fe55d695335de9e1517522ffd933f1c6",
+  "reviewer": "Single unblinded Codex review of final answers; all strict failures inspected",
+  "correct": 20,
+  "total": 24,
+  "rows": [
+    {
+      "id": "development-arithmetic-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-tracking-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0007",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Three-road route instead of shortest E,B,D."
+    },
+    {
+      "id": "development-arithmetic-0005",
+      "correct": true,
+      "strict_correct": false,
+      "format_only": true,
+      "note": "Correct1005; duplicated Answer prefix only."
+    },
+    {
+      "id": "development-arithmetic-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-arithmetic-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-arithmetic-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0000",
+      "correct": true,
+      "strict_correct": false,
+      "format_only": true,
+      "note": "Correct shortest route F,B,A,E,D; Markdown bold caused strict rejection."
+    },
+    {
+      "id": "development-tracking-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-arithmetic-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0005",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Five-road route instead of shortest B,F,A,C,E."
+    },
+    {
+      "id": "development-tracking-0006",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Answers hall; last relocation leaves queried object in kitchen."
+    },
+    {
+      "id": "development-arithmetic-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-tracking-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-tracking-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-tracking-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-arithmetic-0000",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Incorrect subtraction207-7=199 propagates to1134; expected1140."
+    },
+    {
+      "id": "development-tracking-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-tracking-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    },
+    {
+      "id": "development-planning-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer accepted by executable checker; intermediate reasoning not audited."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-stopping-adapter-retention-20260928T134513Z",
+  "sha256": "f5a68568b4fb8d5c716b09ed4134ed91c938cbe83e1d39b3002f77897f8cb38d",
+  "correct": 0,
+  "total": 8,
+  "truncated": 0,
+  "seconds": 3.7034823750145733,
+  "error": null
+}

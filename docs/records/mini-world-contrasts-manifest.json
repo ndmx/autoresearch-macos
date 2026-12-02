@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "seed": 20260926,
+  "train_size": 1200,
+  "evaluation_stories_per_category": 100,
+  "people": [
+    "Maya",
+    "Leo",
+    "Nora",
+    "Sam"
+  ],
+  "objects": [
+    "key",
+    "book",
+    "coin",
+    "cup"
+  ],
+  "rooms": [
+    "kitchen",
+    "garden",
+    "hall"
+  ],
+  "reserved_pickup_pairs": {
+    "dev": [
+      "Leo",
+      "key"
+    ],
+    "test": [
+      "Maya",
+      "book"
+    ]
+  },
+  "files": {
+    "train.jsonl": "452d285e02c582021080fc4875f43b149cd42c50f2c73ed31b6d0d5b40850b08",
+    "dev.jsonl": "746b1cc4da84f0e52094f1c10dfc06023d37030f9a2b202633b1b59f84126b72"
+  },
+  "python": "3.10.20 (main, Jun 23 2026, 15:45:03) [Clang 22.1.3 ]",
+  "label_source": "deterministic simulator, not a model",
+  "source_sha256": {
+    "scripts/build_mini_world_contrasts.py": "b62f7a57eed5ad0fae40f3a66975d727cdd7275eb5f6c06440d9a6837a406456",
+    "scripts/build_mini_world.py": "b368f021dd08827cf8b031b8204c257fc7c2932f005d7fd71eab9e754c0c8fab",
+    "scripts/probe_mini_world_rules.py": "a8bfae975441c4baf7f14b36ca20c4e6b39fcf2959131af73b3803ab66dc23f5",
+    "scripts/evaluate_mini_world.py": "dff7a11d9db593b1866af5d4e515971d547aa222c5bb136df894ae3d223e5bae",
+    "lessons/mini_world.py": "107b255c9a68a3d4132344c6f6e319ede37cd0c4cb511a3610e34331046ede87"
+  },
+  "answer_counts": {
+    "train": {
+      "kitchen": 304,
+      "garden": 333,
+      "hall": 323,
+      "unknown": 240
+    },
+    "dev": {
+      "hall": 102,
+      "garden": 96,
+      "kitchen": 102,
+      "unknown": 100
+    }
+  },
+  "name": "mini-world-contrasts-v1",
+  "source_manifest_sha256": "7a8cdff51a46751bf128f5f2312ca0868260bd3417d96d0d09f0521471804423",
+  "final_test_reference": {
+    "path": "data/mini-world-v1/test.jsonl",
+    "sha256": "736c71788d085720cd56f91e235e4e2bdfb9cd32a0f3c1054af9802a56962acf",
+    "opened": false
+  },
+  "recipe": {
+    "retained_familiar": 480,
+    "retained_unknown": 240,
+    "matched_pairs_per_family": 120,
+    "exact_dev_or_probe_overlap": 0,
+    "max_events": 13
+  },
+  "limitations": [
+    "Targets the same rule families as exploratory probes; exact exclusion does not imply structural independence",
+    "New paired stories begin with place, unlike known v1 evaluation stories, giving structural story disjointness without reading test"
+  ]
+}

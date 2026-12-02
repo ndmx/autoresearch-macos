@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "run": "tracker-acceptance-20260929T025942Z",
+  "sha256": "bfa447dfeeb501f0237fdb5ef4e504a150ea7f80f03400c99b04834ac08b53bd",
+  "fresh_correct": 1,
+  "resume_correct": 0,
+  "retention_correct": 0
+}

@@ -1,0 +1,136 @@
+{
+  "run": "answer-focus-20260925T163114Z-bc593a",
+  "reviewer": "Codex",
+  "method": "All16 branch-label-hidden completions rated with fixed grammar/coherence/nonrepetition0\u20132 rubric before opening key. Incomplete ending alone not penalized.",
+  "limitation": "Single subjective review, four greedy prompts per model. Illustrative, not a decision gate or validated benchmark.",
+  "ratings": [
+    {
+      "label": "04eb58940c",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 2,
+      "note": "Malformed very opening clause; fox vanishes and box has inconsistent agency; repeated opening."
+    },
+    {
+      "label": "116c2b4d9e",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 2,
+      "total": 4,
+      "note": "Readable sentences but unexplained rescue, emotion shift and unrelated toys; no crossing resolution."
+    },
+    {
+      "label": "25e95fffb3",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 2,
+      "note": "Tense/agreement trouble and unclear it; unexplained flights despite injury and repeated flying away."
+    },
+    {
+      "label": "26547fd18b",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 0,
+      "total": 0,
+      "note": "Broken clauses and stopped shiny repetition derail the story."
+    },
+    {
+      "label": "8975e1d06e",
+      "grammar": 2,
+      "coherence": 1,
+      "nonrepetition": 1,
+      "total": 4,
+      "note": "Grammatical ball play, but recovery is unexplained and mother replaces friend; repeats lots of fun."
+    },
+    {
+      "label": "8d49f82279",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 2,
+      "note": "Malformed opening and abrupt unrelated cats; repeated happiness."
+    },
+    {
+      "label": "94221c4dfa",
+      "grammar": 0,
+      "coherence": 1,
+      "nonrepetition": 1,
+      "total": 2,
+      "note": "Friends with proud and ending clause are broken; some weather continuity with confused motivation."
+    },
+    {
+      "label": "9557d9230e",
+      "grammar": 2,
+      "coherence": 1,
+      "nonrepetition": 2,
+      "total": 5,
+      "note": "Mostly grammatical weather continuation; Tim and apology are insufficiently grounded. Truncated ending not penalized."
+    },
+    {
+      "label": "981165fe5c",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 1,
+      "note": "Big b toy and see the fly again are malformed; bird roles confused and no injury explanation."
+    },
+    {
+      "label": "a1012922a6",
+      "grammar": 2,
+      "coherence": 1,
+      "nonrepetition": 1,
+      "total": 4,
+      "note": "Identical ball-play completion: grammatical, unexplained recovery, repeated fun."
+    },
+    {
+      "label": "a11499478e",
+      "grammar": 2,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 3,
+      "note": "Mostly grammatical but box opens itself/another box without coherent fox roles; repeated opening."
+    },
+    {
+      "label": "b9a3765eaf",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 1,
+      "note": "Stopped and fun and saw the rainbow and shiny are broken; unclear actors and motivation."
+    },
+    {
+      "label": "c7cee491e0",
+      "grammar": 1,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 2,
+      "note": "Inside were surprised lacks subject; nested boxes/actors become confused and repetitive."
+    },
+    {
+      "label": "e39040e11a",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 1,
+      "note": "Broken quotation/clause structure and abrupt frog/Tom switch; no lost-ball continuity."
+    },
+    {
+      "label": "f678634737",
+      "grammar": 2,
+      "coherence": 1,
+      "nonrepetition": 2,
+      "total": 5,
+      "note": "Readable talking-dog scene continues ball topic, but setting shift and recovery are unexplained."
+    },
+    {
+      "label": "faa619a80b",
+      "grammar": 0,
+      "coherence": 0,
+      "nonrepetition": 1,
+      "total": 1,
+      "note": "Malformed toy/fly phrases and confused bird roles; repeated bird statements."
+    }
+  ]
+}

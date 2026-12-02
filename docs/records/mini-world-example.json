@@ -1,0 +1,127 @@
+{
+  "kind": "simulator_ground_truth_not_model_output",
+  "trace": [
+    {
+      "step": 1,
+      "observation": "Maya moves to the kitchen.",
+      "state": {
+        "people": {
+          "Maya": "kitchen"
+        },
+        "loose_objects": {},
+        "carried_by": {},
+        "locations": {
+          "Maya": "kitchen",
+          "Leo": "unknown",
+          "key": "unknown",
+          "book": "unknown"
+        }
+      }
+    },
+    {
+      "step": 2,
+      "observation": "The key is in the kitchen.",
+      "state": {
+        "people": {
+          "Maya": "kitchen"
+        },
+        "loose_objects": {
+          "key": "kitchen"
+        },
+        "carried_by": {},
+        "locations": {
+          "Maya": "kitchen",
+          "Leo": "unknown",
+          "key": "kitchen",
+          "book": "unknown"
+        }
+      }
+    },
+    {
+      "step": 3,
+      "observation": "Maya picks up the key.",
+      "state": {
+        "people": {
+          "Maya": "kitchen"
+        },
+        "loose_objects": {},
+        "carried_by": {
+          "key": "Maya"
+        },
+        "locations": {
+          "Maya": "kitchen",
+          "Leo": "unknown",
+          "key": "kitchen",
+          "book": "unknown"
+        }
+      }
+    },
+    {
+      "step": 4,
+      "observation": "Maya moves to the garden.",
+      "state": {
+        "people": {
+          "Maya": "garden"
+        },
+        "loose_objects": {},
+        "carried_by": {
+          "key": "Maya"
+        },
+        "locations": {
+          "Maya": "garden",
+          "Leo": "unknown",
+          "key": "garden",
+          "book": "unknown"
+        }
+      }
+    },
+    {
+      "step": 5,
+      "observation": "Maya drops the key.",
+      "state": {
+        "people": {
+          "Maya": "garden"
+        },
+        "loose_objects": {
+          "key": "garden"
+        },
+        "carried_by": {},
+        "locations": {
+          "Maya": "garden",
+          "Leo": "unknown",
+          "key": "garden",
+          "book": "unknown"
+        }
+      }
+    },
+    {
+      "step": 6,
+      "observation": "Maya moves to the hall.",
+      "state": {
+        "people": {
+          "Maya": "hall"
+        },
+        "loose_objects": {
+          "key": "garden"
+        },
+        "carried_by": {},
+        "locations": {
+          "Maya": "hall",
+          "Leo": "unknown",
+          "key": "garden",
+          "book": "unknown"
+        }
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where is the key?",
+      "answer": "garden"
+    },
+    {
+      "question": "Where is the book?",
+      "answer": "unknown"
+    }
+  ]
+}

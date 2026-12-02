@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-mlx-baseline-thinking-20260928T023253Z",
+  "sha256": "76fe32a276bc3b4cbbe52d731b29ec00957cd31116c9b082726ae21fa672212b",
+  "correct": 14,
+  "total": 24,
+  "truncated": 10,
+  "seconds": 268.00893591705244,
+  "error": null
+}

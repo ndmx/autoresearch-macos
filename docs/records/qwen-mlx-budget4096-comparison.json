@@ -1,0 +1,77 @@
+{
+  "arms": {
+    "direct": {
+      "correct": 12,
+      "total": 24,
+      "by_family": {
+        "tracking": 3,
+        "arithmetic": 7,
+        "planning": 2
+      },
+      "generated_tokens": 2653,
+      "generation_seconds": 27.05835166608449,
+      "truncated": 0,
+      "format_errors": [
+        "development-planning-0007",
+        "development-planning-0001",
+        "development-planning-0005",
+        "development-planning-0006",
+        "development-planning-0003",
+        "development-planning-0004"
+      ],
+      "memory_metric": "allocator_live_plus_cache_gib",
+      "peak_memory_gib": 1.0155264642089605,
+      "peak_rss_gib": 1.3177337646484375,
+      "positive_swap_growth_mib": 0
+    },
+    "thinking": {
+      "correct": 21,
+      "total": 24,
+      "by_family": {
+        "tracking": 8,
+        "arithmetic": 7,
+        "planning": 6
+      },
+      "generated_tokens": 41129,
+      "generation_seconds": 377.63380341790617,
+      "truncated": 3,
+      "format_errors": [
+        "development-planning-0006",
+        "development-planning-0003",
+        "development-arithmetic-0000"
+      ],
+      "memory_metric": "allocator_live_plus_cache_gib",
+      "peak_memory_gib": 1.6170965787023306,
+      "peak_rss_gib": 1.3203277587890625,
+      "positive_swap_growth_mib": 0
+    }
+  },
+  "evidence": {
+    "direct": {
+      "path": "runs/qwen-mlx-budget4096-direct-20260928T023740Z/run.json",
+      "sha256": "602a40a3d4d55cfec4981973a8224aca7c35ff3398dbc0474483bf6fc89fd886"
+    },
+    "thinking": {
+      "path": "runs/qwen-mlx-budget4096-thinking-20260928T023810Z/run.json",
+      "sha256": "3b3d738b217ed86fe3fce1a45a2af32761dae3a4d7fb2560f458ca1515732660"
+    }
+  },
+  "scorer_sha256": "e3d1719b0df458f3cd39faa9d90720beac42b7ab9ab6b184f75b7f803145ae34",
+  "thinking_fixes": [
+    "development-planning-0007",
+    "development-planning-0001",
+    "development-tracking-0001",
+    "development-planning-0005",
+    "development-tracking-0006",
+    "development-tracking-0002",
+    "development-tracking-0004",
+    "development-tracking-0007",
+    "development-planning-0004"
+  ],
+  "thinking_regressions": [],
+  "limitations": [
+    "24 synthetic cases, one stochastic sample per mode; not a broad benchmark.",
+    "Tracking uses explicit relocation, not ownership or containment.",
+    "No weights updated."
+  ]
+}

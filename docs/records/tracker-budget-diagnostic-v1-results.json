@@ -1,0 +1,21 @@
+{
+  "run": "tracker-budget-20260928T183940Z",
+  "run_sha256": "67a9b98c732c2deed285d3a4d8fb6234d14a15416905d027d93ffd28b75569eb",
+  "total": 8,
+  "correct": 6,
+  "completed": 8,
+  "prefix_matches": 8,
+  "targets_present": 8,
+  "median_tokens": 2551.5,
+  "median_seconds": 22.867725167016033,
+  "median_extra_seconds": 4.821489604539238,
+  "min_tokens": 2141,
+  "max_tokens": 3959,
+  "seconds": 192.48329462495167,
+  "peak_memory": {
+    "active_gib": 1.5867346450686455,
+    "rss_gib": 1.32403564453125,
+    "swap_growth_mib": 0.0
+  },
+  "gate_passed": true
+}

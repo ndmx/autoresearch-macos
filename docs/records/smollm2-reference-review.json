@@ -1,0 +1,272 @@
+{
+  "run": "smollm2-reference-20260926T001417Z-0116e7",
+  "reviewer": "Codex",
+  "blinded": false,
+  "method": "All24 full outputs and all16 newer 60-word excerpts reviewed. Historical scores retained. Single unblinded reviewer; short outputs are not penalized solely for length, but pure restatement earns weak progression.",
+  "ratings": [
+    {
+      "index": 0,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox searches friends and retains the painting goal; unresolved ending does not itself violate setup.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 1,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bird performs for gathered friends and receives encouragement; clear actors and progression.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 2,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Owner search begins correctly, but mitten becomes a glove discovered in a bush and original object/owner goal blurs.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 3,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Grace places soup down safely and clears chair from doorway; causal prerequisite respected.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 4,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Single action answers hunger but leaves promise conflict undeveloped; no acknowledgement of breaking promise.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 5,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Exact restatement preserves facts but adds no continuation and repeats the supplied beginning.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 6,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Injured bird flies across before being taught to cross, undermining the obstacle and timeline."
+    },
+    {
+      "index": 7,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Failed boat leads to sadness and a plan to build another; brief but consistent advancement."
+    },
+    {
+      "index": 8,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Watered seed becomes flower and motivates further planting."
+    },
+    {
+      "index": 9,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Lucy responds to bad weather by delaying reading; short but consistent decision.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 10,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Dog explicitly digs up buried toy before showing it to friend.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 11,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Both animals give their own carrots to the foodless friend; donors and recipient remain correct.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 12,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox opens found box and discovers pearl; concise consistent progression."
+    },
+    {
+      "index": 13,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Noah reacts to destroyed work and plans to rebuild; identity and causal event retained.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 14,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Mia and friend search then seek caretaker help, with ball still missing."
+    },
+    {
+      "index": 15,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Sunset advances time but returning the umbrella is not addressed; fragment leaves promise undeveloped."
+    },
+    {
+      "index": 16,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Restates kitten\u2019s stranded state without a new event; consistent facts but no progression.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 17,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bear follows a described sound from cave into forest, preserving investigation."
+    },
+    {
+      "index": 18,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Deer begins crossing despite fear while keeping waiting mother in mind.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 19,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Ella retrieves sandwich from bag, feeds puppy and continues walk.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 20,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Owen searches several helpers while keeping one boot missing; no unexplained recovery.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 21,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 0,
+      "note": "Bird rescue is locally coherent but abandons rainbow search."
+    },
+    {
+      "index": 22,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Sisters propose tape as substitute for absent glue; directly addresses constraint.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    },
+    {
+      "index": 23,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Exact prompt repetition preserves facts but supplies no continuation or response to wind.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Reviewed saved 60-word excerpt; same rubric assessment. Most outputs are already shorter than60 words."
+      }
+    }
+  ]
+}

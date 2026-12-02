@@ -1,0 +1,272 @@
+{
+  "run": "tinystories-reference-20260925T235112Z-973717",
+  "reviewer": "Codex",
+  "blinded": false,
+  "method": "Read all 24 full outputs and all 16 fresh 60-word excerpts. Historical local scores retained unchanged; no second reviewer or independent blinding.",
+  "ratings": [
+    {
+      "index": 0,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Brush goal retained, but grandfather/fox discovery and thanking roles reverse; brush returns without a clear transfer.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 1,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Bird performs for friends, grows tired and rests; relevant progression beyond applause.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 2,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Found mitten becomes duck\u2019s lost mitten; girl keeps it while duck claims recovery.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 3,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Hot-soup conversation readable, but doorway obstacle and delivery become eating permission.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 4,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Eating an apple plausibly addresses hunger, but saving cake is lost and becomes saving the eaten apple.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 5,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Replanting offers local progression, but two-pot watering contrast disappears without consequence.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 6,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 1,
+      "note": "Injury is respected and care follows, but crossing the river is abandoned."
+    },
+    {
+      "index": 7,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Sunk boat is recognized as broken, repaired and sailed; clear state transitions."
+    },
+    {
+      "index": 8,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Seed is watered, grows into flower and Nina invites friends to see it."
+    },
+    {
+      "index": 9,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Rain concern motivates reading indoors with mother; later play follows completed reading.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 10,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Buried toy is available for play without retrieval; owner later thanks friend for letting him play.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 11,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Foodless third friend disappears and rabbit thanks itself for the carrot.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 0,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 12,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Fox encounters opening difficulty and seeks a capable helper; progression fits found box."
+    },
+    {
+      "index": 13,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Noah becomes older sister and apology is assigned to wrong sibling.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 14,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Ball is searched for, found, and played with; gratitude has correct recipient."
+    },
+    {
+      "index": 15,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Rabbit thanks another unspecified rabbit and umbrella promise vanishes."
+    },
+    {
+      "index": 16,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Ribbon goal retained but repeated jumping replaces getting down; helper only appears at end.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 17,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Noise source revealed as girl, then coherent conversation and offer of food."
+    },
+    {
+      "index": 18,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Bridge approach becomes bear encounter, with repeated fear/curiosity; mother and crossing goal fade.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 19,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Puppy friendship is readable but repetitive; sandwich and hunger ignored.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 0,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 20,
+      "grammar": 2,
+      "coherence": 2,
+      "premise": 2,
+      "note": "Missing boot search leads to girl holding a boot and Owen\u2019s grateful recovery.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 21,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Rainbow found, but stopped rain repeatedly returns without explanation."
+    },
+    {
+      "index": 22,
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Paper is exhausted then still fought over; glue constraint disappears into repeated conflict.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    },
+    {
+      "index": 23,
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Wind carries boat away and helper retrieves it; sailing back to stream is spatially unclear.",
+      "prefix60": {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Reviewed the saved 60-word excerpt: the same rubric assessment applies; no penalty for cutoff alone."
+      }
+    }
+  ]
+}

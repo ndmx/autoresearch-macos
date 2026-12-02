@@ -1,0 +1,153 @@
+{
+  "run": "tool-comparison-20260928T174628Z",
+  "run_sha256": "47114aec4b19f081c910639841d57b5b277a5938d2f4603fa949a1d231e0ef69",
+  "report_source_sha256": "37a18d1168592a7da1adb255719f30e2c562c449ec12ffcb04e0d4050efaff09",
+  "groups": {
+    "arithmetic-alone": {
+      "correct": 0,
+      "total": 20,
+      "fixes": 0,
+      "regressions": 0,
+      "calls": 0,
+      "invalid_calls": 0,
+      "selected_relevant": 0,
+      "successful_relevant": 0,
+      "statuses": {
+        "completed": 20
+      },
+      "median_seconds": 0.2551908335299231,
+      "median_tokens": 9.0,
+      "rejection_episodes": 0,
+      "correct_after_rejection": 0,
+      "correct_final_verified": 0,
+      "integration_gate": false
+    },
+    "arithmetic-tools": {
+      "correct": 20,
+      "total": 20,
+      "fixes": 20,
+      "regressions": 0,
+      "calls": 20,
+      "invalid_calls": 0,
+      "selected_relevant": 20,
+      "successful_relevant": 20,
+      "statuses": {
+        "completed": 20
+      },
+      "median_seconds": 0.8925316245295107,
+      "median_tokens": 36.0,
+      "rejection_episodes": 0,
+      "correct_after_rejection": 0,
+      "correct_final_verified": 0,
+      "integration_gate": true
+    },
+    "tracking-alone": {
+      "correct": 5,
+      "total": 20,
+      "fixes": 0,
+      "regressions": 0,
+      "calls": 0,
+      "invalid_calls": 0,
+      "selected_relevant": 0,
+      "successful_relevant": 0,
+      "statuses": {
+        "completed": 20
+      },
+      "median_seconds": 0.2644402084988542,
+      "median_tokens": 7.0,
+      "rejection_episodes": 0,
+      "correct_after_rejection": 0,
+      "correct_final_verified": 0,
+      "integration_gate": false
+    },
+    "tracking-tools": {
+      "correct": 0,
+      "total": 20,
+      "fixes": 0,
+      "regressions": 5,
+      "calls": 57,
+      "invalid_calls": 57,
+      "selected_relevant": 0,
+      "successful_relevant": 0,
+      "statuses": {
+        "tool_budget_exhausted": 18,
+        "invalid_json": 1,
+        "completed": 1
+      },
+      "median_seconds": 2.601323813025374,
+      "median_tokens": 134.5,
+      "rejection_episodes": 0,
+      "correct_after_rejection": 0,
+      "correct_final_verified": 0,
+      "integration_gate": false
+    },
+    "route-alone": {
+      "correct": 0,
+      "total": 20,
+      "fixes": 0,
+      "regressions": 0,
+      "calls": 0,
+      "invalid_calls": 0,
+      "selected_relevant": 0,
+      "successful_relevant": 0,
+      "statuses": {
+        "tool_budget_exhausted": 7,
+        "response_length": 4,
+        "invalid_json": 9
+      },
+      "median_seconds": 1.0214646669919603,
+      "median_tokens": 97.0,
+      "rejection_episodes": 0,
+      "correct_after_rejection": 0,
+      "correct_final_verified": 0,
+      "integration_gate": false
+    },
+    "route-tools": {
+      "correct": 0,
+      "total": 20,
+      "fixes": 0,
+      "regressions": 0,
+      "calls": 28,
+      "invalid_calls": 4,
+      "selected_relevant": 17,
+      "successful_relevant": 16,
+      "statuses": {
+        "invalid_json": 19,
+        "tool_budget_exhausted": 1
+      },
+      "median_seconds": 2.5837981665390544,
+      "median_tokens": 172.0,
+      "rejection_episodes": 16,
+      "correct_after_rejection": 0,
+      "correct_final_verified": 0,
+      "integration_gate": false
+    },
+    "route-checker": {
+      "correct": 4,
+      "total": 20,
+      "fixes": 4,
+      "regressions": 0,
+      "calls": 39,
+      "invalid_calls": 30,
+      "selected_relevant": 20,
+      "successful_relevant": 9,
+      "statuses": {
+        "completed": 20
+      },
+      "median_seconds": 2.1053923335275613,
+      "median_tokens": 104.0,
+      "rejection_episodes": 8,
+      "correct_after_rejection": 2,
+      "correct_final_verified": 0,
+      "integration_gate": false
+    }
+  },
+  "seconds": 209.10118125006557,
+  "peak_memory": {
+    "active_peak_gib": 1.759953435510397,
+    "live_plus_cache_gib": 1.1162055227905512,
+    "rss_gib": 1.3188323974609375,
+    "swap_growth_mib": 0.0
+  },
+  "limits": "Nonthinking, narrow synthetic development tasks; not equal inference compute; no learning or general-intelligence claim."
+}

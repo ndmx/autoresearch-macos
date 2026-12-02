@@ -1,0 +1,33 @@
+{
+  "path": "/Users/ndmx0/Codehub/AI/autoresearch-macos/kjv.csv",
+  "file_bytes": 4969526,
+  "sha256": "8dd83b21b87bcae8562ac35dc4890de8169af7c952ee27470ebcec10978f2f5a",
+  "file_title": "Authorized King James Version",
+  "verses": 31102,
+  "books": 66,
+  "chapters": 1189,
+  "verse_ids_contiguous": true,
+  "chapter_verse_numbering_contiguous": true,
+  "raw_verse_text_tokens": 1377793,
+  "proposed_chapter_text_tokens": 1367608,
+  "chapter_preprocessing_for_count_only": "Remove pilcrow paragraph marks; join verse text with one space within each chapter. Retain brackets, quotation marks, and original wording. No titles, verse IDs, or BOS added.",
+  "paragraph_marker_verses": 4257,
+  "bracketed_text_verses": 14249,
+  "first_reference": "Genesis 1:1",
+  "last_reference": "Revelation 22:21",
+  "tokenizer_sha256": {
+    "token_bytes.pt": "b228f4c9ce69913626039cbb046fb20de27fdef122d37d7be8c3305d56a829aa",
+    "tokenizer.pkl": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5"
+  },
+  "imported_into_corpus": false,
+  "limitations": [
+    "File identifies itself as KJV; text has not been collated verse-by-verse against an independent edition.",
+    "Token totals measure this tokenizer and the explicitly described formatting."
+  ],
+  "download_origin_from_macos_metadata": "https://master.dl.sourceforge.net/project/biblesuper/All%20Bibles%20-%20CSV/EN-English/kjv.csv",
+  "duplicate_file": {
+    "path": "/Users/ndmx0/Codehub/AI/autoresearch-macos/EN-English/kjv.csv",
+    "sha256": "8dd83b21b87bcae8562ac35dc4890de8169af7c952ee27470ebcec10978f2f5a",
+    "identical_to_inspected_file": true
+  }
+}

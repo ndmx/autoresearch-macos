@@ -1,0 +1,99 @@
+{
+  "run": "small-sft-fp32-eval-20260926T120621Z",
+  "selected_step": "1200",
+  "scores": {
+    "parent": {
+      "tracking": {
+        "correct": 39,
+        "total": 128,
+        "worlds_complete": 0,
+        "worlds": 32
+      },
+      "composition": {
+        "correct": 11,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 8
+      },
+      "instruction": {
+        "correct": 3,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 0
+      },
+      "slots": {
+        "0": {
+          "correct": 24,
+          "total": 64,
+          "worlds_complete": 4,
+          "worlds": 32
+        },
+        "1": {
+          "correct": 15,
+          "total": 64,
+          "worlds_complete": 2,
+          "worlds": 32
+        }
+      }
+    },
+    "adapter": {
+      "tracking": {
+        "correct": 70,
+        "total": 128,
+        "worlds_complete": 1,
+        "worlds": 32
+      },
+      "composition": {
+        "correct": 16,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 8
+      },
+      "instruction": {
+        "correct": 25,
+        "total": 32,
+        "worlds_complete": 0,
+        "worlds": 0
+      },
+      "slots": {
+        "0": {
+          "correct": 26,
+          "total": 64,
+          "worlds_complete": 5,
+          "worlds": 32
+        },
+        "1": {
+          "correct": 44,
+          "total": 64,
+          "worlds_complete": 14,
+          "worlds": 32
+        }
+      }
+    }
+  },
+  "quality": {
+    "parent": {
+      "grammar": 2.0,
+      "coherence": 1.375,
+      "premise": 1.6875,
+      "full": 6
+    },
+    "adapter": {
+      "grammar": 2.0,
+      "coherence": 1.0,
+      "premise": 1.3125,
+      "full": 4
+    }
+  },
+  "gates": {
+    "tracking_gain": true,
+    "instruction_retention": true,
+    "story_retention": false
+  },
+  "relative_gates_pass": false,
+  "absolute_story_gate": false,
+  "review_status": "completed",
+  "evaluation_sha256": "42eef2b54b7ab3b3c879a79cd4712c9c7ba2a894a841da9edd8c27d5b989940d",
+  "scorer_sha256": "4e88ab1f4a42ff2e82f5b80a89116c093f3f1ce0bd015950314b5260f9bb624c",
+  "source_sha256": "ed0f049d719b9d6d765945f04fd8afcc9a68100bbe899d7deb4e82944c37f966"
+}

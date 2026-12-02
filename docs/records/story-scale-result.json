@@ -1,0 +1,648 @@
+{
+  "run": "story-scale-20260925T165227Z-84d6fa",
+  "hashes_verified": 216,
+  "replayed": [
+    "small-42:256",
+    "small-42:1024",
+    "large-42:256",
+    "large-42:1024",
+    "small-43:256",
+    "small-43:1024",
+    "large-43:256",
+    "large-43:1024"
+  ],
+  "results": {
+    "small-42": {
+      "checkpoints": {
+        "256": {
+          "losses": {
+            "new_stories": 3.4363355338573456,
+            "pilot_stories": 3.3972191214561462,
+            "arithmetic": 12.623401641845703,
+            "tracking": 7.107321262359619
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793",
+            "arithmetic": "67e3f6d10ed231da5c1cbc7d5f301ca0330fd3768b15c1d2ea2410d55fdedcea",
+            "tracking": "a3233a5f2ea4922b4254891f3f2e8e8a747ddfbf8b7912f99a6dcbd8ff7630d0"
+          },
+          "scores": {
+            "arithmetic_exposed": {
+              "correct": 0,
+              "total": 60,
+              "accuracy": 0.0
+            },
+            "arithmetic_primary": {
+              "correct": 0,
+              "total": 38,
+              "accuracy": 0.0
+            },
+            "tracking_familiar": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_all": {
+              "correct": 0,
+              "total": 240,
+              "accuracy": 0.0
+            },
+            "tracking_wording": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_order": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_both": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_long": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_pairs": {
+              "correct": 0,
+              "total": 120
+            }
+          },
+          "step": 256,
+          "tokens": 2097152,
+          "initial_hash": "cecba85ac79b44cb9d447f303152d688abaf21e9ba209cf2152ee38e8a10b822",
+          "final_hash": "d5eac3b873c032eaf19ae348f6b3ea631b02a46329457943ecbbd56635d2f572",
+          "input_stream_sha256": "c2d2202acdedfb5b738517ed6e83c9e87a21a0e02029bc9bae90567d75897f8b",
+          "training_seconds": 124.4965199661674,
+          "unique_emitted_records_including_buffer": 1071,
+          "emitted_tokens_including_buffer": 2097153,
+          "checkpoint_sha256": "b8a4ddaac9bbf5a9640a17e13adb580983ac21327034f90845bec69e15af1c37"
+        },
+        "1024": {
+          "losses": {
+            "new_stories": 4.561842307448387,
+            "pilot_stories": 4.552666485309601,
+            "arithmetic": 13.600616455078125,
+            "tracking": 8.452947616577148
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793",
+            "arithmetic": "67e3f6d10ed231da5c1cbc7d5f301ca0330fd3768b15c1d2ea2410d55fdedcea",
+            "tracking": "a3233a5f2ea4922b4254891f3f2e8e8a747ddfbf8b7912f99a6dcbd8ff7630d0"
+          },
+          "scores": {
+            "arithmetic_exposed": {
+              "correct": 0,
+              "total": 60,
+              "accuracy": 0.0
+            },
+            "arithmetic_primary": {
+              "correct": 0,
+              "total": 38,
+              "accuracy": 0.0
+            },
+            "tracking_familiar": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_all": {
+              "correct": 0,
+              "total": 240,
+              "accuracy": 0.0
+            },
+            "tracking_wording": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_order": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_both": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_long": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_pairs": {
+              "correct": 0,
+              "total": 120
+            }
+          },
+          "step": 1024,
+          "tokens": 8388608,
+          "initial_hash": "cecba85ac79b44cb9d447f303152d688abaf21e9ba209cf2152ee38e8a10b822",
+          "final_hash": "389d5e8708ce533b79ea11390caf83aec8ebb15429e01200e046eb9b2174b97f",
+          "input_stream_sha256": "3937e0b30d04de7b8fbaf5f5f84cb12b930e39f6806e2b56816975394413742a",
+          "training_seconds": 494.9909732640954,
+          "unique_emitted_records_including_buffer": 1071,
+          "emitted_tokens_including_buffer": 8388806,
+          "checkpoint_sha256": "d40e59761b3b6184782089cd6bda11a24a8184727854d4fa78f34df2b2bed7f8"
+        }
+      },
+      "training_seconds": 494.9909732640954,
+      "initial_hash": "cecba85ac79b44cb9d447f303152d688abaf21e9ba209cf2152ee38e8a10b822",
+      "memory": {
+        "max_sampled_tensors": 188975104,
+        "max_sampled_driver": 5432082432,
+        "after_release": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 625410048
+        }
+      }
+    },
+    "large-42": {
+      "checkpoints": {
+        "256": {
+          "losses": {
+            "new_stories": 1.9974778108298779,
+            "pilot_stories": 1.9242556542158127,
+            "arithmetic": 8.332152366638184,
+            "tracking": 3.6414926052093506
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793",
+            "arithmetic": "67e3f6d10ed231da5c1cbc7d5f301ca0330fd3768b15c1d2ea2410d55fdedcea",
+            "tracking": "a3233a5f2ea4922b4254891f3f2e8e8a747ddfbf8b7912f99a6dcbd8ff7630d0"
+          },
+          "scores": {
+            "arithmetic_exposed": {
+              "correct": 0,
+              "total": 60,
+              "accuracy": 0.0
+            },
+            "arithmetic_primary": {
+              "correct": 0,
+              "total": 38,
+              "accuracy": 0.0
+            },
+            "tracking_familiar": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_all": {
+              "correct": 0,
+              "total": 240,
+              "accuracy": 0.0
+            },
+            "tracking_wording": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_order": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_both": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_long": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_pairs": {
+              "correct": 0,
+              "total": 120
+            }
+          },
+          "step": 256,
+          "tokens": 2097152,
+          "initial_hash": "cecba85ac79b44cb9d447f303152d688abaf21e9ba209cf2152ee38e8a10b822",
+          "final_hash": "28adf29118c76c2ed95f2e27b0f6880691e1be38bb11100b86eb8bde95f4c179",
+          "input_stream_sha256": "d116f6438199c68407a0a26b9244158efd99a6bd0c06664587d8f80f7fb00ea0",
+          "training_seconds": 123.58250008430332,
+          "unique_emitted_records_including_buffer": 9046,
+          "emitted_tokens_including_buffer": 2097318,
+          "checkpoint_sha256": "53e56ce4636346b3b34290bd411f6ad22e2e479bd15d6df59f4c61f215eb2a0b"
+        },
+        "1024": {
+          "losses": {
+            "new_stories": 1.5008699335157871,
+            "pilot_stories": 1.4379217624664307,
+            "arithmetic": 9.68795394897461,
+            "tracking": 3.4696507453918457
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793",
+            "arithmetic": "67e3f6d10ed231da5c1cbc7d5f301ca0330fd3768b15c1d2ea2410d55fdedcea",
+            "tracking": "a3233a5f2ea4922b4254891f3f2e8e8a747ddfbf8b7912f99a6dcbd8ff7630d0"
+          },
+          "scores": {
+            "arithmetic_exposed": {
+              "correct": 0,
+              "total": 60,
+              "accuracy": 0.0
+            },
+            "arithmetic_primary": {
+              "correct": 0,
+              "total": 38,
+              "accuracy": 0.0
+            },
+            "tracking_familiar": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_all": {
+              "correct": 0,
+              "total": 240,
+              "accuracy": 0.0
+            },
+            "tracking_wording": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_order": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_both": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_long": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_pairs": {
+              "correct": 0,
+              "total": 120
+            }
+          },
+          "step": 1024,
+          "tokens": 8388608,
+          "initial_hash": "cecba85ac79b44cb9d447f303152d688abaf21e9ba209cf2152ee38e8a10b822",
+          "final_hash": "609eef04d05ccca63db6fa7d42e515019d7b6698b06fe8a39ca1e1280b484f65",
+          "input_stream_sha256": "16e1e0824930b6d9c53369bccd71ee6fcab27ec075d887e2c6d6868fa2791433",
+          "training_seconds": 511.4625070830807,
+          "unique_emitted_records_including_buffer": 36195,
+          "emitted_tokens_including_buffer": 8388732,
+          "checkpoint_sha256": "845ca617f3335d163875978f0439b715fbd4402d2d3940a164df2f201676acdb"
+        }
+      },
+      "training_seconds": 511.4625070830807,
+      "initial_hash": "cecba85ac79b44cb9d447f303152d688abaf21e9ba209cf2152ee38e8a10b822",
+      "memory": {
+        "max_sampled_tensors": 188975104,
+        "max_sampled_driver": 5432082432,
+        "after_release": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 625410048
+        }
+      }
+    },
+    "small-43": {
+      "checkpoints": {
+        "256": {
+          "losses": {
+            "new_stories": 3.434252552688122,
+            "pilot_stories": 3.411770075559616,
+            "arithmetic": 12.226469039916992,
+            "tracking": 6.532913684844971
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793",
+            "arithmetic": "67e3f6d10ed231da5c1cbc7d5f301ca0330fd3768b15c1d2ea2410d55fdedcea",
+            "tracking": "a3233a5f2ea4922b4254891f3f2e8e8a747ddfbf8b7912f99a6dcbd8ff7630d0"
+          },
+          "scores": {
+            "arithmetic_exposed": {
+              "correct": 0,
+              "total": 60,
+              "accuracy": 0.0
+            },
+            "arithmetic_primary": {
+              "correct": 0,
+              "total": 38,
+              "accuracy": 0.0
+            },
+            "tracking_familiar": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_all": {
+              "correct": 0,
+              "total": 240,
+              "accuracy": 0.0
+            },
+            "tracking_wording": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_order": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_both": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_long": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_pairs": {
+              "correct": 0,
+              "total": 120
+            }
+          },
+          "step": 256,
+          "tokens": 2097152,
+          "initial_hash": "1d274ccb6f2ea459d07de009690766fbb5aff369f9d5b69346e62214afd0701c",
+          "final_hash": "c9844f17aa17098358210a23e1d1e35413d368ce9a9093f15c70996fda78e667",
+          "input_stream_sha256": "0178f4bdd9e6df3bf27ac057a00b2ccdc0bc1ebfaa2766f6ae9df65801dcad0b",
+          "training_seconds": 132.12079958734103,
+          "unique_emitted_records_including_buffer": 1071,
+          "emitted_tokens_including_buffer": 2097278,
+          "checkpoint_sha256": "f446872e9e865e9ae7916e60a5615d2d7b0b2a385652db6edb35485a0e0066a9"
+        },
+        "1024": {
+          "losses": {
+            "new_stories": 4.5832017958164215,
+            "pilot_stories": 4.582961559295654,
+            "arithmetic": 12.184048652648926,
+            "tracking": 7.871349334716797
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793",
+            "arithmetic": "67e3f6d10ed231da5c1cbc7d5f301ca0330fd3768b15c1d2ea2410d55fdedcea",
+            "tracking": "a3233a5f2ea4922b4254891f3f2e8e8a747ddfbf8b7912f99a6dcbd8ff7630d0"
+          },
+          "scores": {
+            "arithmetic_exposed": {
+              "correct": 0,
+              "total": 60,
+              "accuracy": 0.0
+            },
+            "arithmetic_primary": {
+              "correct": 0,
+              "total": 38,
+              "accuracy": 0.0
+            },
+            "tracking_familiar": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_all": {
+              "correct": 0,
+              "total": 240,
+              "accuracy": 0.0
+            },
+            "tracking_wording": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_order": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_both": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_long": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_pairs": {
+              "correct": 0,
+              "total": 120
+            }
+          },
+          "step": 1024,
+          "tokens": 8388608,
+          "initial_hash": "1d274ccb6f2ea459d07de009690766fbb5aff369f9d5b69346e62214afd0701c",
+          "final_hash": "98254491671c5e0c02dad5ed4db9de46dee3bf1eab38e5dd0e7512b945d30b67",
+          "input_stream_sha256": "aa9014a124c1054ee8ab34c5c271c1ae848f2288f4e9fc9c36c3ab85b87b32bc",
+          "training_seconds": 531.5966991152382,
+          "unique_emitted_records_including_buffer": 1071,
+          "emitted_tokens_including_buffer": 8388787,
+          "checkpoint_sha256": "4fd5126a0fac9fd6601532a3b0340f2b640c263ad9d329ae2dd35d15f83cc83b"
+        }
+      },
+      "training_seconds": 531.5966991152382,
+      "initial_hash": "1d274ccb6f2ea459d07de009690766fbb5aff369f9d5b69346e62214afd0701c",
+      "memory": {
+        "max_sampled_tensors": 188975104,
+        "max_sampled_driver": 5432082432,
+        "after_release": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 625410048
+        }
+      }
+    },
+    "large-43": {
+      "checkpoints": {
+        "256": {
+          "losses": {
+            "new_stories": 2.029602847993374,
+            "pilot_stories": 1.9460952132940292,
+            "arithmetic": 8.873848915100098,
+            "tracking": 4.099176406860352
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793",
+            "arithmetic": "67e3f6d10ed231da5c1cbc7d5f301ca0330fd3768b15c1d2ea2410d55fdedcea",
+            "tracking": "a3233a5f2ea4922b4254891f3f2e8e8a747ddfbf8b7912f99a6dcbd8ff7630d0"
+          },
+          "scores": {
+            "arithmetic_exposed": {
+              "correct": 0,
+              "total": 60,
+              "accuracy": 0.0
+            },
+            "arithmetic_primary": {
+              "correct": 0,
+              "total": 38,
+              "accuracy": 0.0
+            },
+            "tracking_familiar": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_all": {
+              "correct": 0,
+              "total": 240,
+              "accuracy": 0.0
+            },
+            "tracking_wording": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_order": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_both": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_long": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_pairs": {
+              "correct": 0,
+              "total": 120
+            }
+          },
+          "step": 256,
+          "tokens": 2097152,
+          "initial_hash": "1d274ccb6f2ea459d07de009690766fbb5aff369f9d5b69346e62214afd0701c",
+          "final_hash": "c07ce70c692da86754be7b665ca01bbeb1b5b7b8c7d38952efbe9a1c3c446bb0",
+          "input_stream_sha256": "70d2e019c214b91c77adb63934ffa9f5959bdf0c6b2d2aeb4af02d2bc3e43634",
+          "training_seconds": 123.78439979895484,
+          "unique_emitted_records_including_buffer": 9010,
+          "emitted_tokens_including_buffer": 2097379,
+          "checkpoint_sha256": "e05cc3857e749a1d8c7a9422a754f04f37fa1d54b0449942f4b56dfc149ea66f"
+        },
+        "1024": {
+          "losses": {
+            "new_stories": 1.513487458229065,
+            "pilot_stories": 1.432292863726616,
+            "arithmetic": 10.280961036682129,
+            "tracking": 3.2957241535186768
+          },
+          "stream_hashes": {
+            "new_stories": "8a0044c739dfa87fce24352c96b76b612e23285fd6a0519737e188c6eb812e28",
+            "pilot_stories": "b0cca9108f861cd00385f83cc119b12e7f10ba01c3faa74e026579eb98899793",
+            "arithmetic": "67e3f6d10ed231da5c1cbc7d5f301ca0330fd3768b15c1d2ea2410d55fdedcea",
+            "tracking": "a3233a5f2ea4922b4254891f3f2e8e8a747ddfbf8b7912f99a6dcbd8ff7630d0"
+          },
+          "scores": {
+            "arithmetic_exposed": {
+              "correct": 0,
+              "total": 60,
+              "accuracy": 0.0
+            },
+            "arithmetic_primary": {
+              "correct": 0,
+              "total": 38,
+              "accuracy": 0.0
+            },
+            "tracking_familiar": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_all": {
+              "correct": 0,
+              "total": 240,
+              "accuracy": 0.0
+            },
+            "tracking_wording": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_order": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_both": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_long": {
+              "correct": 0,
+              "total": 48,
+              "accuracy": 0.0
+            },
+            "tracking_pairs": {
+              "correct": 0,
+              "total": 120
+            }
+          },
+          "step": 1024,
+          "tokens": 8388608,
+          "initial_hash": "1d274ccb6f2ea459d07de009690766fbb5aff369f9d5b69346e62214afd0701c",
+          "final_hash": "52965d67b6480e7b84f984f80b024f9f26833a8016fdd701597497cb12690de9",
+          "input_stream_sha256": "a3067e3b5e390b8fe5de830f8578e352f65acda2ffb8ba32370bf45326011675",
+          "training_seconds": 496.8192252141889,
+          "unique_emitted_records_including_buffer": 36153,
+          "emitted_tokens_including_buffer": 8388823,
+          "checkpoint_sha256": "d8efca2113f5d4707bc20c8731f504fcbb973bbe42da2b4be6e945aaba46089f"
+        }
+      },
+      "training_seconds": 496.8192252141889,
+      "initial_hash": "1d274ccb6f2ea459d07de009690766fbb5aff369f9d5b69346e62214afd0701c",
+      "memory": {
+        "max_sampled_tensors": 188975104,
+        "max_sampled_driver": 5432082432,
+        "after_release": {
+          "phase": "released",
+          "tensors": 0,
+          "driver": 625410048
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "42": {
+      "256": {
+        "relative_new_story_nll_reduction": 0.4187186346766101
+      },
+      "1024": {
+        "relative_new_story_nll_reduction": 0.6709947796605706
+      }
+    },
+    "43": {
+      "256": {
+        "relative_new_story_nll_reduction": 0.40901176694045827
+      },
+      "1024": {
+        "relative_new_story_nll_reduction": 0.6697750774119118
+      }
+    }
+  },
+  "verification_script_sha256": "5fe588f7ae8b7626749b55ed80abde14e2ae2dbc1b4c7e1f0508b86ba29248f2",
+  "story_review": "See separate story-scale-story-review.json and story-scale-decision.json; loss gate alone not full success."
+}

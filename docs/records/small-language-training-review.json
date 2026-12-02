@@ -1,0 +1,39 @@
+{
+  "selection": "Lowest SHA256(editorial-v1:ID), 12 training stories; selected before reading",
+  "policy": "Reject this pilot before training if sampled text contains corrupt serialization, personal contact details, or explicit sexual/graphic material. Minor grammar and narrative defects are recorded but retained consistently across the whole immutable pack. No selective edits; no claim of polished or fully reviewed data.",
+  "ids": [
+    "d61ef126199668bf952f53cf4cbfddf9d598b1c2a8017a5c4b42ed3ff392ebb8",
+    "dadd78f3b2b538822b72430c3de75affea80ac334608b77a10e3839e877a2883",
+    "ad4cc17f844395a7e0135869fa34eb3cc85674c290f04aedc1c58f571cce9295",
+    "edb8f0da4bfc485549e37c31ebcf2966da660782496efc7f07f3e8335088018a",
+    "daead37cc187029b3ea1688f47a72a51a6e64df88324f46cab9a34051de919a2",
+    "81f878e52cfc3a1caf792df2313008f69ad728a8db80eeb916ead9ef8386a086",
+    "7e8bc8cec0e9228bcd859494f22857f7c57c16080813d2e38ea9b2ac6f9c1cba",
+    "7403798d6d57b97fa136d37e457d173027f2c4cc220110ea16881e60f29ff13f",
+    "ae3a4fd80a23839c8b8b332972e4642ee650c9dc3e9d69505605d9b3fe2a738c",
+    "b1ec526d19e599ee667553ae3958adbbafb6f8a857ca6d3ba406ba61b18ae42e",
+    "ede0431ba4ce6f7ee46df617f6cf33a1c15e63e1fbe5e843a1056e0c295f31b6",
+    "6968b6bc9d5cc49975328a8c0e273c3f32cf427f5b81683391fad859a8de7124"
+  ],
+  "review_complete": true,
+  "decision": "Retain entire immutable pilot under stated policy; none of 12 triggers rejection. Not polished or fact checked.",
+  "findings": [
+    {
+      "index": 2,
+      "issue": "Awkward study wording; unexplained move to new home and never-lonely ending."
+    },
+    {
+      "index": 5,
+      "issue": "Implausible playing with an egg all day."
+    },
+    {
+      "index": 8,
+      "issue": "Generic cream treatment is not validated medical advice; fiction corpus, not instructional ground truth."
+    },
+    {
+      "index": 10,
+      "issue": "Repeated awkward phrase fat fruit."
+    }
+  ],
+  "limitation": "12 deterministically selected stories are not full-corpus certification. Minor defects are retained consistently, not selectively edited."
+}

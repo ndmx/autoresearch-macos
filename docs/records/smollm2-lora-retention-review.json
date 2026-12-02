@@ -1,0 +1,108 @@
+{
+  "run": "smollm2-lora-pilot-20260926T003455Z-029381",
+  "reviewer": "Codex",
+  "blinded": false,
+  "method": "Single unblinded reviewer. All8 parent outputs exactly reproduce earlier reference; ratings verified against those unchanged strings. Adapter outputs reviewed with same0-2 rubric; no penalty for unresolved endings or token cutoff alone.",
+  "ratings": {
+    "parent": [
+      {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Injured bird flies across before being taught to cross, undermining the obstacle and timeline."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Failed boat leads to sadness and a plan to build another; brief but consistent advancement."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Watered seed becomes flower and motivates further planting."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Fox opens found box and discovers pearl; concise consistent progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Mia and friend search then seek caretaker help, with ball still missing."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 1,
+        "note": "Sunset advances time but returning the umbrella is not addressed; fragment leaves promise undeveloped."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Bear follows a described sound from cave into forest, preserving investigation."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 0,
+        "note": "Bird rescue is locally coherent but abandons rainbow search."
+      }
+    ],
+    "adapter": [
+      {
+        "grammar": 2,
+        "coherence": 0,
+        "premise": 1,
+        "note": "Flies without addressing injured-wing obstacle; same standard as parent."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Failed repair and seeking a boat-builder preserve the sinking-boat problem."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Planting progresses with motivation; seed and location preserved."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Fox opens same box and finds a pearl."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Friend helps search for missing red ball; unresolved ending is acceptable."
+      },
+      {
+        "grammar": 2,
+        "coherence": 1,
+        "premise": 2,
+        "note": "Repeats the promise without a new event; premise preserved but no progression."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Investigation finds digging raccoons and bear joins them; plausible source of sound. Token-budget cutoff alone is not penalized."
+      },
+      {
+        "grammar": 2,
+        "coherence": 2,
+        "premise": 2,
+        "note": "Children spot rainbow and run toward it; original goal retained."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "count": 2400,
+  "max_tokens": 198,
+  "mean_tokens": 126.71375,
+  "over_768": 0,
+  "note": "Synthetic targets; tracking supports direct object relocation only, not ownership. Route rationale states a verified shortest path, not all search steps."
+}

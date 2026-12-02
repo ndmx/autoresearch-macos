@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "default": "legacy",
+  "completion_matches_evaluation": true,
+  "delivery_matches_evaluation": true,
+  "adapter_sha256": "27dabaac90ad8c9ea6922d3503cad9e381e3dfe847274ccd016f8b429ad70fd4"
+}

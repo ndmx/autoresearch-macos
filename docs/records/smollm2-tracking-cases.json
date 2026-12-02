@@ -1,0 +1,390 @@
+{
+  "cases": [
+    {
+      "id": "drop_order-0-0",
+      "pair": "drop_order-0",
+      "category": "drop_order",
+      "variant": 0,
+      "story": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris puts the compass down in the studio. Iris walks to the pantry. Felix walks to the attic. Iris returns to the studio.",
+      "object": "compass",
+      "expected_location": "studio",
+      "expected_holder": "nobody",
+      "expected": "studio | nobody"
+    },
+    {
+      "id": "drop_order-0-1",
+      "pair": "drop_order-0",
+      "category": "drop_order",
+      "variant": 1,
+      "story": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris walks to the pantry. Iris puts the compass down in the pantry. Felix walks to the attic. Iris returns to the studio.",
+      "object": "compass",
+      "expected_location": "pantry",
+      "expected_holder": "nobody",
+      "expected": "pantry | nobody"
+    },
+    {
+      "id": "recipient-0-0",
+      "pair": "recipient-0",
+      "category": "recipient",
+      "variant": 0,
+      "story": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.",
+      "object": "compass",
+      "expected_location": "pantry",
+      "expected_holder": "Felix",
+      "expected": "pantry | Felix"
+    },
+    {
+      "id": "recipient-0-1",
+      "pair": "recipient-0",
+      "category": "recipient",
+      "variant": 1,
+      "story": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Cora. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.",
+      "object": "compass",
+      "expected_location": "attic",
+      "expected_holder": "Cora",
+      "expected": "attic | Cora"
+    },
+    {
+      "id": "object_identity-0-0",
+      "pair": "object_identity-0",
+      "category": "object_identity",
+      "variant": 0,
+      "story": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the ribbon down in the attic.",
+      "object": "compass",
+      "expected_location": "pantry",
+      "expected_holder": "Felix",
+      "expected": "pantry | Felix"
+    },
+    {
+      "id": "object_identity-0-1",
+      "pair": "object_identity-0",
+      "category": "object_identity",
+      "variant": 1,
+      "story": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the ribbon to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the compass down in the attic.",
+      "object": "compass",
+      "expected_location": "attic",
+      "expected_holder": "nobody",
+      "expected": "attic | nobody"
+    },
+    {
+      "id": "return_trip-0-0",
+      "pair": "return_trip-0",
+      "category": "return_trip",
+      "variant": 0,
+      "story": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix picks up the compass. Felix walks to the attic.",
+      "object": "compass",
+      "expected_location": "attic",
+      "expected_holder": "Felix",
+      "expected": "attic | Felix"
+    },
+    {
+      "id": "return_trip-0-1",
+      "pair": "return_trip-0",
+      "category": "return_trip",
+      "variant": 1,
+      "story": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix leaves the compass where it is. Felix walks to the attic.",
+      "object": "compass",
+      "expected_location": "pantry",
+      "expected_holder": "nobody",
+      "expected": "pantry | nobody"
+    },
+    {
+      "id": "drop_order-1-0",
+      "pair": "drop_order-1",
+      "category": "drop_order",
+      "variant": 0,
+      "story": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas puts the lantern down in the garage. Tomas walks to the library. Zara walks to the cellar. Tomas returns to the garage.",
+      "object": "lantern",
+      "expected_location": "garage",
+      "expected_holder": "nobody",
+      "expected": "garage | nobody"
+    },
+    {
+      "id": "drop_order-1-1",
+      "pair": "drop_order-1",
+      "category": "drop_order",
+      "variant": 1,
+      "story": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas walks to the library. Tomas puts the lantern down in the library. Zara walks to the cellar. Tomas returns to the garage.",
+      "object": "lantern",
+      "expected_location": "library",
+      "expected_holder": "nobody",
+      "expected": "library | nobody"
+    },
+    {
+      "id": "recipient-1-0",
+      "pair": "recipient-1",
+      "category": "recipient",
+      "variant": 0,
+      "story": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.",
+      "object": "lantern",
+      "expected_location": "library",
+      "expected_holder": "Zara",
+      "expected": "library | Zara"
+    },
+    {
+      "id": "recipient-1-1",
+      "pair": "recipient-1",
+      "category": "recipient",
+      "variant": 1,
+      "story": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Hugo. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.",
+      "object": "lantern",
+      "expected_location": "cellar",
+      "expected_holder": "Hugo",
+      "expected": "cellar | Hugo"
+    },
+    {
+      "id": "object_identity-1-0",
+      "pair": "object_identity-1",
+      "category": "object_identity",
+      "variant": 0,
+      "story": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the marble down in the cellar.",
+      "object": "lantern",
+      "expected_location": "library",
+      "expected_holder": "Zara",
+      "expected": "library | Zara"
+    },
+    {
+      "id": "object_identity-1-1",
+      "pair": "object_identity-1",
+      "category": "object_identity",
+      "variant": 1,
+      "story": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the marble to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the lantern down in the cellar.",
+      "object": "lantern",
+      "expected_location": "cellar",
+      "expected_holder": "nobody",
+      "expected": "cellar | nobody"
+    },
+    {
+      "id": "return_trip-1-0",
+      "pair": "return_trip-1",
+      "category": "return_trip",
+      "variant": 0,
+      "story": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara picks up the lantern. Zara walks to the cellar.",
+      "object": "lantern",
+      "expected_location": "cellar",
+      "expected_holder": "Zara",
+      "expected": "cellar | Zara"
+    },
+    {
+      "id": "return_trip-1-1",
+      "pair": "return_trip-1",
+      "category": "return_trip",
+      "variant": 1,
+      "story": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara leaves the lantern where it is. Zara walks to the cellar.",
+      "object": "lantern",
+      "expected_location": "library",
+      "expected_holder": "nobody",
+      "expected": "library | nobody"
+    }
+  ],
+  "prompts": [
+    {
+      "case_id": "drop_order-0-0",
+      "task": "answer",
+      "category": "drop_order/answer",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris puts the compass down in the studio. Iris walks to the pantry. Felix walks to the attic. Iris returns to the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "studio | nobody"
+    },
+    {
+      "case_id": "drop_order-0-0",
+      "task": "continuation",
+      "category": "drop_order/continuation",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris puts the compass down in the studio. Iris walks to the pantry. Felix walks to the attic. Iris returns to the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "drop_order-0-1",
+      "task": "answer",
+      "category": "drop_order/answer",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris walks to the pantry. Iris puts the compass down in the pantry. Felix walks to the attic. Iris returns to the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "pantry | nobody"
+    },
+    {
+      "case_id": "drop_order-0-1",
+      "task": "continuation",
+      "category": "drop_order/continuation",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris walks to the pantry. Iris puts the compass down in the pantry. Felix walks to the attic. Iris returns to the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "recipient-0-0",
+      "task": "answer",
+      "category": "recipient/answer",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "pantry | Felix"
+    },
+    {
+      "case_id": "recipient-0-0",
+      "task": "continuation",
+      "category": "recipient/continuation",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "recipient-0-1",
+      "task": "answer",
+      "category": "recipient/answer",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Cora. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "attic | Cora"
+    },
+    {
+      "case_id": "recipient-0-1",
+      "task": "continuation",
+      "category": "recipient/continuation",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Cora. Felix walks to the pantry. Cora walks to the attic. Iris puts the ribbon down in the studio.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "object_identity-0-0",
+      "task": "answer",
+      "category": "object_identity/answer",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the ribbon down in the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "pantry | Felix"
+    },
+    {
+      "case_id": "object_identity-0-0",
+      "task": "continuation",
+      "category": "object_identity/continuation",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the ribbon down in the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "object_identity-0-1",
+      "task": "answer",
+      "category": "object_identity/answer",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the ribbon to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the compass down in the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "attic | nobody"
+    },
+    {
+      "case_id": "object_identity-0-1",
+      "task": "continuation",
+      "category": "object_identity/continuation",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the ribbon to Felix. Felix walks to the pantry. Iris walks to the attic. Iris puts the compass down in the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "return_trip-0-0",
+      "task": "answer",
+      "category": "return_trip/answer",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix picks up the compass. Felix walks to the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "attic | Felix"
+    },
+    {
+      "case_id": "return_trip-0-0",
+      "task": "continuation",
+      "category": "return_trip/continuation",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix picks up the compass. Felix walks to the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "return_trip-0-1",
+      "task": "answer",
+      "category": "return_trip/answer",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix leaves the compass where it is. Felix walks to the attic.\nWhere is the compass, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "pantry | nobody"
+    },
+    {
+      "case_id": "return_trip-0-1",
+      "task": "continuation",
+      "category": "return_trip/continuation",
+      "prompt": "Iris, Felix, and Cora are in the studio. Iris is carrying the compass and the ribbon. Iris hands the compass to Felix. Felix walks to the pantry. Felix puts the compass down in the pantry. Felix returns to the studio. Felix walks back to the pantry. Felix leaves the compass where it is. Felix walks to the attic.\nContinue with one or two sentences in which compass is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "drop_order-1-0",
+      "task": "answer",
+      "category": "drop_order/answer",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas puts the lantern down in the garage. Tomas walks to the library. Zara walks to the cellar. Tomas returns to the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "garage | nobody"
+    },
+    {
+      "case_id": "drop_order-1-0",
+      "task": "continuation",
+      "category": "drop_order/continuation",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas puts the lantern down in the garage. Tomas walks to the library. Zara walks to the cellar. Tomas returns to the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "drop_order-1-1",
+      "task": "answer",
+      "category": "drop_order/answer",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas walks to the library. Tomas puts the lantern down in the library. Zara walks to the cellar. Tomas returns to the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "library | nobody"
+    },
+    {
+      "case_id": "drop_order-1-1",
+      "task": "continuation",
+      "category": "drop_order/continuation",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas walks to the library. Tomas puts the lantern down in the library. Zara walks to the cellar. Tomas returns to the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "recipient-1-0",
+      "task": "answer",
+      "category": "recipient/answer",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "library | Zara"
+    },
+    {
+      "case_id": "recipient-1-0",
+      "task": "continuation",
+      "category": "recipient/continuation",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "recipient-1-1",
+      "task": "answer",
+      "category": "recipient/answer",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Hugo. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "cellar | Hugo"
+    },
+    {
+      "case_id": "recipient-1-1",
+      "task": "continuation",
+      "category": "recipient/continuation",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Hugo. Zara walks to the library. Hugo walks to the cellar. Tomas puts the marble down in the garage.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "object_identity-1-0",
+      "task": "answer",
+      "category": "object_identity/answer",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the marble down in the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "library | Zara"
+    },
+    {
+      "case_id": "object_identity-1-0",
+      "task": "continuation",
+      "category": "object_identity/continuation",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the marble down in the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "object_identity-1-1",
+      "task": "answer",
+      "category": "object_identity/answer",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the marble to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the lantern down in the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "cellar | nobody"
+    },
+    {
+      "case_id": "object_identity-1-1",
+      "task": "continuation",
+      "category": "object_identity/continuation",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the marble to Zara. Zara walks to the library. Tomas walks to the cellar. Tomas puts the lantern down in the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "return_trip-1-0",
+      "task": "answer",
+      "category": "return_trip/answer",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara picks up the lantern. Zara walks to the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "cellar | Zara"
+    },
+    {
+      "case_id": "return_trip-1-0",
+      "task": "continuation",
+      "category": "return_trip/continuation",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara picks up the lantern. Zara walks to the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    },
+    {
+      "case_id": "return_trip-1-1",
+      "task": "answer",
+      "category": "return_trip/answer",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara leaves the lantern where it is. Zara walks to the cellar.\nWhere is the lantern, and who is carrying it now? Reply only: room | person. Use nobody if no one is carrying it.",
+      "expected": "library | nobody"
+    },
+    {
+      "case_id": "return_trip-1-1",
+      "task": "continuation",
+      "category": "return_trip/continuation",
+      "prompt": "Tomas, Zara, and Hugo are in the garage. Tomas is carrying the lantern and the marble. Tomas hands the lantern to Zara. Zara walks to the library. Zara puts the lantern down in the library. Zara returns to the garage. Zara walks back to the library. Zara leaves the lantern where it is. Zara walks to the cellar.\nContinue with one or two sentences in which lantern is retrieved or used. Preserve the facts above and make any necessary movement or pickup explicit."
+    }
+  ]
+}

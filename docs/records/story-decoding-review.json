@@ -1,0 +1,456 @@
+{
+  "run": "story-decoding-20260925T174340Z-49e707",
+  "reviewer": "Codex",
+  "method": "All64 completions rated in sorted hash-label order with key unopened; fixed grammar/coherence/premise0-2 rubric. Saved before looking at decoder/model/random-seed labels. Cutoff alone not penalized.",
+  "limitation": "Single subjective reviewer, eight prompts and correlated samples; style may reveal decoder despite hidden labels. No best-sample selection.",
+  "ratings": [
+    {
+      "label": "0ced91389c3a",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Malformed muffed references and identity changes replace cookies/dog situation."
+    },
+    {
+      "label": "14b4d7f91cdb",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Button becomes cat; scarf promise disappears."
+    },
+    {
+      "label": "15669f080b01",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Pot goes inside itself and is worn; flower-on-head loop ignores fallen pot."
+    },
+    {
+      "label": "1a3fda3df315",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Unintroduced Amy and inconsistent box/mouse story replace rescue."
+    },
+    {
+      "label": "1b37b80c03ec",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Keeps hole and rope, but rescue target switches between turtle and rope; conflicting size references."
+    },
+    {
+      "label": "1f60e2946415",
+      "grammar": 0,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Corrupted story opening and malformed owl/lake/fairy narrative; original fear and mother lost."
+    },
+    {
+      "label": "2aae95ffe538",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Scarf and home/family remain, but arbitrary refusal and repeated dialogue leave return promise unresolved."
+    },
+    {
+      "label": "3b470ff200f1",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Rooms, snacks and mother appear in disconnected repair discussion."
+    },
+    {
+      "label": "4593583bfaec",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Board becomes towel; old man/boy/doll identities change."
+    },
+    {
+      "label": "45c584cfeab9",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Nonsensical dinner/scarf dialogue and changing actors; promised return lost."
+    },
+    {
+      "label": "4cd765e9d68f",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cookies replaced by unrelated Ben, crown, waffle and spark events."
+    },
+    {
+      "label": "525792277725",
+      "grammar": 0,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Malformed clauses and repeated boy-role confusion replace owl flying problem."
+    },
+    {
+      "label": "5274f6f77a9d",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Duplicated household names and dog/dress dialogue drop cookies situation."
+    },
+    {
+      "label": "57508781dd35",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Keeps Tom, cup, grandmother and toy, but puts milk cup in pocket and confuses what is being inspected."
+    },
+    {
+      "label": "5983522a146a",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Mine becomes character/substance; unrelated hat and heat narrative."
+    },
+    {
+      "label": "5ea7cbb49fa9",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Understandable owl/mother swing outing but replaces fear of flying in dark."
+    },
+    {
+      "label": "5eb6f688db08",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Milk request reverses delivery, followed by unexplained doctor and mother episode."
+    },
+    {
+      "label": "62a10a77447b",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Awkward clauses and owl becomes little girl; unexplained removal of life."
+    },
+    {
+      "label": "6582f23aa16c",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cookies become things to drive/play; disconnected joke and number dialogue."
+    },
+    {
+      "label": "69561e25fbf6",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Scarf moves from bed to kitchen and becomes food; return promise abandoned."
+    },
+    {
+      "label": "6eb362486170",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Owl becomes girl and repeated park dialogue replaces flying premise."
+    },
+    {
+      "label": "7866bca665e4",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Keeps toy, milk and Tom, but mother asks and answers her own permission question; unexplained food errand."
+    },
+    {
+      "label": "7b0a15223f7f",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Keeps cat/mouse searching, but contradictory claims of knowing location stall progress."
+    },
+    {
+      "label": "7b63c843123f",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Readable shopping episode after fear, but broken bridge is abandoned."
+    },
+    {
+      "label": "7f26fb68f0d9",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Locally understandable fear/escape episode with strong repetition; cookies/dog problem dropped."
+    },
+    {
+      "label": "80f34d28c196",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Self-address, cloth and harm dialogue have no stable relation to flying fear."
+    },
+    {
+      "label": "826d753a3d5f",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Toy becomes dog and actors change; milk delivery lost."
+    },
+    {
+      "label": "8da9231d2fd0",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Consistent cat fear and bird response to ringing, but repetitive and does not address finding bell."
+    },
+    {
+      "label": "8dbdf59226f5",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Cat/mouse/bell situation retained; unexplained pot/game and right-bell choice weaken progression."
+    },
+    {
+      "label": "9062ef121297",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Turtles and rope remain, but invented command and ungrounded repair dialogue do not advance rescue."
+    },
+    {
+      "label": "91a44f4dc252",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Cookies and Lily remain in a readable eating/bird episode; dog and packing goal dropped, ownership unclear."
+    },
+    {
+      "label": "9549af646265",
+      "grammar": 0,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Pot becomes igloo and invented noun fragments derail flower situation."
+    },
+    {
+      "label": "96d73bd66713",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Turtle is inexplicably free and shopping; repeated apple discovery replaces hole rescue."
+    },
+    {
+      "label": "99303ebc8ca0",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Malformed buried clause; help shifts to finding mouse friend rather than lost bell."
+    },
+    {
+      "label": "9999beebca3c",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Juice/drum transformation and Ben/Mom replace cookies/dog situation without explanation."
+    },
+    {
+      "label": "a4a8ce02a382",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1,
+      "note": "Owl and darkness remain in a readable fairy encounter, but fear/support goal does not progress."
+    },
+    {
+      "label": "a6d6e6156500",
+      "grammar": 1,
+      "coherence": 1,
+      "premise": 0,
+      "note": "Flower/garden conversation is locally readable but ignores fallen pot, with duplicated word and awkward question."
+    },
+    {
+      "label": "a81c0f4988fc",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Flower is declared not a flower and immediately a flower; fallen pot ignored."
+    },
+    {
+      "label": "a87670fa07d4",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Cat/mouse near bed remain, but frightened actor and helper references are confused."
+    },
+    {
+      "label": "ad90570d416f",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Scarf buys fork and becomes car; promised return disappears."
+    },
+    {
+      "label": "b18231ce3eea",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Boy darkening and moving darkness replace bridge incident; malformed progression."
+    },
+    {
+      "label": "b94d114b1809",
+      "grammar": 0,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Invented forms and pot/potato changes derail the flower incident."
+    },
+    {
+      "label": "bac41a18b2d4",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cat shouts at and follows itself; bell search replaced by unrelated bird plan."
+    },
+    {
+      "label": "bb060b6bc039",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Mother asks and answers her own question; careful/not-careful contradictions; delivery premise lost."
+    },
+    {
+      "label": "c1cf6fbccc74",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Dog/Lily replaced by Ben/Mom and a ball with no clear transition."
+    },
+    {
+      "label": "c4a5b2898af2",
+      "grammar": 0,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Malformed possessive and clauses; unrelated kitchen injury/car narrative."
+    },
+    {
+      "label": "c6ed2283995e",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cup ownership reversed, unexplained children and brother, unstable grandmother reference."
+    },
+    {
+      "label": "c8cc5be457ff",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Mouse is walked around as place; helping family and five-bell scene replace finding lost bell."
+    },
+    {
+      "label": "cb3bf892af28",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Covering/eating/talking flower episode ignores fallen pot and changes goal without explanation."
+    },
+    {
+      "label": "cec917de3dcf",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Bridge danger is retained but dog/rub references and calming bridge make repair incoherent."
+    },
+    {
+      "label": "d332fae7f741",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Rescue-related hole and rope retained; nonsensical measuring/pushing holes and mouse roles."
+    },
+    {
+      "label": "d4cc2816c023",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Toy inquiry drifts into outdoor rabbit race; milk delivery abandoned and awkward grammar."
+    },
+    {
+      "label": "d5a4b955f343",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Scarf ownership shifts to dad; unexplained lady and malformed time request."
+    },
+    {
+      "label": "d716f0ec351c",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Rope becomes multiple unstable actors singing and stopping itself; turtle rescue disappears."
+    },
+    {
+      "label": "d8a208b00258",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Owl changes into girl; malformed exploration clause and unrelated shell episode."
+    },
+    {
+      "label": "e02e143da674",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Turtle talks to itself and is already walking; hole/rope rescue dropped."
+    },
+    {
+      "label": "e1f8544ea425",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Spade becomes door/person with inconsistent emotions; fallen pot problem dropped."
+    },
+    {
+      "label": "e30f2711685d",
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 2,
+      "note": "Returns to fixing the broken bridge together; earlier apology and sadness roles are confused."
+    },
+    {
+      "label": "e3da35ef1dca",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Tom asks and answers himself about cup already held; grandmother then switches to park/sack."
+    },
+    {
+      "label": "e7d149165c88",
+      "grammar": 2,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Cat/mouse story becomes multiple self-referential Mia actors."
+    },
+    {
+      "label": "e85214ed84c6",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Unexplained ladder, wave, trash and girl replace turtle rescue; invented word."
+    },
+    {
+      "label": "ee651f63c058",
+      "grammar": 0,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Bridge/stream and repair effort remain but malformed clauses and animal list make events incoherent."
+    },
+    {
+      "label": "ef6309eddff5",
+      "grammar": 1,
+      "coherence": 0,
+      "premise": 0,
+      "note": "Unintroduced rabbit, moving/nonmoving car contradiction and awkward eye phrase drop scarf return."
+    },
+    {
+      "label": "f7c64a35f005",
+      "grammar": 0,
+      "coherence": 0,
+      "premise": 1,
+      "note": "Broken board still acknowledged, but invented words and talking board/toy repair derail bridge situation."
+    }
+  ]
+}

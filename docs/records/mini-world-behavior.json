@@ -1,0 +1,864 @@
+{
+  "summary": {
+    "original": {
+      "familiar": {
+        "correct": 56,
+        "total": 100,
+        "predictions": {
+          "hall": 39,
+          "garden": 26,
+          "kitchen": 35
+        },
+        "min_prompt_tokens": 81,
+        "max_prompt_tokens": 145,
+        "changed_from_original": 0,
+        "original_correct_now_wrong": 0,
+        "original_wrong_now_correct": 0
+      },
+      "long": {
+        "correct": 14,
+        "total": 100,
+        "predictions": {
+          "unknown": 63,
+          "garden": 12,
+          "hall": 18,
+          "kitchen": 7
+        },
+        "min_prompt_tokens": 244,
+        "max_prompt_tokens": 325,
+        "changed_from_original": 0,
+        "original_correct_now_wrong": 0,
+        "original_wrong_now_correct": 0
+      }
+    },
+    "compact": {
+      "familiar": {
+        "correct": 79,
+        "total": 100,
+        "predictions": {
+          "hall": 32,
+          "garden": 35,
+          "kitchen": 30,
+          "unknown": 3
+        },
+        "min_prompt_tokens": 55,
+        "max_prompt_tokens": 105,
+        "changed_from_original": 45,
+        "original_correct_now_wrong": 9,
+        "original_wrong_now_correct": 32
+      },
+      "long": {
+        "correct": 42,
+        "total": 100,
+        "predictions": {
+          "hall": 44,
+          "garden": 27,
+          "kitchen": 19,
+          "unknown": 10
+        },
+        "min_prompt_tokens": 59,
+        "max_prompt_tokens": 189,
+        "changed_from_original": 76,
+        "original_correct_now_wrong": 5,
+        "original_wrong_now_correct": 33
+      }
+    },
+    "prefix_16": {
+      "familiar": {
+        "correct": 0,
+        "total": 100,
+        "predictions": {
+          "unknown": 100
+        },
+        "min_prompt_tokens": 229,
+        "max_prompt_tokens": 306,
+        "changed_from_original": 100,
+        "original_correct_now_wrong": 56,
+        "original_wrong_now_correct": 0
+      },
+      "long": {
+        "correct": 9,
+        "total": 100,
+        "predictions": {
+          "unknown": 62,
+          "garden": 6,
+          "hall": 30,
+          "kitchen": 2
+        },
+        "min_prompt_tokens": 389,
+        "max_prompt_tokens": 481,
+        "changed_from_original": 14,
+        "original_correct_now_wrong": 8,
+        "original_wrong_now_correct": 3
+      }
+    },
+    "suffix_16": {
+      "familiar": {
+        "correct": 0,
+        "total": 100,
+        "predictions": {
+          "unknown": 100
+        },
+        "min_prompt_tokens": 229,
+        "max_prompt_tokens": 306,
+        "changed_from_original": 100,
+        "original_correct_now_wrong": 56,
+        "original_wrong_now_correct": 0
+      },
+      "long": {
+        "correct": 0,
+        "total": 100,
+        "predictions": {
+          "unknown": 100
+        },
+        "min_prompt_tokens": 389,
+        "max_prompt_tokens": 481,
+        "changed_from_original": 37,
+        "original_correct_now_wrong": 14,
+        "original_wrong_now_correct": 0
+      }
+    }
+  },
+  "memory": [
+    {
+      "label": "original",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 3696459776
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 416514048
+      }
+    },
+    {
+      "label": "compact",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 3864313856
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 559202304
+      }
+    },
+    {
+      "label": "prefix_16",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 8858681344
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 1292156928
+      }
+    },
+    {
+      "label": "suffix_16",
+      "before": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 8873361408
+      },
+      "after": {
+        "tensor_bytes": 15467264,
+        "driver_bytes": 1306836992
+      }
+    }
+  ],
+  "examples": 800,
+  "original_predictions_verified": true,
+  "simulator_labels_unchanged": true,
+  "final_test_read": false,
+  "limitations": [
+    "Paired development diagnostics, not an independent test or proof of a cognitive mechanism",
+    "Compact transformation removes other objects and unused actors but retains all moves by query handlers",
+    "Padding uses repeated fixed-template moves and changes content as well as length",
+    "Suffix actor never holds queried object at end; prefix placements may set otherwise unmentioned initial states"
+  ],
+  "run": "mini-world-behavior-20260925T093038Z-f25d14",
+  "source_run": "mini-world-train-20260925T091214Z-698bc1",
+  "tests_passed": 57,
+  "hashes_verified": true,
+  "user_prediction": "Both placements hurt about equally",
+  "worked_error": [
+    {
+      "answer": "hall",
+      "category": "long",
+      "events": [
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "hall"
+        },
+        {
+          "action": "place",
+          "subject": "book",
+          "target": "hall"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Nora",
+          "target": "book"
+        },
+        {
+          "action": "place",
+          "subject": "key",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "place",
+          "subject": "cup",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Sam",
+          "target": "garden"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Sam",
+          "target": "cup"
+        },
+        {
+          "action": "place",
+          "subject": "coin",
+          "target": "kitchen"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Maya",
+          "target": "coin"
+        },
+        {
+          "action": "move",
+          "subject": "Sam",
+          "target": "kitchen"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Nora",
+          "target": "key"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "garden"
+        },
+        {
+          "action": "drop",
+          "subject": "Nora",
+          "target": "book"
+        },
+        {
+          "action": "drop",
+          "subject": "Sam",
+          "target": "cup"
+        },
+        {
+          "action": "drop",
+          "subject": "Nora",
+          "target": "key"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Maya",
+          "target": "key"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Sam",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        }
+      ],
+      "id": "e0bdec85dcc167c8e3f9d91286aa22de402b4faf867690522a699a31d7a7ff7d",
+      "query_object": "book",
+      "question": "Where is the book?",
+      "split": "dev",
+      "story": "Nora moves to the hall.\nThe book is in the hall.\nNora picks up the book.\nThe key is in the kitchen.\nNora moves to the kitchen.\nLeo moves to the kitchen.\nMaya moves to the kitchen.\nThe cup is in the garden.\nSam moves to the garden.\nSam picks up the cup.\nThe coin is in the kitchen.\nMaya picks up the coin.\nSam moves to the kitchen.\nNora picks up the key.\nMaya moves to the garden.\nNora moves to the hall.\nMaya moves to the hall.\nLeo moves to the garden.\nNora drops the book.\nSam drops the cup.\nNora drops the key.\nMaya picks up the key.\nLeo moves to the kitchen.\nLeo moves to the garden.\nMaya moves to the garden.\nSam moves to the hall.\nNora moves to the garden.\nMaya moves to the hall.",
+      "story_id": "ab406d68fb130b59fb9b39ff1dcdc41ef475ac1a8e672b65ff74ea1385779e73",
+      "source_id": "263b2c1ef11237f2011146cc33334e75cdf9446871259997fd90651ee68972d4",
+      "variant": "original",
+      "predicted": "unknown",
+      "prompt_tokens": 284
+    },
+    {
+      "answer": "hall",
+      "category": "long",
+      "events": [
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "hall"
+        },
+        {
+          "action": "place",
+          "subject": "book",
+          "target": "hall"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Nora",
+          "target": "book"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "hall"
+        },
+        {
+          "action": "drop",
+          "subject": "Nora",
+          "target": "book"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "garden"
+        }
+      ],
+      "id": "0a959f8b58c0eeb0b4e91b23b8a4d9edc85016aff6987b234db009c07e712c3c",
+      "query_object": "book",
+      "question": "Where is the book?",
+      "split": "dev",
+      "story": "Nora moves to the hall.\nThe book is in the hall.\nNora picks up the book.\nNora moves to the kitchen.\nNora moves to the hall.\nNora drops the book.\nNora moves to the garden.",
+      "story_id": "ab406d68fb130b59fb9b39ff1dcdc41ef475ac1a8e672b65ff74ea1385779e73",
+      "source_id": "263b2c1ef11237f2011146cc33334e75cdf9446871259997fd90651ee68972d4",
+      "variant": "compact",
+      "predicted": "hall",
+      "prompt_tokens": 97
+    },
+    {
+      "answer": "hall",
+      "category": "long",
+      "events": [
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "hall"
+        },
+        {
+          "action": "place",
+          "subject": "book",
+          "target": "hall"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Nora",
+          "target": "book"
+        },
+        {
+          "action": "place",
+          "subject": "key",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "place",
+          "subject": "cup",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Sam",
+          "target": "garden"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Sam",
+          "target": "cup"
+        },
+        {
+          "action": "place",
+          "subject": "coin",
+          "target": "kitchen"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Maya",
+          "target": "coin"
+        },
+        {
+          "action": "move",
+          "subject": "Sam",
+          "target": "kitchen"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Nora",
+          "target": "key"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "garden"
+        },
+        {
+          "action": "drop",
+          "subject": "Nora",
+          "target": "book"
+        },
+        {
+          "action": "drop",
+          "subject": "Sam",
+          "target": "cup"
+        },
+        {
+          "action": "drop",
+          "subject": "Nora",
+          "target": "key"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Maya",
+          "target": "key"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Sam",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        }
+      ],
+      "id": "34365e1d817372bd3cf7559fcaa83f0704f57faf569ac847b403310f9d6cb4b1",
+      "query_object": "book",
+      "question": "Where is the book?",
+      "split": "dev",
+      "story": "Maya moves to the kitchen.\nMaya moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.\nMaya moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.\nMaya moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.\nMaya moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.\nMaya moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.\nNora moves to the hall.\nThe book is in the hall.\nNora picks up the book.\nThe key is in the kitchen.\nNora moves to the kitchen.\nLeo moves to the kitchen.\nMaya moves to the kitchen.\nThe cup is in the garden.\nSam moves to the garden.\nSam picks up the cup.\nThe coin is in the kitchen.\nMaya picks up the coin.\nSam moves to the kitchen.\nNora picks up the key.\nMaya moves to the garden.\nNora moves to the hall.\nMaya moves to the hall.\nLeo moves to the garden.\nNora drops the book.\nSam drops the cup.\nNora drops the key.\nMaya picks up the key.\nLeo moves to the kitchen.\nLeo moves to the garden.\nMaya moves to the garden.\nSam moves to the hall.\nNora moves to the garden.\nMaya moves to the hall.",
+      "story_id": "ab406d68fb130b59fb9b39ff1dcdc41ef475ac1a8e672b65ff74ea1385779e73",
+      "source_id": "263b2c1ef11237f2011146cc33334e75cdf9446871259997fd90651ee68972d4",
+      "variant": "prefix_16",
+      "predicted": "unknown",
+      "prompt_tokens": 445
+    },
+    {
+      "answer": "hall",
+      "category": "long",
+      "events": [
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "hall"
+        },
+        {
+          "action": "place",
+          "subject": "book",
+          "target": "hall"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Nora",
+          "target": "book"
+        },
+        {
+          "action": "place",
+          "subject": "key",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "place",
+          "subject": "cup",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Sam",
+          "target": "garden"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Sam",
+          "target": "cup"
+        },
+        {
+          "action": "place",
+          "subject": "coin",
+          "target": "kitchen"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Maya",
+          "target": "coin"
+        },
+        {
+          "action": "move",
+          "subject": "Sam",
+          "target": "kitchen"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Nora",
+          "target": "key"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "garden"
+        },
+        {
+          "action": "drop",
+          "subject": "Nora",
+          "target": "book"
+        },
+        {
+          "action": "drop",
+          "subject": "Sam",
+          "target": "cup"
+        },
+        {
+          "action": "drop",
+          "subject": "Nora",
+          "target": "key"
+        },
+        {
+          "action": "pick_up",
+          "subject": "Maya",
+          "target": "key"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Leo",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Sam",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Nora",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "garden"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "hall"
+        },
+        {
+          "action": "move",
+          "subject": "Maya",
+          "target": "kitchen"
+        }
+      ],
+      "id": "0cd20a1f0658506987f7ed440e8b6f880a56c59f6af367d8e20b51c389ef915f",
+      "query_object": "book",
+      "question": "Where is the book?",
+      "split": "dev",
+      "story": "Nora moves to the hall.\nThe book is in the hall.\nNora picks up the book.\nThe key is in the kitchen.\nNora moves to the kitchen.\nLeo moves to the kitchen.\nMaya moves to the kitchen.\nThe cup is in the garden.\nSam moves to the garden.\nSam picks up the cup.\nThe coin is in the kitchen.\nMaya picks up the coin.\nSam moves to the kitchen.\nNora picks up the key.\nMaya moves to the garden.\nNora moves to the hall.\nMaya moves to the hall.\nLeo moves to the garden.\nNora drops the book.\nSam drops the cup.\nNora drops the key.\nMaya picks up the key.\nLeo moves to the kitchen.\nLeo moves to the garden.\nMaya moves to the garden.\nSam moves to the hall.\nNora moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.\nMaya moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.\nMaya moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.\nMaya moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.\nMaya moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.\nMaya moves to the garden.\nMaya moves to the hall.\nMaya moves to the kitchen.",
+      "story_id": "ab406d68fb130b59fb9b39ff1dcdc41ef475ac1a8e672b65ff74ea1385779e73",
+      "source_id": "263b2c1ef11237f2011146cc33334e75cdf9446871259997fd90651ee68972d4",
+      "variant": "suffix_16",
+      "predicted": "unknown",
+      "prompt_tokens": 445
+    }
+  ]
+}

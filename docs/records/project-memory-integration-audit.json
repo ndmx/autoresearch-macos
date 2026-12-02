@@ -1,0 +1,15 @@
+{
+  "run": "project-memory-20260930T122343744008Z",
+  "run_sha256": "5bdb4c0bc9c69159675c9d2587032bbce1a99311a6af2e4f85ec5b338f70cf50",
+  "source_files": 14,
+  "data_files": 2,
+  "recorded_outputs": 3,
+  "generations_replayed": 3,
+  "tool_calls_replayed": 2,
+  "planned_generations": 48,
+  "missing_completed_outputs": 45,
+  "status": "failed",
+  "model_files_match": true,
+  "audit": "passed_for_recorded_outputs_only",
+  "limitation": "Run stopped during fourth generation; interrupted text was not captured. No overall performance claim."
+}

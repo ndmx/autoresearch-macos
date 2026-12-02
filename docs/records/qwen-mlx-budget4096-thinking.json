@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run": "qwen-mlx-budget4096-thinking-20260928T023810Z",
+  "sha256": "3b3d738b217ed86fe3fce1a45a2af32761dae3a4d7fb2560f458ca1515732660",
+  "correct": 21,
+  "total": 24,
+  "truncated": 3,
+  "seconds": 378.6752641669009,
+  "error": null
+}

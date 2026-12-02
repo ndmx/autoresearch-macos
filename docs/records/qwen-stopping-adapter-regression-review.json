@@ -1,0 +1,176 @@
+{
+  "source_sha256": "42db32ca7f8dba14de18ce92b3e0823cd6b23dcfda57beb80591580d1ea9ad89",
+  "reviewer": "Strict oracle checks on all final answers; single unblinded Codex review of all failures",
+  "correct": 22,
+  "total": 24,
+  "rows": [
+    {
+      "id": "development-arithmetic-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0005",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0006",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Answers garden; final ring move is kitchen."
+    },
+    {
+      "id": "development-arithmetic-0001",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0002",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0006",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0003",
+      "correct": false,
+      "strict_correct": false,
+      "format_only": false,
+      "note": "Reached4096-token limit without closing reasoning or delivering final answer."
+    },
+    {
+      "id": "development-tracking-0007",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-arithmetic-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0000",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-tracking-0003",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    },
+    {
+      "id": "development-planning-0004",
+      "correct": true,
+      "strict_correct": true,
+      "format_only": false,
+      "note": "Final answer matches independently checked task oracle; reasoning trace not certified."
+    }
+  ]
+}

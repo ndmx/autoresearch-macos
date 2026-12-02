@@ -1,0 +1,90 @@
+{
+  "run": "mini-world-train-20260925T091214Z-698bc1",
+  "prediction_counts": {
+    "familiar": {
+      "hall": 39,
+      "garden": 26,
+      "kitchen": 35
+    },
+    "reserved_pair": {
+      "hall": 38,
+      "kitchen": 41,
+      "garden": 21
+    },
+    "long": {
+      "unknown": 63,
+      "garden": 12,
+      "hall": 18,
+      "kitchen": 7
+    },
+    "unknown": {
+      "unknown": 100
+    }
+  },
+  "examples": [
+    {
+      "selection": "first correct",
+      "category": "familiar",
+      "id": "cb98f51e5a060de97f8f3f970372bf4086dfc76969ff00fa380bdeb81eceec3a",
+      "story": "Sam moves to the garden.\nThe cup is in the garden.\nSam picks up the cup.\nThe book is in the garden.\nSam moves to the hall.\nNora moves to the kitchen.\nSam drops the cup.\nThe key is in the kitchen.",
+      "question": "Where is the cup?",
+      "expected": "hall",
+      "predicted": "hall"
+    },
+    {
+      "selection": "first incorrect",
+      "category": "familiar",
+      "id": "a7898d2a8ebcddfdcb95dbdf025746a0779e3e6cb1f16487518959f094919553",
+      "story": "Nora moves to the hall.\nThe book is in the hall.\nNora picks up the book.\nThe key is in the hall.\nThe coin is in the garden.\nSam moves to the kitchen.\nMaya moves to the hall.\nMaya moves to the kitchen.",
+      "question": "Where is the book?",
+      "expected": "hall",
+      "predicted": "kitchen"
+    },
+    {
+      "selection": "first correct",
+      "category": "reserved_pair",
+      "id": "76bbba8450febae4a47a6fc95757e1d4b78573c5b452e8aaf31fe396846b06d6",
+      "story": "Leo moves to the hall.\nThe key is in the hall.\nLeo picks up the key.\nSam moves to the hall.\nThe cup is in the garden.\nThe book is in the kitchen.",
+      "question": "Where is the key?",
+      "expected": "hall",
+      "predicted": "hall"
+    },
+    {
+      "selection": "first incorrect",
+      "category": "reserved_pair",
+      "id": "c39077475195a028407346d6bffc6b0153b240a458cd71343e098113ac4e6466",
+      "story": "Leo moves to the hall.\nThe key is in the hall.\nLeo picks up the key.\nThe coin is in the garden.\nLeo moves to the kitchen.\nThe book is in the kitchen.",
+      "question": "Where is the key?",
+      "expected": "kitchen",
+      "predicted": "hall"
+    },
+    {
+      "selection": "first correct",
+      "category": "long",
+      "id": "92e6b8b841f20d0f53e004517aa8c32ca48ce33ea209bd2f60f818774655eb1d",
+      "story": "Maya moves to the hall.\nThe cup is in the hall.\nMaya picks up the cup.\nLeo moves to the kitchen.\nThe coin is in the hall.\nThe book is in the garden.\nNora moves to the kitchen.\nSam moves to the hall.\nMaya moves to the kitchen.\nMaya drops the cup.\nLeo moves to the hall.\nMaya moves to the hall.\nNora picks up the cup.\nNora drops the cup.\nSam moves to the garden.\nLeo picks up the coin.\nLeo drops the coin.\nThe key is in the hall.\nLeo moves to the garden.\nSam picks up the book.\nMaya moves to the kitchen.\nSam moves to the hall.\nNora moves to the garden.\nMaya moves to the hall.\nMaya picks up the coin.\nSam drops the book.\nLeo moves to the kitchen.\nSam picks up the book.\nSam drops the book.\nSam moves to the garden.",
+      "question": "Where is the cup?",
+      "expected": "kitchen",
+      "predicted": "kitchen"
+    },
+    {
+      "selection": "first incorrect",
+      "category": "long",
+      "id": "263b2c1ef11237f2011146cc33334e75cdf9446871259997fd90651ee68972d4",
+      "story": "Nora moves to the hall.\nThe book is in the hall.\nNora picks up the book.\nThe key is in the kitchen.\nNora moves to the kitchen.\nLeo moves to the kitchen.\nMaya moves to the kitchen.\nThe cup is in the garden.\nSam moves to the garden.\nSam picks up the cup.\nThe coin is in the kitchen.\nMaya picks up the coin.\nSam moves to the kitchen.\nNora picks up the key.\nMaya moves to the garden.\nNora moves to the hall.\nMaya moves to the hall.\nLeo moves to the garden.\nNora drops the book.\nSam drops the cup.\nNora drops the key.\nMaya picks up the key.\nLeo moves to the kitchen.\nLeo moves to the garden.\nMaya moves to the garden.\nSam moves to the hall.\nNora moves to the garden.\nMaya moves to the hall.",
+      "question": "Where is the book?",
+      "expected": "hall",
+      "predicted": "unknown"
+    },
+    {
+      "selection": "first correct",
+      "category": "unknown",
+      "id": "3ca67fe2d3fdb1573688ed15c5e6104f0e571235f1515d5205b2b3213fc4517c",
+      "story": "Sam moves to the garden.\nLeo moves to the garden.\nNora moves to the garden.\nMaya moves to the hall.\nThe cup is in the garden.\nLeo picks up the cup.\nMaya moves to the garden.\nLeo moves to the kitchen.\nSam moves to the kitchen.",
+      "question": "Where is the key?",
+      "expected": "unknown",
+      "predicted": "unknown"
+    }
+  ],
+  "selection": "First correct and first incorrect per category in dataset order; not random examples."
+}

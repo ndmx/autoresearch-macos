@@ -1,0 +1,160 @@
+{
+  "previous_reference": {
+    "fresh": {
+      "grammar": 2,
+      "coherence": 0.8125,
+      "premise": 1.125,
+      "words": 70.75,
+      "repeat": 0.04168142373008702,
+      "consistent": 0.1875,
+      "empty": 0,
+      "count": 16,
+      "consistent_count": 3
+    },
+    "old": {
+      "grammar": 2,
+      "coherence": 1.5,
+      "premise": 1.5,
+      "words": 60.125,
+      "repeat": 0.012862685560053981,
+      "consistent": 0.625,
+      "empty": 0,
+      "count": 8,
+      "consistent_count": 5
+    },
+    "all": {
+      "grammar": 2,
+      "coherence": 1.0416666666666667,
+      "premise": 1.25,
+      "words": 67.20833333333333,
+      "repeat": 0.03207517767340934,
+      "consistent": 0.3333333333333333,
+      "empty": 0,
+      "count": 24,
+      "consistent_count": 8
+    },
+    "fresh_prefix60": {
+      "grammar": 2,
+      "coherence": 0.8125,
+      "premise": 1.125,
+      "words": 59.875,
+      "repeat": 0.03732057416267942,
+      "consistent": 0.1875,
+      "empty": 0,
+      "count": 16,
+      "consistent_count": 3
+    }
+  },
+  "improvement": {
+    "consistent_count": true,
+    "repeat": true,
+    "grammar": true,
+    "coherence": true,
+    "premise": true
+  },
+  "clear_improvement": true,
+  "run": "tinystories-larger-reference-20260926T000023Z-1288d6",
+  "quality": {
+    "fresh": {
+      "grammar": 2,
+      "coherence": 0.9375,
+      "premise": 1.375,
+      "words": 67.6875,
+      "repeat": 0.03290745165461651,
+      "consistent": 0.375,
+      "empty": 0,
+      "count": 16,
+      "consistent_count": 6
+    },
+    "old": {
+      "grammar": 2,
+      "coherence": 1.125,
+      "premise": 1.625,
+      "words": 70.25,
+      "repeat": 0.04306825602316108,
+      "consistent": 0.5,
+      "empty": 0,
+      "count": 8,
+      "consistent_count": 4
+    },
+    "all": {
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1.4583333333333333,
+      "words": 68.54166666666667,
+      "repeat": 0.03629438644413137,
+      "consistent": 0.4166666666666667,
+      "empty": 0,
+      "count": 24,
+      "consistent_count": 10
+    },
+    "fresh_prefix60": {
+      "grammar": 2,
+      "coherence": 1,
+      "premise": 1.375,
+      "words": 57.75,
+      "repeat": 0.016527113237639553,
+      "consistent": 0.4375,
+      "empty": 0,
+      "count": 16,
+      "consistent_count": 7
+    }
+  },
+  "gates": {
+    "grammar": true,
+    "coherence": false,
+    "premise": true,
+    "consistent_count": false,
+    "repeat": true
+  },
+  "passes_single_checkpoint_gate": false,
+  "historical_fresh": {
+    "small-42": {
+      "grammar": 1.875,
+      "coherence": 0.25,
+      "premise": 0.5,
+      "words": 59.8125,
+      "repeat": 0.08187924387153656,
+      "empty": 0,
+      "consistent": 0,
+      "consistent_count": 0
+    },
+    "large-42": {
+      "grammar": 2,
+      "coherence": 0.375,
+      "premise": 0.5,
+      "words": 63,
+      "repeat": 0.10364796013228213,
+      "empty": 0,
+      "consistent": 0,
+      "consistent_count": 0
+    },
+    "small-43": {
+      "grammar": 1.875,
+      "coherence": 0.375,
+      "premise": 0.5625,
+      "words": 59.75,
+      "repeat": 0.04744603466796382,
+      "empty": 0,
+      "consistent": 0.0625,
+      "consistent_count": 1
+    },
+    "large-43": {
+      "grammar": 2,
+      "coherence": 0.6875,
+      "premise": 0.875,
+      "words": 61.875,
+      "repeat": 0.08339114971797737,
+      "empty": 0,
+      "consistent": 0.0625,
+      "consistent_count": 1
+    }
+  },
+  "record_hashes": {
+    "tinystories-larger-reference-result.json": "62d3e81197343aa96248bbc14c329a14ff8fef5d332eed7222a08880bab54a04",
+    "tinystories-larger-reference-review.json": "e7352f48aa09632cdacb5f42a543cd792a6c43dd79af90fa569cf16cef0f58d8",
+    "prose-scale-decision.json": "63bcc8338350374ab1ffe73b8f6762a435063b927d47593420b656926ba3b682",
+    "tinystories-reference-decision.json": "3ccef5e3d60b600f23b47558263b0f53ea87b79e51746b3fab9b378f26125842"
+  },
+  "script_sha256": "cefff0757849ae0726f50b252a420e9bb99b1c73f89871f8886493551be433d9"
+}

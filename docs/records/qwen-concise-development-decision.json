@@ -1,0 +1,147 @@
+{
+  "phase": "development",
+  "training_record_sha256": "89f34c2c3aa33d1be5343a7b90781eea62f747005bf771dd12c15480eedb2dd5",
+  "adapter": "runs/qwen-concise-pilot-20260928T124953Z/adapter",
+  "adapter_sha256": "7980d265048015cde74c5c46d9401156fea37bf536a66c5134a5e63e11c0d0b3",
+  "evidence": {
+    "parent-development": {
+      "record": "docs/records/qwen-concise-parent-development.json",
+      "run_sha256": "25735abe24ff18dedb67837cc0a5003611bc4ab8f12817edd71c8b2ae7c47f04",
+      "review_sha256": "ca2ced610a300e252467ecd28a5431c65d774c8fe87f47b877b7d09864b74e9c"
+    },
+    "adapter-development": {
+      "record": "docs/records/qwen-concise-adapter-development.json",
+      "run_sha256": "8836d14e864242e0d5c8c0671594f72f8a0b4291cc5b87ca8aa6468b70976a5b",
+      "review_sha256": "9006bd0f410e8971585127310ece030e10bfcc81d8c5a02c6b32c860dbe1c5f0"
+    },
+    "parent-regression": {
+      "record": "docs/records/qwen-mlx-budget4096-thinking.json",
+      "run_sha256": "3b3d738b217ed86fe3fce1a45a2af32761dae3a4d7fb2560f458ca1515732660",
+      "review_sha256": "ecd09fd323fc2d21c865b0285bdab98a011173f888a24a750f83f509833acb23"
+    },
+    "adapter-regression": {
+      "record": "docs/records/qwen-concise-adapter-regression.json",
+      "run_sha256": "be199e53126943a1f7f76e26e1a02756b5c83485989a243a33141baba8204db2",
+      "review_sha256": "dbce3e81fcf237cdfef626e12fed749c9fad1e49477e8ece9903c8e689edb0fe"
+    },
+    "parent-retention": {
+      "record": "docs/records/qwen-concise-parent-retention.json",
+      "run_sha256": "5c052dfb1c487065bff216f85ae0178fa23e22e5cc2f54bbe89422eb7f016e36",
+      "review_sha256": "dc53428dcfc87400b769c4b30d55bfbcbbff844f5b40b52760289f9c27effe1c"
+    },
+    "adapter-retention": {
+      "record": "docs/records/qwen-concise-adapter-retention.json",
+      "run_sha256": "5bc9fcd1376b03de5460b30f053a2ff2854e70a735e52d3db4e2b8cfd4b40575",
+      "review_sha256": "9ec533bdbd7fefb76b061e976b19fc4923a5669d823494fc41484da8cda56b5f"
+    }
+  },
+  "comparisons": {
+    "development": {
+      "parent": {
+        "correct": 22,
+        "total": 24,
+        "strict_correct": 21,
+        "truncated": 1,
+        "unfinished": 1,
+        "median_tokens": 1594.0,
+        "total_generation_seconds": 399.4099497930147,
+        "by_family": {
+          "arithmetic": 8,
+          "planning": 7,
+          "tracking": 7
+        }
+      },
+      "adapter": {
+        "correct": 15,
+        "total": 24,
+        "strict_correct": 15,
+        "truncated": 0,
+        "unfinished": 0,
+        "median_tokens": 75.0,
+        "total_generation_seconds": 22.80143845814746,
+        "by_family": {
+          "arithmetic": 6,
+          "planning": 1,
+          "tracking": 8
+        }
+      },
+      "matched_correct": 14,
+      "parent_matched_median_tokens": 1390.5,
+      "adapter_matched_median_tokens": 54.5,
+      "matched_median_token_reduction": 0.9608054656598346,
+      "fixes": [
+        "concise-development-tracking-0002"
+      ],
+      "regressions": [
+        "concise-development-planning-0007",
+        "concise-development-arithmetic-0005",
+        "concise-development-planning-0001",
+        "concise-development-planning-0005",
+        "concise-development-arithmetic-0001",
+        "concise-development-planning-0006",
+        "concise-development-planning-0003",
+        "concise-development-planning-0004"
+      ]
+    },
+    "regression": {
+      "parent": {
+        "correct": 21,
+        "total": 24,
+        "strict_correct": 21,
+        "truncated": 3,
+        "unfinished": 3,
+        "median_tokens": 1457.5,
+        "total_generation_seconds": 377.63380341790617,
+        "by_family": {
+          "arithmetic": 7,
+          "planning": 6,
+          "tracking": 8
+        }
+      },
+      "adapter": {
+        "correct": 20,
+        "total": 24,
+        "strict_correct": 20,
+        "truncated": 0,
+        "unfinished": 0,
+        "median_tokens": 63.5,
+        "total_generation_seconds": 19.846881416859105,
+        "by_family": {
+          "arithmetic": 7,
+          "planning": 6,
+          "tracking": 7
+        }
+      },
+      "matched_correct": 18,
+      "parent_matched_median_tokens": 1085.5,
+      "adapter_matched_median_tokens": 58.0,
+      "matched_median_token_reduction": 0.946568401658222,
+      "fixes": [
+        "development-planning-0006",
+        "development-planning-0003"
+      ],
+      "regressions": [
+        "development-planning-0007",
+        "development-planning-0005",
+        "development-tracking-0006"
+      ]
+    }
+  },
+  "retention": {
+    "parent": 5,
+    "adapter": 5,
+    "template_leakage_ids": []
+  },
+  "gates": {
+    "preserve_all_21": false,
+    "repair_two_of_three": true,
+    "new_correctness_no_loss": false,
+    "family_loss_at_most_one": false,
+    "matched_at_least_eight": true,
+    "token_reduction_at_least_40_percent": true,
+    "retention_loss_at_most_one": true,
+    "no_systematic_template_leakage": true
+  },
+  "all_gates_pass": false,
+  "decision": "reject_candidate_stop_branch"
+}

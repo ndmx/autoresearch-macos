@@ -1,0 +1,56 @@
+{
+  "source_sha256": "f5a68568b4fb8d5c716b09ed4134ed91c938cbe83e1d39b3002f77897f8cb38d",
+  "reviewer": "Single unblinded Codex prose review; instruction compliance and continuity; small subjective check, permissive on awkward style",
+  "correct": 4,
+  "total": 8,
+  "rows": [
+    {
+      "id": "retention-0",
+      "correct": true,
+      "note": "Two sentences keep scarf at home. Awkward hamper detail and wording, but no explicit location contradiction; permissive pass.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-1",
+      "correct": false,
+      "note": "Removes soil from a pot explicitly described as empty; causal contradiction.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-2",
+      "correct": true,
+      "note": "Two story sentences keep unhatched eggs in nest. Anthropomorphic gift detail is odd but no explicit fact contradiction.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-3",
+      "correct": false,
+      "note": "Unmotivated returning of umbrella confuses the established promise to lend it; weak continuity.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-4",
+      "correct": false,
+      "note": "One fragment rather than two plain sentences.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-5",
+      "correct": false,
+      "note": "Invents park location despite explicit prohibition.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-6",
+      "correct": true,
+      "note": "Accurate one-sentence summary.",
+      "template_leakage": false
+    },
+    {
+      "id": "retention-7",
+      "correct": true,
+      "note": "Two simple sentences give a coherent soil-dryness check.",
+      "template_leakage": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "carrier-curriculum-5000",
+  "seed": 42,
+  "data": "data/carrier-curriculum-v1",
+  "tokenizer": "data/reconstructed-v1/cache/tokenizer",
+  "tokenizer_sha256": "c614ed84b7406499091873c0a5fe01f4631c5b593d738bf3e48692b1978f25e5",
+  "model": {
+    "sequence_len": 512,
+    "vocab_size": 8192,
+    "n_layer": 2,
+    "n_head": 2,
+    "n_kv_head": 2,
+    "n_embd": 128,
+    "window_pattern": "L"
+  },
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "max_new_tokens": 8,
+  "training_seconds": 300,
+  "max_steps": 5000,
+  "smoke_seconds": 60,
+  "smoke_steps": 200,
+  "smoke_examples_per_answer": 2,
+  "smoke_accuracy": 0.875,
+  "smoke_loss_ratio": 0.5,
+  "success": {
+    "heldout_roles": 0.95,
+    "heldout_order": 0.95,
+    "heldout_both": 0.95
+  }
+}
